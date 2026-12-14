@@ -1,0 +1,153 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "finanzas-50-30-20",
+  "title": "La regla 50/30/20 en 30 segundos",
+  "topic": "Finanzas personales: cómo repartir el sueldo con la regla 50/30/20",
+  "audience": "Jóvenes adultos con primer empleo, 20-35 años",
+  "language": "es-ES",
+  "targetDuration": 35,
+  "platforms": ["instagram-reels", "tiktok", "youtube-shorts"],
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "style": {
+    "name": "dato-oscuro",
+    "font": "Segoe UI",
+    "palette": {
+      "ink": "#F8F9FA",
+      "muted": "#ADB5BD",
+      "panel": "#1B263B",
+      "needs": "#3A86FF",
+      "wants": "#FFBE0B",
+      "save": "#2EC4B6",
+      "dim": "#FFFFFF1F",
+      "red": "#FF5D73"
+    },
+    "background": { "type": "gradient", "stops": ["#0D1B2A", "#1B263B", "#0D1B2A"] },
+    "chrome": {
+      "over": [
+        { "type": "pill", "text": "FINANZAS EN 30 s", "x": 90, "y": 100, "w": 330, "h": 54, "size": 26, "color": "#0D1B2A", "background": "save" },
+        { "type": "sceneCounter", "x": 880, "y": 138, "size": 30, "color": "muted" }
+      ]
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": { "engine": "edge", "voice": "es-ES-AlvaroNeural", "rate": 1.08, "pitch": "+0Hz", "fit": "natural", "leadIn": 0.3, "tail": 0.4 }
+  },
+  "timing": { "mode": "narration", "minSceneDuration": 3.5, "endPadding": 0.7 },
+  "transitions": { "type": "slide-fade", "duration": 0.4, "offsetIn": 60, "offsetOut": 40 },
+  "scenes": [
+    {
+      "id": "gancho",
+      "name": "Gancho",
+      "narration": { "text": "¿Llegas a fin de mes sin saber en qué se te ha ido el dinero? Prueba la regla del cincuenta, treinta, veinte." },
+      "vars": { "k": "ease(clamp((t-2.6)/0.8))" },
+      "components": [
+        { "type": "icon", "shape": "coin", "x": "200+sin(t*1.3)*30", "y": "520+t*40", "size": 120, "color": "wants", "rotation": "t*0.6" },
+        { "type": "icon", "shape": "coin", "x": "860+sin(t)*25", "y": "430+t*55", "size": 90, "color": "wants", "rotation": "-t*0.5" },
+        { "type": "icon", "shape": "coin", "x": "560+sin(t*1.7)*20", "y": "330+t*65", "size": 70, "color": "wants", "rotation": "t" },
+        { "type": "text", "text": "¿Dónde se va", "x": 540, "y": 780, "size": 92, "weight": 800, "align": "center", "color": "ink", "opacity": "ease(clamp(t/0.5))" },
+        { "type": "text", "text": "tu sueldo?", "x": 540, "y": 890, "size": 92, "weight": 800, "align": "center", "color": "red", "opacity": "ease(clamp((t-0.3)/0.5))" },
+        { "type": "group", "x": 540, "y": 1110, "scale": "lerp(0.6, 1, k)", "components": [
+          { "type": "text", "text": "50/30/20", "x": 0, "y": 0, "size": 150, "weight": 900, "align": "center", "color": "save", "stroke": { "color": "#0D1B2A", "width": 10 } }
+        ], "opacity": "k" }
+      ]
+    },
+    {
+      "id": "necesidades",
+      "name": "50 % necesidades",
+      "narration": { "text": "El cincuenta por ciento de tus ingresos va a necesidades: alquiler, comida, transporte y facturas." },
+      "components": [
+        { "type": "donut", "x": 540, "y": 720, "r": 230, "width": 80, "progress": "ease(clamp(t/1.4))", "track": "dim", "label": "50 %", "labelSize": 110, "labelColor": "needs",
+          "segments": [{ "value": 50, "color": "needs" }, { "value": 30, "color": "dim" }, { "value": 20, "color": "dim" }] },
+        { "type": "text", "text": "NECESIDADES", "x": 540, "y": 1080, "size": 64, "weight": 800, "align": "center", "color": "needs" },
+        { "type": "icon", "shape": "house", "x": 300, "y": 1230, "size": 120, "color": "ink", "opacity": "ease(clamp((t-0.8)/0.4))" },
+        { "type": "icon", "shape": "cart", "x": 540, "y": 1230, "size": 120, "color": "ink", "opacity": "ease(clamp((t-1.6)/0.4))" },
+        { "type": "icon", "shape": "coin", "x": 780, "y": 1230, "size": 110, "color": "needs", "opacity": "ease(clamp((t-2.4)/0.4))" }
+      ]
+    },
+    {
+      "id": "deseos",
+      "name": "30 % deseos",
+      "narration": { "text": "El treinta por ciento es para deseos: ocio, viajes o esa cena que te apetece." },
+      "components": [
+        { "type": "donut", "x": 540, "y": 720, "r": 230, "width": 80, "progress": "0.5+0.3*ease(clamp(t/1.2))", "track": "dim", "label": "30 %", "labelSize": 110, "labelColor": "wants",
+          "segments": [{ "value": 50, "color": "#3A86FF55" }, { "value": 30, "color": "wants" }, { "value": 20, "color": "dim" }] },
+        { "type": "text", "text": "DESEOS", "x": 540, "y": 1080, "size": 64, "weight": 800, "align": "center", "color": "wants" },
+        { "type": "icon", "shape": "star", "x": 360, "y": "1240-pulse(t, 1.2)*20", "size": 120, "color": "wants" },
+        { "type": "icon", "shape": "heart", "x": 540, "y": "1240-pulse(t+0.4, 1.2)*20", "size": 120, "color": "red" },
+        { "type": "icon", "shape": "sun", "x": 720, "y": "1240-pulse(t+0.8, 1.2)*20", "size": 120, "color": "wants" }
+      ]
+    },
+    {
+      "id": "ahorro",
+      "name": "20 % ahorro",
+      "narration": { "text": "Y el veinte por ciento restante, al ahorro o a pagar deudas. Primero ahorras, después gastas." },
+      "components": [
+        { "type": "donut", "x": 540, "y": 720, "r": 230, "width": 80, "progress": "0.8+0.2*ease(clamp(t/1.2))", "track": "dim", "label": "20 %", "labelSize": 110, "labelColor": "save",
+          "segments": [{ "value": 50, "color": "#3A86FF55" }, { "value": 30, "color": "#FFBE0B55" }, { "value": 20, "color": "save" }] },
+        { "type": "text", "text": "AHORRO", "x": 540, "y": 1080, "size": 64, "weight": 800, "align": "center", "color": "save" },
+        { "type": "icon", "shape": "piggy", "x": 540, "y": 1260, "size": 170, "color": "#FF8FAB" },
+        { "type": "icon", "shape": "coin", "x": 540, "y": "lerp(1000, 1190, clamp((t % 1.3)/0.9))", "size": 60, "color": "wants", "opacity": "clamp(1-(t % 1.3)/1.1)" }
+      ]
+    },
+    {
+      "id": "ejemplo",
+      "name": "Ejemplo real",
+      "narration": { "text": "Con un sueldo de mil quinientos euros: setecientos cincuenta, cuatrocientos cincuenta y trescientos." },
+      "components": [
+        { "type": "card", "x": 90, "y": 300, "w": 900, "h": 1000, "r": 40, "fill": "panel" },
+        { "type": "text", "text": "Sueldo: 1.500 €", "x": 540, "y": 420, "size": 64, "weight": 800, "align": "center", "color": "ink" },
+        { "type": "bars", "x": 170, "y": 560, "w": 740, "h": 520, "gap": 60, "progress": "ease(clamp((t-0.3)/1.8))", "suffix": " €", "labelSize": 38, "valueSize": 46, "labelColor": "muted",
+          "items": [{ "value": 750, "label": "Necesidades", "color": "needs" }, { "value": 450, "label": "Deseos", "color": "wants" }, { "value": 300, "label": "Ahorro", "color": "save" }] }
+      ]
+    },
+    {
+      "id": "cierre",
+      "name": "Cierre",
+      "narration": { "text": "No es una ley perfecta, pero es un gran punto de partida. Guárdalo y pruébalo este mes." },
+      "components": [
+        { "type": "icon", "shape": "check", "x": 540, "y": 620, "size": "lerp(60, 220, ease(clamp(t/0.6)))", "color": "save" },
+        { "type": "paragraph", "text": "Un punto de partida,\nno una ley.", "x": 540, "y": 900, "width": 900, "size": 76, "weight": 800, "align": "center", "color": "ink" },
+        { "type": "pill", "text": "GUÁRDALO PARA ESTE MES", "x": 230, "y": "1140+pulse(t, 1.5)*10", "w": 620, "h": 90, "size": 36, "color": "#0D1B2A", "background": "wants", "opacity": "ease(clamp((t-1.6)/0.5))" }
+      ],
+      "transition": { "type": "slide-fade", "duration": 0.4 }
+    }
+  ],
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 5,
+    "style": {
+      "font": "Segoe UI",
+      "size": 58,
+      "color": "#F8F9FA",
+      "highlight": "#2EC4B6",
+      "outlineColor": "#0D1B2A",
+      "backColor": "#0D1B2A",
+      "backTransparency": 0.25,
+      "bold": true,
+      "outline": 4,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 100,
+      "marginR": 100,
+      "marginV": 380
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 2024,
+    "beat": 0.5,
+    "chords": [[220.0, 277.18, 329.63], [246.94, 293.66, 369.99], [196.0, 246.94, 293.66], [207.65, 261.63, 311.13]],
+    "energy": [{ "until": 7, "level": 0.8 }, { "until": 25, "level": 0.6 }],
+    "energyEnd": 0.9,
+    "drums": 0.6,
+    "fadeIn": 0.5,
+    "fadeOut": 2
+  },
+  "mix": { "mode": "envelope", "fadeOut": 1.2 },
+  "budget": { "maxEur": 0 },
+  "verify": { "voice": true, "minCorrelation": 0.5, "minMeanDb": -40 },
+  "export": { "filename": "regla-50-30-20.mp4", "crf": 20, "preset": "fast", "audioBitrate": "160k" }
+}

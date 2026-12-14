@@ -1,0 +1,903 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "tierra-grafica-60s",
+  "title": "La Tierra: cinco segundos (gráfica, 60 s, voz sintética)",
+  "topic": "Experimento mental: qué pasaría si el suelo de la Tierra dejara de girar durante cinco segundos",
+  "audience": "Público general hispanohablante interesado en divulgación científica",
+  "language": "es-ES",
+  "targetDuration": 60,
+  "platforms": [
+    "youtube"
+  ],
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "script": {
+    "hook": "¿Y si la Tierra dejara de girar durante cinco segundos?",
+    "summary": "El suelo se detiene; aire, agua y objetos conservan su velocidad por inercia; al reanudarse llega otra sacudida.",
+    "assumptions": "El suelo se detiene instantáneamente, pero el aire, el agua y los objetos no sujetos conservan inicialmente su velocidad. Tras cinco segundos el suelo recupera instantáneamente su rotación. Experimento mental sin mecanismo natural conocido.",
+    "sources": [
+      "https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/",
+      "https://www.smithsonianmag.com/history/what-happen-earth-stopped-rotating-180970312/"
+    ]
+  },
+  "style": {
+    "name": "papel-editorial",
+    "font": "Arial",
+    "palette": {
+      "paper": "#EDE7DB",
+      "ink": "#20211F",
+      "muted": "#6F7069",
+      "red": "#D63B32",
+      "white": "#FFFEFA",
+      "line": "#D9D5CA",
+      "pill": "#F0EEE8",
+      "redSoft": "#FBE8E2",
+      "globeOcean": "#B8CFCE",
+      "globeLand": "#537F70"
+    },
+    "background": {
+      "type": "paper",
+      "color": "paper",
+      "grain": 7,
+      "seed": 7
+    },
+    "numberFormat": {
+      "thousands": "."
+    },
+    "layout": {
+      "panel": {
+        "x": 802,
+        "y": 202,
+        "w": 1010,
+        "h": 653,
+        "r": 28
+      },
+      "title": {
+        "x": 108,
+        "y": 302,
+        "lineHeight": 94,
+        "size": 76,
+        "maxWidth": 624,
+        "color": "ink",
+        "accent": "red",
+        "subX": 112,
+        "subY": 478,
+        "subLineHeight": 43,
+        "subSize": 31,
+        "subColor": "muted"
+      },
+      "stat": {
+        "x": 108,
+        "y": 591,
+        "w": 624,
+        "h": 234,
+        "value": {
+          "x": 144,
+          "y": 735,
+          "size": 116,
+          "color": "red"
+        },
+        "unit": {
+          "gap": 14,
+          "y": 729,
+          "size": 36,
+          "color": "ink"
+        },
+        "label": {
+          "x": 148,
+          "y": 787,
+          "size": 24,
+          "color": "muted"
+        },
+        "bar": {
+          "x": 148,
+          "y": 807,
+          "w": 542,
+          "h": 4,
+          "track": "#E7E1D8",
+          "fill": "red"
+        }
+      }
+    },
+    "chrome": {
+      "under": [
+        {
+          "type": "text",
+          "text": "QUÉ PASARÍA SI",
+          "x": 108,
+          "y": 93,
+          "size": 26,
+          "color": "ink",
+          "weight": 700
+        },
+        {
+          "type": "dot",
+          "x": 368,
+          "y": 83,
+          "r": 5,
+          "color": "red"
+        },
+        {
+          "type": "text",
+          "text": "LA TIERRA SE DETUVIERA",
+          "x": 394,
+          "y": 93,
+          "size": 24,
+          "color": "muted"
+        },
+        {
+          "type": "text",
+          "text": "EXPLICADO EN 60 SEGUNDOS",
+          "x": 1812,
+          "y": 93,
+          "size": 22,
+          "color": "muted",
+          "align": "right"
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 125,
+          "x2": 1812,
+          "y2": 125,
+          "color": "#CFC9BE",
+          "width": 1
+        }
+      ],
+      "over": [
+        {
+          "type": "sceneCounter",
+          "x": 108,
+          "y": 909,
+          "size": 24,
+          "color": "muted"
+        },
+        {
+          "type": "sceneName",
+          "x": 232,
+          "y": 909,
+          "size": 23,
+          "color": "muted",
+          "upper": true
+        },
+        {
+          "type": "sceneProgress",
+          "x": 1160,
+          "y": 893,
+          "step": 110,
+          "w": 94,
+          "h": 5,
+          "r": 2,
+          "track": "#D3CDC2",
+          "fill": "red"
+        },
+        {
+          "type": "rect",
+          "x": 108,
+          "y": 946,
+          "w": 1704,
+          "h": 84,
+          "r": 18,
+          "fill": "#FFFEFAC9"
+        }
+      ]
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "edge",
+      "voice": "es-ES-AlvaroNeural",
+      "rate": 1.04,
+      "pitch": "-5Hz",
+      "fit": "slot",
+      "slot": {
+        "length": 9.1
+      },
+      "tempo": {
+        "min": 0.9,
+        "max": 1.4
+      },
+      "leadIn": 0.35
+    }
+  },
+  "timing": {
+    "mode": "fixed"
+  },
+  "transitions": {
+    "type": "slide-fade",
+    "duration": 0.65,
+    "offsetIn": 30,
+    "offsetOut": 24
+  },
+  "scenes": [
+    {
+      "id": "pregunta",
+      "name": "La pregunta",
+      "narration": {
+        "text": "¿Y si la Tierra dejara de girar durante cinco segundos? Imagina una parada instantánea del suelo, mientras todo lo demás sigue moviéndose."
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "La Tierra,",
+            "*en pausa."
+          ],
+          "sub": [
+            "¿Qué pasaría si dejara de girar",
+            "durante solo cinco segundos?"
+          ]
+        },
+        {
+          "type": "stat",
+          "value": "05",
+          "unit": "s",
+          "label": "UNA PAUSA. UN CAMBIO ENORME.",
+          "progress": "p*10/10"
+        },
+        {
+          "type": "pill",
+          "text": "ROTACIÓN",
+          "x": 842,
+          "y": 236,
+          "w": 164
+        },
+        {
+          "type": "globe",
+          "x": 1305,
+          "y": 529,
+          "r": 218,
+          "angle": "-0.55+p*10*0.12"
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 529,
+          "r": 264,
+          "angle": "-1.7+p*10*0.18"
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 529,
+          "r": 264,
+          "angle": "1.4+p*10*0.18"
+        },
+        {
+          "type": "text",
+          "text": "Todo se mueve con ella.",
+          "x": 1305,
+          "y": 815,
+          "size": 30,
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    },
+    {
+      "id": "rotacion",
+      "name": "Rotación",
+      "narration": {
+        "text": "En el ecuador viajamos a unos mil seiscientos setenta kilómetros por hora. No lo sentimos, porque el aire y los océanos giran con nosotros."
+      },
+      "vars": {
+        "speed": "1670*ease(p*10/2.5)"
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "*Giramos.",
+            "Sin sentirlo."
+          ],
+          "sub": [
+            "El suelo, el aire y los océanos",
+            "viajan juntos alrededor del eje."
+          ]
+        },
+        {
+          "type": "stat",
+          "value": {
+            "expr": "speed",
+            "format": "integer"
+          },
+          "unit": "km/h",
+          "label": "VELOCIDAD APROXIMADA EN EL ECUADOR",
+          "progress": "speed/1800"
+        },
+        {
+          "type": "pill",
+          "text": "UN GIRO CADA ≈ 24 H",
+          "x": 842,
+          "y": 236,
+          "w": 287
+        },
+        {
+          "type": "globe",
+          "x": 1080,
+          "y": 524,
+          "r": 190,
+          "angle": "0.65+p*10*0.14"
+        },
+        {
+          "type": "orbit",
+          "x": 1080,
+          "y": 524,
+          "r": 220,
+          "angle": "-1.1+p*10*0.3"
+        },
+        {
+          "type": "gauge",
+          "x": 1550,
+          "y": 499,
+          "value": "speed",
+          "max": 1800,
+          "unit": "km/h"
+        },
+        {
+          "type": "text",
+          "text": "TIERRA",
+          "x": 1080,
+          "y": 780,
+          "size": 23,
+          "color": "muted",
+          "weight": 700,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "EN EL ECUADOR",
+          "x": 1550,
+          "y": 780,
+          "size": 23,
+          "color": "muted",
+          "weight": 700,
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    },
+    {
+      "id": "inercia",
+      "name": "Inercia",
+      "narration": {
+        "text": "Al detenerse el suelo, la inercia nos impulsaría hacia el este. La atmósfera seguiría avanzando, provocando vientos devastadores, especialmente cerca del ecuador."
+      },
+      "vars": {
+        "remaining": "max(0,5-floor(max(0,t-1.6)))"
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "El suelo para.",
+            "*La inercia, no."
+          ],
+          "sub": [
+            "El movimiento no desaparece",
+            "cuando el suelo se detiene."
+          ]
+        },
+        {
+          "type": "stat",
+          "value": {
+            "expr": "remaining",
+            "format": "pad2"
+          },
+          "unit": "s",
+          "label": "PAUSA HIPOTÉTICA DEL SUELO",
+          "progress": "1-remaining/5"
+        },
+        {
+          "type": "pill",
+          "text": "PARADA INSTANTÁNEA",
+          "x": 842,
+          "y": 236,
+          "w": 308,
+          "color": "red",
+          "background": "redSoft"
+        },
+        {
+          "type": "globe",
+          "x": 1034,
+          "y": 527,
+          "r": 155,
+          "angle": 2.1
+        },
+        {
+          "type": "text",
+          "text": "SUELO",
+          "x": 1288,
+          "y": 373,
+          "size": 25,
+          "color": "muted",
+          "weight": 700
+        },
+        {
+          "type": "line",
+          "x1": 1288,
+          "y1": 436,
+          "x2": 1737,
+          "y2": 436,
+          "color": "#DCDCD3",
+          "width": 5
+        },
+        {
+          "type": "dot",
+          "x": 1310,
+          "y": 436,
+          "r": 11,
+          "color": "ink"
+        },
+        {
+          "type": "text",
+          "text": "0 km/h",
+          "x": 1733,
+          "y": 394,
+          "size": 30,
+          "weight": 700,
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "text": "AIRE + OBJETOS",
+          "x": 1288,
+          "y": 559,
+          "size": 25,
+          "color": "red",
+          "weight": 700
+        },
+        {
+          "type": "line",
+          "x1": 1288,
+          "y1": 622,
+          "x2": 1737,
+          "y2": 622,
+          "color": "#F1D4CA",
+          "width": 4
+        },
+        {
+          "type": "flowArrows",
+          "x": 1288,
+          "y": 622,
+          "count": 3,
+          "shift": "p*10*105",
+          "spacing": 150,
+          "range": 370,
+          "length": 65,
+          "width": 5,
+          "head": 12
+        },
+        {
+          "type": "text",
+          "text": "Conservan su velocidad → ESTE",
+          "x": 1288,
+          "y": 686,
+          "size": 24
+        },
+        {
+          "type": "text",
+          "text": "Inercia = conservar el movimiento.",
+          "x": 1305,
+          "y": 812,
+          "size": 28,
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    },
+    {
+      "id": "oceanos",
+      "name": "Océanos",
+      "narration": {
+        "text": "El agua también conservaría su movimiento. Se desencadenarían desplazamientos violentos del océano y grandes olas, con consecuencias que continuarían mucho después de esos cinco segundos."
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "El agua",
+            "*también avanza."
+          ],
+          "sub": [
+            "La inercia moviliza el océano.",
+            "Sus efectos duran más que la pausa."
+          ]
+        },
+        {
+          "type": "stat",
+          "value": "→",
+          "unit": "ESTE",
+          "label": "EL AGUA CONSERVA SU MOVIMIENTO"
+        },
+        {
+          "type": "pill",
+          "text": "OCÉANO EN MOVIMIENTO",
+          "x": 842,
+          "y": 236,
+          "w": 357
+        },
+        {
+          "type": "waves",
+          "x": 850,
+          "y": 570,
+          "width": 910,
+          "phase": "p*10*1.6"
+        },
+        {
+          "type": "flowArrows",
+          "x": 860,
+          "y": 408,
+          "count": 4,
+          "shift": "p*10*82",
+          "spacing": 215,
+          "range": 770,
+          "length": 98,
+          "width": 5,
+          "head": 15
+        },
+        {
+          "type": "polygon",
+          "fill": "#D7C8AD",
+          "points": [
+            [
+              1607,
+              716
+            ],
+            [
+              1700,
+              527
+            ],
+            [
+              1765,
+              527
+            ],
+            [
+              1765,
+              756
+            ],
+            [
+              1607,
+              756
+            ]
+          ]
+        },
+        {
+          "type": "rect",
+          "x": 1659,
+          "y": 474,
+          "w": 24,
+          "h": 61,
+          "r": 3,
+          "fill": "white"
+        },
+        {
+          "type": "line",
+          "x1": 1671,
+          "y1": 486,
+          "x2": 1671,
+          "y2": 518,
+          "color": "ink",
+          "width": 2
+        },
+        {
+          "type": "rect",
+          "x": 1690,
+          "y": 450,
+          "w": 24,
+          "h": 85,
+          "r": 3,
+          "fill": "white"
+        },
+        {
+          "type": "line",
+          "x1": 1702,
+          "y1": 462,
+          "x2": 1702,
+          "y2": 518,
+          "color": "ink",
+          "width": 2
+        },
+        {
+          "type": "rect",
+          "x": 1721,
+          "y": 426,
+          "w": 24,
+          "h": 109,
+          "r": 3,
+          "fill": "white"
+        },
+        {
+          "type": "line",
+          "x1": 1733,
+          "y1": 438,
+          "x2": 1733,
+          "y2": 518,
+          "color": "ink",
+          "width": 2
+        },
+        {
+          "type": "text",
+          "text": "Las consecuencias continúan después.",
+          "x": 1305,
+          "y": 815,
+          "size": 28,
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    },
+    {
+      "id": "reinicio",
+      "name": "Reinicio",
+      "narration": {
+        "text": "Si la Tierra recuperara su velocidad de golpe, llegaría otra sacudida. La gravedad seguiría actuando: el peligro sería la aceleración brutal, no salir flotando."
+      },
+      "vars": {
+        "speed": "1670*ease((p*10-1)/3)"
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "Volver a girar.",
+            "*Otra sacudida."
+          ],
+          "sub": [
+            "Recuperar la velocidad de golpe",
+            "implica una nueva aceleración."
+          ]
+        },
+        {
+          "type": "stat",
+          "value": {
+            "expr": "speed",
+            "format": "integer"
+          },
+          "unit": "km/h",
+          "label": "REINICIO BRUSCO DE LA ROTACIÓN",
+          "progress": "speed/1800"
+        },
+        {
+          "type": "pill",
+          "text": "ACELERACIÓN",
+          "x": 842,
+          "y": 236,
+          "w": 214,
+          "color": "red",
+          "background": "redSoft"
+        },
+        {
+          "type": "globe",
+          "x": 1305,
+          "y": 527,
+          "r": 194,
+          "angle": "2.1+max(0,p*10-1)*ease((p*10-1)/3)*0.25"
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 527,
+          "r": 244,
+          "angle": "-1.4+p*10*0.2",
+          "span": 2.3
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 527,
+          "r": 244,
+          "angle": "1.7+p*10*0.2",
+          "span": 2.3
+        },
+        {
+          "type": "arrow",
+          "x1": "1305+300*cos(-0.25)",
+          "y1": "527+300*sin(-0.25)",
+          "x2": "1305+216*cos(-0.25)",
+          "y2": "527+216*sin(-0.25)",
+          "color": "ink",
+          "width": 3,
+          "head": 12
+        },
+        {
+          "type": "arrow",
+          "x1": "1305+300*cos(2.8)",
+          "y1": "527+300*sin(2.8)",
+          "x2": "1305+216*cos(2.8)",
+          "y2": "527+216*sin(2.8)",
+          "color": "ink",
+          "width": 3,
+          "head": 12
+        },
+        {
+          "type": "text",
+          "text": "La gravedad sigue actuando.",
+          "x": 1305,
+          "y": 815,
+          "size": 30,
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusión",
+      "narration": {
+        "text": "No es una predicción, sino un experimento mental imposible en condiciones naturales. Cinco segundos de pausa bastarían para iniciar una catástrofe. Por suerte, la Tierra sigue girando."
+      },
+      "components": [
+        {
+          "type": "title",
+          "lines": [
+            "Cinco segundos.",
+            "*Efectos duraderos."
+          ],
+          "sub": [
+            "Una pausa breve no borra",
+            "el movimiento acumulado."
+          ]
+        },
+        {
+          "type": "stat",
+          "value": "05",
+          "unit": "s",
+          "label": "UN EXPERIMENTO MENTAL"
+        },
+        {
+          "type": "pill",
+          "text": "LA TIERRA SIGUE GIRANDO",
+          "x": 842,
+          "y": 236,
+          "w": 377
+        },
+        {
+          "type": "globe",
+          "x": 1305,
+          "y": 532,
+          "r": 220,
+          "angle": "3.8+p*10*0.1"
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 532,
+          "r": 260,
+          "angle": "-1+p*10*0.13"
+        },
+        {
+          "type": "orbit",
+          "x": 1305,
+          "y": 532,
+          "r": 260,
+          "angle": "2.1+p*10*0.13"
+        },
+        {
+          "type": "text",
+          "text": "Hipótesis, no predicción.",
+          "x": 1305,
+          "y": 815,
+          "size": 28,
+          "color": "muted",
+          "align": "center"
+        }
+      ],
+      "duration": 10
+    }
+  ],
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 1,
+    "groupSize": 6,
+    "sceneEndMargin": 0.3,
+    "style": {
+      "font": "Arial",
+      "size": 40,
+      "color": "ink",
+      "highlight": "red",
+      "outlineColor": "ink",
+      "backColor": "#000000",
+      "bold": true,
+      "outline": 0,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 130,
+      "marginR": 130,
+      "marginV": 78
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 173,
+    "duration": 60,
+    "beat": 0.625,
+    "chords": [
+      [
+        146.832,
+        174.614,
+        220
+      ],
+      [
+        116.541,
+        146.832,
+        174.614
+      ],
+      [
+        130.813,
+        174.614,
+        220
+      ],
+      [
+        130.813,
+        164.814,
+        195.998
+      ]
+    ],
+    "energy": [
+      {
+        "until": 10,
+        "level": 0.45
+      },
+      {
+        "until": 20,
+        "level": 0.6
+      },
+      {
+        "until": 40,
+        "level": 1
+      },
+      {
+        "until": 50,
+        "level": 0.8
+      }
+    ],
+    "energyEnd": 0.55,
+    "hits": [
+      20,
+      30,
+      40,
+      50
+    ],
+    "fadeIn": 2,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "constant",
+    "musicVolume": 0.25,
+    "fadeOut": 2
+  },
+  "budget": {
+    "maxEur": 0
+  },
+  "export": {
+    "filename": "tierra-demo-grafica.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "192k",
+    "reviewFrames": [
+      {
+        "time": 15,
+        "label": "rotacion"
+      },
+      {
+        "time": 25,
+        "label": "inercia"
+      },
+      {
+        "time": 35,
+        "label": "oceano"
+      }
+    ]
+  },
+  "verify": {
+    "minCorrelation": 0.5,
+    "minMeanDb": -45,
+    "voice": true
+  }
+}

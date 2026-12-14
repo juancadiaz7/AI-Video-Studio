@@ -1,0 +1,549 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "tierra-cinematica",
+  "title": "La Tierra: cinco segundos (cinemática)",
+  "topic": "Experimento mental: qué pasaría si el suelo de la Tierra dejara de girar durante cinco segundos",
+  "audience": "Público general hispanohablante interesado en divulgación científica",
+  "language": "es-ES",
+  "targetDuration": 60,
+  "platforms": [
+    "youtube"
+  ],
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "script": {
+    "hook": "¿Y si la Tierra dejara de girar durante cinco segundos?",
+    "summary": "El suelo se detiene; aire, agua y objetos conservan su velocidad por inercia; al reanudarse llega otra sacudida.",
+    "assumptions": "El suelo se detiene instantáneamente, pero el aire, el agua y los objetos no sujetos conservan inicialmente su velocidad. Tras cinco segundos el suelo recupera instantáneamente su rotación. Experimento mental sin mecanismo natural conocido.",
+    "sources": [
+      "https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/",
+      "https://www.smithsonianmag.com/history/what-happen-earth-stopped-rotating-180970312/"
+    ]
+  },
+  "style": {
+    "name": "storyboard-cinematico",
+    "font": "Segoe UI",
+    "palette": {
+      "ink": "#FFFFFF",
+      "label": "#D5D5D5",
+      "shadow": "#101010"
+    },
+    "background": {
+      "type": "color",
+      "color": "#000000"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "edge",
+      "voice": "es-ES-AlvaroNeural",
+      "rate": 1.04,
+      "pitch": "-5Hz",
+      "fit": "slot",
+      "slot": {
+        "length": 9.1
+      },
+      "tempo": {
+        "min": 0.9,
+        "max": 1.4
+      },
+      "leadIn": 0.35
+    }
+  },
+  "timing": {
+    "mode": "fixed"
+  },
+  "transitions": {
+    "type": "fade",
+    "in": 0.28,
+    "color": "#000000"
+  },
+  "scenes": [
+    {
+      "id": "escena-1",
+      "name": "La pregunta",
+      "engine": "still",
+      "duration": 10,
+      "narration": {
+        "text": "¿Y si la Tierra dejara de girar durante cinco segundos? Imagina una parada instantánea del suelo, mientras todo lo demás sigue moviéndose."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 0
+        },
+        "camera": {
+          "zoom": "1.015+0.0132*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   01",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "CINCO SEGUNDOS",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    },
+    {
+      "id": "escena-2",
+      "name": "Rotación",
+      "engine": "still",
+      "duration": 10,
+      "narration": {
+        "text": "En el ecuador viajamos a unos mil seiscientos setenta kilómetros por hora. No lo sentimos, porque el aire y los océanos giran con nosotros."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 1
+        },
+        "camera": {
+          "zoom": "1.15-0.012*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   02",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "1.670 KM/H",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    },
+    {
+      "id": "escena-3",
+      "name": "Inercia",
+      "engine": "still",
+      "duration": 10,
+      "narration": {
+        "text": "Al detenerse el suelo, la inercia nos impulsaría hacia el este. La atmósfera seguiría avanzando, provocando vientos devastadores, especialmente cerca del ecuador."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 2
+        },
+        "camera": {
+          "zoom": "1.015+0.0132*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   03",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "LA INERCIA",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    },
+    {
+      "id": "escena-4",
+      "name": "Océanos",
+      "engine": "still",
+      "duration": 10,
+      "narration": {
+        "text": "El agua también conservaría su movimiento. Se desencadenarían desplazamientos violentos del océano y grandes olas, con consecuencias que continuarían mucho después de esos cinco segundos."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 3
+        },
+        "camera": {
+          "zoom": "1.15-0.012*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   04",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "EL OCÉANO AVANZA",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    },
+    {
+      "id": "escena-5",
+      "name": "Reinicio",
+      "engine": "still",
+      "duration": 10,
+      "narration": {
+        "text": "Si la Tierra recuperara su velocidad de golpe, llegaría otra sacudida. La gravedad seguiría actuando: el peligro sería la aceleración brutal, no salir flotando."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 4
+        },
+        "camera": {
+          "zoom": "1.015+0.0132*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   05",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "VOLVER A GIRAR",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    },
+    {
+      "id": "escena-6",
+      "name": "Conclusión",
+      "engine": "still",
+      "duration": 10,
+      "transition": {
+        "type": "fade",
+        "in": 0.28,
+        "out": 0.6,
+        "color": "#000000"
+      },
+      "narration": {
+        "text": "No es una predicción, sino un experimento mental imposible en condiciones naturales. Cinco segundos de pausa bastarían para iniciar una catástrofe. Por suerte, la Tierra sigue girando."
+      },
+      "image": {
+        "src": "../../assets/storyboard.png",
+        "grid": {
+          "cols": 2,
+          "rows": 3,
+          "index": 5
+        },
+        "camera": {
+          "zoom": "1.15-0.012*t"
+        },
+        "filter": "contrast(1.04) saturate(0.93)"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 205,
+          "fill": "#00000038"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 875,
+          "w": 1920,
+          "h": 205,
+          "fill": "#0000005C"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL   /   06",
+          "x": 90,
+          "y": 87,
+          "size": 24,
+          "color": "label",
+          "opacity": "min(clamp((t-0.25)/0.3),clamp((9.7-t)/0.3))"
+        },
+        {
+          "type": "text",
+          "text": "SOLO CINCO SEGUNDOS",
+          "x": 90,
+          "y": 160,
+          "size": 55,
+          "weight": 700,
+          "color": "ink",
+          "stroke": {
+            "color": "shadow",
+            "width": 2
+          },
+          "opacity": "min(clamp((t-0.45)/0.4),clamp((4-t)/0.45))"
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 1,
+    "groupSize": 6,
+    "sceneEndMargin": 0.3,
+    "style": {
+      "font": "Segoe UI",
+      "size": 54,
+      "color": "#FFFFFF",
+      "highlight": "#FFCF00",
+      "outlineColor": "#101010",
+      "backColor": "#000000",
+      "backTransparency": 0.5,
+      "bold": true,
+      "outline": 2.5,
+      "shadow": 1,
+      "alignment": 2,
+      "marginL": 100,
+      "marginR": 100,
+      "marginV": 115
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 173,
+    "duration": 60,
+    "beat": 0.625,
+    "chords": [
+      [
+        146.832,
+        174.614,
+        220
+      ],
+      [
+        116.541,
+        146.832,
+        174.614
+      ],
+      [
+        130.813,
+        174.614,
+        220
+      ],
+      [
+        130.813,
+        164.814,
+        195.998
+      ]
+    ],
+    "energy": [
+      {
+        "until": 10,
+        "level": 0.45
+      },
+      {
+        "until": 20,
+        "level": 0.6
+      },
+      {
+        "until": 40,
+        "level": 1
+      },
+      {
+        "until": 50,
+        "level": 0.8
+      }
+    ],
+    "energyEnd": 0.55,
+    "hits": [
+      20,
+      30,
+      40,
+      50
+    ],
+    "fadeIn": 2,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "loudnorm": true,
+    "musicVolume": 0.75,
+    "fadeOut": 2
+  },
+  "budget": {
+    "maxEur": 0
+  },
+  "export": {
+    "filename": "tierra-cinco-segundos.mp4",
+    "crf": 19,
+    "preset": "fast",
+    "audioBitrate": "192k",
+    "reviewFrames": [
+      {
+        "time": 25,
+        "label": "preview"
+      }
+    ]
+  },
+  "verify": {
+    "minCorrelation": 0.5,
+    "minMeanDb": -45,
+    "voice": true
+  }
+}

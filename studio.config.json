@@ -1,0 +1,11 @@
+{
+  "currency": "EUR",
+  "budget": {
+    "monthlyMaxEur": 100,
+    "perRunMaxEur": 5,
+    "requireAllowSpend": true
+  },
+  "pricing": {},
+  "store": { "driver": "local" },
+  "retries": { "attempts": 3, "delayMs": 1500 }
+}

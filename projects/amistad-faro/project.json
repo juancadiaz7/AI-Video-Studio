@@ -1,0 +1,202 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "amistad-faro",
+  "title": "El faro de los dos",
+  "topic": "Historia animada sobre una amistad que sobrevive a la distancia",
+  "audience": "Público general en redes sociales, 13-35 años",
+  "language": "es-ES",
+  "targetDuration": 40,
+  "platforms": ["instagram-reels", "tiktok", "youtube-shorts"],
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "style": {
+    "name": "cuento-plano",
+    "font": "Arial",
+    "palette": {
+      "ink": "#2B2D42",
+      "red": "#E63946",
+      "muted": "#5C677D",
+      "white": "#FFFFFF",
+      "grass": "#8AB17D",
+      "grassDark": "#6A994E",
+      "sun": "#FFD166",
+      "night": "#1D3557"
+    },
+    "background": { "type": "gradient", "stops": ["#A2D2FF", "#E0F1FF", "#FFF1E6"] },
+    "chrome": {
+      "over": [
+        { "type": "sceneProgress", "x": 90, "y": 110, "step": 155, "w": 135, "h": 8, "r": 4, "track": "#FFFFFF99", "fill": "ink" }
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "lia",
+      "name": "Lía",
+      "description": "Niña curiosa de lazo rojo",
+      "personality": "valiente, optimista, escribe cartas",
+      "voice": "es-ES-ElviraNeural",
+      "appearance": { "body": "#E07A5F", "skin": "#F2CC8F", "hair": "#6D4C41", "accent": "#E63946", "ink": "#2B2D42", "accessory": "bow", "height": 0.95 }
+    },
+    {
+      "id": "tomas",
+      "name": "Tomás",
+      "description": "Niño tranquilo con gorra azul",
+      "personality": "soñador, tímido, dibuja faros",
+      "voice": "es-MX-JorgeNeural",
+      "appearance": { "body": "#457B9D", "skin": "#E9C46A", "hair": "#3E2723", "accent": "#1D3557", "ink": "#2B2D42", "accessory": "cap", "height": 1.05 }
+    }
+  ],
+  "narration": {
+    "provider": "tts",
+    "tts": { "engine": "edge", "voice": "es-ES-AlvaroNeural", "rate": 1.05, "pitch": "+0Hz", "fit": "natural", "leadIn": 0.35, "tail": 0.45 }
+  },
+  "timing": { "mode": "narration", "minSceneDuration": 4, "endPadding": 0.8 },
+  "transitions": { "type": "crossfade", "duration": 0.45 },
+  "scenes": [
+    {
+      "id": "encuentro",
+      "name": "El encuentro",
+      "narration": { "text": "Lía y Tomás se conocieron el primer día de colegio, cuando los dos se perdieron buscando la misma clase." },
+      "vars": { "k": "ease(clamp(t/1.6))" },
+      "components": [
+        { "type": "icon", "shape": "sun", "x": 900, "y": 560, "size": 170, "color": "sun", "rotation": "t*0.2" },
+        { "type": "icon", "shape": "cloud", "x": "160+t*22", "y": 470, "size": 190, "color": "white" },
+        { "type": "icon", "shape": "cloud", "x": "720-t*14", "y": 620, "size": 130, "color": "white" },
+        { "type": "rect", "x": 0, "y": 1150, "w": 1080, "h": 770, "fill": "grass" },
+        { "type": "text", "text": "UNA AMISTAD", "x": 540, "y": 270, "size": 84, "weight": 800, "align": "center", "color": "ink", "opacity": "ease(clamp(t/0.7))" },
+        { "type": "text", "text": "a prueba de distancia", "x": 540, "y": 345, "size": 50, "weight": 600, "align": "center", "color": "red", "opacity": "ease(clamp((t-0.4)/0.7))" },
+        { "type": "character", "ref": "lia", "x": "lerp(-160, 370, k)", "y": 1160, "scale": 1.7, "mood": "surprised", "facing": 1 },
+        { "type": "character", "ref": "tomas", "x": "lerp(1240, 720, k)", "y": 1160, "scale": 1.7, "mood": "surprised", "facing": -1 },
+        { "type": "bubble", "text": "¿Tú también buscas el aula 3?", "x": 470, "y": 520, "w": 520, "size": 40, "tailX": 720, "opacity": "ease(clamp((t-2)/0.4))" }
+      ]
+    },
+    {
+      "id": "colina",
+      "name": "La colina del faro",
+      "narration": { "text": "Desde entonces, cada tarde subían a la colina del faro y se lo contaban todo." },
+      "components": [
+        { "type": "rect", "x": 0, "y": 0, "w": 1080, "h": 1920, "fill": "#FFB4A2", "opacity": "0.35" },
+        { "type": "icon", "shape": "sun", "x": 220, "y": "520+t*25", "size": 220, "color": "#FF9F1C" },
+        { "type": "polygon", "fill": "grassDark", "points": [[0, 1300], [300, 1080], [640, 1020], [1080, 1180], [1080, 1920], [0, 1920]] },
+        { "type": "polygon", "fill": "white", "points": [[780, 1060], [830, 640], [890, 640], [940, 1060]] },
+        { "type": "rect", "x": 800, "y": 760, "w": 120, "h": 40, "fill": "red" },
+        { "type": "rect", "x": 805, "y": 900, "w": 110, "h": 40, "fill": "red" },
+        { "type": "rect", "x": 815, "y": 580, "w": 90, "h": 70, "r": 12, "fill": "sun" },
+        { "type": "polygon", "fill": "ink", "points": [[800, 585], [860, 530], [920, 585]] },
+        { "type": "character", "ref": "lia", "x": 330, "y": 1210, "scale": 1.5, "mood": "happy", "facing": 1, "wave": "pulse(t, 1.4)" },
+        { "type": "character", "ref": "tomas", "x": 560, "y": 1170, "scale": 1.5, "mood": "happy", "facing": -1 },
+        { "type": "icon", "shape": "heart", "x": 445, "y": "820-t*18", "size": 70, "color": "red", "opacity": "ease(clamp((t-1)/0.6))" }
+      ]
+    },
+    {
+      "id": "noticia",
+      "name": "La noticia",
+      "narration": { "character": "tomas", "text": "Lía, mi familia se muda al otro lado del mar. No sé cuándo volveré." },
+      "components": [
+        { "type": "rect", "x": 0, "y": 0, "w": 1080, "h": 1920, "fill": "#457B9D", "opacity": "0.25" },
+        { "type": "icon", "shape": "cloud", "x": "260+t*10", "y": 430, "size": 230, "color": "#DDE6ED" },
+        { "type": "icon", "shape": "cloud", "x": "780-t*10", "y": 560, "size": 200, "color": "#DDE6ED" },
+        { "type": "rect", "x": 0, "y": 1150, "w": 1080, "h": 770, "fill": "grassDark" },
+        { "type": "character", "ref": "lia", "x": 330, "y": 1170, "scale": 1.7, "mood": "surprised", "facing": 1 },
+        { "type": "character", "ref": "tomas", "x": 740, "y": 1170, "scale": 1.7, "mood": "sad", "facing": -1 },
+        { "type": "bubble", "text": "Nos vamos muy lejos…", "x": 470, "y": 400, "w": 500, "size": 44, "tailX": 740, "opacity": "ease(clamp((t-0.3)/0.4))" }
+      ]
+    },
+    {
+      "id": "invierno",
+      "name": "El invierno",
+      "narration": { "text": "Ese invierno, la colina se quedó vacía y el faro parecía más apagado que nunca." },
+      "components": [
+        { "type": "rect", "x": 0, "y": 0, "w": 1080, "h": 1920, "fill": "night", "opacity": "0.55+0.25*ease(clamp(t/3))" },
+        { "type": "polygon", "fill": "#4F6D7A", "points": [[0, 1300], [300, 1080], [640, 1020], [1080, 1180], [1080, 1920], [0, 1920]] },
+        { "type": "polygon", "fill": "#C9D6DF", "points": [[780, 1060], [830, 640], [890, 640], [940, 1060]] },
+        { "type": "rect", "x": 815, "y": 580, "w": 90, "h": 70, "r": 12, "fill": "#6C757D" },
+        { "type": "polygon", "fill": "ink", "points": [[800, 585], [860, 530], [920, 585]] },
+        { "type": "character", "ref": "lia", "x": 380, "y": 1200, "scale": 1.45, "mood": "sad", "facing": 1 },
+        { "type": "dot", "x": "120+((t*90) % 900)", "y": "300+((t*140) % 1200)", "r": 9, "color": "white" },
+        { "type": "dot", "x": "620+((t*60) % 400)", "y": "200+((t*120) % 1300)", "r": 7, "color": "white" },
+        { "type": "dot", "x": "330+((t*40) % 600)", "y": "100+((t*170) % 1400)", "r": 8, "color": "white" }
+      ]
+    },
+    {
+      "id": "carta",
+      "name": "La carta",
+      "narration": { "text": "Hasta que una mañana llegó una carta con un dibujo: dos niños y un faro encendido." },
+      "vars": { "k": "ease(clamp((t-0.4)/1.2))" },
+      "components": [
+        { "type": "rect", "x": 0, "y": 1150, "w": 1080, "h": 770, "fill": "grass" },
+        { "type": "icon", "shape": "sun", "x": 880, "y": 330, "size": 160, "color": "sun", "rotation": "t*0.3" },
+        { "type": "character", "ref": "lia", "x": 250, "y": 1250, "scale": 1.4, "mood": "surprised", "facing": 1 },
+        { "type": "group", "x": 640, "y": "lerp(1400, 760, k)", "rotate": "lerp(0.4, -0.06, k)", "components": [
+          { "type": "card", "x": -260, "y": -320, "w": 520, "h": 560, "r": 18, "fill": "#FFFDF5" },
+          { "type": "polygon", "fill": "#ADB5BD", "points": [[90, 140], [115, -120], [145, -120], [170, 140]] },
+          { "type": "rect", "x": 110, "y": -170, "w": 40, "h": 45, "r": 8, "fill": "sun" },
+          { "type": "line", "x1": 150, "y1": -150, "x2": 250, "y2": "-200-sin(t*4)*30", "color": "sun", "width": 6 },
+          { "type": "line", "x1": 110, "y1": -150, "x2": 10, "y2": "-200+sin(t*4)*30", "color": "sun", "width": 6 },
+          { "type": "character", "ref": "lia", "x": -150, "y": 160, "scale": 0.55, "mood": "happy" },
+          { "type": "character", "ref": "tomas", "x": -40, "y": 160, "scale": 0.55, "mood": "happy", "facing": -1 },
+          { "type": "text", "text": "Para Lía", "x": -220, "y": -250, "size": 40, "weight": 700, "color": "red" }
+        ] }
+      ]
+    },
+    {
+      "id": "final",
+      "name": "Siempre encendido",
+      "narration": { "character": "lia", "text": "La distancia cambia los caminos, pero no apaga a los buenos amigos." },
+      "components": [
+        { "type": "rect", "x": 0, "y": 0, "w": 1080, "h": 1920, "fill": "night", "opacity": "0.6" },
+        { "type": "polygon", "fill": "#FFD16655", "points": [[860, 600], ["1080+sin(t)*120", 280], ["1080+sin(t)*120", 760]] },
+        { "type": "polygon", "fill": "#FFD16655", "points": [[860, 600], ["-40-sin(t)*120", 360], ["-40-sin(t)*120", 820]] },
+        { "type": "polygon", "fill": "grassDark", "points": [[0, 1300], [300, 1080], [640, 1020], [1080, 1180], [1080, 1920], [0, 1920]] },
+        { "type": "polygon", "fill": "white", "points": [[780, 1060], [830, 640], [890, 640], [940, 1060]] },
+        { "type": "rect", "x": 800, "y": 760, "w": 120, "h": 40, "fill": "red" },
+        { "type": "rect", "x": 805, "y": 900, "w": 110, "h": 40, "fill": "red" },
+        { "type": "rect", "x": 815, "y": 580, "w": 90, "h": 70, "r": 12, "fill": "sun" },
+        { "type": "polygon", "fill": "ink", "points": [[800, 585], [860, 530], [920, 585]] },
+        { "type": "character", "ref": "lia", "x": 330, "y": 1210, "scale": 1.5, "mood": "happy", "facing": 1, "wave": "pulse(t, 1.2)" },
+        { "type": "icon", "shape": "heart", "x": 330, "y": "900-t*40", "size": 60, "color": "red", "opacity": "clamp(1-t/5)" },
+        { "type": "icon", "shape": "star", "x": 150, "y": 190, "size": 50, "color": "sun", "opacity": "pulse(t, 2)" },
+        { "type": "icon", "shape": "star", "x": 930, "y": 200, "size": 40, "color": "sun", "opacity": "pulse(t+0.7, 2)" },
+        { "type": "icon", "shape": "star", "x": 640, "y": 460, "size": 34, "color": "sun", "opacity": "pulse(t+1.3, 2)" },
+        { "type": "text", "text": "¿A quién le enviarías tu carta?", "x": 540, "y": 330, "size": 52, "weight": 800, "align": "center", "color": "white", "opacity": "ease(clamp((t-1.5)/0.6))" }
+      ],
+      "transition": { "type": "fade", "out": 0.8, "color": "#000000" }
+    }
+  ],
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 4,
+    "uppercase": true,
+    "style": {
+      "font": "Arial",
+      "size": 64,
+      "color": "#FFFFFF",
+      "highlight": "#FFD166",
+      "outlineColor": "#1D3557",
+      "bold": true,
+      "outline": 5,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 90,
+      "marginR": 90,
+      "marginV": 430
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 42,
+    "beat": 0.75,
+    "chords": [[261.63, 329.63, 392.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]],
+    "energy": [{ "until": 12, "level": 0.5 }, { "until": 22, "level": 0.35 }],
+    "energyEnd": 0.7,
+    "drums": 0.2,
+    "fadeIn": 1.5,
+    "fadeOut": 3
+  },
+  "mix": { "mode": "sidechain", "musicVolume": 0.5, "loudnorm": true, "fadeOut": 1.5 },
+  "budget": { "maxEur": 0 },
+  "verify": { "voice": true, "minCorrelation": 0.5, "minMeanDb": -40 },
+  "export": { "filename": "el-faro-de-los-dos.mp4", "crf": 20, "preset": "fast", "audioBitrate": "160k" }
+}

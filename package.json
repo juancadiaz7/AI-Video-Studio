@@ -1,26 +1,38 @@
 {
-  "name": "ai-video-studio",
-  "version": "1.0.0",
-  "scripts": {
-    "voice": "node voice.cjs",
-    "render": "node render.cjs",
-    "render:graphics": "node graphics.cjs --source-audio",
-    "preview:graphics": "node graphics.cjs --source-audio --preview",
-    "render:graphics:legacy": "node graphics.cjs",
-    "inspect:audio": "node graphics.cjs --inspect-audio",
-    "transcribe:audio": "node transcribe.mjs",
-    "transcribe:phrases": "node transcribe.mjs --phrases",
-    "sync:audio": "node sync-narration.cjs"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "Documental especulativo de 60 segundos: la Tierra deja de girar",
-  "dependencies": {
-    "@huggingface/transformers": "^4.3.2",
-    "@napi-rs/canvas": "^1.2.1",
-    "ffmpeg-static": "^5.3.0",
-    "ffprobe-static": "^3.1.0",
-    "msedge-tts": "^2.1.1"
-  }
+    "name":  "ai-video-studio",
+    "version":  "1.0.0",
+    "scripts":  {
+                    "studio":  "node studio/cli.js",
+                    "test":  "node --test tests/",
+                    "test:unit":  "node --test tests/unit.test.js",
+                    "render":  "node studio/cli.js run tierra-cinematica",
+                    "render:graphics":  "node studio/cli.js run tierra-cinco-segundos",
+                    "preview:graphics":  "node studio/cli.js run tierra-cinco-segundos --preview",
+                    "render:graphics:legacy":  "node studio/cli.js run tierra-grafica-60s",
+                    "voice":  "node studio/cli.js run tierra-grafica-60s --only tts.synthesize",
+                    "inspect:audio":  "node studio/cli.js run tierra-cinco-segundos --only audio.inspect",
+                    "transcribe:audio":  "node studio/cli.js run tierra-cinco-segundos --asr --only asr.transcribe",
+                    "sync:audio":  "node studio/cli.js run tierra-cinco-segundos --only narration.sync",
+                    "migrate:cache":  "node tools/migrate-legacy-cache.js",
+                    "legacy:voice":  "node voice.cjs",
+                    "legacy:render":  "node render.cjs",
+                    "legacy:render:graphics":  "node graphics.cjs --source-audio",
+                    "legacy:render:graphics:legacy":  "node graphics.cjs",
+                    "legacy:transcribe":  "node transcribe.mjs --phrases",
+                    "legacy:sync":  "node sync-narration.cjs"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "description":  "AI Video Studio: motor reutilizable de produccion audiovisual guiado por proyectos declarativos",
+    "dependencies":  {
+                         "@huggingface/transformers":  "^4.3.2",
+                         "@napi-rs/canvas":  "^1.2.1",
+                         "ajv":  "^8.20.0",
+                         "ffmpeg-static":  "^5.3.0",
+                         "ffprobe-static":  "^3.1.0",
+                         "msedge-tts":  "^2.1.1"
+                     }
 }

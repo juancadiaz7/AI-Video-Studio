@@ -1,0 +1,82 @@
+# Sistema de IA, aprendizaje y costes
+
+Es el diseño de las fases C y D. Nada de esto hace todavía llamadas a servicios de pago. Las interfaces se implementarán de forma incremental y cada integración real requiere autorización.
+
+## Principios
+
+1. **El LLM propone y el motor ejecuta.** El LLM solo devuelve **acciones JSON** validadas contra un esquema. No ejecuta comandos, no escribe ficheros fuera de `projects/` y no toca el código del motor.
+2. **Independencia del proveedor.** Una única interfaz y adaptadores intercambiables.
+3. **Lo local y determinista va primero.** Si una tarea se resuelve con código o con un modelo local con calidad equivalente, no se paga un modelo remoto.
+4. **Cada llamada deja rastro:** proveedor, modelo, tokens, coste estimado y real, reintentos, latencia y resultado.
+
+## Interfaz LLM (fase D)
+
+```js
+// studio/llm/index.js (previsto)
+complete({ task, messages, schema, maxTokens, temperature, budgetEur }) → { output, usage: { inputTokens, outputTokens }, costEur, provider, model, latencyMs }
+```
+
+- `schema`: JSON Schema de la salida. El adaptador usa la salida estructurada nativa cuando existe y, si no, valida y reintenta una vez con el error de validación.
+- **Adaptadores previstos:** `anthropic`, `openai`, `gemini`, `ollama` (local, coste 0) y `mock` (pruebas).
+- **Selección de modelo** con una tabla en `studio.config.json`. Ejemplo:
+
+```json
+"llm": {
+  "routes": {
+    "interpret":  { "quality": "medium", "candidates": ["ollama:qwen2.5:7b", "anthropic:haiku", "openai:mini"] },
+    "script":     { "quality": "high",   "candidates": ["anthropic:sonnet", "openai:gpt", "gemini:pro"] },
+    "storyboard": { "quality": "high",   "candidates": ["anthropic:sonnet", "gemini:pro"] }
+  },
+  "pricing": { "anthropic:haiku": { "inEurPerMTok": 0, "outEurPerMTok": 0 } }
+}
+```
+
+El router elige el primer candidato que esté disponible, quepa en el presupuesto restante y cumpla la calidad requerida. Si un candidato falla por disponibilidad, pasa al siguiente. Los precios se configuran por el propietario; nunca se codifican en el código.
+
+## Intérprete de instrucciones
+
+Convierte una frase en una lista de acciones de un catálogo cerrado:
+
+| Instrucción | Acción |
+|---|---|
+| «Genera un vídeo animado sobre una historia de amistad» | `create_project { topic, mode: "graphics", format: "vertical", durationSec? }` |
+| «Crea una segunda parte del último vídeo» | `derive_project { from: "@last", relation: "sequel" }` |
+| «Utiliza los mismos personajes» | `reuse_characters { from: "@last" }` |
+| «Hazlo más emocionante» | `revise_script { goal: "more_exciting" }` + `adjust_music { energy: +0.2 }` |
+| «Reduce la duración a 40 segundos» | `set_duration { targetSec: 40 }` |
+| «Utiliza el estilo que mejores resultados ha conseguido» | `apply_style { from: "best", metric: "retention" }` (consulta `metrics`) |
+| «Genera dos vídeos sin superar los 4 euros de producción» | `batch { count: 2, budgetEur: 4 }` |
+
+- Las referencias `@last` y `best` se resuelven en el código consultando el *store*, no las inventa el LLM.
+- Cada acción pasa por validación (esquema y reglas) y por el presupuesto antes de ejecutarse. Si es ambigua, el intérprete devuelve `ask_user { question }` en lugar de suponer.
+- Las acciones generan o modifican un `project.json`, que vuelve a validarse con el mismo esquema que los proyectos escritos a mano.
+
+## Aprendizaje
+
+**Objetivo:** que el aprendizaje sea trazable, reversible y evaluable. Una experiencia aislada no se convierte en regla.
+
+- **`feedback`** (eventos inmutables): `{ video_id, scene_id?, kind: correction|accepted|rejected|rating, payload, source: user|metric|qa, created_at }`.
+- **`memories`** (observaciones): `{ statement, scope: global|channel|niche|project, evidence: [feedback_ids], support, contradictions, status: candidate|confirmed|retired }`.
+- **`preferences`** (reglas activas): solo se crean desde una memoria `confirmed`. Cada una guarda `{ rule, params, memory_id, version, active, created_by }`.
+- **Paso de candidata a confirmada:** requiere una confirmación explícita del usuario, **o** N ≥ 3 evidencias independientes sin contradicciones (umbral configurable).
+- **Reversibilidad:** desactivar una preferencia restaura el comportamiento anterior. Las preferencias se aplican como capa sobre los valores por defecto del proyecto, y el `project.json` resultante registra qué preferencias aplicó y en qué versión.
+- **Evaluación:** cada preferencia se puede comparar con los vídeos anteriores a su activación usando las métricas de `metrics` y la calidad de QA, o probar con un experimento A/B (`experiments`).
+- **Prompts versionados:** la tabla `prompt_versions` guarda `{ skill, version, template, created_at }`. Cada llamada registra la versión usada, lo que permite comparar versiones.
+
+## Optimización económica
+
+Cada ejecución registra en `costs` (ya implementado para los pasos actuales):
+- proveedor y modelo;
+- unidades (caracteres, tokens o segundos);
+- coste estimado y real;
+- segundos de vídeo, reintentos, si se usó caché, duración y `runId`.
+
+El coste por vídeo es la suma de `costs` por `projectId`. La calidad del resultado se enlazará en la fase C (QA automática más valoración humana) para calcular la relación entre calidad y coste.
+
+**Límites:** por proyecto (`budget.maxEur`), por ejecución (`budget.perRunMaxEur`, 5 € por defecto), por periodo (`budget.monthlyMaxEur`, 100 € por defecto) y autorización explícita (`--allow-spend`). Se comprueban **antes** de cada paso con su estimación.
+
+**Prioridad local:** Edge TTS, Whisper local, música procedimental, gráficos por código y Ollama para tareas de interpretación sencillas.
+
+## Qué no se hará todavía
+
+Sistemas multiagente, *fine-tuning*, embeddings o pgvector e infraestructura distribuida. Se reconsiderarán cuando haya datos que lo justifiquen; por ejemplo, embeddings cuando la búsqueda de memorias por texto deje de ser suficiente.

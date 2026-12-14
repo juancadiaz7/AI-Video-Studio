@@ -1,0 +1,150 @@
+{
+ "duration": 67,
+ "decodedDuration": 65.7240625,
+ "scenes": [
+  {
+   "name": "La pregunta",
+   "start": 0,
+   "end": 9.16255,
+   "firstPhrase": 0,
+   "lastPhrase": 2
+  },
+  {
+   "name": "Rotación",
+   "start": 9.16255,
+   "end": 17.98805,
+   "firstPhrase": 3,
+   "lastPhrase": 4
+  },
+  {
+   "name": "Inercia",
+   "start": 17.98805,
+   "end": 28.997500000000002,
+   "firstPhrase": 5,
+   "lastPhrase": 8
+  },
+  {
+   "name": "Océanos",
+   "start": 28.997500000000002,
+   "end": 40.83905,
+   "firstPhrase": 9,
+   "lastPhrase": 11
+  },
+  {
+   "name": "Reinicio",
+   "start": 40.83905,
+   "end": 52.252300000000005,
+   "firstPhrase": 12,
+   "lastPhrase": 15
+  },
+  {
+   "name": "Conclusión",
+   "start": 52.252300000000005,
+   "end": 67,
+   "firstPhrase": 16,
+   "lastPhrase": 19
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0,
+   "end": 3.33871,
+   "text": "¿Y si la Tierra dejara de girar durante cinco segundos?"
+  },
+  {
+   "start": 4.02474,
+   "end": 6.17091,
+   "text": "Imagina una parada instantánea del suelo,"
+  },
+  {
+   "start": 6.51016,
+   "end": 8.81596,
+   "text": "mientras todo lo demás sigue moviéndose."
+  },
+  {
+   "start": 9.50914,
+   "end": 13.5606,
+   "text": "En el ecuador viajamos a unos 1.670 kilómetros por hora."
+  },
+  {
+   "start": 14.1821,
+   "end": 17.6644,
+   "text": "No lo sentimos, porque el aire y los océanos giran con nosotros."
+  },
+  {
+   "start": 18.3117,
+   "end": 19.4358,
+   "text": "Al detenerse el suelo,"
+  },
+  {
+   "start": 19.7496,
+   "end": 21.9911,
+   "text": "la inercia nos impulsaría hacia el este."
+  },
+  {
+   "start": 22.631,
+   "end": 24.3345,
+   "text": "La atmósfera seguiría avanzando,"
+  },
+  {
+   "start": 24.6456,
+   "end": 28.6338,
+   "text": "provocando vientos devastadores, especialmente cerca del ecuador."
+  },
+  {
+   "start": 29.3612,
+   "end": 31.6463,
+   "text": "El agua también conservaría su movimiento."
+  },
+  {
+   "start": 32.11,
+   "end": 36.2986,
+   "text": "Se desencadenarían desplazamientos violentos del océano y grandes olas,"
+  },
+  {
+   "start": 36.6356,
+   "end": 40.5107,
+   "text": "con consecuencias que continuarían mucho después de esos cinco segundos."
+  },
+  {
+   "start": 41.1674,
+   "end": 43.503,
+   "text": "Si la Tierra recuperara su velocidad de golpe,"
+  },
+  {
+   "start": 43.8415,
+   "end": 45.3034,
+   "text": "llegaría otra sacudida."
+  },
+  {
+   "start": 45.9081,
+   "end": 47.6463,
+   "text": "La gravedad seguiría actuando:"
+  },
+  {
+   "start": 48.1506,
+   "end": 51.9211,
+   "text": "el peligro sería la aceleración brutal, no salir flotando."
+  },
+  {
+   "start": 52.5835,
+   "end": 57.4635,
+   "text": "No es una predicción, sino un experimento mental imposible en condiciones naturales."
+  },
+  {
+   "start": 58.0828,
+   "end": 62.1303,
+   "text": "Cinco segundos de pausa bastarían para iniciar una catástrofe."
+  },
+  {
+   "start": 62.7396,
+   "end": 63.3829,
+   "text": "Por suerte,"
+  },
+  {
+   "start": 63.7617,
+   "end": 65.7240625,
+   "text": "la Tierra sigue girando."
+  }
+ ]
+}

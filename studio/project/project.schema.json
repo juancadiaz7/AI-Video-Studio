@@ -1,0 +1,1088 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ai-video-studio.local/project.schema.json",
+  "title": "AI Video Studio project",
+  "description": "Everything that is specific to one video. The engine contains no topic-specific content.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "language",
+    "format",
+    "style",
+    "scenes",
+    "narration",
+    "captions",
+    "export"
+  ],
+  "additionalProperties": false,
+  "definitions": {
+    "num": {
+      "description": "Number or safe expression over t, d, p, T, n and scene vars",
+      "type": [
+        "number",
+        "string"
+      ]
+    },
+    "text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "expr"
+          ],
+          "properties": {
+            "expr": {
+              "type": "string"
+            },
+            "format": {
+              "enum": [
+                "integer",
+                "pad2",
+                "fixed1",
+                "fixed2",
+                "percent"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "color": {
+      "type": "string",
+      "description": "Palette name or #RRGGBB[AA]"
+    },
+    "component": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "text",
+            "paragraph",
+            "title",
+            "stat",
+            "panel",
+            "card",
+            "rect",
+            "pill",
+            "line",
+            "dot",
+            "arrow",
+            "flowArrows",
+            "orbit",
+            "globe",
+            "gauge",
+            "waves",
+            "polygon",
+            "bars",
+            "donut",
+            "icon",
+            "bubble",
+            "character",
+            "image",
+            "group",
+            "sceneCounter",
+            "sceneName",
+            "sceneProgress"
+          ]
+        },
+        "opacity": {
+          "$ref": "#/definitions/num"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/component"
+          }
+        }
+      }
+    },
+    "captionStyle": {
+      "type": "object",
+      "properties": {
+        "font": {
+          "type": "string"
+        },
+        "size": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 200
+        },
+        "color": {
+          "$ref": "#/definitions/color"
+        },
+        "highlight": {
+          "$ref": "#/definitions/color"
+        },
+        "outlineColor": {
+          "$ref": "#/definitions/color"
+        },
+        "backColor": {
+          "$ref": "#/definitions/color"
+        },
+        "backTransparency": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "bold": {
+          "type": "boolean"
+        },
+        "outline": {
+          "type": "number",
+          "minimum": 0
+        },
+        "shadow": {
+          "type": "number",
+          "minimum": 0
+        },
+        "alignment": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        },
+        "marginL": {
+          "type": "integer"
+        },
+        "marginR": {
+          "type": "integer"
+        },
+        "marginV": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "transition": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "cut",
+            "slide-fade",
+            "crossfade",
+            "fade"
+          ]
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "offsetIn": {
+          "type": "number"
+        },
+        "offsetOut": {
+          "type": "number"
+        },
+        "in": {
+          "type": "number",
+          "minimum": 0
+        },
+        "out": {
+          "type": "number",
+          "minimum": 0
+        },
+        "color": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,63}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topic": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+    },
+    "targetDuration": {
+      "type": "number",
+      "minimum": 3,
+      "maximum": 600
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "instagram-reels",
+          "tiktok",
+          "youtube-shorts",
+          "youtube",
+          "generic"
+        ]
+      }
+    },
+    "series": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "part": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "previous": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "format": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "fps"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 3840,
+          "multipleOf": 2
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 3840,
+          "multipleOf": 2
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 12,
+          "maximum": 60
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "required": [
+        "font",
+        "palette"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "font": {
+          "type": "string"
+        },
+        "palette": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"
+          }
+        },
+        "background": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "color",
+                "paper",
+                "gradient"
+              ]
+            },
+            "color": {
+              "type": "string"
+            },
+            "grain": {
+              "type": "number"
+            },
+            "seed": {
+              "type": "integer"
+            },
+            "from": {
+              "type": "string"
+            },
+            "to": {
+              "type": "string"
+            },
+            "stops": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "angle": {
+              "enum": [
+                "vertical",
+                "horizontal"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "layout": {
+          "type": "object"
+        },
+        "chrome": {
+          "type": "object",
+          "properties": {
+            "under": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/component"
+              }
+            },
+            "over": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/component"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "numberFormat": {
+          "type": "object",
+          "properties": {
+            "thousands": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "personality": {
+            "type": "string"
+          },
+          "voice": {
+            "type": "string"
+          },
+          "appearance": {
+            "type": "object",
+            "properties": {
+              "body": {
+                "type": "string"
+              },
+              "skin": {
+                "type": "string"
+              },
+              "hair": {
+                "type": "string"
+              },
+              "accent": {
+                "type": "string"
+              },
+              "ink": {
+                "type": "string"
+              },
+              "accessory": {
+                "enum": [
+                  "none",
+                  "scarf",
+                  "cap",
+                  "bow",
+                  "glasses"
+                ]
+              },
+              "height": {
+                "type": "number",
+                "minimum": 0.6,
+                "maximum": 1.4
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "script": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hook": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "callToAction": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "narration": {
+      "type": "object",
+      "required": [
+        "provider"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "enum": [
+            "file",
+            "tts",
+            "none"
+          ]
+        },
+        "file": {
+          "type": "string"
+        },
+        "analysis": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "silenceDb": {
+              "type": "number",
+              "maximum": 0
+            },
+            "minSilence": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 3
+            },
+            "asrModel": {
+              "type": "string"
+            },
+            "padBefore": {
+              "type": "number"
+            },
+            "padAfter": {
+              "type": "number"
+            },
+            "tail": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "asr": {
+              "type": "boolean",
+              "description": "Run local Whisper ASR to cross-check the reviewed transcript (optional, slow, free)."
+            }
+          }
+        },
+        "tts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "engine": {
+              "enum": [
+                "edge"
+              ]
+            },
+            "voice": {
+              "type": "string"
+            },
+            "rate": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 2
+            },
+            "pitch": {
+              "type": "string",
+              "pattern": "^[+-]?\\d+Hz$"
+            },
+            "fit": {
+              "enum": [
+                "natural",
+                "slot"
+              ]
+            },
+            "slot": {
+              "type": "object",
+              "properties": {
+                "length": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "additionalProperties": false
+            },
+            "tempo": {
+              "type": "object",
+              "properties": {
+                "min": {
+                  "type": "number",
+                  "minimum": 0.5,
+                  "maximum": 1
+                },
+                "max": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 2
+                }
+              },
+              "additionalProperties": false
+            },
+            "leadIn": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "tail": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            }
+          }
+        }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "narration",
+            "fixed"
+          ]
+        },
+        "minSceneDuration": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "endPadding": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 300
+          },
+          "engine": {
+            "enum": [
+              "graphics",
+              "still",
+              "clip",
+              "ai-image",
+              "ai-animate",
+              "ai-clip"
+            ]
+          },
+          "narration": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "voice": {
+                "type": "string",
+                "description": "TTS voice for this scene (overrides the character voice and narration.tts.voice)"
+              },
+              "character": {
+                "type": "string",
+                "description": "Character speaking in this scene; its voice is used when set"
+              },
+              "phrases": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "vars": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/definitions/num"
+            }
+          },
+          "panel": {
+            "type": "boolean"
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/component"
+            }
+          },
+          "image": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string"
+              },
+              "crop": {
+                "type": "object"
+              },
+              "grid": {
+                "type": "object",
+                "required": [
+                  "cols",
+                  "rows",
+                  "index"
+                ]
+              },
+              "camera": {
+                "type": "object",
+                "properties": {
+                  "zoom": {
+                    "$ref": "#/definitions/num"
+                  },
+                  "x": {
+                    "$ref": "#/definitions/num"
+                  },
+                  "y": {
+                    "$ref": "#/definitions/num"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "filter": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "clip": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string"
+              },
+              "start": {
+                "type": "number",
+                "minimum": 0
+              },
+              "loop": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          "ai": {
+            "type": "object",
+            "required": [
+              "prompt"
+            ],
+            "properties": {
+              "prompt": {
+                "type": "string",
+                "minLength": 3
+              },
+              "negative": {
+                "type": "string"
+              },
+              "provider": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "characters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "transition": {
+            "$ref": "#/definitions/transition"
+          }
+        }
+      }
+    },
+    "transitions": {
+      "$ref": "#/definitions/transition"
+    },
+    "captions": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "phrases",
+            "karaoke",
+            "none"
+          ]
+        },
+        "style": {
+          "$ref": "#/definitions/captionStyle"
+        },
+        "emphasis": {
+          "type": "object",
+          "properties": {
+            "words": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "color": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "maxLines": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "maxWidth": {
+          "type": "number",
+          "minimum": 100
+        },
+        "leadIn": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "tail": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "groupSize": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "sceneEndMargin": {
+          "type": "number",
+          "minimum": 0
+        },
+        "uppercase": {
+          "type": "boolean"
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "generator"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "generator": {
+          "enum": [
+            "procedural",
+            "file",
+            "none"
+          ]
+        },
+        "file": {
+          "type": "string"
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "beat": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 2
+        },
+        "chords": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 6,
+            "items": {
+              "type": "number",
+              "minimum": 20,
+              "maximum": 2000
+            }
+          }
+        },
+        "energy": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "until",
+              "level"
+            ],
+            "properties": {
+              "until": {
+                "type": "number"
+              },
+              "level": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "energyEnd": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "hits": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "drums": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "fadeIn": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fadeOut": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "mix": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "envelope",
+            "constant",
+            "sidechain"
+          ]
+        },
+        "musicBase": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "duckDepth": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "attack": {
+          "type": "number",
+          "minimum": 0
+        },
+        "release": {
+          "type": "number",
+          "minimum": 0
+        },
+        "musicVolume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "fadeOut": {
+          "type": "number",
+          "minimum": 0
+        },
+        "loudnorm": {
+          "type": "boolean"
+        }
+      }
+    },
+    "effects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "vignette"
+            ]
+          },
+          "strength": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "maxEur": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "export": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dir": {
+          "type": "string"
+        },
+        "filename": {
+          "type": "string",
+          "pattern": "^[\\w.-]+\\.mp4$"
+        },
+        "crf": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40
+        },
+        "preset": {
+          "enum": [
+            "ultrafast",
+            "superfast",
+            "veryfast",
+            "faster",
+            "fast",
+            "medium",
+            "slow"
+          ]
+        },
+        "audioBitrate": {
+          "type": "string",
+          "pattern": "^\\d+k$"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 1
+        },
+        "reviewFrames": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "time",
+              "label"
+            ],
+            "properties": {
+              "time": {
+                "type": "number",
+                "minimum": 0
+              },
+              "label": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "verify": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minCorrelation": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "minMeanDb": {
+          "type": "number"
+        },
+        "voice": {
+          "type": "boolean"
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ai-video-studio",
+  "version": "1.0.0",
+  "scripts": {
+    "voice": "node voice.cjs",
+    "render": "node render.cjs",
+    "render:graphics": "node graphics.cjs --source-audio",
+    "preview:graphics": "node graphics.cjs --source-audio --preview",
+    "render:graphics:legacy": "node graphics.cjs",
+    "inspect:audio": "node graphics.cjs --inspect-audio",
+    "transcribe:audio": "node transcribe.mjs",
+    "transcribe:phrases": "node transcribe.mjs --phrases",
+    "sync:audio": "node sync-narration.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Documental especulativo de 60 segundos: la Tierra deja de girar",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "msedge-tts": "^2.1.1"
+  }
+}

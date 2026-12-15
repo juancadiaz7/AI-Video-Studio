@@ -55,3 +55,13 @@ tools/                    utilidades de mantenimiento (migración de cachés ant
 1. `npm test` en verde. Las pruebas de regresión deben seguir dando píxeles idénticos en Tierra.
 2. Si se tocó audio o vídeo, renderizar al menos un proyecto y revisar `verificacion.json` y los fotogramas de revisión.
 3. Actualizar ARCHITECTURE.md o DECISIONS.md si cambia el diseño, y ROADMAP.md si cambia el estado de una fase.
+
+
+## Supabase (persistencia remota)
+- Copiar `.env.example` a `.env` (ignorado por Git). Nunca usar la clave publicable en el servidor ni imprimir `SUPABASE_SECRET_KEY`.
+- Comandos: `npm run studio -- store status|sync|backfill [--dry-run|--apply]`. Las migraciones se aplican solo con autorización; el esquema se cambia únicamente con nuevas migraciones.
+- Tests: `npm test` (mock PostgREST, sin red). `npm run test:supabase:live` es opcional y solo con `SUPABASE_IT_*`.
+
+## ElevenLabs (narración de pago)
+- Variables `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, `ELEVENLABS_MODEL_ID` solo en `.env`; nunca imprimirlas. Precio en `studio.config.json` (`pricing.elevenlabs`, EUR por carácter).
+- Los tests usan HTTP simulado (`tests/elevenlabs.test.js`): nunca llamar a la API real ni gastar créditos sin autorización.

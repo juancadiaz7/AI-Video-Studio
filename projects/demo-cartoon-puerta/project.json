@@ -1,0 +1,21 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "demo-cartoon-puerta",
+  "title": "La puerta secreta",
+  "topic": "¿Qué pasaría si un niño descubriera una puerta secreta en su habitación que lleva a otro mundo?",
+  "audience": "Público general en TikTok y YouTube Shorts",
+  "language": "es-ES",
+  "targetDuration": 40,
+  "platforms": ["tiktok", "youtube-shorts"],
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "style": { "name": "cartoon-2d-vectorial", "font": "Arial", "palette": { "ink": "#2B2D42", "white": "#FFFFFF" }, "background": { "type": "gradient", "stops": ["#A2D2FF", "#FFF1E6"] } },
+  "budget": { "maxEur": 0.5 },
+  "narration": { "provider": "tts", "tts": { "engine": "edge", "voice": "es-ES-AlvaroNeural", "rate": 1.0, "pitch": "+0Hz", "fit": "natural", "leadIn": 0.35, "tail": 0.45 } },
+  "timing": { "mode": "narration", "minSceneDuration": 4, "endPadding": 0.8 },
+  "captions": { "mode": "karaoke", "maxLines": 2, "groupSize": 4, "uppercase": true, "style": { "font": "Arial", "size": 64, "color": "#FFFFFF", "highlight": "#FFD166", "outlineColor": "#2B2D42", "bold": true, "outline": 5, "shadow": 0, "alignment": 2, "marginL": 90, "marginR": 90, "marginV": 430 } },
+  "export": { "filename": "la-puerta-secreta.mp4", "crf": 20, "preset": "fast", "audioBitrate": "160k" },
+  "scenes": [
+    { "id": "puerta", "name": "La puerta", "narration": { "text": "Una puerta secreta apareció en mi habitación." } }
+  ]
+}

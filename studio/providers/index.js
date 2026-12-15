@@ -114,9 +114,11 @@ function paidStub(id, kind, description) {
 const notConfigured = id => new StudioError('PROVIDER_NOT_CONFIGURED', `Provider "${id}" is not integrated yet.`, { hint: 'Integrations with paid services require explicit authorisation, credentials in .env and a price in studio.config.json "pricing".' });
 
 const PROVIDERS = {
-  tts: { edge: edgeTts },
+  research: { youtube: require('./youtube').youtube },
+  tts: { edge: edgeTts, elevenlabs: require('./elevenlabs').elevenlabs },
   asr: { 'whisper-local': whisperLocal },
-  image: { placeholder, 'openai-image': paidStub('openai-image', 'image', 'OpenAI image generation (not integrated).'), 'stability-image': paidStub('stability-image', 'image', 'Stability AI images (not integrated).') },
+  llm: { 'openai-text': require('./openai').openaiText },
+  image: { placeholder, 'openai-image': require('./openai').openaiImage, 'stability-image': paidStub('stability-image', 'image', 'Stability AI images (not integrated).') },
   video: { placeholder, 'runway-video': paidStub('runway-video', 'video', 'Runway image-to-video (not integrated).'), 'luma-video': paidStub('luma-video', 'video', 'Luma Dream Machine (not integrated).') },
 };
 

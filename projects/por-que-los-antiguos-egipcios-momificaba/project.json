@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "por-que-los-antiguos-egipcios-momificaba",
+  "title": "¿Por qué momificaban a sus muertos?",
+  "topic": "¿Por qué los antiguos egipcios momificaban a sus muertos?",
+  "audience": "Público general en TikTok y YouTube Shorts",
+  "language": "es-ES",
+  "targetDuration": 52,
+  "platforms": [
+    "tiktok",
+    "youtube-shorts"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "cartoon-2d-vectorial",
+    "font": "Arial",
+    "palette": {
+      "ink": "#2B2D42",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "type": "gradient",
+      "stops": [
+        "#A2D2FF",
+        "#FFF1E6"
+      ]
+    }
+  },
+  "budget": {
+    "maxEur": 1
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "rate": 1,
+      "fit": "natural",
+      "leadIn": 0.1,
+      "tail": 0.2
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 1.5,
+    "endPadding": 0.8
+  },
+  "scenes": [
+    {
+      "id": "escena-01",
+      "name": "Escena 1",
+      "narration": {
+        "text": "¿Por qué momificaban a sus muertos?"
+      }
+    },
+    {
+      "id": "escena-02",
+      "name": "Escena 2",
+      "narration": {
+        "text": "No era solo para conservar cuerpos."
+      }
+    },
+    {
+      "id": "escena-03",
+      "name": "Escena 3",
+      "narration": {
+        "text": "Creían que la vida continuaba después."
+      }
+    },
+    {
+      "id": "escena-04",
+      "name": "Escena 4",
+      "narration": {
+        "text": "El difunto necesitaba su cuerpo intacto."
+      }
+    },
+    {
+      "id": "escena-05",
+      "name": "Escena 5",
+      "narration": {
+        "text": "Así podría reconocerlo en el más allá."
+      }
+    },
+    {
+      "id": "escena-06",
+      "name": "Escena 6",
+      "narration": {
+        "text": "Primero, retiraban algunos órganos internos."
+      }
+    },
+    {
+      "id": "escena-07",
+      "name": "Escena 7",
+      "narration": {
+        "text": "El cerebro solían extraerlo por la nariz."
+      }
+    },
+    {
+      "id": "escena-08",
+      "name": "Escena 8",
+      "narration": {
+        "text": "El corazón, en cambio, permanecía dentro."
+      }
+    },
+    {
+      "id": "escena-09",
+      "name": "Escena 9",
+      "narration": {
+        "text": "Allí residían pensamiento y personalidad, creían."
+      }
+    },
+    {
+      "id": "escena-10",
+      "name": "Escena 10",
+      "narration": {
+        "text": "Los órganos se secaban y guardaban aparte."
+      }
+    },
+    {
+      "id": "escena-11",
+      "name": "Escena 11",
+      "narration": {
+        "text": "Cubrían el cuerpo con natrón, una sal."
+      }
+    },
+    {
+      "id": "escena-12",
+      "name": "Escena 12",
+      "narration": {
+        "text": "La sal absorbía humedad durante semanas."
+      }
+    },
+    {
+      "id": "escena-13",
+      "name": "Escena 13",
+      "narration": {
+        "text": "Después, envolvían la piel con lino."
+      }
+    },
+    {
+      "id": "escena-14",
+      "name": "Escena 14",
+      "narration": {
+        "text": "Añadían amuletos entre las vendas protectoras."
+      }
+    },
+    {
+      "id": "escena-15",
+      "name": "Escena 15",
+      "narration": {
+        "text": "La máscara mostraba el rostro idealizado."
+      }
+    },
+    {
+      "id": "escena-16",
+      "name": "Escena 16",
+      "narration": {
+        "text": "Luego, colocaban la momia en ataúd."
+      }
+    },
+    {
+      "id": "escena-17",
+      "name": "Escena 17",
+      "narration": {
+        "text": "Pero no todos podían pagarlo."
+      }
+    },
+    {
+      "id": "escena-18",
+      "name": "Escena 18",
+      "narration": {
+        "text": "Incluso dejaban comida para el viaje: ¿qué llevarías?"
+      }
+    }
+  ],
+  "production": {
+    "engine": "layers",
+    "characters": {},
+    "backgrounds": {
+      "escena-01": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-01.scene.png",
+      "escena-02": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-02.scene.png",
+      "escena-03": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-03.scene.png",
+      "escena-04": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-04.scene.png",
+      "escena-05": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-05.scene.png",
+      "escena-06": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-06.scene.png",
+      "escena-07": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-07.scene.png",
+      "escena-08": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-08.scene.png",
+      "escena-09": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-09.scene.png",
+      "escena-10": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-10.scene.png",
+      "escena-11": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-11.scene.png",
+      "escena-12": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-12.scene.png",
+      "escena-13": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-13.scene.png",
+      "escena-14": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-14.scene.png",
+      "escena-15": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-15.scene.png",
+      "escena-16": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-16.scene.png",
+      "escena-17": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-17.scene.png",
+      "escena-18": "../../.studio/ai/por-que-los-antiguos-egipcios-momificaba/escena-18.scene.png"
+    },
+    "shots": [
+      {
+        "scene": "escena-01",
+        "background": "escena-01",
+        "focus": {
+          "x": 0.52,
+          "y": 0.42
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-02",
+        "background": "escena-02",
+        "focus": {
+          "x": 0.44,
+          "y": 0.43
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-03",
+        "background": "escena-03",
+        "focus": {
+          "x": 0.56,
+          "y": 0.38
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-04",
+        "background": "escena-04",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-05",
+        "background": "escena-05",
+        "focus": {
+          "x": 0.63,
+          "y": 0.4
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-06",
+        "background": "escena-06",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-07",
+        "background": "escena-07",
+        "focus": {
+          "x": 0.48,
+          "y": 0.35
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-08",
+        "background": "escena-08",
+        "focus": {
+          "x": 0.51,
+          "y": 0.42
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-09",
+        "background": "escena-09",
+        "focus": {
+          "x": 0.47,
+          "y": 0.38
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-10",
+        "background": "escena-10",
+        "focus": {
+          "x": 0.55,
+          "y": 0.43
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-11",
+        "background": "escena-11",
+        "focus": {
+          "x": 0.5,
+          "y": 0.44
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-12",
+        "background": "escena-12",
+        "focus": {
+          "x": 0.49,
+          "y": 0.4
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-13",
+        "background": "escena-13",
+        "focus": {
+          "x": 0.55,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-14",
+        "background": "escena-14",
+        "focus": {
+          "x": 0.5,
+          "y": 0.39
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-15",
+        "background": "escena-15",
+        "focus": {
+          "x": 0.52,
+          "y": 0.37
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-16",
+        "background": "escena-16",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-17",
+        "background": "escena-17",
+        "focus": {
+          "x": 0.62,
+          "y": 0.42
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-18",
+        "background": "escena-18",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      }
+    ]
+  },
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 3,
+    "uppercase": true,
+    "style": {
+      "font": "Arial",
+      "size": 66,
+      "color": "#FFFFFF",
+      "highlight": "#FFD166",
+      "outlineColor": "#2B2D42",
+      "bold": true,
+      "outline": 6,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 90,
+      "marginR": 90,
+      "marginV": 430
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 371,
+    "beat": 0.625,
+    "chords": [
+      [
+        146.832,
+        174.614,
+        220
+      ],
+      [
+        116.541,
+        146.832,
+        174.614
+      ],
+      [
+        130.813,
+        174.614,
+        220
+      ],
+      [
+        130.813,
+        164.814,
+        195.998
+      ]
+    ],
+    "energyEnd": 0.7,
+    "drums": 0.6,
+    "fadeIn": 0.5,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "musicVolume": 0.4,
+    "loudnorm": true,
+    "fadeOut": 1.5
+  },
+  "export": {
+    "filename": "por-que-los-antiguos-egipcios-momificaba.mp4",
+    "crf": 20,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 26,
+        "label": "medio"
+      }
+    ]
+  },
+  "verify": {
+    "voice": true,
+    "minCorrelation": 0.5,
+    "minMeanDb": -40
+  }
+}

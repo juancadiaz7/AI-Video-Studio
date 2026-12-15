@@ -77,6 +77,20 @@ El coste por vídeo es la suma de `costs` por `projectId`. La calidad del result
 
 **Prioridad local:** Edge TTS, Whisper local, música procedimental, gráficos por código y Ollama para tareas de interpretación sencillas.
 
+## OpenAI: dirección creativa e imágenes por capas (primer proveedor LLM real)
+
+- `studio/providers/openai.js`: `openai-text` (tipo `llm`, API Responses con salida JSON estricta por esquema) y `openai-image` (tipo `image`, `/v1/images/generations`, PNG). `fetch` nativo, clave solo desde `OPENAI_API_KEY` (redactada en errores), modelos desde `OPENAI_TEXT_MODEL` / `OPENAI_IMAGE_MODEL`.
+- Caché por contenido completo (`.studio/cache/llm`, `.studio/cache/openai-image`): una petición idéntica no se vuelve a cobrar. Solo se reintentan fallos que no pueden haberse cobrado (429, 503, conexión rechazada).
+- Costes por tokens (EUR por millón, `studio.config.json`): `pricing["openai-text"] = {inputPerMTokEur, cachedInputPerMTokEur, outputPerMTokEur}` y `pricing["openai-image"] = {textInputPerMTokEur, imageInputPerMTokEur, imageOutputPerMTokEur, outputTokensEstimate: {calidad: {tamaño: tokens}}}`. Tarifas configuradas: `gpt-6-luna` (0,10 / 0,50) y `gpt-image-2.6-flare` (texto 5, imagen 8, salida 30), con 1 USD = 1 EUR (conservador). La estimación previa usa cotas superiores de tokens de salida por calidad y tamaño; el coste real sale de `usage` (texto, imagen y salida por separado; tokens en caché a su tarifa) y, sin `usage`, se registra la estimación (nunca 0). Sin precio la estimación es desconocida y el guardián bloquea (D-013).
+- Parámetros: texto envía `reasoning.effort: "low"` (y no `temperature`) a modelos de razonamiento, con `max_output_tokens` 4000 por defecto; imagen envía `complexity: "low"` en la familia `gpt-image-2.5+`. Acceso gratuito: `node studio/cli.js ai models` (GET `/v1/models/{id}`).
+- `studio/ai/creative.js`: idea → guion → ficha de personaje → fondo, y render de capas (cuerpo base, expresiones y props transparentes con `*.layers.json`: capa, rol, `z`, ancla, `file`) en `.studio/ai/<proyecto>/`. Usa `checkBudget` y `cost.record` y exige proyecto (los costes se atribuyen a él). Ejemplo: `node studio/cli.js ai flow <proyecto> --brief="..." --allow-spend` (en Supabase requiere además `STUDIO_PAID_EXECUTOR=true`).
+- El PNG transparente solo está garantizado con modelos `gpt-image-*`; con otros se pide opaco y el manifiesto lo refleja (`transparent: false`).
+- El modelo solo devuelve datos validados por esquema; nunca ejecuta comandos. Pendiente: selección multi-proveedor por tarea, intérprete de instrucciones y consumo de los manifiestos por el motor de animación por capas.
+
 ## Qué no se hará todavía
+
+## Análisis editorial de tendencias
+
+`trends analyze` reutiliza `openai-text` y `createSession` para clasificar metadatos por lotes, agrupar temas y proponer diez ideas en español para cartoon 2D. No envía estadísticas al modelo ni calcula puntuaciones de rendimiento. Prompts versionados, respuestas estructuradas y referencias comprobadas evitan que el modelo ejecute acciones o invente URLs. Muestra un plan gratuito sin `--allow-spend`; los costes, incluso los de fallos facturados, siguen el guardián existente. Los informes y las respuestas cacheadas tienen retención ligada a las fuentes, separada de la caché creativa. Ver [docs/trends.md](docs/trends.md), incluidas las limitaciones de retención externa y revisión editorial. No se modifica la hoja de ruta oficial.
 
 Sistemas multiagente, *fine-tuning*, embeddings o pgvector e infraestructura distribuida. Se reconsiderarán cuando haya datos que lo justifiquen; por ejemplo, embeddings cuando la búsqueda de memorias por texto deje de ser suficiente.

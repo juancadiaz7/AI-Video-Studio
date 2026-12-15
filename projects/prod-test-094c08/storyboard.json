@@ -1,0 +1,340 @@
+{
+  "id": "prod-test-094c08",
+  "title": "Titulo 094c08",
+  "style": {
+    "look": "flat vector, thick ink outlines, warm desert light 094c08",
+    "palette": [
+      "#e07a5f",
+      "#f2cc8f",
+      "#3d405b",
+      "#81b29a"
+    ]
+  },
+  "entities": [],
+  "estimatedSeconds": 53.1,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "w0x0 w0x1 w0x2 w0x3 w0x4 w0x5",
+      "shows": "Escena 0 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 0",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-01.scene.png",
+      "estimatedSeconds": 2.7
+    },
+    {
+      "scene": "escena-02",
+      "says": "w1x0 w1x1 w1x2 w1x3 w1x4 w1x5 w1x6",
+      "shows": "Escena 1 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 1",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "flash",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-02.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-03",
+      "says": "w2x0 w2x1 w2x2 w2x3 w2x4 w2x5 w2x6",
+      "shows": "Escena 2 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 2",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-03.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-04",
+      "says": "w3x0 w3x1 w3x2 w3x3 w3x4 w3x5 w3x6",
+      "shows": "Escena 3 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 3",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-04.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-05",
+      "says": "w4x0 w4x1 w4x2 w4x3 w4x4 w4x5 w4x6",
+      "shows": "Escena 4 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 4",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-05.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-06",
+      "says": "w5x0 w5x1 w5x2 w5x3 w5x4 w5x5 w5x6",
+      "shows": "Escena 5 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 5",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "flash",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-06.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-07",
+      "says": "w6x0 w6x1 w6x2 w6x3 w6x4 w6x5 w6x6",
+      "shows": "Escena 6 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 6",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "top-down",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-07.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-08",
+      "says": "w7x0 w7x1 w7x2 w7x3 w7x4 w7x5 w7x6",
+      "shows": "Escena 7 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 7",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-08.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-09",
+      "says": "w8x0 w8x1 w8x2 w8x3 w8x4 w8x5 w8x6",
+      "shows": "Escena 8 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 8",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "over-the-shoulder",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-09.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-10",
+      "says": "w9x0 w9x1 w9x2 w9x3 w9x4 w9x5 w9x6",
+      "shows": "Escena 9 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 9",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "hold",
+      "transition": "flash",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-10.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-11",
+      "says": "w10x0 w10x1 w10x2 w10x3 w10x4 w10x5 w10x6",
+      "shows": "Escena 10 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 10",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-11.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-12",
+      "says": "w11x0 w11x1 w11x2 w11x3 w11x4 w11x5 w11x6",
+      "shows": "Escena 11 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 11",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-12.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-13",
+      "says": "w12x0 w12x1 w12x2 w12x3 w12x4 w12x5 w12x6",
+      "shows": "Escena 12 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 12",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-13.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-14",
+      "says": "w13x0 w13x1 w13x2 w13x3 w13x4 w13x5 w13x6",
+      "shows": "Escena 13 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 13",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "flash",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-14.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-15",
+      "says": "w14x0 w14x1 w14x2 w14x3 w14x4 w14x5 w14x6",
+      "shows": "Escena 14 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 14",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-15.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-16",
+      "says": "w15x0 w15x1 w15x2 w15x3 w15x4 w15x5 w15x6",
+      "shows": "Escena 15 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 15",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-16.scene.png",
+      "estimatedSeconds": 3.1
+    },
+    {
+      "scene": "escena-17",
+      "says": "w16x0 w16x1 w16x2 w16x3 w16x4 w16x5 w16x6",
+      "shows": "Escena 16 094c08: workers pulling a giant stone block on a wooden sledge across wet sand",
+      "elements": [
+        "bloque 16",
+        "trineo de madera",
+        "arena hÃºmeda"
+      ],
+      "emotion": "asombro",
+      "shotType": "top-down",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/prod-test-094c08/escena-17.scene.png",
+      "estimatedSeconds": 3.1
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "title": "¿Sobrevivirías 24 horas en la época de los dinosaurios?",
+  "musicMood": "epic",
+  "style": {
+    "look": "Cinematic 2D cartoon illustration, European animated feature film look, clean bold outlines, cel shading with 2-3 tones, soft painterly textures in backgrounds, rich saturated colors, strong depth with foreground, midground and background, expressive exaggerated but natural faces, Late Cretaceous Hell Creek floodplain (66 million years ago) with swamp cypress and dawn redwood trees, flowering broadleaf trees, low palms, dense ferns and horsetails, no grass meadows, no blood, no gore, no photorealism, no 3D render look, no speech bubbles",
+    "palette": [
+      "#2f6b3a",
+      "#f2a541",
+      "#1f7a8c",
+      "#e0b13a",
+      "#5b3f8c",
+      "#f4e9d0"
+    ]
+  },
+  "entities": [
+    {
+      "id": "Leo",
+      "description": "Leo, a slim young adult man with light-brown skin, big expressive brown eyes, thick eyebrows, messy curly dark-brown hair with one curl over the forehead, a small white bandage on his left cheek, mustard-yellow hoodie with rolled sleeves, teal cargo shorts, red sneakers with white soles, small brown backpack, black analog wristwatch on left wrist, 5.5 heads tall, slightly large head"
+    },
+    {
+      "id": "T. rex",
+      "description": "adult Tyrannosaurus rex, about 12 m long, massive deep skull, small two-fingered arms, dark olive-brown scaly skin with lighter belly, amber eyes, a few sparse bristle-like feathers on the neck, imposing but not monstrous, mouth closed or slightly open, no blood"
+    },
+    {
+      "id": "Edmontosaurus",
+      "description": "friendly Edmontosaurus annectens hadrosaur, 10 m long, wide duck-like beak, olive and beige scaly skin, a soft fleshy red rooster-like comb on top of its head, sweet curious eyes"
+    }
+  ],
+  "beats": [
+    {
+      "narration": "Un millón de euros por sobrevivir",
+      "seconds": 2.5,
+      "shotType": "detail",
+      "visual": "An open metal briefcase overflowing with green banknotes without any printed numbers, glowing on a pedestal under a single spotlight in a dark futuristic room",
+      "elements": [
+        "open briefcase",
+        "stacks of banknotes",
+        "spotlight beam"
+      ],
+      "emotion": "temptation",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "excited",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "millón"
+        ]
+      }
+    },
+    {
+      "narration": "un solo día entre dinosaurios. ¿Aceptas?",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo standing hesitant in front of a huge glowing round time portal that shows a prehistoric jungle with a Tyrannosaurus silhouette, his finger raised near a big red button",
+      "elements": [
+        "round glowing portal",
+        "dinosaur silhouette inside the portal",
+        "big red button on a console"
+      ],
+      "emotion": "doubt and curiosity",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.45,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "Aceptas"
+        ]
+      }
+    },
+    {
+      "narration": "Pulsas el botón.",
+      "seconds": 2.5,
+      "shotType": "detail",
+      "visual": "Extreme close view of a finger pressing a huge red mushroom button, a mustard-yellow hoodie sleeve and a black analog wristwatch visible, bright sparks flying from the button",
+      "elements": [
+        "red mushroom button",
+        "mustard hoodie sleeve with black wristwatch",
+        "sparks"
+      ],
+      "emotion": "decision",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "botón"
+        ]
+      }
+    },
+    {
+      "narration": "Y despiertas hace 66 millones de años.",
+      "seconds": 2.5,
+      "shotType": "top-down",
+      "visual": "Leo lying on his back on a bed of giant ferns, eyes snapping wide open, small dragonflies above him, soft golden morning light with light mist",
+      "elements": [
+        "giant ferns",
+        "wide-open eyes",
+        "dragonflies"
+      ],
+      "emotion": "astonishment",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "flash",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "millones"
+        ]
+      }
+    },
+    {
+      "narration": "Tu primer vecino pesa más que un camión.",
+      "seconds": 2.5,
+      "shotType": "low-angle",
+      "visual": "A gigantic Edmontosaurus towering over the camera seen from the ground, its huge three-toed foot planted right next to a tiny red sneaker, soft golden morning light with light mist",
+      "elements": [
+        "towering Edmontosaurus",
+        "huge three-toed foot",
+        "tiny red sneaker"
+      ],
+      "emotion": "awe",
+      "entities": [
+        "Edmontosaurus"
+      ],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.35,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "camión"
+        ]
+      }
+    },
+    {
+      "narration": "Por suerte, desayuna plantas.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "The Edmontosaurus head happily chewing a big mouthful of ferns with cheeks full, red fleshy comb wobbling, leaves sticking out of its beak, soft golden morning light with light mist",
+      "elements": [
+        "Edmontosaurus head",
+        "mouthful of ferns",
+        "red fleshy comb"
+      ],
+      "emotion": "comic relief",
+      "entities": [
+        "Edmontosaurus"
+      ],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "plantas"
+        ]
+      }
+    },
+    {
+      "narration": "Tú no estás en el menú… todavía.",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo with a forced relieved smile and a sweat drop while the Edmontosaurus behind him sniffs his curly hair curiously, soft golden morning light with light mist",
+      "elements": [
+        "nervous smile with sweat drop",
+        "Edmontosaurus sniffing his hair",
+        "fern bushes"
+      ],
+      "emotion": "awkward humor",
+      "entities": [
+        "Leo",
+        "Edmontosaurus"
+      ],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "todavía"
+        ]
+      }
+    },
+    {
+      "narration": "Tienes sed. Encuentras un río tranquilo, perfecto.",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "A calm winding river through a swamp cypress forest, sparkling clear water, Leo small on the sandy bank with his hands on his hips, bright late morning sun",
+      "elements": [
+        "winding river",
+        "swamp cypress trees",
+        "small figure on the bank"
+      ],
+      "emotion": "calm before trouble",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pan-right",
+      "focusX": 0.4,
+      "focusY": 0.5,
+      "transition": "fade",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "perfecto"
+        ]
+      }
+    },
+    {
+      "narration": "Te agachas a beber…",
+      "seconds": 2.5,
+      "shotType": "over-the-shoulder",
+      "visual": "Over the shoulder of a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers, kneeling at the river edge with cupped hands near the mirror-like water, a dark floating log a few meters away",
+      "elements": [
+        "cupped hands",
+        "mirror-like water",
+        "floating dark log"
+      ],
+      "emotion": "false calm",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.6,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "y un tronco abre los ojos.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "The floating log in the river is actually a crocodile head barely above the water, two yellow reptile eyes suddenly opening, ripples around the snout",
+      "elements": [
+        "crocodile head disguised as a log",
+        "two yellow eyes",
+        "water ripples"
+      ],
+      "emotion": "shock",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "flash",
+      "effect": "none",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "ojos"
+        ]
+      }
+    },
+    {
+      "narration": "Vale. Hoy no bebemos.",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo scrambling backwards on the muddy riverbank in comic panic, water drops flying, the crocodile eyes still watching from the water in the background",
+      "elements": [
+        "scrambling young man",
+        "flying water drops",
+        "crocodile eyes in the water"
+      ],
+      "emotion": "comic panic",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.45,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "bebemos"
+        ]
+      }
+    },
+    {
+      "narration": "Mediodía. De repente, todos los animales callan.",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "A herd of Edmontosaurus and small birds on a floodplain all freezing at the same time, heads raised, looking in the same direction, harsh overhead midday sun with short shadows",
+      "elements": [
+        "herd of Edmontosaurus with raised heads",
+        "small birds frozen on branches",
+        "floodplain"
+      ],
+      "emotion": "eerie silence",
+      "entities": [
+        "Edmontosaurus"
+      ],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "fade",
+      "effect": "none",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "callan"
+        ]
+      }
+    },
+    {
+      "narration": "El suelo empieza a temblar.",
+      "seconds": 2.5,
+      "shotType": "detail",
+      "visual": "A muddy puddle with concentric ripples, small pebbles jumping on the ground and a fern trembling, harsh overhead midday sun with short shadows",
+      "elements": [
+        "puddle with concentric ripples",
+        "jumping pebbles",
+        "trembling fern"
+      ],
+      "emotion": "growing threat",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "temblar"
+        ]
+      }
+    },
+    {
+      "narration": "Un T. rex.",
+      "seconds": 2.5,
+      "shotType": "low-angle",
+      "visual": "A massive Tyrannosaurus rex emerging between two huge tree trunks, seen from below, sun glare behind its head, harsh overhead midday sun with short shadows",
+      "elements": [
+        "Tyrannosaurus rex",
+        "two huge tree trunks",
+        "sun glare"
+      ],
+      "emotion": "dread",
+      "entities": [
+        "T. rex"
+      ],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.35,
+      "transition": "flash",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "dramatic",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Te quedas quieto, como en las películas.",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo frozen stiff like a statue with arms pinned to his sides and one eye twitching, the huge T. rex head lowering right behind him",
+      "elements": [
+        "frozen young man",
+        "twitching eye",
+        "T. rex head behind him"
+      ],
+      "emotion": "tense comedy",
+      "entities": [
+        "Leo",
+        "T. rex"
+      ],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "quieto"
+        ]
+      }
+    },
+    {
+      "narration": "Pequeño problema: te está viendo perfectamente.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "A giant amber T. rex eye filling the frame, the pupil narrowing, a tiny reflection of a frozen young man in a mustard-yellow hoodie visible in it",
+      "elements": [
+        "giant amber eye",
+        "narrowing pupil",
+        "tiny reflection of the hero"
+      ],
+      "emotion": "irony and danger",
+      "entities": [
+        "T. rex"
+      ],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "perfectamente"
+        ]
+      }
+    },
+    {
+      "narration": "Echas a correr entre los árboles,",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "Leo sprinting in comic panic between ferns and cypress trunks, arms flailing, the T. rex chasing in the background, leaves flying",
+      "elements": [
+        "running young man",
+        "chasing T. rex",
+        "flying leaves"
+      ],
+      "emotion": "chase",
+      "entities": [
+        "Leo",
+        "T. rex"
+      ],
+      "camera": "pan-left",
+      "focusX": 0.45,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "urgent",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "correr"
+        ]
+      }
+    },
+    {
+      "narration": "rezando para que tu escondite aguante.",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo squeezed inside a narrow hollow tree trunk, hands pressed together praying, eyes shut tight, sweat drops, thin beams of light through cracks",
+      "elements": [
+        "hollow tree trunk",
+        "praying hands",
+        "light beams through cracks"
+      ],
+      "emotion": "desperate hope",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "aguante"
+        ]
+      }
+    },
+    {
+      "narration": "Lo hace. Por los pelos.",
+      "seconds": 2.5,
+      "shotType": "detail",
+      "visual": "View from inside the hollow trunk: the T. rex snout stuck in the opening, too wide to get in, nostrils flaring and puffing a small cloud of dust",
+      "elements": [
+        "T. rex snout stuck in the opening",
+        "flaring nostrils",
+        "puff of dust"
+      ],
+      "emotion": "relief",
+      "entities": [
+        "T. rex"
+      ],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "pelos"
+        ]
+      }
+    },
+    {
+      "narration": "Anochece. Trepas a una rama.",
+      "seconds": 2.5,
+      "shotType": "silhouette",
+      "visual": "Dark silhouette of a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers climbing a tall swamp cypress against a huge orange, magenta and violet sunset light sky, birds flying home",
+      "elements": [
+        "climbing silhouette",
+        "tall cypress tree",
+        "flying birds"
+      ],
+      "emotion": "tired determination",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "fade",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Anochece"
+        ]
+      }
+    },
+    {
+      "narration": "Por fin, solitos tú y el silencio. Bueno… casi.",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "Leo relaxing on a high branch with his hands behind his head above a calm forest canopy, first stars, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "relaxed young man on a branch",
+        "forest canopy below",
+        "first stars"
+      ],
+      "emotion": "false calm",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "casi"
+        ]
+      }
+    },
+    {
+      "narration": "Un pequeño mamífero te mira desde una rama cercana.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "A small furry early mammal similar to an opossum with huge round shiny eyes, sitting on a nearby branch and staring, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "small furry mammal",
+        "huge round eyes",
+        "nearby branch"
+      ],
+      "emotion": "curiosity",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "mamífero"
+        ]
+      }
+    },
+    {
+      "narration": "Un pariente lejano, muy lejano.",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo and the tiny furry mammal face to face on the branch, mirroring each other in the same awkward pose, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "young man and tiny mammal face to face",
+        "mirrored awkward pose",
+        "tree branch"
+      ],
+      "emotion": "gentle humor",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "lejano"
+        ]
+      }
+    },
+    {
+      "narration": "Se encoge de hombros: «yo ya estaba aquí antes que tú».",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "The tiny furry mammal shrugging its little shoulders smugly with half-closed eyes and paws raised, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "shrugging tiny mammal",
+        "smug half-closed eyes",
+        "raised paws"
+      ],
+      "emotion": "smug comedy",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Miras hacia abajo.",
+      "seconds": 2.5,
+      "shotType": "top-down",
+      "visual": "View straight down from a high branch into the dark forest floor far below, mist between the trunks, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "dizzying drop",
+        "dark forest floor",
+        "mist between trunks"
+      ],
+      "emotion": "vertigo",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Decenas de ojos brillan en la oscuridad.",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "Dozens of glowing golden eyes in the pitch-dark undergrowth, faint silhouettes of small feathered troodontid dinosaurs, cool cyan moonlight",
+      "elements": [
+        "dozens of glowing eyes",
+        "feathered troodontid silhouettes",
+        "dark undergrowth"
+      ],
+      "emotion": "creepy tension",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.55,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": [
+          "ojos"
+        ]
+      }
+    },
+    {
+      "narration": "Dormir está sobrevalorado.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "Leo hugging the tree trunk with eyes wide open, dark circles under them, hair standing up, ultra alert, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "wide-open tired eyes",
+        "dark circles",
+        "arms hugging the trunk"
+      ],
+      "emotion": "ironic exhaustion",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "sobrevalorado"
+        ]
+      }
+    },
+    {
+      "narration": "Amanece. Llevas casi 24 horas sin pegar ojo,",
+      "seconds": 2.5,
+      "shotType": "aerial",
+      "visual": "Aerial view of the Hell Creek floodplain at sunrise, river shining, mist over the forest, a tiny a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers yawning on a treetop, pink and golden dawn light with low mist",
+      "elements": [
+        "shining river",
+        "misty forest",
+        "tiny yawning figure on a treetop"
+      ],
+      "emotion": "relief",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "fade",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Amanece"
+        ]
+      }
+    },
+    {
+      "narration": "pero lo has logrado. ¡Eres millonario!",
+      "seconds": 2.5,
+      "shotType": "low-angle",
+      "visual": "Leo triumphant on a hilltop, muddy and messy, fists raised, banknotes without numbers raining down, an Edmontosaurus behind him chewing and looking unimpressed, pink and golden dawn light with low mist",
+      "elements": [
+        "triumphant young man",
+        "raining banknotes",
+        "unimpressed Edmontosaurus"
+      ],
+      "emotion": "triumph",
+      "entities": [
+        "Leo",
+        "Edmontosaurus"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "excited",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "millonario"
+        ]
+      }
+    },
+    {
+      "narration": "Y justo entonces suena una notificación:",
+      "seconds": 2.5,
+      "shotType": "detail",
+      "visual": "A smartphone glowing in a hand with a mustard-yellow sleeve, a big bell symbol bouncing on its screen, light rays coming out of it, dawn light",
+      "elements": [
+        "glowing smartphone",
+        "bouncing bell symbol",
+        "light rays"
+      ],
+      "emotion": "sudden twist",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "flash",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "notificación"
+        ]
+      }
+    },
+    {
+      "narration": "«Ahora, el doble por sobrevivir una semana en la Edad Media.»",
+      "seconds": 2.5,
+      "shotType": "medium",
+      "visual": "Leo lit by the phone with a shocked face, behind him a new glowing round portal opening onto a medieval stone castle with knights and a catapult",
+      "elements": [
+        "shocked face lit by the phone",
+        "new glowing portal",
+        "medieval castle with knights"
+      ],
+      "emotion": "shock and temptation",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "hold",
+      "focusX": 0.45,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "doble"
+        ]
+      }
+    },
+    {
+      "narration": "¿Aceptarías? Cuéntamelo en comentarios",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "Leo looking straight at the viewer with one eyebrow raised and a half smile, pointing at the camera, the portal glow on his face",
+      "elements": [
+        "raised eyebrow and half smile",
+        "finger pointing at the viewer",
+        "portal glow"
+      ],
+      "emotion": "complicity",
+      "entities": [
+        "Leo"
+      ],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "Aceptarías"
+        ]
+      }
+    },
+    {
+      "narration": "y sigue a PlotRush para más aventuras imposibles.",
+      "seconds": 2.5,
+      "shotType": "wide",
+      "visual": "Leo stepping into the medieval portal and waving goodbye, while the T. rex, the Edmontosaurus and the tiny furry mammal wave back from the prehistoric side",
+      "elements": [
+        "young man stepping into the portal",
+        "waving dinosaurs",
+        "tiny mammal waving"
+      ],
+      "emotion": "warm farewell",
+      "entities": [
+        "Leo",
+        "T. rex",
+        "Edmontosaurus"
+      ],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "sparkles",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "PlotRush"
+        ]
+      }
+    }
+  ]
+}

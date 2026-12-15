@@ -47,3 +47,15 @@ La documentación original del vídeo de la Tierra (supuestos científicos y fue
 ## Costes
 
 Todo lo que existe hoy es local o gratuito: Edge TTS, Whisper local, música procedimental y el *placeholder* de imágenes. Los proveedores de pago están registrados como *stubs* que se niegan a ejecutarse. Cualquier gasto exige un precio configurado en `studio.config.json`, la opción `--allow-spend` y quedar dentro de los límites por proyecto, por ejecución y mensual (100 € por defecto).
+
+## Supabase
+Persistencia opcional local-first (STUDIO_STORE_DRIVER=supabase). Ver .env.example, [ARCHITECTURE.md](ARCHITECTURE.md) y supabase/migrations/. Las operaciones de pago requieren sincronización y un único ejecutor autorizado.
+
+## Investigación de tendencias
+
+`node studio/cli.js trends research` investiga seis temas en español e inglés mediante YouTube Data API v3 (`YOUTUBE_API_KEY`); `trends top` consulta las instantáneas por reproducciones y `trends status` informa de cuota, caducidad y réplica. `trends analyze` añade clasificación editorial, agrupación semántica y diez ideas en español mediante el proveedor LLM existente: muestra un plan gratuito por defecto y exige `--allow-spend` para nuevas llamadas. No genera vídeos. Uso, caché, presupuesto, migraciones locales pendientes y mantenimiento de retención en [docs/trends.md](docs/trends.md). La hoja de ruta oficial no se modifica.
+
+
+## Publicación en YouTube
+
+`node studio/cli.js youtube auth` autoriza el canal PlotRush en el navegador (OAuth con PKCE; tokens en `.secrets/`). `youtube status` muestra el estado sin datos sensibles; `youtube channel` verifica el canal y sus estadísticas; `youtube videos` lista las subidas. `youtube publish <proyecto|archivo.mp4> --made-for-kids=no --synthetic=no` muestra el plan y solo sube con `--apply` (privado por defecto, subida reanudable). Detalles en [ARCHITECTURE.md](ARCHITECTURE.md).

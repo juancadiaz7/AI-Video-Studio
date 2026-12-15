@@ -1,0 +1,526 @@
+{
+  "id": "inmortalidad-cuantica",
+  "title": "¿Y si ya hubieras muerto miles de veces?",
+  "style": {
+    "look": "Cartoon 2D minimalista y profesional: contornos limpios, formas geométricas simples, sombreado plano con textura sutil de papel, escenarios de ciencia ficción sobrios y metáforas visuales claras; iluminación cinematográfica con contrastes suaves y acentos luminosos.",
+    "palette": [
+      "#111827",
+      "#263A5B",
+      "#72C7C2",
+      "#F2C14E",
+      "#F4F0E8"
+    ]
+  },
+  "entities": [],
+  "estimatedSeconds": 48.7,
+  "seconds": 57.3,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "¿Y si hubieras muerto ya miles de veces?",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "muerto",
+          "miles"
+        ]
+      },
+      "shows": "Un reloj digital fracturado refleja decenas de versiones de una misma silueta desapareciendo en destellos, como una pregunta visual sobre muertes hipotéticas.",
+      "elements": [
+        "reloj digital fracturado",
+        "reflejos de siluetas",
+        "destellos de desaparición"
+      ],
+      "emotion": "inquietud inmediata",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-01.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 0,
+      "end": 3.17,
+      "seconds": 3.17
+    },
+    {
+      "scene": "escena-02",
+      "says": "Imagina una historia, no una predicción.",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "historia"
+        ]
+      },
+      "shows": "Un libro abierto sobre una mesa muestra una ilustración ficticia de caminos ramificados; junto a él, una etiqueta dice «hipótesis», no una escena real.",
+      "elements": [
+        "libro abierto",
+        "caminos ilustrados",
+        "etiqueta «hipótesis»"
+      ],
+      "emotion": "curiosidad cautelosa",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-02.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 3.17,
+      "end": 6.4,
+      "seconds": 3.23
+    },
+    {
+      "scene": "escena-03",
+      "says": "En física, algunos sucesos son probabilísticos.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "probabilísticos"
+        ]
+      },
+      "shows": "En una pizarra de física, una partícula aparece con dos posibles trayectorias y probabilidades dibujadas como barras de distinta altura.",
+      "elements": [
+        "pizarra",
+        "partícula",
+        "dos trayectorias",
+        "barras de probabilidad"
+      ],
+      "emotion": "explicación intrigante",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-03.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 6.4,
+      "end": 10.27,
+      "seconds": 3.87
+    },
+    {
+      "scene": "escena-04",
+      "says": "La interpretación de muchos mundos propone ramificaciones.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Un mapa conceptual se divide en ramas paralelas, cada una mostrando un resultado posible de una medición cuántica, sin presentar las ramas como lugares visitables.",
+      "elements": [
+        "mapa conceptual",
+        "ramas paralelas",
+        "resultados de medición"
+      ],
+      "emotion": "asombro contenido",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-04.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 10.27,
+      "end": 14.43,
+      "seconds": 4.17
+    },
+    {
+      "scene": "escena-05",
+      "says": "No significa que podamos visitarlas.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "visitarlas"
+        ]
+      },
+      "shows": "Una persona observa varias ramas luminosas separadas por un cristal opaco; no hay puertas ni puentes que permitan cruzar.",
+      "elements": [
+        "persona observadora",
+        "ramas luminosas",
+        "cristal opaco"
+      ],
+      "emotion": "cautela",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-05.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 14.43,
+      "end": 17.17,
+      "seconds": 2.73
+    },
+    {
+      "scene": "escena-06",
+      "says": "Ahora imagina que cada peligro termina.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "peligro"
+        ]
+      },
+      "shows": "Desde detrás de una persona, una escena de ficción muestra un puente que se bifurca ante una señal de peligro; ambas rutas quedan representadas como posibilidades, sin accidente explícito.",
+      "elements": [
+        "persona de espaldas",
+        "puente bifurcado",
+        "señal de peligro"
+      ],
+      "emotion": "suspense creciente",
+      "shotType": "over-the-shoulder",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-06.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 17.17,
+      "end": 20.73,
+      "seconds": 3.57
+    },
+    {
+      "scene": "escena-07",
+      "says": "En una rama, sobrevives por azar.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "sobrevives"
+        ]
+      },
+      "shows": "En una de las rutas dibujadas, una silueta sale ilesa de una zona marcada como peligrosa mientras una moneda cae mostrando una cara al azar.",
+      "elements": [
+        "ruta marcada",
+        "silueta a salvo",
+        "moneda en caída"
+      ],
+      "emotion": "alivio frágil",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-07.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 20.73,
+      "end": 23.83,
+      "seconds": 3.1
+    },
+    {
+      "scene": "escena-08",
+      "says": "En otra, tu historia se apaga.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "En una rama paralela, una página con la silueta se cierra y su pequeña luz se extingue; la imagen es simbólica, sin mostrar daño físico.",
+      "elements": [
+        "rama paralela",
+        "página que se cierra",
+        "luz apagándose"
+      ],
+      "emotion": "sombría",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-08.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 23.83,
+      "end": 26.83,
+      "seconds": 3
+    },
+    {
+      "scene": "escena-09",
+      "says": "La llamada inmortalidad cuántica extrapola esa idea.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Un esquema conecta una bifurcación de resultados con una silueta que sigue un único camino; el rótulo «inmortalidad cuántica» aparece como propuesta especulativa.",
+      "elements": [
+        "esquema de bifurcación",
+        "silueta",
+        "rótulo «inmortalidad cuántica»"
+      ],
+      "emotion": "intriga intelectual",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-09.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 26.83,
+      "end": 30.87,
+      "seconds": 4.03
+    },
+    {
+      "scene": "escena-10",
+      "says": "Pero no está demostrada ni comprobada.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "no"
+        ]
+      },
+      "shows": "Un sello de «no demostrado» cae sobre el esquema hipotético, junto a una hoja de resultados vacía.",
+      "elements": [
+        "sello «no demostrado»",
+        "esquema hipotético",
+        "hoja vacía"
+      ],
+      "emotion": "seriedad",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-10.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 30.87,
+      "end": 33.87,
+      "seconds": 3
+    },
+    {
+      "scene": "escena-11",
+      "says": "Tampoco sabemos si la conciencia continúa.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "conciencia"
+        ]
+      },
+      "shows": "Un contorno de cerebro dibujado como una lámpara queda suspendido entre un camino iluminado y otro oscuro, sin respuesta definitiva.",
+      "elements": [
+        "contorno de cerebro",
+        "lámpara simbólica",
+        "dos caminos"
+      ],
+      "emotion": "incertidumbre",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-11.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 33.87,
+      "end": 36.87,
+      "seconds": 3
+    },
+    {
+      "scene": "escena-12",
+      "says": "La historia supone que solo percibes supervivencia.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "solo"
+        ]
+      },
+      "shows": "Una ventana muestra únicamente una rama donde la silueta sigue viva; al lado, otras ramas aparecen fuera del marco de su mirada.",
+      "elements": [
+        "ventana",
+        "silueta superviviente",
+        "ramas fuera de campo"
+      ],
+      "emotion": "desasosiego",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-12.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 36.87,
+      "end": 40.8,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-13",
+      "says": "Como una linterna siguiendo un pasillo.",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "linterna"
+        ]
+      },
+      "shows": "Un haz de linterna avanza por un pasillo oscuro y revela una sola puerta entre muchas.",
+      "elements": [
+        "linterna",
+        "haz de luz",
+        "pasillo",
+        "puertas"
+      ],
+      "emotion": "suspense",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-13.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 40.8,
+      "end": 43.8,
+      "seconds": 3
+    },
+    {
+      "scene": "escena-14",
+      "says": "Las puertas cerradas quedan fuera de vista.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "cerradas"
+        ]
+      },
+      "shows": "Desde arriba, el haz ilumina una puerta abierta mientras muchas puertas cerradas permanecen en la oscuridad alrededor.",
+      "elements": [
+        "puerta abierta",
+        "puertas cerradas",
+        "haz de linterna"
+      ],
+      "emotion": "aislamiento",
+      "shotType": "top-down",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-14.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 43.8,
+      "end": 47.13,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-15",
+      "says": "Y cada versión cree ser la única.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "única"
+        ]
+      },
+      "shows": "Varias siluetas idénticas, cada una en su propio pasillo separado, miran una única puerta iluminada y no ven a las demás.",
+      "elements": [
+        "siluetas idénticas",
+        "pasillos separados",
+        "puertas iluminadas"
+      ],
+      "emotion": "inquietud",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-15.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 47.13,
+      "end": 50.03,
+      "seconds": 2.9
+    },
+    {
+      "scene": "escena-16",
+      "says": "Pero quizá, en otra rama...",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "quizá"
+        ]
+      },
+      "shows": "Una rama apenas visible se separa del mapa; al fondo, una silueta deja caer una fotografía en blanco dentro de una caja.",
+      "elements": [
+        "rama tenue",
+        "silueta",
+        "fotografía en blanco",
+        "caja"
+      ],
+      "emotion": "presagio",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-16.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 50.03,
+      "end": 53.67,
+      "seconds": 3.63
+    },
+    {
+      "scene": "escena-17",
+      "says": "¿alguien acaba de perderte para siempre?",
+      "delivery": {
+        "emotion": "whispering",
+        "intonation": "rising",
+        "pause": "long",
+        "emphasis": []
+      },
+      "shows": "Una mano sostiene una fotografía vacía frente a una silla desocupada; detrás, el mapa de ramas se pierde en la oscuridad.",
+      "elements": [
+        "mano",
+        "fotografía vacía",
+        "silla desocupada",
+        "ramas en sombra"
+      ],
+      "emotion": "final inquietante",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/inmortalidad-cuantica/escena-17.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 53.67,
+      "end": 57.3,
+      "seconds": 3.63
+    }
+  ]
+}

@@ -59,3 +59,7 @@ Las skills generativas de la fase D seguirán el mismo contrato y, además:
 - `promptVersion`;
 - `route` (tarea para el router LLM);
 - pruebas con el adaptador `mock`, que no gasta nada.
+
+## Investigación de tendencias (servicio independiente)
+
+`trends research|top|status` utiliza el proveedor `research:youtube`, con búsquedas bilingües en seis temas, estadísticas por lotes, filtros, cuota reservada, instantáneas locales y réplica Supabase. Esos comandos no invocan LLM. La capa opcional `trends analyze` utiliza el proveedor de texto existente para clasificar relevancia, agrupar temas y posibles duplicados y proponer diez ideas en español con referencias, presupuesto y caché con caducidad. Ninguno produce vídeos ni calcula puntuaciones de viralidad. Documentación, limitaciones y mantenimiento manual en [docs/trends.md](docs/trends.md). El estado de la hoja de ruta oficial se mantiene intacto.

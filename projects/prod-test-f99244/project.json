@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "id": "prod-test-f99244",
+  "title": "Titulo f99244",
+  "topic": "Titulo f99244",
+  "audience": "Público general en TikTok y YouTube Shorts",
+  "language": "es-ES",
+  "targetDuration": 82,
+  "platforms": [
+    "tiktok",
+    "youtube-shorts"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "cartoon-2d-vectorial",
+    "font": "Arial",
+    "palette": {
+      "ink": "#2B2D42",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "type": "gradient",
+      "stops": [
+        "#A2D2FF",
+        "#FFF1E6"
+      ]
+    }
+  },
+  "budget": {
+    "maxEur": 3
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "rate": 1,
+      "fit": "natural",
+      "leadIn": 0.1,
+      "tail": 0.2,
+      "performance": {
+        "continuity": true
+      }
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 1.5,
+    "endPadding": 0.8
+  },
+  "scenes": [
+    {
+      "id": "escena-01",
+      "name": "Escena 1",
+      "narration": {
+        "text": "w0x0 w0x1 w0x2 w0x3 w0x4 w0x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-02",
+      "name": "Escena 2",
+      "narration": {
+        "text": "w1x0 w1x1 w1x2 w1x3 w1x4 w1x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-03",
+      "name": "Escena 3",
+      "narration": {
+        "text": "w2x0 w2x1 w2x2 w2x3 w2x4 w2x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-04",
+      "name": "Escena 4",
+      "narration": {
+        "text": "w3x0 w3x1 w3x2 w3x3 w3x4 w3x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-05",
+      "name": "Escena 5",
+      "narration": {
+        "text": "w4x0 w4x1 w4x2 w4x3 w4x4 w4x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-06",
+      "name": "Escena 6",
+      "narration": {
+        "text": "w5x0 w5x1 w5x2 w5x3 w5x4 w5x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-07",
+      "name": "Escena 7",
+      "narration": {
+        "text": "w6x0 w6x1 w6x2 w6x3 w6x4 w6x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-08",
+      "name": "Escena 8",
+      "narration": {
+        "text": "w7x0 w7x1 w7x2 w7x3 w7x4 w7x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-09",
+      "name": "Escena 9",
+      "narration": {
+        "text": "w8x0 w8x1 w8x2 w8x3 w8x4 w8x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-10",
+      "name": "Escena 10",
+      "narration": {
+        "text": "w9x0 w9x1 w9x2 w9x3 w9x4 w9x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-11",
+      "name": "Escena 11",
+      "narration": {
+        "text": "w10x0 w10x1 w10x2 w10x3 w10x4 w10x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-12",
+      "name": "Escena 12",
+      "narration": {
+        "text": "w11x0 w11x1 w11x2 w11x3 w11x4 w11x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-13",
+      "name": "Escena 13",
+      "narration": {
+        "text": "w12x0 w12x1 w12x2 w12x3 w12x4 w12x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-14",
+      "name": "Escena 14",
+      "narration": {
+        "text": "w13x0 w13x1 w13x2 w13x3 w13x4 w13x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-15",
+      "name": "Escena 15",
+      "narration": {
+        "text": "w14x0 w14x1 w14x2 w14x3 w14x4 w14x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-16",
+      "name": "Escena 16",
+      "narration": {
+        "text": "w15x0 w15x1 w15x2 w15x3 w15x4 w15x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-17",
+      "name": "Escena 17",
+      "narration": {
+        "text": "w16x0 w16x1 w16x2 w16x3 w16x4 w16x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-18",
+      "name": "Escena 18",
+      "narration": {
+        "text": "w17x0 w17x1 w17x2 w17x3 w17x4 w17x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-19",
+      "name": "Escena 19",
+      "narration": {
+        "text": "w18x0 w18x1 w18x2 w18x3 w18x4 w18x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-20",
+      "name": "Escena 20",
+      "narration": {
+        "text": "w19x0 w19x1 w19x2 w19x3 w19x4 w19x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-21",
+      "name": "Escena 21",
+      "narration": {
+        "text": "w20x0 w20x1 w20x2 w20x3 w20x4 w20x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-22",
+      "name": "Escena 22",
+      "narration": {
+        "text": "w21x0 w21x1 w21x2 w21x3 w21x4 w21x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-23",
+      "name": "Escena 23",
+      "narration": {
+        "text": "w22x0 w22x1 w22x2 w22x3 w22x4 w22x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-24",
+      "name": "Escena 24",
+      "narration": {
+        "text": "w23x0 w23x1 w23x2 w23x3 w23x4 w23x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-25",
+      "name": "Escena 25",
+      "narration": {
+        "text": "w24x0 w24x1 w24x2 w24x3 w24x4 w24x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-26",
+      "name": "Escena 26",
+      "narration": {
+        "text": "w25x0 w25x1 w25x2 w25x3 w25x4 w25x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-27",
+      "name": "Escena 27",
+      "narration": {
+        "text": "w26x0 w26x1 w26x2 w26x3 w26x4 w26x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-28",
+      "name": "Escena 28",
+      "narration": {
+        "text": "w27x0 w27x1 w27x2 w27x3 w27x4 w27x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-29",
+      "name": "Escena 29",
+      "narration": {
+        "text": "w28x0 w28x1 w28x2 w28x3 w28x4 w28x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-30",
+      "name": "Escena 30",
+      "narration": {
+        "text": "w29x0 w29x1 w29x2 w29x3 w29x4 w29x5",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    }
+  ],
+  "production": {
+    "engine": "layers",
+    "characters": {},
+    "backgrounds": {
+      "escena-01": "../../.studio/ai/prod-test-f99244/escena-01.scene.png",
+      "escena-02": "../../.studio/ai/prod-test-f99244/escena-02.scene.png",
+      "escena-03": "../../.studio/ai/prod-test-f99244/escena-03.scene.png",
+      "escena-04": "../../.studio/ai/prod-test-f99244/escena-04.scene.png",
+      "escena-05": "../../.studio/ai/prod-test-f99244/escena-05.scene.png",
+      "escena-06": "../../.studio/ai/prod-test-f99244/escena-06.scene.png",
+      "escena-07": "../../.studio/ai/prod-test-f99244/escena-07.scene.png",
+      "escena-08": "../../.studio/ai/prod-test-f99244/escena-08.scene.png",
+      "escena-09": "../../.studio/ai/prod-test-f99244/escena-09.scene.png",
+      "escena-10": "../../.studio/ai/prod-test-f99244/escena-10.scene.png",
+      "escena-11": "../../.studio/ai/prod-test-f99244/escena-11.scene.png",
+      "escena-12": "../../.studio/ai/prod-test-f99244/escena-12.scene.png",
+      "escena-13": "../../.studio/ai/prod-test-f99244/escena-13.scene.png",
+      "escena-14": "../../.studio/ai/prod-test-f99244/escena-14.scene.png",
+      "escena-15": "../../.studio/ai/prod-test-f99244/escena-15.scene.png",
+      "escena-16": "../../.studio/ai/prod-test-f99244/escena-16.scene.png",
+      "escena-17": "../../.studio/ai/prod-test-f99244/escena-17.scene.png",
+      "escena-18": "../../.studio/ai/prod-test-f99244/escena-18.scene.png",
+      "escena-19": "../../.studio/ai/prod-test-f99244/escena-19.scene.png",
+      "escena-20": "../../.studio/ai/prod-test-f99244/escena-20.scene.png",
+      "escena-21": "../../.studio/ai/prod-test-f99244/escena-21.scene.png",
+      "escena-22": "../../.studio/ai/prod-test-f99244/escena-22.scene.png",
+      "escena-23": "../../.studio/ai/prod-test-f99244/escena-23.scene.png",
+      "escena-24": "../../.studio/ai/prod-test-f99244/escena-24.scene.png",
+      "escena-25": "../../.studio/ai/prod-test-f99244/escena-25.scene.png",
+      "escena-26": "../../.studio/ai/prod-test-f99244/escena-26.scene.png",
+      "escena-27": "../../.studio/ai/prod-test-f99244/escena-27.scene.png",
+      "escena-28": "../../.studio/ai/prod-test-f99244/escena-28.scene.png",
+      "escena-29": "../../.studio/ai/prod-test-f99244/escena-29.scene.png",
+      "escena-30": "../../.studio/ai/prod-test-f99244/escena-30.scene.png"
+    },
+    "shots": [
+      {
+        "scene": "escena-01",
+        "background": "escena-01",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-02",
+        "background": "escena-02",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-03",
+        "background": "escena-03",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-04",
+        "background": "escena-04",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-05",
+        "background": "escena-05",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-06",
+        "background": "escena-06",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-07",
+        "background": "escena-07",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-08",
+        "background": "escena-08",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-09",
+        "background": "escena-09",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-10",
+        "background": "escena-10",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-11",
+        "background": "escena-11",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-12",
+        "background": "escena-12",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-13",
+        "background": "escena-13",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-14",
+        "background": "escena-14",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-15",
+        "background": "escena-15",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-16",
+        "background": "escena-16",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-17",
+        "background": "escena-17",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-18",
+        "background": "escena-18",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-19",
+        "background": "escena-19",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-20",
+        "background": "escena-20",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-21",
+        "background": "escena-21",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-22",
+        "background": "escena-22",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-23",
+        "background": "escena-23",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-24",
+        "background": "escena-24",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-25",
+        "background": "escena-25",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-26",
+        "background": "escena-26",
+        "focus": {
+          "x": 0.3,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-27",
+        "background": "escena-27",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-28",
+        "background": "escena-28",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-29",
+        "background": "escena-29",
+        "focus": {
+          "x": 0.6000000000000001,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-30",
+        "background": "escena-30",
+        "focus": {
+          "x": 0.7,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "glow"
+      }
+    ]
+  },
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 3,
+    "uppercase": true,
+    "style": {
+      "font": "Arial",
+      "size": 66,
+      "color": "#FFFFFF",
+      "highlight": "#FFD166",
+      "outlineColor": "#2B2D42",
+      "bold": true,
+      "outline": 6,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 90,
+      "marginR": 90,
+      "marginV": 430
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 687,
+    "beat": 0.625,
+    "chords": [
+      [
+        146.832,
+        174.614,
+        220
+      ],
+      [
+        116.541,
+        146.832,
+        174.614
+      ],
+      [
+        130.813,
+        174.614,
+        220
+      ],
+      [
+        130.813,
+        164.814,
+        195.998
+      ]
+    ],
+    "energyEnd": 0.7,
+    "drums": 0.6,
+    "fadeIn": 0.5,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "musicVolume": 0.4,
+    "loudnorm": true,
+    "fadeOut": 1.5
+  },
+  "export": {
+    "filename": "prod-test-f99244.mp4",
+    "crf": 20,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 41,
+        "label": "medio"
+      }
+    ]
+  },
+  "verify": {
+    "voice": true,
+    "minCorrelation": 0.5,
+    "minMeanDb": -40
+  }
+}

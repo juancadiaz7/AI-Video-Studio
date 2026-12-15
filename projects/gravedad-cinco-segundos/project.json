@@ -1,0 +1,1386 @@
+{
+  "$schema": "../../studio/project/project.schema.json",
+  "schemaVersion": 1,
+  "id": "gravedad-cinco-segundos",
+  "title": "¿Qué pasaría si la gravedad desapareciera durante cinco segundos?",
+  "topic": "Experimento mental de divulgación científica: efectos de cinco segundos sin gravedad, separando hechos e hipótesis",
+  "audience": "Público general curioso de ciencia en redes sociales, 14-40 años",
+  "language": "es-ES",
+  "targetDuration": 50,
+  "platforms": [
+    "instagram-reels",
+    "tiktok",
+    "youtube-shorts"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "espacio-cinematico",
+    "font": "Arial",
+    "palette": {
+      "ink": "#05060F",
+      "white": "#FFFFFF",
+      "red": "#FF4D6D",
+      "amber": "#FFB703",
+      "cyan": "#4CC9F0",
+      "green": "#80ED99",
+      "muted": "#8D99AE"
+    },
+    "background": {
+      "type": "gradient",
+      "stops": [
+        "#05060F",
+        "#0B1030",
+        "#1A1040"
+      ]
+    },
+    "chrome": {
+      "under": [
+        {
+          "type": "dot",
+          "x": 73,
+          "y": 151,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+0)"
+        },
+        {
+          "type": "dot",
+          "x": 284,
+          "y": 488,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.6+1)"
+        },
+        {
+          "type": "dot",
+          "x": 495,
+          "y": 825,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.0+2)"
+        },
+        {
+          "type": "dot",
+          "x": 706,
+          "y": 1162,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.4+3)"
+        },
+        {
+          "type": "dot",
+          "x": 917,
+          "y": 1499,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.8+4)"
+        },
+        {
+          "type": "dot",
+          "x": 88,
+          "y": 1836,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+5)"
+        },
+        {
+          "type": "dot",
+          "x": 299,
+          "y": 373,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.6+6)"
+        },
+        {
+          "type": "dot",
+          "x": 510,
+          "y": 710,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.0+7)"
+        },
+        {
+          "type": "dot",
+          "x": 721,
+          "y": 1047,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.4+8)"
+        },
+        {
+          "type": "dot",
+          "x": 932,
+          "y": 1384,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.8+9)"
+        },
+        {
+          "type": "dot",
+          "x": 103,
+          "y": 1721,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+10)"
+        },
+        {
+          "type": "dot",
+          "x": 314,
+          "y": 258,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.6+11)"
+        },
+        {
+          "type": "dot",
+          "x": 525,
+          "y": 595,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.0+12)"
+        },
+        {
+          "type": "dot",
+          "x": 736,
+          "y": 932,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.4+13)"
+        },
+        {
+          "type": "dot",
+          "x": 947,
+          "y": 1269,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.8+14)"
+        },
+        {
+          "type": "dot",
+          "x": 118,
+          "y": 1606,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+15)"
+        },
+        {
+          "type": "dot",
+          "x": 329,
+          "y": 143,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.6+16)"
+        },
+        {
+          "type": "dot",
+          "x": 540,
+          "y": 480,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.0+17)"
+        },
+        {
+          "type": "dot",
+          "x": 751,
+          "y": 817,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.4+18)"
+        },
+        {
+          "type": "dot",
+          "x": 962,
+          "y": 1154,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.8+19)"
+        },
+        {
+          "type": "dot",
+          "x": 133,
+          "y": 1491,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+20)"
+        },
+        {
+          "type": "dot",
+          "x": 344,
+          "y": 1828,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.6+21)"
+        },
+        {
+          "type": "dot",
+          "x": 555,
+          "y": 365,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.0+22)"
+        },
+        {
+          "type": "dot",
+          "x": 766,
+          "y": 702,
+          "r": 4,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.4+23)"
+        },
+        {
+          "type": "dot",
+          "x": 977,
+          "y": 1039,
+          "r": 2,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*2.8+24)"
+        },
+        {
+          "type": "dot",
+          "x": 148,
+          "y": 1376,
+          "r": 3,
+          "color": "white",
+          "opacity": "0.35+0.35*sin(T*1.2+25)"
+        }
+      ],
+      "over": [
+        {
+          "type": "sceneProgress",
+          "x": 90,
+          "y": 110,
+          "step": 130,
+          "w": 110,
+          "h": 7,
+          "r": 3,
+          "track": "#FFFFFF33",
+          "fill": "amber"
+        }
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "viajero",
+      "name": "Viajero",
+      "description": "Figura que flota durante el experimento",
+      "personality": "curioso",
+      "appearance": {
+        "body": "#4CC9F0",
+        "skin": "#F2CC8F",
+        "hair": "#3E2723",
+        "accent": "#FFB703",
+        "ink": "#05060F",
+        "accessory": "cap",
+        "height": 1
+      }
+    }
+  ],
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "rate": 1,
+      "fit": "natural",
+      "leadIn": 0.1,
+      "tail": 0.25
+    }
+  },
+  "timing": {
+    "mode": "fixed",
+    "minSceneDuration": 3.5,
+    "endPadding": 0.6
+  },
+  "transitions": {
+    "type": "cut",
+    "duration": 0.2
+  },
+  "scenes": [
+    {
+      "id": "gancho",
+      "duration": 3.64,
+      "name": "Gancho",
+      "narration": {
+        "text": "Cinco segundos sin gravedad. Y no saldrías volando."
+      },
+      "vars": {
+        "k": "ease(clamp(t/0.4))",
+        "sh": "max(0, 1-t/1.2)*10"
+      },
+      "components": [
+        {
+          "type": "globe",
+          "x": 540,
+          "y": 1000,
+          "r": 330,
+          "angle": "t*0.4"
+        },
+        {
+          "type": "orbit",
+          "x": 540,
+          "y": 1000,
+          "r": 400,
+          "angle": "t*1.5",
+          "color": "red",
+          "span": 1.2
+        },
+        {
+          "type": "icon",
+          "shape": "coin",
+          "x": 120,
+          "y": "1250-500*ease(clamp(t/3))*(0.6)-0",
+          "size": 120,
+          "color": "amber",
+          "rotation": "t*0.50*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "star",
+          "x": 283,
+          "y": "1250-500*ease(clamp(t/3.3))*(0.85)-40",
+          "size": 150,
+          "color": "cyan",
+          "rotation": "t*0.75*1"
+        },
+        {
+          "type": "icon",
+          "shape": "house",
+          "x": 446,
+          "y": "1250-500*ease(clamp(t/3.6))*(1.1)-80",
+          "size": 180,
+          "color": "white",
+          "rotation": "t*1.00*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "cart",
+          "x": 609,
+          "y": "1250-500*ease(clamp(t/3.9))*(1.35)-120",
+          "size": 120,
+          "color": "red",
+          "rotation": "t*1.25*1"
+        },
+        {
+          "type": "icon",
+          "shape": "piggy",
+          "x": 772,
+          "y": "1250-500*ease(clamp(t/4.2))*(0.6)-160",
+          "size": 150,
+          "color": "amber",
+          "rotation": "t*1.50*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "cloud",
+          "x": 935,
+          "y": "1250-500*ease(clamp(t/4.5))*(0.85)-200",
+          "size": 180,
+          "color": "cyan",
+          "rotation": "t*1.75*1"
+        },
+        {
+          "type": "icon",
+          "shape": "heart",
+          "x": 238,
+          "y": "1250-500*ease(clamp(t/4.8))*(1.1)-240",
+          "size": 120,
+          "color": "white",
+          "rotation": "t*2.00*-1"
+        },
+        {
+          "type": "text",
+          "text": "5",
+          "x": "sin(t*47)*sh+540",
+          "y": 640,
+          "size": 330,
+          "weight": 800,
+          "align": "center",
+          "color": "white",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "k"
+        },
+        {
+          "type": "text",
+          "text": "SEGUNDOS",
+          "x": "sin(t*53)*sh+540",
+          "y": 790,
+          "size": 120,
+          "weight": 800,
+          "align": "center",
+          "color": "red",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "k"
+        },
+        {
+          "type": "text",
+          "text": "SIN GRAVEDAD",
+          "x": 540,
+          "y": 1480,
+          "size": 76,
+          "weight": 800,
+          "align": "center",
+          "color": "amber",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-0.7)/0.4))"
+        }
+      ]
+    },
+    {
+      "id": "experimento",
+      "duration": 6.77,
+      "name": "Experimento mental",
+      "narration": {
+        "text": "Es un experimento mental. Imaginemos que solo desaparece la gravedad de la Tierra; el Sol sigue atrayéndola."
+      },
+      "vars": {
+        "k": "ease(clamp(t/0.6))"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 205,
+          "w": 400,
+          "h": 84,
+          "r": 42,
+          "fill": "amber",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "text",
+          "text": "EXPERIMENTO MENTAL",
+          "x": 540,
+          "y": 264,
+          "size": 50,
+          "weight": 800,
+          "align": "center",
+          "color": "#05060F",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "globe",
+          "x": 540,
+          "y": 880,
+          "r": "40+260*k+10*sin(t*2)",
+          "angle": "t*0.35"
+        },
+        {
+          "type": "orbit",
+          "x": 540,
+          "y": 880,
+          "r": 370,
+          "angle": "t*1.1",
+          "color": "cyan",
+          "span": 1.8
+        },
+        {
+          "type": "orbit",
+          "x": 540,
+          "y": 880,
+          "r": 420,
+          "angle": "-t*0.8+2",
+          "color": "white",
+          "span": 0.9
+        },
+        {
+          "type": "text",
+          "text": "¿Y si se apagara?",
+          "x": 540,
+          "y": 1340,
+          "size": 70,
+          "weight": 800,
+          "align": "center",
+          "color": "white",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-1.2)/0.6))"
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "duration": 13.53,
+      "name": "La rotación",
+      "narration": {
+        "text": "Hecho: en el ecuador giramos a unos mil seiscientos setenta kilómetros por hora. Pero no saldrías despedido: en cinco segundos el suelo solo se curvaría unos cuarenta centímetros bajo ti."
+      },
+      "vars": {
+        "k": "ease(clamp(t/0.5))"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 205,
+          "w": 400,
+          "h": 84,
+          "r": 42,
+          "fill": "green",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "text",
+          "text": "HECHO",
+          "x": 540,
+          "y": 264,
+          "size": 50,
+          "weight": 800,
+          "align": "center",
+          "color": "#05060F",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "globe",
+          "x": 540,
+          "y": 620,
+          "r": 230,
+          "angle": "t*1.4"
+        },
+        {
+          "type": "group",
+          "x": 540,
+          "y": 1060,
+          "scale": 2.1,
+          "components": [
+            {
+              "type": "gauge",
+              "x": 0,
+              "y": 0,
+              "value": "1670*ease(clamp(t/1.6))",
+              "max": 1800,
+              "unit": "km/h",
+              "color": "cyan"
+            }
+          ]
+        },
+        {
+          "type": "rect",
+          "x": 140,
+          "y": 1290,
+          "w": 800,
+          "h": 14,
+          "r": 7,
+          "fill": "#FFFFFF33"
+        },
+        {
+          "type": "rect",
+          "x": 140,
+          "y": 1290,
+          "w": "800*ease(clamp((t-3.5)/1.5))",
+          "h": 14,
+          "r": 7,
+          "fill": "amber",
+          "opacity": "ease(clamp((t-3.5)/0.4))"
+        },
+        {
+          "type": "text",
+          "text": "40 cm de curvatura en 5 s",
+          "x": 540,
+          "y": 1350,
+          "size": 54,
+          "weight": 800,
+          "align": "center",
+          "color": "amber",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-3.5)/0.5))"
+        }
+      ]
+    },
+    {
+      "id": "salto",
+      "duration": 7.67,
+      "name": "El salto",
+      "narration": {
+        "text": "Hipótesis: cualquier impulso te haría subir sin frenar. Un salto normal te llevaría a unos quince metros de altura."
+      },
+      "vars": {
+        "k": "ease(clamp(t/(d*0.9)))"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 205,
+          "w": 400,
+          "h": 84,
+          "r": 42,
+          "fill": "red",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "text",
+          "text": "HIPÓTESIS",
+          "x": 540,
+          "y": 264,
+          "size": 50,
+          "weight": 800,
+          "align": "center",
+          "color": "#05060F",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 1500,
+          "w": 1080,
+          "h": 420,
+          "fill": "#1B1F3B"
+        },
+        {
+          "type": "arrow",
+          "x1": 880,
+          "y1": 1450,
+          "x2": 880,
+          "y2": 560,
+          "color": "cyan",
+          "width": 10,
+          "head": 36
+        },
+        {
+          "type": "text",
+          "text": "~15 m",
+          "x": 880,
+          "y": 520,
+          "size": 90,
+          "weight": 800,
+          "align": "center",
+          "color": "cyan",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-1.5)/0.5))"
+        },
+        {
+          "type": "character",
+          "ref": "viajero",
+          "x": "lerp(540, 480, k)+sin(t*3)*12",
+          "y": "lerp(1500, 760, k)",
+          "scale": 2,
+          "mood": "surprised",
+          "wave": "sin(t*5)*0.5+0.5",
+          "facing": 1
+        },
+        {
+          "type": "icon",
+          "shape": "coin",
+          "x": 120,
+          "y": "1450-260*ease(clamp(t/3))*(0.6)-0",
+          "size": 120,
+          "color": "amber",
+          "rotation": "t*0.50*-1",
+          "opacity": "0.7"
+        },
+        {
+          "type": "icon",
+          "shape": "star",
+          "x": 283,
+          "y": "1450-260*ease(clamp(t/3.3))*(0.85)-40",
+          "size": 150,
+          "color": "cyan",
+          "rotation": "t*0.75*1",
+          "opacity": "0.7"
+        },
+        {
+          "type": "icon",
+          "shape": "house",
+          "x": 446,
+          "y": "1450-260*ease(clamp(t/3.6))*(1.1)-80",
+          "size": 180,
+          "color": "white",
+          "rotation": "t*1.00*-1",
+          "opacity": "0.7"
+        },
+        {
+          "type": "icon",
+          "shape": "cart",
+          "x": 609,
+          "y": "1450-260*ease(clamp(t/3.9))*(1.35)-120",
+          "size": 120,
+          "color": "red",
+          "rotation": "t*1.25*1",
+          "opacity": "0.7"
+        }
+      ]
+    },
+    {
+      "id": "aire",
+      "duration": 6.87,
+      "name": "La atmósfera",
+      "narration": {
+        "text": "Hipótesis: el aire se expandiría hacia arriba, pero en cinco segundos la atmósfera no llegaría a escapar."
+      },
+      "vars": {
+        "k": "ease(clamp(t/0.6))"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 205,
+          "w": 400,
+          "h": 84,
+          "r": 42,
+          "fill": "red",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "text",
+          "text": "HIPÓTESIS",
+          "x": 540,
+          "y": 264,
+          "size": 50,
+          "weight": 800,
+          "align": "center",
+          "color": "#05060F",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 1480,
+          "w": 1080,
+          "h": 440,
+          "fill": "#143A5A"
+        },
+        {
+          "type": "waves",
+          "x": 0,
+          "y": 1500,
+          "width": 1080,
+          "phase": "t*2",
+          "colors": [
+            "#1E5F8C",
+            "#2B7BB0",
+            "#4C9BD0",
+            "#7CC0E8"
+          ]
+        },
+        {
+          "type": "dot",
+          "x": "80+sin(t*1.5+0)*18",
+          "y": "1450-((t*70+0)%1000)",
+          "r": 5,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "217+sin(t*1.5+1)*18",
+          "y": "1450-((t*95+97)%1000)",
+          "r": 8,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "354+sin(t*1.5+2)*18",
+          "y": "1450-((t*120+194)%1000)",
+          "r": 11,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "491+sin(t*1.5+3)*18",
+          "y": "1450-((t*145+291)%1000)",
+          "r": 14,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "628+sin(t*1.5+4)*18",
+          "y": "1450-((t*170+388)%1000)",
+          "r": 5,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "765+sin(t*1.5+5)*18",
+          "y": "1450-((t*70+485)%1000)",
+          "r": 8,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "902+sin(t*1.5+6)*18",
+          "y": "1450-((t*95+582)%1000)",
+          "r": 11,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "139+sin(t*1.5+7)*18",
+          "y": "1450-((t*120+679)%1000)",
+          "r": 14,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "276+sin(t*1.5+8)*18",
+          "y": "1450-((t*145+776)%1000)",
+          "r": 5,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "413+sin(t*1.5+9)*18",
+          "y": "1450-((t*170+873)%1000)",
+          "r": 8,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "550+sin(t*1.5+10)*18",
+          "y": "1450-((t*70+970)%1000)",
+          "r": 11,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "687+sin(t*1.5+11)*18",
+          "y": "1450-((t*95+1067)%1000)",
+          "r": 14,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "824+sin(t*1.5+12)*18",
+          "y": "1450-((t*120+1164)%1000)",
+          "r": 5,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "961+sin(t*1.5+13)*18",
+          "y": "1450-((t*145+1261)%1000)",
+          "r": 8,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "198+sin(t*1.5+14)*18",
+          "y": "1450-((t*170+1358)%1000)",
+          "r": 11,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "335+sin(t*1.5+15)*18",
+          "y": "1450-((t*70+1455)%1000)",
+          "r": 14,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "472+sin(t*1.5+16)*18",
+          "y": "1450-((t*95+1552)%1000)",
+          "r": 5,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "609+sin(t*1.5+17)*18",
+          "y": "1450-((t*120+1649)%1000)",
+          "r": 8,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "746+sin(t*1.5+18)*18",
+          "y": "1450-((t*145+1746)%1000)",
+          "r": 11,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "883+sin(t*1.5+19)*18",
+          "y": "1450-((t*170+1843)%1000)",
+          "r": 14,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "120+sin(t*1.5+20)*18",
+          "y": "1450-((t*70+1940)%1000)",
+          "r": 5,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "257+sin(t*1.5+21)*18",
+          "y": "1450-((t*95+2037)%1000)",
+          "r": 8,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "394+sin(t*1.5+22)*18",
+          "y": "1450-((t*120+2134)%1000)",
+          "r": 11,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "531+sin(t*1.5+23)*18",
+          "y": "1450-((t*145+2231)%1000)",
+          "r": 14,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "668+sin(t*1.5+24)*18",
+          "y": "1450-((t*170+2328)%1000)",
+          "r": 5,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "805+sin(t*1.5+25)*18",
+          "y": "1450-((t*70+2425)%1000)",
+          "r": 8,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "942+sin(t*1.5+26)*18",
+          "y": "1450-((t*95+2522)%1000)",
+          "r": 11,
+          "color": "cyan",
+          "opacity": "0.75"
+        },
+        {
+          "type": "dot",
+          "x": "179+sin(t*1.5+27)*18",
+          "y": "1450-((t*120+2619)%1000)",
+          "r": 14,
+          "color": "white",
+          "opacity": "0.75"
+        },
+        {
+          "type": "text",
+          "text": "El aire se expande...",
+          "x": 540,
+          "y": 480,
+          "size": 66,
+          "weight": 800,
+          "align": "center",
+          "color": "white",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-0.8)/0.5))"
+        },
+        {
+          "type": "text",
+          "text": "...pero no escapa",
+          "x": 540,
+          "y": 575,
+          "size": 60,
+          "weight": 800,
+          "align": "center",
+          "color": "cyan",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-3.2)/0.5))"
+        }
+      ]
+    },
+    {
+      "id": "orbita",
+      "duration": 11.5,
+      "name": "La órbita",
+      "narration": {
+        "text": "Hecho: la órbita depende del Sol, que seguiría atrayendo a la Tierra. Y aunque el Sol también fallara, en cinco segundos se desviaría solo siete centímetros."
+      },
+      "vars": {
+        "k": "ease(clamp(t/0.6))"
+      },
+      "components": [
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 205,
+          "w": 400,
+          "h": 84,
+          "r": 42,
+          "fill": "green",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "text",
+          "text": "HECHO",
+          "x": 540,
+          "y": 264,
+          "size": 50,
+          "weight": 800,
+          "align": "center",
+          "color": "#05060F",
+          "opacity": "ease(clamp((t-0.1)/0.35))"
+        },
+        {
+          "type": "dot",
+          "x": 540,
+          "y": 900,
+          "r": "70+6*sin(t*3)",
+          "color": "amber"
+        },
+        {
+          "type": "dot",
+          "x": 540,
+          "y": 900,
+          "r": 110,
+          "color": "#FFB70033"
+        },
+        {
+          "type": "orbit",
+          "x": 540,
+          "y": 900,
+          "r": 380,
+          "angle": "t*0.9",
+          "color": "cyan",
+          "span": 4
+        },
+        {
+          "type": "dot",
+          "x": "540+380*cos(t*0.9)",
+          "y": "900+380*sin(t*0.9)",
+          "r": 34,
+          "color": "cyan"
+        },
+        {
+          "type": "arrow",
+          "x1": "540+380*cos(t*0.9)",
+          "y1": "900+380*sin(t*0.9)",
+          "x2": "540+380*cos(t*0.9)-170*sin(t*0.9)",
+          "y2": "900+380*sin(t*0.9)+170*cos(t*0.9)",
+          "color": "white",
+          "width": 6,
+          "head": 22
+        },
+        {
+          "type": "text",
+          "text": "30 km/s",
+          "x": 540,
+          "y": 1400,
+          "size": 96,
+          "weight": 800,
+          "align": "center",
+          "color": "white",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-1.5)/0.5))"
+        },
+        {
+          "type": "text",
+          "text": "Sin Sol: solo 7 cm en 5 s",
+          "x": 540,
+          "y": 1500,
+          "size": 56,
+          "weight": 800,
+          "align": "center",
+          "color": "amber",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-5)/0.5))"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "duration": 7.93,
+      "name": "Final",
+      "narration": {
+        "text": "Y cuando vuelva la gravedad, todo lo que flote caerá. ¿Saltarías o te agarrarías? Cuéntamelo en los comentarios."
+      },
+      "vars": {
+        "k": "ease(clamp(t/(d*0.7)))",
+        "pu": "pulse(t, 1)"
+      },
+      "components": [
+        {
+          "type": "icon",
+          "shape": "coin",
+          "x": 120,
+          "y": "200+0+ease(clamp((t-1)/3))*1000",
+          "size": 120,
+          "color": "amber",
+          "rotation": "t*0.50*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "star",
+          "x": 283,
+          "y": "200+40+ease(clamp((t-1)/3))*1120",
+          "size": 150,
+          "color": "cyan",
+          "rotation": "t*0.75*1"
+        },
+        {
+          "type": "icon",
+          "shape": "house",
+          "x": 446,
+          "y": "200+80+ease(clamp((t-1)/3))*1240",
+          "size": 180,
+          "color": "white",
+          "rotation": "t*1.00*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "cart",
+          "x": 609,
+          "y": "200+120+ease(clamp((t-1)/3))*1000",
+          "size": 120,
+          "color": "red",
+          "rotation": "t*1.25*1"
+        },
+        {
+          "type": "icon",
+          "shape": "piggy",
+          "x": 772,
+          "y": "200+160+ease(clamp((t-1)/3))*1120",
+          "size": 150,
+          "color": "amber",
+          "rotation": "t*1.50*-1"
+        },
+        {
+          "type": "icon",
+          "shape": "cloud",
+          "x": 935,
+          "y": "200+200+ease(clamp((t-1)/3))*1240",
+          "size": 180,
+          "color": "cyan",
+          "rotation": "t*1.75*1"
+        },
+        {
+          "type": "icon",
+          "shape": "heart",
+          "x": 238,
+          "y": "200+240+ease(clamp((t-1)/3))*1000",
+          "size": 120,
+          "color": "white",
+          "rotation": "t*2.00*-1"
+        },
+        {
+          "type": "text",
+          "text": "¿SALTARÍAS",
+          "x": 540,
+          "y": 700,
+          "size": 130,
+          "weight": 800,
+          "align": "center",
+          "color": "white",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-2.2)/0.4))"
+        },
+        {
+          "type": "text",
+          "text": "O TE AGARRARÍAS?",
+          "x": 540,
+          "y": 830,
+          "size": 96,
+          "weight": 800,
+          "align": "center",
+          "color": "amber",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-2.6)/0.4))"
+        },
+        {
+          "type": "text",
+          "text": "Respóndeme en comentarios",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "weight": 800,
+          "align": "center",
+          "color": "cyan",
+          "stroke": {
+            "color": "#05060F",
+            "width": 8
+          },
+          "opacity": "ease(clamp((t-3.6)/0.5))"
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 3,
+    "uppercase": true,
+    "style": {
+      "font": "Arial",
+      "size": 68,
+      "color": "#FFFFFF",
+      "highlight": "#FFB703",
+      "outlineColor": "#05060F",
+      "bold": true,
+      "outline": 6,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 80,
+      "marginR": 80,
+      "marginV": 330
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 7,
+    "beat": 1,
+    "chords": [
+      [
+        110,
+        130.81,
+        164.81
+      ],
+      [
+        87.31,
+        110,
+        130.81
+      ],
+      [
+        98,
+        123.47,
+        146.83
+      ],
+      [
+        82.41,
+        98,
+        123.47
+      ]
+    ],
+    "energy": [
+      {
+        "until": 8,
+        "level": 0.5
+      },
+      {
+        "until": 30,
+        "level": 0.35
+      }
+    ],
+    "energyEnd": 0.7,
+    "hits": [
+      0.1
+    ],
+    "drums": 0.1,
+    "fadeIn": 0.3,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "musicVolume": 0.45,
+    "loudnorm": true,
+    "fadeOut": 1.5
+  },
+  "effects": [
+    {
+      "type": "vignette",
+      "strength": 0.5
+    }
+  ],
+  "budget": {
+    "maxEur": 0.25
+  },
+  "verify": {
+    "voice": true,
+    "minCorrelation": 0.5,
+    "minMeanDb": -40
+  },
+  "export": {
+    "filename": "gravedad-cinco-segundos.mp4",
+    "crf": 20,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 8,
+        "label": "experimento"
+      },
+      {
+        "time": 16,
+        "label": "giro"
+      },
+      {
+        "time": 26,
+        "label": "salto"
+      },
+      {
+        "time": 36,
+        "label": "aire"
+      },
+      {
+        "time": 46,
+        "label": "final"
+      }
+    ]
+  },
+  "script": {
+    "hook": "Cinco segundos sin gravedad. Y no saldrías volando.",
+    "summary": "Experimento mental: rotación terrestre, salto, atmósfera y órbita en 5 s sin gravedad.",
+    "callToAction": "¿Saltarías o te agarrarías?",
+    "assumptions": "Definición: solo desaparece la atracción gravitatoria de la Tierra sobre lo que hay en su superficie y atmósfera durante 5 s; la masa de la Tierra, el Sol y las fuerzas no gravitatorias (electromagnéticas, presión del aire) no cambian. Es un experimento mental, no un fenómeno físico real. Rotación: v = 2π·6378 km / 86164 s = 465 m/s = 1674 km/h en el ecuador. Curvatura del suelo: a = ω²R = (7,292e-5)²·6,378e6 = 0,0339 m/s²; d = ½·a·t² = ½·0,0339·25 = 0,42 m (máximo, en el ecuador; 0 en los polos). Salto normal ~3 m/s sin frenado: 3 m/s x 5 s = 15 m (ignora rozamiento del aire). Atmósfera: la expansión es una hipótesis cualitativa (el gradiente de presión deja de estar equilibrado); en 5 s a velocidades del orden del sonido (~340 m/s) el aire avanza como mucho ~1,7 km, muy lejos de escapar. Órbita: con la gravedad terrestre apagada, la atracción del Sol sobre la Tierra continúa, así que la órbita no cambia. Si además fallara el Sol: g_sol a 1 UA = 5,93e-3 m/s²; desviación = ½·5,93e-3·25 = 0,074 m ≈ 7 cm, mientras la Tierra recorre 29,78 km/s x 5 s ≈ 149 km.",
+    "sources": [
+      "Datos estándar de rotación y órbita terrestre (NASA Earth Fact Sheet)"
+    ]
+  },
+  "notes": "Los hechos verificables van marcados como HECHO y las deducciones como HIPÓTESIS en pantalla."
+}

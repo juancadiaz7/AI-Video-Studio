@@ -11,6 +11,7 @@ const path = require('path');
 const os = require('os');
 
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'studio-test-'));
+process.env.STUDIO_STORE_DRIVER = 'local'; // a developer's .env must never redirect tests to a remote store
 process.env.STUDIO_STORE_DIR = path.join(TMP, 'store');
 
 const { ROOT } = require('../studio/core/fsx');
@@ -76,8 +77,33 @@ test('renders end to end, then reuses the cache and re-runs only affected steps'
   assert.ok(getStore().list('costs', c => c.projectId === ID).every(c => c.estimatedEur === 0));
 });
 
+test('charges of failed attempts are recorded, never dropped or zeroed', async () => {
+  const { STEP_MAP } = require('../studio/steps');
+  const step = STEP_MAP['assets.generate'], original = { run: step.run, estimate: step.estimate, retries: step.retries };
+  const project = writeProject(p => { p.budget = { maxEur: 5 }; return p; });
+  const before = getStore().list('costs', c => c.projectId === ID).length;
+  try {
+    // (a) the provider bills a failed first attempt and reports it, the retry succeeds
+    let calls = 0;
+    step.estimate = () => ({ eur: 0.5, provider: 'fake' }); step.retries = 2;
+    step.run = async ctx => { calls++; ctx.spend({ provider: 'fake', model: 'm', actualEur: 0.2 }); if (calls === 1) throw Object.assign(new Error('boom'), { retryable: true }); return original.run(ctx); };
+    await runWorkflow(project, { targets: ['assets.generate'], force: ['assets.generate'], allowSpend: true });
+    let rows = getStore().list('costs', c => c.projectId === ID && c.provider === 'fake').slice(0);
+    assert.deepEqual(rows.map(r => [r.outcome, r.attempt, r.actualEur]), [['failed', 1, 0.2], ['succeeded', 2, 0.2]]);
+
+    // (b) a paid step fails without reporting anything: the estimate is charged, not zero
+    step.retries = 1; step.run = async () => { throw new Error('provider down'); };
+    await assert.rejects(runWorkflow(project, { targets: ['assets.generate'], force: ['assets.generate'], allowSpend: true }), /provider down/);
+    rows = getStore().list('costs', c => c.projectId === ID && c.provider === 'fake').slice(2);
+    assert.equal(rows.length, 1);
+    assert.deepEqual([rows[0].outcome, rows[0].estimatedEur, rows[0].provider], ['failed', 0.5, 'fake']);
+    const run = getStore().all('runs').filter(r => r.projectId === ID && r.status === 'failed').pop();
+    assert.equal(run.costEur, 0.5);
+  } finally { Object.assign(step, original); }
+});
+
 test('paid providers without a configured price are refused before running', async () => {
-  const project = writeProject(p => { p.scenes[1].ai.provider = 'openai-image'; return p; });
+  const project = writeProject(p => { p.scenes[1].ai.provider = 'stability-image'; return p; });
   await assert.rejects(runWorkflow(project, { targets: ['assets.generate'] }), e => e.code === 'BUDGET_UNKNOWN_COST');
   const failed = getStore().all('runs').filter(r => r.projectId === ID && r.status === 'failed');
   assert.ok(failed.length >= 1);

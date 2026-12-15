@@ -1,0 +1,1027 @@
+{
+  "schemaVersion": 1,
+  "id": "dinosaurios-24-horas",
+  "title": "¿Sobrevivirías 24 horas en la época de los dinosaurios?",
+  "topic": "¿Sobrevivirías 24 horas en la época de los dinosaurios?",
+  "audience": "Público general en TikTok y YouTube Shorts",
+  "language": "es-ES",
+  "targetDuration": 92,
+  "platforms": [
+    "tiktok",
+    "youtube-shorts"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "cartoon-2d-vectorial",
+    "font": "Arial",
+    "palette": {
+      "ink": "#2B2D42",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "type": "gradient",
+      "stops": [
+        "#A2D2FF",
+        "#FFF1E6"
+      ]
+    }
+  },
+  "budget": {
+    "maxEur": 2.9
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4",
+      "rate": 1,
+      "fit": "natural",
+      "leadIn": 0.1,
+      "tail": 0.2,
+      "performance": {
+        "continuity": true
+      }
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 1.5,
+    "endPadding": 0.8
+  },
+  "scenes": [
+    {
+      "id": "escena-01",
+      "name": "Escena 1",
+      "narration": {
+        "text": "Un millón de euros por sobrevivir",
+        "delivery": {
+          "emotion": "excited",
+          "intonation": "rising",
+          "pause": "none",
+          "emphasis": [
+            "millón"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-02",
+      "name": "Escena 2",
+      "narration": {
+        "text": "un solo día entre dinosaurios. ¿Aceptas?",
+        "delivery": {
+          "emotion": "intrigued",
+          "intonation": "rising",
+          "pause": "short",
+          "emphasis": [
+            "Aceptas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-03",
+      "name": "Escena 3",
+      "narration": {
+        "text": "Pulsas el botón.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "botón"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-04",
+      "name": "Escena 4",
+      "narration": {
+        "text": "Y despiertas hace 66 millones de años.",
+        "delivery": {
+          "emotion": "amazed",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "millones"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-05",
+      "name": "Escena 5",
+      "narration": {
+        "text": "Tu primer vecino pesa más que un camión.",
+        "delivery": {
+          "emotion": "amazed",
+          "intonation": "falling",
+          "pause": "none",
+          "emphasis": [
+            "camión"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-06",
+      "name": "Escena 6",
+      "narration": {
+        "text": "Por suerte, desayuna plantas.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "plantas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-07",
+      "name": "Escena 7",
+      "narration": {
+        "text": "Tú no estás en el menú… todavía.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "todavía"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-08",
+      "name": "Escena 8",
+      "narration": {
+        "text": "Tienes sed. Encuentras un río tranquilo, perfecto.",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "perfecto"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-09",
+      "name": "Escena 9",
+      "narration": {
+        "text": "Te agachas a beber…",
+        "delivery": {
+          "emotion": "suspenseful",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-10",
+      "name": "Escena 10",
+      "narration": {
+        "text": "y un tronco abre los ojos.",
+        "delivery": {
+          "emotion": "surprised",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "ojos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-11",
+      "name": "Escena 11",
+      "narration": {
+        "text": "Vale. Hoy no bebemos.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "bebemos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-12",
+      "name": "Escena 12",
+      "narration": {
+        "text": "Mediodía. De repente, todos los animales callan.",
+        "delivery": {
+          "emotion": "mysterious",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "callan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-13",
+      "name": "Escena 13",
+      "narration": {
+        "text": "El suelo empieza a temblar.",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "suspended",
+          "pause": "long",
+          "emphasis": [
+            "temblar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-14",
+      "name": "Escena 14",
+      "narration": {
+        "text": "Un T. rex.",
+        "delivery": {
+          "emotion": "dramatic",
+          "intonation": "falling",
+          "pause": "long",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-15",
+      "name": "Escena 15",
+      "narration": {
+        "text": "Te quedas quieto, como en las películas.",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "quieto"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-16",
+      "name": "Escena 16",
+      "narration": {
+        "text": "Pequeño problema: te está viendo perfectamente.",
+        "delivery": {
+          "emotion": "serious",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "perfectamente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-17",
+      "name": "Escena 17",
+      "narration": {
+        "text": "Echas a correr entre los árboles,",
+        "delivery": {
+          "emotion": "urgent",
+          "intonation": "rising",
+          "pause": "none",
+          "emphasis": [
+            "correr"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-18",
+      "name": "Escena 18",
+      "narration": {
+        "text": "rezando para que tu escondite aguante.",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "aguante"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-19",
+      "name": "Escena 19",
+      "narration": {
+        "text": "Lo hace. Por los pelos.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "pelos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-20",
+      "name": "Escena 20",
+      "narration": {
+        "text": "Anochece. Trepas a una rama.",
+        "delivery": {
+          "emotion": "thoughtful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "Anochece"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-21",
+      "name": "Escena 21",
+      "narration": {
+        "text": "Por fin, solitos tú y el silencio. Bueno… casi.",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "suspended",
+          "pause": "long",
+          "emphasis": [
+            "casi"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-22",
+      "name": "Escena 22",
+      "narration": {
+        "text": "Un pequeño mamífero te mira desde una rama cercana.",
+        "delivery": {
+          "emotion": "curious",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "mamífero"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-23",
+      "name": "Escena 23",
+      "narration": {
+        "text": "Un pariente lejano, muy lejano.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "lejano"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-24",
+      "name": "Escena 24",
+      "narration": {
+        "text": "Se encoge de hombros: «yo ya estaba aquí antes que tú».",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-25",
+      "name": "Escena 25",
+      "narration": {
+        "text": "Miras hacia abajo.",
+        "delivery": {
+          "emotion": "suspenseful",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": []
+        }
+      }
+    },
+    {
+      "id": "escena-26",
+      "name": "Escena 26",
+      "narration": {
+        "text": "Decenas de ojos brillan en la oscuridad.",
+        "delivery": {
+          "emotion": "mysterious",
+          "intonation": "falling",
+          "pause": "long",
+          "emphasis": [
+            "ojos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-27",
+      "name": "Escena 27",
+      "narration": {
+        "text": "Dormir está sobrevalorado.",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "sobrevalorado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-28",
+      "name": "Escena 28",
+      "narration": {
+        "text": "Amanece. Llevas casi 24 horas sin pegar ojo,",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "Amanece"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-29",
+      "name": "Escena 29",
+      "narration": {
+        "text": "pero lo has logrado. ¡Eres millonario!",
+        "delivery": {
+          "emotion": "excited",
+          "intonation": "rising",
+          "pause": "none",
+          "emphasis": [
+            "millonario"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-30",
+      "name": "Escena 30",
+      "narration": {
+        "text": "Y justo entonces suena una notificación:",
+        "delivery": {
+          "emotion": "surprised",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "notificación"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-31",
+      "name": "Escena 31",
+      "narration": {
+        "text": "«Ahora, el doble por sobrevivir una semana en la Edad Media.»",
+        "delivery": {
+          "emotion": "intrigued",
+          "intonation": "rising",
+          "pause": "short",
+          "emphasis": [
+            "doble"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-32",
+      "name": "Escena 32",
+      "narration": {
+        "text": "¿Aceptarías? Cuéntamelo en comentarios",
+        "delivery": {
+          "emotion": "playful",
+          "intonation": "rising",
+          "pause": "short",
+          "emphasis": [
+            "Aceptarías"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-33",
+      "name": "Escena 33",
+      "narration": {
+        "text": "y sigue a PlotRush para más aventuras imposibles.",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "falling",
+          "pause": "none",
+          "emphasis": [
+            "PlotRush"
+          ]
+        }
+      }
+    }
+  ],
+  "production": {
+    "engine": "layers",
+    "characters": {},
+    "backgrounds": {
+      "escena-01": "../../.studio/ai/dinosaurios-24-horas/escena-01.scene.png",
+      "escena-02": "../../.studio/ai/dinosaurios-24-horas/escena-02.scene.png",
+      "escena-03": "../../.studio/ai/dinosaurios-24-horas/escena-03.scene.png",
+      "escena-04": "../../.studio/ai/dinosaurios-24-horas/escena-04.scene.png",
+      "escena-05": "../../.studio/ai/dinosaurios-24-horas/escena-05.scene.png",
+      "escena-06": "../../.studio/ai/dinosaurios-24-horas/escena-06.scene.png",
+      "escena-07": "../../.studio/ai/dinosaurios-24-horas/escena-07.scene.png",
+      "escena-08": "../../.studio/ai/dinosaurios-24-horas/escena-08.scene.png",
+      "escena-09": "../../.studio/ai/dinosaurios-24-horas/escena-09.scene.png",
+      "escena-10": "../../.studio/ai/dinosaurios-24-horas/escena-10.scene.png",
+      "escena-11": "../../.studio/ai/dinosaurios-24-horas/escena-11.scene.png",
+      "escena-12": "../../.studio/ai/dinosaurios-24-horas/escena-12.scene.png",
+      "escena-13": "../../.studio/ai/dinosaurios-24-horas/escena-13.scene.png",
+      "escena-14": "../../.studio/ai/dinosaurios-24-horas/escena-14.scene.png",
+      "escena-15": "../../.studio/ai/dinosaurios-24-horas/escena-15.scene.png",
+      "escena-16": "../../.studio/ai/dinosaurios-24-horas/escena-16.scene.png",
+      "escena-17": "../../.studio/ai/dinosaurios-24-horas/escena-17.scene.png",
+      "escena-18": "../../.studio/ai/dinosaurios-24-horas/escena-18.scene.png",
+      "escena-19": "../../.studio/ai/dinosaurios-24-horas/escena-19.scene.png",
+      "escena-20": "../../.studio/ai/dinosaurios-24-horas/escena-20.scene.png",
+      "escena-21": "../../.studio/ai/dinosaurios-24-horas/escena-21.scene.png",
+      "escena-22": "../../.studio/ai/dinosaurios-24-horas/escena-22.scene.png",
+      "escena-23": "../../.studio/ai/dinosaurios-24-horas/escena-23.scene.png",
+      "escena-24": "../../.studio/ai/dinosaurios-24-horas/escena-24.scene.png",
+      "escena-25": "../../.studio/ai/dinosaurios-24-horas/escena-25.scene.png",
+      "escena-26": "../../.studio/ai/dinosaurios-24-horas/escena-26.scene.png",
+      "escena-27": "../../.studio/ai/dinosaurios-24-horas/escena-27.scene.png",
+      "escena-28": "../../.studio/ai/dinosaurios-24-horas/escena-28.scene.png",
+      "escena-29": "../../.studio/ai/dinosaurios-24-horas/escena-29.scene.png",
+      "escena-30": "../../.studio/ai/dinosaurios-24-horas/escena-30.scene.png",
+      "escena-31": "../../.studio/ai/dinosaurios-24-horas/escena-31.scene.png",
+      "escena-32": "../../.studio/ai/dinosaurios-24-horas/escena-32.scene.png",
+      "escena-33": "../../.studio/ai/dinosaurios-24-horas/escena-33.scene.png"
+    },
+    "shots": [
+      {
+        "scene": "escena-01",
+        "background": "escena-01",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-02",
+        "background": "escena-02",
+        "focus": {
+          "x": 0.45,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-03",
+        "background": "escena-03",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-04",
+        "background": "escena-04",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "flash",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-05",
+        "background": "escena-05",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-06",
+        "background": "escena-06",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-07",
+        "background": "escena-07",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-08",
+        "background": "escena-08",
+        "focus": {
+          "x": 0.4,
+          "y": 0.5
+        },
+        "camera": "pan-right",
+        "transition": "fade",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-09",
+        "background": "escena-09",
+        "focus": {
+          "x": 0.6,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-10",
+        "background": "escena-10",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-11",
+        "background": "escena-11",
+        "focus": {
+          "x": 0.45,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-12",
+        "background": "escena-12",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pan-left",
+        "transition": "fade",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-13",
+        "background": "escena-13",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-14",
+        "background": "escena-14",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-15",
+        "background": "escena-15",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-16",
+        "background": "escena-16",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-17",
+        "background": "escena-17",
+        "focus": {
+          "x": 0.45,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-18",
+        "background": "escena-18",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-19",
+        "background": "escena-19",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-20",
+        "background": "escena-20",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "pull-out",
+        "transition": "fade",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-21",
+        "background": "escena-21",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-22",
+        "background": "escena-22",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-23",
+        "background": "escena-23",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-24",
+        "background": "escena-24",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-25",
+        "background": "escena-25",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-26",
+        "background": "escena-26",
+        "focus": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-27",
+        "background": "escena-27",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-28",
+        "background": "escena-28",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pan-right",
+        "transition": "fade",
+        "effect": "dust"
+      },
+      {
+        "scene": "escena-29",
+        "background": "escena-29",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "sparkles"
+      },
+      {
+        "scene": "escena-30",
+        "background": "escena-30",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-31",
+        "background": "escena-31",
+        "focus": {
+          "x": 0.45,
+          "y": 0.45
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "glow"
+      },
+      {
+        "scene": "escena-32",
+        "background": "escena-32",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-33",
+        "background": "escena-33",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "sparkles"
+      }
+    ]
+  },
+  "captions": {
+    "mode": "karaoke",
+    "maxLines": 2,
+    "groupSize": 3,
+    "uppercase": true,
+    "style": {
+      "font": "Arial",
+      "size": 66,
+      "color": "#FFFFFF",
+      "highlight": "#FFD166",
+      "outlineColor": "#2B2D42",
+      "bold": true,
+      "outline": 6,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 90,
+      "marginR": 90,
+      "marginV": 430
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 374,
+    "beat": 0.5,
+    "chords": [
+      [
+        146.83,
+        174.61,
+        220
+      ],
+      [
+        116.54,
+        146.83,
+        174.61
+      ],
+      [
+        130.81,
+        174.61,
+        220
+      ],
+      [
+        110,
+        138.59,
+        164.81
+      ]
+    ],
+    "energyEnd": 0.85,
+    "drums": 1,
+    "fadeIn": 0.5,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "musicVolume": 0.4,
+    "loudnorm": true,
+    "fadeOut": 1.5
+  },
+  "export": {
+    "filename": "dinosaurios-24-horas.mp4",
+    "crf": 20,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 46,
+        "label": "medio"
+      }
+    ]
+  },
+  "verify": {
+    "voice": true,
+    "minCorrelation": 0.5,
+    "minMeanDb": -40
+  }
+}

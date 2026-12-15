@@ -68,9 +68,11 @@ function acquireLock(projectId) {
   return () => fs.rmSync(file, { force: true });
 }
 
+const runDoc = (project, runId, status, startedAt, options, extra = {}) => ({ runId, projectId: project.id, title: project.title, status, startedAt: new Date(startedAt).toISOString(), durationMs: null, targets: options.targets ?? null, steps: [], costEur: 0, error: null, ...extra });
+
 /**
  * @param {object} project loaded project
- * @param {{targets?:string[], force?:true|string[], allowSpend?:boolean, asr?:boolean, log?:Function}} options
+ * @param {{targets?:string[], force?:true|string[], allowSpend?:boolean, offline?:boolean, asr?:boolean, log?:Function}} options
  */
 async function runWorkflow(project, options = {}) {
   const log = options.log ?? (() => {});
@@ -81,7 +83,15 @@ async function runWorkflow(project, options = {}) {
   const records = {}, report = [], startedAt = Date.now();
   let runSpent = 0, failure = null;
   const forced = id => options.force === true || (Array.isArray(options.force) && options.force.includes(id));
+  const recordSpends = (spends, extra) => {
+    for (const s of spends) { const row = cost.record(store, { ...s, ...extra, retries: (s.retries ?? 0) + (extra.attempts - 1) }); runSpent += Number(row.actualEur ?? row.estimatedEur ?? 0); }
+  };
   try {
+    const sync = await store.sync?.({ projectId: project.id, offline: options.offline });
+    if (sync && !sync.ok) log(sync.offline ? '! offline: only free operations are allowed' : `! remote sync failed (${sync.error?.code}); paid operations are blocked this run`);
+    const specHash = hashValue(project.meta.raw), prev = store.get('projects', project.id);
+    store.put('projects', project.id, { id: project.id, title: project.title, schemaVersion: project.schemaVersion, specHash, spec: project.meta.raw, sourceUpdatedAt: prev?.specHash === specHash ? prev.sourceUpdatedAt : new Date().toISOString() });
+    store.put('runs', runId, runDoc(project, runId, 'running', startedAt, options));
     for (const step of steps) {
       const ctx = makeContext(project, options, records, log), t0 = Date.now();
       const key = stepKey(step, ctx, active, records), file = cacheFile(project, step.id);
@@ -94,22 +104,31 @@ async function runWorkflow(project, options = {}) {
       const timeline = fs.existsSync(ctx.work('timeline.json')) ? readJson(ctx.work('timeline.json')) : null;
       const estimate = step.estimate ? step.estimate({ ...ctx, timeline }) : { eur: 0 };
       cost.checkBudget({ store, project, step: step.id, estimateEur: estimate.eur, runSpentEur: runSpent, allowSpend: options.allowSpend });
+      // Charges reported by the step are kept across retries: a failed attempt may still have been billed.
       const spends = [];
-      ctx.spend = entry => spends.push(entry);
+      ctx.spend = entry => spends.push({ ...entry, attempt: attempts });
       let attempts = 0;
+      const paid = estimate.eur !== 0;
+      const failAttempt = n => {
+        const reported = spends.filter(s => s.attempt === n);
+        reported.forEach(s => { s.outcome ??= 'failed'; });
+        // Paid step that failed without reporting a charge: assume the estimate was billed (never zero).
+        if (paid && !reported.length) spends.push({ provider: estimate.provider ?? step.id, model: estimate.model ?? null, estimatedEur: estimate.eur, attempt: n, outcome: 'failed' });
+      };
       try {
-        const result = await retry(async n => { attempts = n; spends.length = 0; return step.run(ctx); }, { attempts: step.retries ?? loadConfig().retries.attempts, delayMs: loadConfig().retries.delayMs, onRetry: (e, n) => log(`  retry ${n} after: ${e.message}`) });
+        const result = await retry(async n => { attempts = n; try { return await step.run(ctx); } catch (e) { failAttempt(n); throw e; } }, { attempts: step.retries ?? loadConfig().retries.attempts, delayMs: loadConfig().retries.delayMs, onRetry: (e, n) => log(`  retry ${n} after: ${e.message}`) });
         const outputs = step.outputs(ctx).filter(Boolean).map(fileStamp);
         const outputHash = hashValue({ result, files: step.outputs(ctx).filter(Boolean).map(f => sha256File(f)) });
         const record = { step: step.id, version: step.version, key, outputHash, outputs, result, finishedAt: new Date().toISOString(), runId };
         writeJson(file, record); records[step.id] = record;
         const durationMs = Date.now() - t0;
-        if (!spends.length) spends.push({ provider: 'local', estimatedEur: 0, actualEur: 0, mediaSeconds: result?.mediaSeconds ?? 0 });
-        for (const s of spends) { const row = cost.record(store, { ...s, runId, projectId: project.id, step: step.id, durationMs: Math.round(durationMs / spends.length), retries: (s.retries ?? 0) + attempts - 1 }); runSpent += Number(row.actualEur ?? row.estimatedEur ?? 0); }
+        if (!spends.some(s => s.outcome !== 'failed')) spends.push(paid ? { provider: estimate.provider ?? step.id, model: estimate.model ?? null, estimatedEur: estimate.eur, mediaSeconds: result?.mediaSeconds ?? 0, attempt: attempts } : { provider: 'local', estimatedEur: 0, actualEur: 0, mediaSeconds: result?.mediaSeconds ?? 0, attempt: attempts });
+        recordSpends(spends, { runId, projectId: project.id, step: step.id, durationMs: Math.round(durationMs / spends.length), attempts });
         report.push({ id: step.id, status: 'ran', durationMs, attempts });
         log(`  done in ${(durationMs / 1000).toFixed(1)} s`);
       } catch (e) {
         const err = toStudioError(e);
+        if (spends.length && !records[step.id]) recordSpends(spends, { runId, projectId: project.id, step: step.id, durationMs: Math.round((Date.now() - t0) / spends.length), attempts: err.attempts ?? attempts });
         report.push({ id: step.id, status: 'failed', durationMs: Date.now() - t0, attempts, error: err.toJSON() });
         throw err;
       }
@@ -119,7 +138,9 @@ async function runWorkflow(project, options = {}) {
     throw failure;
   } finally {
     release();
-    store.put('runs', runId, { runId, projectId: project.id, title: project.title, status: failure ? 'failed' : 'succeeded', startedAt: new Date(startedAt).toISOString(), durationMs: Date.now() - startedAt, targets: options.targets ?? null, steps: report, costEur: runSpent, error: failure?.toJSON() ?? null });
+    store.put('runs', runId, runDoc(project, runId, failure ? 'failed' : 'succeeded', startedAt, options, { durationMs: Date.now() - startedAt, steps: report, costEur: runSpent, error: failure?.toJSON() ?? null }));
+    const delivery = await store.flush?.();
+    if (delivery && (delivery.pending || delivery.error)) log(`! remote sync pending (${delivery.pending} queued${delivery.error ? `, ${delivery.error.code}` : ''}); run "store sync" later`);
   }
   return { runId, steps: report, costEur: runSpent, records, output: records['video.mux']?.result?.file ?? null };
 }

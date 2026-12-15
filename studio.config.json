@@ -5,7 +5,34 @@
     "perRunMaxEur": 5,
     "requireAllowSpend": true
   },
-  "pricing": {},
+  "pricing": {
+    "elevenlabs": 0.0002,
+    "openai-text": {
+      "_note": "gpt-6-luna, Standard, EUR per 1M tokens (1 USD counted as 1 EUR: conservative). Reasoning tokens are billed as output.",
+      "inputPerMTokEur": 0.10,
+      "cachedInputPerMTokEur": 0.01,
+      "outputPerMTokEur": 0.50
+    },
+    "openai-image": {
+      "_note": "gpt-image-2.6-flare, Standard, EUR per 1M tokens (1 USD counted as 1 EUR). outputTokensEstimate = conservative upper bounds for the budget guard; the real cost comes from the response usage.",
+      "textInputPerMTokEur": 5.00,
+      "imageInputPerMTokEur": 8.00,
+      "imageOutputPerMTokEur": 30.00,
+      "outputTokensEstimate": {
+        "low": { "1024x1024": 500, "1024x1536": 600, "1536x1024": 600 },
+        "medium": { "1024x1024": 2000, "1024x1536": 2400, "1536x1024": 2400 },
+        "high": { "1024x1024": 4500, "1024x1536": 7000, "1536x1024": 7000 }
+      }
+    }
+  },
+  "youtube": {
+    "_note": "Own channel (OAuth, .secrets/). Publishing is blocked unless the authorised channel is channelId. madeForKids/containsSyntheticMedia null = must be declared on every publish.",
+    "channelId": "UCQp_HWqXsytHOo0ar_K72pw",
+    "defaultPrivacy": "private",
+    "categoryId": "27",
+    "madeForKids": null,
+    "containsSyntheticMedia": null
+  },
   "store": { "driver": "local" },
   "retries": { "attempts": 3, "delayMs": 1500 }
 }

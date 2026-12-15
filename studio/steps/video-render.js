@@ -31,6 +31,44 @@ const imageHashes = project => {
   return [...files].sort().map(f => [rel(f), fs.existsSync(f) ? sha256File(f) : 'missing']);
 };
 
+const DEFAULT_STALL_MS = 120000;
+
+/**
+ * Streams raw frames into an FFmpeg process. It never waits on a dead process: backpressure waits race against the
+ * process exit, a watchdog kills FFmpeg if no frame is accepted for `stallMs`, and on any failure the process is
+ * killed and reaped and the partial output is deleted before the error is rethrown.
+ */
+async function encodeFrames({ ffmpeg = ffmpegPath, args, frames, drawFrame, output, log = () => {}, logEvery = 300, stallMs = DEFAULT_STALL_MS }) {
+  const child = spawn(ffmpeg, args, { cwd: ROOT, stdio: ['pipe', 'ignore', 'pipe'] });
+  let errors = '', timedOut = false, exited = false, timer;
+  child.stderr.on('data', d => { errors = (errors + d).slice(-20000); });
+  const closed = new Promise((resolve, reject) => { child.once('error', reject); child.once('close', resolve); });
+  closed.then(() => { exited = true; }, () => { exited = true; });
+  child.stdin.on('error', () => {});
+  const arm = () => { clearTimeout(timer); timer = setTimeout(() => { timedOut = true; child.kill('SIGKILL'); }, stallMs); };
+  const failure = code => (timedOut
+    ? new StudioError('RENDER_TIMEOUT', `FFmpeg accepted no data for ${Math.round(stallMs / 1000)} s and was stopped.`, { hint: 'Re-run the render; cached audio is not regenerated or billed again.', retryable: true })
+    : new StudioError('RENDER_FAILED', errors.trim() || `FFmpeg exited ${code}`));
+  try {
+    arm();
+    for (let n = 0; n < frames && !exited; n++) {
+      if (!child.stdin.write(drawFrame(n))) await Promise.race([once(child.stdin, 'drain').catch(() => {}), closed]);
+      arm();
+      if (n % logEvery === 0) log(`  frame ${n}/${frames}`);
+    }
+    child.stdin.end();
+    const code = await closed;
+    if (code !== 0) throw failure(code);
+  } catch (e) {
+    child.kill('SIGKILL');
+    await closed.catch(() => {});
+    fs.rmSync(output, { force: true });
+    if (e instanceof StudioError) throw e;
+    if (e?.code === 'ENOENT' || e?.code === 'EACCES') throw new StudioError('RENDER_FAILED', `Could not start FFmpeg: ${e.message}`, { cause: e });
+    throw e;
+  } finally { clearTimeout(timer); }
+}
+
 async function encode(project, timeline, { assets, work, output, captions, log }) {
   const comp = await createCompositor(project, timeline, { assets, workDir: work('.') });
   const { width: W, height: H, fps } = project.format, frames = Math.ceil(timeline.duration * fps - 1e-6);
@@ -40,21 +78,12 @@ async function encode(project, timeline, { assets, work, output, captions, log }
   const e = project.export;
   const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pixel_format', 'rgba', '-video_size', `${W}x${H}`, '-framerate', String(fps), '-i', 'pipe:0',
     ...(filters.length ? ['-vf', filters.join(',')] : []), '-frames:v', String(frames), '-c:v', 'libx264', '-preset', e.preset, '-crf', String(e.crf), '-pix_fmt', 'yuv420p', '-an', output];
-  const child = spawn(ffmpegPath, args, { cwd: ROOT, stdio: ['pipe', 'ignore', 'pipe'] });
-  let errors = '';
-  child.stderr.on('data', d => { errors += d; });
-  const done = new Promise((resolve, reject) => { child.on('error', reject); child.on('close', code => (code === 0 ? resolve() : reject(new StudioError('RENDER_FAILED', errors.trim() || `FFmpeg exited ${code}`)))); });
-  done.catch(() => {}); child.stdin.on('error', () => {});
   try {
-    const step = Math.max(1, Math.round(10 * fps));
-    for (let n = 0; n < frames; n++) {
-      if (child.exitCode !== null) break;
-      comp.frame(n / fps);
-      if (!child.stdin.write(Buffer.from(comp.ctx.getImageData(0, 0, W, H).data.buffer))) await once(child.stdin, 'drain');
-      if (n % step === 0) log(`  frame ${n}/${frames} (${(n / fps).toFixed(0)} s)`);
-    }
-    child.stdin.end();
-    await done;
+    await encodeFrames({
+      args, frames, output, log, logEvery: Math.max(1, Math.round(10 * fps)),
+      stallMs: Number(process.env.STUDIO_RENDER_STALL_SECONDS) * 1000 || DEFAULT_STALL_MS,
+      drawFrame: n => { comp.frame(n / fps); return Buffer.from(comp.ctx.getImageData(0, 0, W, H).data.buffer); },
+    });
   } finally { comp.close(); }
   return frames;
 }
@@ -78,5 +107,5 @@ module.exports = {
     if (+v.nb_frames && +v.nb_frames !== frames) throw new StudioError('RENDER_FRAMES', `Encoded ${v.nb_frames} frames, expected ${frames}`);
     return { frames, duration: frames / project.format.fps, mediaSeconds: frames / project.format.fps };
   },
-  visualCodeHash, visualSlice, imageHashes,
+  visualCodeHash, visualSlice, imageHashes, encodeFrames,
 };

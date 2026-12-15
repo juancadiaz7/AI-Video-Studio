@@ -26,12 +26,17 @@ Estado: ✅ hecho · 🟡 en curso · ⬜ pendiente. Cada fase se valida con pru
 - ✅ Validación: `amistad-faro` (historia con personajes) y `finanzas-50-30-20` (divulgación con gráficos) generados con el mismo motor.
 - ⬜ Pendiente menor: biblioteca de plantillas de escena reutilizables (gancho, dato, cierre) para que los proyectos sean más cortos.
 
-## Fase C: Persistencia y aprendizaje ⬜
+## Fase C: Persistencia y aprendizaje 🟡 (paso 1: Supabase aplicado, backfill `--apply` disponible; ElevenLabs integrado como TTS de pago)
 
 1. Driver `supabase` para el puerto `store`, con el esquema de [ARCHITECTURE.md](ARCHITECTURE.md#persistencia-studiostore). Migraciones SQL versionadas en `db/migrations/`. Requiere autorización para crear el proyecto de Supabase; el plan gratuito basta al principio.
 2. Herramienta para migrar `.studio/store/*.jsonl` a PostgreSQL.
 3. Registro de feedback: correcciones, aceptado o rechazado, y preferencias confirmadas. Ver [AI_SYSTEM.md](AI_SYSTEM.md#aprendizaje).
 4. Calidad por vídeo: puntuación humana y automática enlazada al coste.
+
+## Producción automática 🟡
+`produce` (tema → MP4 vertical de 45–60 s) implementado y probado con HTTP simulado; planificación guiada por escenas (15-20 ilustraciones, D-016). Pendiente el primer vídeo real con ella.
+
+Investigación de temas: `trends research|top|status` (YouTube Data API) y `trends analyze` (capa editorial con el proveedor LLM: relevancia, duplicados semánticos y 10 ideas en español con fuentes; ver `docs/trends.md`). Probado con HTTP simulado; pendiente la primera ejecución real con `--allow-spend`.
 
 ## Fase D: Capa de IA ⬜
 

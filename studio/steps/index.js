@@ -4,6 +4,11 @@
  * skill with a manifest: id, version, description, deps, permissions, cost
  * class, inputs (key), outputs and run(). See SKILLS.md.
  */
+const isLayers = project => project.production?.engine === 'layers';
+// Layered 2D projects render through animation.render; the classic compositor steps stay untouched for every other project.
+const classicOnly = step => ({ ...step, enabled: (project, options) => !isLayers(project) && step.enabled(project, options) });
+const videoMux = require('./video-mux');
+
 const STEPS = [
   require('./audio-inspect'),
   require('./asr-transcribe'),
@@ -13,9 +18,10 @@ const STEPS = [
   require('./captions-build'),
   require('./audio-mix'),
   require('./assets-generate'),
-  require('./video-preview'),
-  require('./video-render'),
-  require('./video-mux'),
+  classicOnly(require('./video-preview')),
+  require('./animation-render'),
+  classicOnly(require('./video-render')),
+  { ...videoMux, deps: ['video.render', 'animation.render', 'audio.mix'] },
   require('./quality-verify'),
 ];
 const STEP_MAP = Object.fromEntries(STEPS.map(s => [s.id, s]));

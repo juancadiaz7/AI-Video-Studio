@@ -1,0 +1,745 @@
+{
+  "title": "¿Y si ya lo hubieras vivido todo?",
+  "musicMood": "mystery",
+  "style": {
+    "look": "Ilustración cartoon 2D minimalista y profesional, contornos limpios, formas expresivas, sombreado suave y textura de papel sutil; escenarios cotidianos con detalles surrealistas que aumentan gradualmente; luz cinematográfica y composición vertical 9:16.",
+    "palette": [
+      "#17243A",
+      "#E8DCC5",
+      "#D66B4D",
+      "#E6B84C",
+      "#8AA6A3"
+    ]
+  },
+  "entities": [],
+  "beats": [
+    {
+      "narration": "¿Y si ya hubieras vivido todo?",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "Un ojo abierto refleja una hilera de escenas de vida ya terminadas, como pequeñas viñetas dentro de la pupila.",
+      "elements": [
+        "ojo abierto",
+        "reflejos de viñetas",
+        "rostro en sombra"
+      ],
+      "emotion": "inquietud",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.52,
+      "focusY": 0.34,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "vivido",
+          "todo"
+        ]
+      }
+    },
+    {
+      "narration": "Y ahora solo lo recordaras lentamente.",
+      "seconds": 2.7,
+      "shotType": "wide",
+      "visual": "Una persona sentada en una habitación contempla recuerdos enmarcados que flotan y se alejan como fotografías suspendidas.",
+      "elements": [
+        "persona sentada",
+        "fotografías flotantes",
+        "habitación nocturna"
+      ],
+      "emotion": "extrañeza",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.48,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "dust",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "recordaras"
+        ]
+      }
+    },
+    {
+      "narration": "Una noche, encuentras una carta intacta.",
+      "seconds": 2.7,
+      "shotType": "over-the-shoulder",
+      "visual": "Desde detrás de una persona, se ve una carta cerrada sobre una mesa iluminada por una lámpara, en una habitación oscura.",
+      "elements": [
+        "carta cerrada",
+        "mesa de madera",
+        "lámpara encendida"
+      ],
+      "emotion": "curiosidad",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.62,
+      "focusY": 0.42,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "carta"
+        ]
+      }
+    },
+    {
+      "narration": "Está escrita con tu propia letra.",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "Una mano sostiene la carta abierta; se distinguen líneas manuscritas y la misma mano con una pluma al lado.",
+      "elements": [
+        "mano sosteniendo carta",
+        "letra manuscrita",
+        "pluma estilográfica"
+      ],
+      "emotion": "desasosiego",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "propia"
+        ]
+      }
+    },
+    {
+      "narration": "Dice: «Mañana olvidarás esta noche».",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La carta ocupa el encuadre y muestra claramente su mensaje manuscrito: «Mañana olvidarás esta noche».",
+      "elements": [
+        "mensaje manuscrito",
+        "papel envejecido",
+        "dedos sujetando la hoja"
+      ],
+      "emotion": "amenaza sutil",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.34,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Mañana"
+        ]
+      }
+    },
+    {
+      "narration": "Te ríes, pero guardas la carta.",
+      "seconds": 2.7,
+      "shotType": "medium",
+      "visual": "La persona suelta una risa nerviosa mientras pliega la carta y la esconde bajo la almohada.",
+      "elements": [
+        "persona riéndose",
+        "carta doblada",
+        "almohada"
+      ],
+      "emotion": "nerviosismo",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.55,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "guardas"
+        ]
+      }
+    },
+    {
+      "narration": "Al despertar, recuerdas exactamente su advertencia.",
+      "seconds": 2.7,
+      "shotType": "wide",
+      "visual": "A primera hora, la persona despierta sobresaltada en la cama; el amanecer entra por la ventana y la almohada está a un lado.",
+      "elements": [
+        "persona despertando",
+        "cama revuelta",
+        "ventana al amanecer"
+      ],
+      "emotion": "alarma",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.38,
+      "transition": "fade",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "recuerdas"
+        ]
+      }
+    },
+    {
+      "narration": "Entonces buscas la carta bajo almohada.",
+      "seconds": 2.7,
+      "shotType": "top-down",
+      "visual": "Vista desde arriba de unas manos levantando la almohada y buscando la carta en la cama.",
+      "elements": [
+        "almohada levantada",
+        "manos buscando",
+        "sábanas arrugadas"
+      ],
+      "emotion": "urgencia",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.48,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "urgent",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "buscas"
+        ]
+      }
+    },
+    {
+      "narration": "Allí está, con tinta todavía húmeda.",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La carta aparece debajo de la almohada; una gota de tinta fresca brilla sobre el papel junto a la escritura.",
+      "elements": [
+        "carta bajo almohada",
+        "gota de tinta",
+        "letras manuscritas"
+      ],
+      "emotion": "asombro inquietante",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.52,
+      "focusY": 0.38,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "húmeda"
+        ]
+      }
+    },
+    {
+      "narration": "La fecha parece de mañana, imposible.",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "Un dedo señala la fecha escrita en la carta junto a un calendario de pared que muestra el día actual.",
+      "elements": [
+        "fecha manuscrita",
+        "dedo señalando",
+        "calendario de pared"
+      ],
+      "emotion": "confusión",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.55,
+      "focusY": 0.34,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "imposible"
+        ]
+      }
+    },
+    {
+      "narration": "¿Podría el recuerdo venir primero?",
+      "seconds": 2.7,
+      "shotType": "diagram",
+      "visual": "Dos viñetas muestran la misma escena en orden invertido: primero una persona recordando, luego la carta que parece anticiparlo.",
+      "elements": [
+        "dos viñetas",
+        "persona recordando",
+        "carta anticipada"
+      ],
+      "emotion": "perplejidad",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "primero"
+        ]
+      }
+    },
+    {
+      "narration": "La física no confirma esa idea.",
+      "seconds": 2.7,
+      "shotType": "medium",
+      "visual": "Una pizarra con un esquema sencillo de flechas temporales; una mano borra una flecha que apunta hacia atrás.",
+      "elements": [
+        "pizarra",
+        "flechas temporales",
+        "borrador en una mano"
+      ],
+      "emotion": "cautela",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.55,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Pero la memoria reconstruye, no reproduce.",
+      "seconds": 2.7,
+      "shotType": "diagram",
+      "visual": "Una fotografía mental se desarma en piezas y vuelve a ensamblarse de forma ligeramente distinta en la cabeza de una persona.",
+      "elements": [
+        "cabeza de perfil",
+        "fragmentos de fotografía",
+        "imagen reconstruida"
+      ],
+      "emotion": "intriga",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "reconstruye"
+        ]
+      }
+    },
+    {
+      "narration": "Cada recuerdo cambia al ser evocado.",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "La misma escena aparece tres veces en pequeños retratos dentro de una cabeza; cada versión tiene detalles distintos.",
+      "elements": [
+        "perfil de cabeza",
+        "tres escenas recordadas",
+        "detalles variables"
+      ],
+      "emotion": "inquietud",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.48,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "cambia"
+        ]
+      }
+    },
+    {
+      "narration": "Quizá el tiempo sea una película.",
+      "seconds": 2.7,
+      "shotType": "wide",
+      "visual": "Una larga tira de película atraviesa una habitación y muestra escenas completas de una vida en cada fotograma.",
+      "elements": [
+        "tira de película",
+        "fotogramas de vida",
+        "habitación oscura"
+      ],
+      "emotion": "asombro",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.54,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "tiempo"
+        ]
+      }
+    },
+    {
+      "narration": "Y tu conciencia, una linterna móvil.",
+      "seconds": 2.7,
+      "shotType": "low-angle",
+      "visual": "Un haz de linterna recorre los fotogramas de la película, iluminando uno mientras los demás quedan oscuros.",
+      "elements": [
+        "haz de linterna",
+        "tira de película",
+        "fotograma iluminado"
+      ],
+      "emotion": "suspense",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.56,
+      "focusY": 0.35,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "linterna"
+        ]
+      }
+    },
+    {
+      "narration": "Ilumina fotogramas que ya existen.",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "Un fotograma nítido muestra una persona en una habitación; alrededor, otros fotogramas ya dibujados continúan la secuencia.",
+      "elements": [
+        "fotograma iluminado",
+        "figura en habitación",
+        "fotogramas contiguos"
+      ],
+      "emotion": "desasosiego",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.52,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "existen"
+        ]
+      }
+    },
+    {
+      "narration": "En la última imagen, ves tu habitación.",
+      "seconds": 2.7,
+      "shotType": "over-the-shoulder",
+      "visual": "Al final de una tira de película, una viñeta enmarca exactamente la habitación donde está sentado quien la mira.",
+      "elements": [
+        "final de película",
+        "viñeta de habitación",
+        "silueta observadora"
+      ],
+      "emotion": "anticipación",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.58,
+      "focusY": 0.38,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "última"
+        ]
+      }
+    },
+    {
+      "narration": "La carta espera junto a la puerta.",
+      "seconds": 2.7,
+      "shotType": "wide",
+      "visual": "En la habitación, una carta descansa en el suelo junto a una puerta cerrada, mientras la persona la ve desde lejos.",
+      "elements": [
+        "carta en el suelo",
+        "puerta cerrada",
+        "persona al fondo"
+      ],
+      "emotion": "tensión",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.42,
+      "focusY": 0.42,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "carta"
+        ]
+      }
+    },
+    {
+      "narration": "Ahora dice: «No la abras».",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La carta abierta junto a la puerta muestra en tinta oscura el mensaje: «No la abras».",
+      "elements": [
+        "carta abierta",
+        "mensaje manuscrito",
+        "puerta cerrada"
+      ],
+      "emotion": "temor",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "whispering",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "No"
+        ]
+      }
+    },
+    {
+      "narration": "Oyes un golpe desde dentro.",
+      "seconds": 2.7,
+      "shotType": "low-angle",
+      "visual": "La puerta tiembla ligeramente desde el lado de la habitación; una mano se acerca al picaporte sin tocarlo.",
+      "elements": [
+        "puerta temblando",
+        "mano suspendida",
+        "picaporte"
+      ],
+      "emotion": "suspense",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.54,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "golpe"
+        ]
+      }
+    },
+    {
+      "narration": "Abres: encuentras la misma carta.",
+      "seconds": 2.7,
+      "shotType": "over-the-shoulder",
+      "visual": "La persona abre la puerta y descubre una mesa pequeña con otra carta idéntica esperando al otro lado.",
+      "elements": [
+        "puerta abierta",
+        "mesa pequeña",
+        "carta idéntica"
+      ],
+      "emotion": "sorpresa",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.58,
+      "focusY": 0.36,
+      "transition": "flash",
+      "effect": "none",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "misma"
+        ]
+      }
+    },
+    {
+      "narration": "Pero escrita desde el otro lado.",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La hoja se da vuelta en el aire y revela escritura invertida al reverso, como si alguien la hubiera escrito desde la cara opuesta.",
+      "elements": [
+        "hoja girando",
+        "escritura al reverso",
+        "mesa"
+      ],
+      "emotion": "misterio",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "otro"
+        ]
+      }
+    },
+    {
+      "narration": "Su reverso lleva una pregunta:",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "El reverso de la carta ocupa la imagen; una línea de texto manuscrito queda parcialmente visible bajo una sombra.",
+      "elements": [
+        "reverso de la carta",
+        "línea manuscrita",
+        "sombra de una mano"
+      ],
+      "emotion": "expectación",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.34,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "pregunta"
+        ]
+      }
+    },
+    {
+      "narration": "«¿Quién está recordando a quién?»",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La pregunta escrita en el reverso se lee claramente; al fondo, reflejadas en la tinta, aparecen dos siluetas enfrentadas.",
+      "elements": [
+        "pregunta manuscrita",
+        "reflejo de dos siluetas",
+        "tinta brillante"
+      ],
+      "emotion": "desconcierto",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.34,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "quién"
+        ]
+      }
+    },
+    {
+      "narration": "Y bajo ella, tu respuesta aparece.",
+      "seconds": 2.7,
+      "shotType": "close-up",
+      "visual": "Bajo la pregunta, surge lentamente una palabra escrita en tinta fresca, mientras una mano permanece inmóvil a un lado.",
+      "elements": [
+        "pregunta manuscrita",
+        "palabra emergente",
+        "mano inmóvil"
+      ],
+      "emotion": "asombro inquietante",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "glow",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "respuesta"
+        ]
+      }
+    },
+    {
+      "narration": "«Yo», escrita antes de pensarlo.",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "La palabra «Yo» aparece en la carta; detrás, la persona mira sus dedos, que aún no sostienen ninguna pluma.",
+      "elements": [
+        "palabra «Yo»",
+        "dedos vacíos",
+        "carta sobre mesa"
+      ],
+      "emotion": "shock",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.52,
+      "focusY": 0.36,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": [
+          "antes"
+        ]
+      }
+    },
+    {
+      "narration": "¿Y si tú completas la carta?",
+      "seconds": 2.7,
+      "shotType": "over-the-shoulder",
+      "visual": "La carta queda abierta frente al espectador; una pluma apunta al espacio en blanco que sigue a «Yo», invitando a escribir.",
+      "elements": [
+        "carta con «Yo»",
+        "espacio en blanco",
+        "pluma estilográfica"
+      ],
+      "emotion": "intriga abierta",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.35,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "tú",
+          "carta"
+        ]
+      }
+    }
+  ]
+}

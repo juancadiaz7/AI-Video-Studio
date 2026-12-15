@@ -1,0 +1,1063 @@
+{
+  "id": "dinosaurios-24-horas",
+  "title": "¿Sobrevivirías 24 horas en la época de los dinosaurios?",
+  "style": {
+    "look": "Cinematic 2D cartoon illustration, European animated feature film look, clean bold outlines, cel shading with 2-3 tones, soft painterly textures in backgrounds, rich saturated colors, strong depth with foreground, midground and background, expressive exaggerated but natural faces, Late Cretaceous Hell Creek floodplain (66 million years ago) with swamp cypress and dawn redwood trees, flowering broadleaf trees, low palms, dense ferns and horsetails, no grass meadows, no blood, no gore, no photorealism, no 3D render look, no speech bubbles",
+    "palette": [
+      "#2f6b3a",
+      "#f2a541",
+      "#1f7a8c",
+      "#e0b13a",
+      "#5b3f8c",
+      "#f4e9d0"
+    ]
+  },
+  "entities": [
+    {
+      "id": "leo",
+      "description": "Leo, a slim young adult man with light-brown skin, big expressive brown eyes, thick eyebrows, messy curly dark-brown hair with one curl over the forehead, a small white bandage on his left cheek, mustard-yellow hoodie with rolled sleeves, teal cargo shorts, red sneakers with white soles, small brown backpack, black analog wristwatch on left wrist, 5.5 heads tall, slightly large head"
+    },
+    {
+      "id": "t-rex",
+      "description": "adult Tyrannosaurus rex, about 12 m long, massive deep skull, small two-fingered arms, dark olive-brown scaly skin with lighter belly, amber eyes, a few sparse bristle-like feathers on the neck, imposing but not monstrous, mouth closed or slightly open, no blood"
+    },
+    {
+      "id": "edmontosaurus",
+      "description": "friendly Edmontosaurus annectens hadrosaur, 10 m long, wide duck-like beak, olive and beige scaly skin, a soft fleshy red rooster-like comb on top of its head, sweet curious eyes"
+    }
+  ],
+  "estimatedSeconds": 91.5,
+  "seconds": 112.03,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "Un millón de euros por sobrevivir",
+      "delivery": {
+        "emotion": "excited",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "millón"
+        ]
+      },
+      "shows": "An open metal briefcase overflowing with green banknotes without any printed numbers, glowing on a pedestal under a single spotlight in a dark futuristic room",
+      "elements": [
+        "open briefcase",
+        "stacks of banknotes",
+        "spotlight beam"
+      ],
+      "emotion": "temptation",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-01.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 0,
+      "end": 2.27,
+      "seconds": 2.27
+    },
+    {
+      "scene": "escena-02",
+      "says": "un solo día entre dinosaurios. ¿Aceptas?",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "Aceptas"
+        ]
+      },
+      "shows": "Leo standing hesitant in front of a huge glowing round time portal that shows a prehistoric jungle with a Tyrannosaurus silhouette, his finger raised near a big red button",
+      "elements": [
+        "round glowing portal",
+        "dinosaur silhouette inside the portal",
+        "big red button on a console"
+      ],
+      "emotion": "doubt and curiosity",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-02.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 2.27,
+      "end": 6.2,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-03",
+      "says": "Pulsas el botón.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "botón"
+        ]
+      },
+      "shows": "Extreme close view of a finger pressing a huge red mushroom button, a mustard-yellow hoodie sleeve and a black analog wristwatch visible, bright sparks flying from the button",
+      "elements": [
+        "red mushroom button",
+        "mustard hoodie sleeve with black wristwatch",
+        "sparks"
+      ],
+      "emotion": "decision",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-03.scene.png",
+      "estimatedSeconds": 1.5,
+      "start": 6.2,
+      "end": 7.93,
+      "seconds": 1.73
+    },
+    {
+      "scene": "escena-04",
+      "says": "Y despiertas hace 66 millones de años.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "millones"
+        ]
+      },
+      "shows": "Leo lying on his back on a bed of giant ferns, eyes snapping wide open, small dragonflies above him, soft golden morning light with light mist",
+      "elements": [
+        "giant ferns",
+        "wide-open eyes",
+        "dragonflies"
+      ],
+      "emotion": "astonishment",
+      "shotType": "top-down",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "flash",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-04.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 7.93,
+      "end": 12.23,
+      "seconds": 4.3
+    },
+    {
+      "scene": "escena-05",
+      "says": "Tu primer vecino pesa más que un camión.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "camión"
+        ]
+      },
+      "shows": "A gigantic Edmontosaurus towering over the camera seen from the ground, its huge three-toed foot planted right next to a tiny red sneaker, soft golden morning light with light mist",
+      "elements": [
+        "towering Edmontosaurus",
+        "huge three-toed foot",
+        "tiny red sneaker"
+      ],
+      "emotion": "awe",
+      "shotType": "low-angle",
+      "entities": [
+        "edmontosaurus"
+      ],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-05.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 12.23,
+      "end": 15.33,
+      "seconds": 3.1
+    },
+    {
+      "scene": "escena-06",
+      "says": "Por suerte, desayuna plantas.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "plantas"
+        ]
+      },
+      "shows": "The Edmontosaurus head happily chewing a big mouthful of ferns with cheeks full, red fleshy comb wobbling, leaves sticking out of its beak, soft golden morning light with light mist",
+      "elements": [
+        "Edmontosaurus head",
+        "mouthful of ferns",
+        "red fleshy comb"
+      ],
+      "emotion": "comic relief",
+      "shotType": "close-up",
+      "entities": [
+        "edmontosaurus"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-06.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 15.33,
+      "end": 18.23,
+      "seconds": 2.9
+    },
+    {
+      "scene": "escena-07",
+      "says": "Tú no estás en el menú… todavía.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "todavía"
+        ]
+      },
+      "shows": "Leo with a forced relieved smile and a sweat drop while the Edmontosaurus behind him sniffs his curly hair curiously, soft golden morning light with light mist",
+      "elements": [
+        "nervous smile with sweat drop",
+        "Edmontosaurus sniffing his hair",
+        "fern bushes"
+      ],
+      "emotion": "awkward humor",
+      "shotType": "medium",
+      "entities": [
+        "leo",
+        "edmontosaurus"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-07.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 18.23,
+      "end": 21.87,
+      "seconds": 3.63
+    },
+    {
+      "scene": "escena-08",
+      "says": "Tienes sed. Encuentras un río tranquilo, perfecto.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "perfecto"
+        ]
+      },
+      "shows": "A calm winding river through a swamp cypress forest, sparkling clear water, Leo small on the sandy bank with his hands on his hips, bright late morning sun",
+      "elements": [
+        "winding river",
+        "swamp cypress trees",
+        "small figure on the bank"
+      ],
+      "emotion": "calm before trouble",
+      "shotType": "wide",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pan-right",
+      "transition": "fade",
+      "effect": "sparkles",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-08.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 21.87,
+      "end": 26.03,
+      "seconds": 4.17
+    },
+    {
+      "scene": "escena-09",
+      "says": "Te agachas a beber…",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Over the shoulder of a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers, kneeling at the river edge with cupped hands near the mirror-like water, a dark floating log a few meters away",
+      "elements": [
+        "cupped hands",
+        "mirror-like water",
+        "floating dark log"
+      ],
+      "emotion": "false calm",
+      "shotType": "over-the-shoulder",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-09.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 26.03,
+      "end": 28.23,
+      "seconds": 2.2
+    },
+    {
+      "scene": "escena-10",
+      "says": "y un tronco abre los ojos.",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "ojos"
+        ]
+      },
+      "shows": "The floating log in the river is actually a crocodile head barely above the water, two yellow reptile eyes suddenly opening, ripples around the snout",
+      "elements": [
+        "crocodile head disguised as a log",
+        "two yellow eyes",
+        "water ripples"
+      ],
+      "emotion": "shock",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "flash",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-10.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 28.23,
+      "end": 30.83,
+      "seconds": 2.6
+    },
+    {
+      "scene": "escena-11",
+      "says": "Vale. Hoy no bebemos.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "bebemos"
+        ]
+      },
+      "shows": "Leo scrambling backwards on the muddy riverbank in comic panic, water drops flying, the crocodile eyes still watching from the water in the background",
+      "elements": [
+        "scrambling young man",
+        "flying water drops",
+        "crocodile eyes in the water"
+      ],
+      "emotion": "comic panic",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-11.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 30.83,
+      "end": 33.67,
+      "seconds": 2.83
+    },
+    {
+      "scene": "escena-12",
+      "says": "Mediodía. De repente, todos los animales callan.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "callan"
+        ]
+      },
+      "shows": "A herd of Edmontosaurus and small birds on a floodplain all freezing at the same time, heads raised, looking in the same direction, harsh overhead midday sun with short shadows",
+      "elements": [
+        "herd of Edmontosaurus with raised heads",
+        "small birds frozen on branches",
+        "floodplain"
+      ],
+      "emotion": "eerie silence",
+      "shotType": "wide",
+      "entities": [
+        "edmontosaurus"
+      ],
+      "camera": "pan-left",
+      "transition": "fade",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-12.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 33.67,
+      "end": 38.67,
+      "seconds": 5
+    },
+    {
+      "scene": "escena-13",
+      "says": "El suelo empieza a temblar.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "temblar"
+        ]
+      },
+      "shows": "A muddy puddle with concentric ripples, small pebbles jumping on the ground and a fern trembling, harsh overhead midday sun with short shadows",
+      "elements": [
+        "puddle with concentric ripples",
+        "jumping pebbles",
+        "trembling fern"
+      ],
+      "emotion": "growing threat",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-13.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 38.67,
+      "end": 42,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-14",
+      "says": "Un T. rex.",
+      "delivery": {
+        "emotion": "dramatic",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": []
+      },
+      "shows": "A massive Tyrannosaurus rex emerging between two huge tree trunks, seen from below, sun glare behind its head, harsh overhead midday sun with short shadows",
+      "elements": [
+        "Tyrannosaurus rex",
+        "two huge tree trunks",
+        "sun glare"
+      ],
+      "emotion": "dread",
+      "shotType": "low-angle",
+      "entities": [
+        "t-rex"
+      ],
+      "camera": "push-in",
+      "transition": "flash",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-14.scene.png",
+      "estimatedSeconds": 1.5,
+      "start": 42,
+      "end": 43.9,
+      "seconds": 1.9
+    },
+    {
+      "scene": "escena-15",
+      "says": "Te quedas quieto, como en las películas.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "quieto"
+        ]
+      },
+      "shows": "Leo frozen stiff like a statue with arms pinned to his sides and one eye twitching, the huge T. rex head lowering right behind him",
+      "elements": [
+        "frozen young man",
+        "twitching eye",
+        "T. rex head behind him"
+      ],
+      "emotion": "tense comedy",
+      "shotType": "medium",
+      "entities": [
+        "leo",
+        "t-rex"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-15.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 43.9,
+      "end": 47.13,
+      "seconds": 3.23
+    },
+    {
+      "scene": "escena-16",
+      "says": "Pequeño problema: te está viendo perfectamente.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "perfectamente"
+        ]
+      },
+      "shows": "A giant amber T. rex eye filling the frame, the pupil narrowing, a tiny reflection of a frozen young man in a mustard-yellow hoodie visible in it",
+      "elements": [
+        "giant amber eye",
+        "narrowing pupil",
+        "tiny reflection of the hero"
+      ],
+      "emotion": "irony and danger",
+      "shotType": "close-up",
+      "entities": [
+        "t-rex"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-16.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 47.13,
+      "end": 51.07,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-17",
+      "says": "Echas a correr entre los árboles,",
+      "delivery": {
+        "emotion": "urgent",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "correr"
+        ]
+      },
+      "shows": "Leo sprinting in comic panic between ferns and cypress trunks, arms flailing, the T. rex chasing in the background, leaves flying",
+      "elements": [
+        "running young man",
+        "chasing T. rex",
+        "flying leaves"
+      ],
+      "emotion": "chase",
+      "shotType": "wide",
+      "entities": [
+        "leo",
+        "t-rex"
+      ],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-17.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 51.07,
+      "end": 53.2,
+      "seconds": 2.13
+    },
+    {
+      "scene": "escena-18",
+      "says": "rezando para que tu escondite aguante.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "aguante"
+        ]
+      },
+      "shows": "Leo squeezed inside a narrow hollow tree trunk, hands pressed together praying, eyes shut tight, sweat drops, thin beams of light through cracks",
+      "elements": [
+        "hollow tree trunk",
+        "praying hands",
+        "light beams through cracks"
+      ],
+      "emotion": "desperate hope",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-18.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 53.2,
+      "end": 56.43,
+      "seconds": 3.23
+    },
+    {
+      "scene": "escena-19",
+      "says": "Lo hace. Por los pelos.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "pelos"
+        ]
+      },
+      "shows": "View from inside the hollow trunk: the T. rex snout stuck in the opening, too wide to get in, nostrils flaring and puffing a small cloud of dust",
+      "elements": [
+        "T. rex snout stuck in the opening",
+        "flaring nostrils",
+        "puff of dust"
+      ],
+      "emotion": "relief",
+      "shotType": "detail",
+      "entities": [
+        "t-rex"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-19.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 56.43,
+      "end": 59.53,
+      "seconds": 3.1
+    },
+    {
+      "scene": "escena-20",
+      "says": "Anochece. Trepas a una rama.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Anochece"
+        ]
+      },
+      "shows": "Dark silhouette of a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers climbing a tall swamp cypress against a huge orange, magenta and violet sunset light sky, birds flying home",
+      "elements": [
+        "climbing silhouette",
+        "tall cypress tree",
+        "flying birds"
+      ],
+      "emotion": "tired determination",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "fade",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-20.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 59.53,
+      "end": 62.7,
+      "seconds": 3.17
+    },
+    {
+      "scene": "escena-21",
+      "says": "Por fin, solitos tú y el silencio. Bueno… casi.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "casi"
+        ]
+      },
+      "shows": "Leo relaxing on a high branch with his hands behind his head above a calm forest canopy, first stars, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "relaxed young man on a branch",
+        "forest canopy below",
+        "first stars"
+      ],
+      "emotion": "false calm",
+      "shotType": "wide",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-21.scene.png",
+      "estimatedSeconds": 3.9,
+      "start": 62.7,
+      "end": 68.97,
+      "seconds": 6.27
+    },
+    {
+      "scene": "escena-22",
+      "says": "Un pequeño mamífero te mira desde una rama cercana.",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "mamífero"
+        ]
+      },
+      "shows": "A small furry early mammal similar to an opossum with huge round shiny eyes, sitting on a nearby branch and staring, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "small furry mammal",
+        "huge round eyes",
+        "nearby branch"
+      ],
+      "emotion": "curiosity",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-22.scene.png",
+      "estimatedSeconds": 3.9,
+      "start": 68.97,
+      "end": 72.6,
+      "seconds": 3.63
+    },
+    {
+      "scene": "escena-23",
+      "says": "Un pariente lejano, muy lejano.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "lejano"
+        ]
+      },
+      "shows": "Leo and the tiny furry mammal face to face on the branch, mirroring each other in the same awkward pose, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "young man and tiny mammal face to face",
+        "mirrored awkward pose",
+        "tree branch"
+      ],
+      "emotion": "gentle humor",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-23.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 72.6,
+      "end": 75.83,
+      "seconds": 3.23
+    },
+    {
+      "scene": "escena-24",
+      "says": "Se encoge de hombros: «yo ya estaba aquí antes que tú».",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "The tiny furry mammal shrugging its little shoulders smugly with half-closed eyes and paws raised, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "shrugging tiny mammal",
+        "smug half-closed eyes",
+        "raised paws"
+      ],
+      "emotion": "smug comedy",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-24.scene.png",
+      "estimatedSeconds": 4.7,
+      "start": 75.83,
+      "end": 79.87,
+      "seconds": 4.03
+    },
+    {
+      "scene": "escena-25",
+      "says": "Miras hacia abajo.",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "View straight down from a high branch into the dark forest floor far below, mist between the trunks, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "dizzying drop",
+        "dark forest floor",
+        "mist between trunks"
+      ],
+      "emotion": "vertigo",
+      "shotType": "top-down",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-25.scene.png",
+      "estimatedSeconds": 1.5,
+      "start": 79.87,
+      "end": 82.13,
+      "seconds": 2.27
+    },
+    {
+      "scene": "escena-26",
+      "says": "Decenas de ojos brillan en la oscuridad.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": [
+          "ojos"
+        ]
+      },
+      "shows": "Dozens of glowing golden eyes in the pitch-dark undergrowth, faint silhouettes of small feathered troodontid dinosaurs, cool cyan moonlight",
+      "elements": [
+        "dozens of glowing eyes",
+        "feathered troodontid silhouettes",
+        "dark undergrowth"
+      ],
+      "emotion": "creepy tension",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-26.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 82.13,
+      "end": 86.67,
+      "seconds": 4.53
+    },
+    {
+      "scene": "escena-27",
+      "says": "Dormir está sobrevalorado.",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "sobrevalorado"
+        ]
+      },
+      "shows": "Leo hugging the tree trunk with eyes wide open, dark circles under them, hair standing up, ultra alert, cool cyan moonlight and deep blue shadows",
+      "elements": [
+        "wide-open tired eyes",
+        "dark circles",
+        "arms hugging the trunk"
+      ],
+      "emotion": "ironic exhaustion",
+      "shotType": "close-up",
+      "entities": [
+        "leo"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-27.scene.png",
+      "estimatedSeconds": 1.5,
+      "start": 86.67,
+      "end": 89.33,
+      "seconds": 2.67
+    },
+    {
+      "scene": "escena-28",
+      "says": "Amanece. Llevas casi 24 horas sin pegar ojo,",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Amanece"
+        ]
+      },
+      "shows": "Aerial view of the Hell Creek floodplain at sunrise, river shining, mist over the forest, a tiny a young man with messy curly dark hair, mustard-yellow hoodie, teal cargo shorts and red sneakers yawning on a treetop, pink and golden dawn light with low mist",
+      "elements": [
+        "shining river",
+        "misty forest",
+        "tiny yawning figure on a treetop"
+      ],
+      "emotion": "relief",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "fade",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-28.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 89.33,
+      "end": 93.63,
+      "seconds": 4.3
+    },
+    {
+      "scene": "escena-29",
+      "says": "pero lo has logrado. ¡Eres millonario!",
+      "delivery": {
+        "emotion": "excited",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "millonario"
+        ]
+      },
+      "shows": "Leo triumphant on a hilltop, muddy and messy, fists raised, banknotes without numbers raining down, an Edmontosaurus behind him chewing and looking unimpressed, pink and golden dawn light with low mist",
+      "elements": [
+        "triumphant young man",
+        "raining banknotes",
+        "unimpressed Edmontosaurus"
+      ],
+      "emotion": "triumph",
+      "shotType": "low-angle",
+      "entities": [
+        "leo",
+        "edmontosaurus"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-29.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 93.63,
+      "end": 96.53,
+      "seconds": 2.9
+    },
+    {
+      "scene": "escena-30",
+      "says": "Y justo entonces suena una notificación:",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "notificación"
+        ]
+      },
+      "shows": "A smartphone glowing in a hand with a mustard-yellow sleeve, a big bell symbol bouncing on its screen, light rays coming out of it, dawn light",
+      "elements": [
+        "glowing smartphone",
+        "bouncing bell symbol",
+        "light rays"
+      ],
+      "emotion": "sudden twist",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "flash",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-30.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 96.53,
+      "end": 99.63,
+      "seconds": 3.1
+    },
+    {
+      "scene": "escena-31",
+      "says": "«Ahora, el doble por sobrevivir una semana en la Edad Media.»",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "doble"
+        ]
+      },
+      "shows": "Leo lit by the phone with a shocked face, behind him a new glowing round portal opening onto a medieval stone castle with knights and a catapult",
+      "elements": [
+        "shocked face lit by the phone",
+        "new glowing portal",
+        "medieval castle with knights"
+      ],
+      "emotion": "shock and temptation",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-31.scene.png",
+      "estimatedSeconds": 4.7,
+      "start": 99.63,
+      "end": 104.3,
+      "seconds": 4.67
+    },
+    {
+      "scene": "escena-32",
+      "says": "¿Aceptarías? Cuéntamelo en comentarios",
+      "delivery": {
+        "emotion": "playful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "Aceptarías"
+        ]
+      },
+      "shows": "Leo looking straight at the viewer with one eyebrow raised and a half smile, pointing at the camera, the portal glow on his face",
+      "elements": [
+        "raised eyebrow and half smile",
+        "finger pointing at the viewer",
+        "portal glow"
+      ],
+      "emotion": "complicity",
+      "shotType": "close-up",
+      "entities": [
+        "leo"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-32.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 104.3,
+      "end": 107.77,
+      "seconds": 3.47
+    },
+    {
+      "scene": "escena-33",
+      "says": "y sigue a PlotRush para más aventuras imposibles.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "PlotRush"
+        ]
+      },
+      "shows": "Leo stepping into the medieval portal and waving goodbye, while the T. rex, the Edmontosaurus and the tiny furry mammal wave back from the prehistoric side",
+      "elements": [
+        "young man stepping into the portal",
+        "waving dinosaurs",
+        "tiny mammal waving"
+      ],
+      "emotion": "warm farewell",
+      "shotType": "wide",
+      "entities": [
+        "leo",
+        "t-rex",
+        "edmontosaurus"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "medium",
+      "illustration": ".studio/ai/dinosaurios-24-horas/escena-33.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 107.77,
+      "end": 112.03,
+      "seconds": 4.27
+    }
+  ]
+}

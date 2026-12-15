@@ -524,8 +524,19 @@
           "properties": {
             "engine": {
               "enum": [
-                "edge"
+                "edge",
+                "elevenlabs"
               ]
+            },
+            "voiceId": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9]{10,40}$",
+              "description": "ElevenLabs voice id (engine elevenlabs); defaults to ELEVENLABS_VOICE_ID from .env"
+            },
+            "modelId": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]{1,64}$",
+              "description": "ElevenLabs model id (engine elevenlabs); defaults to ELEVENLABS_MODEL_ID from .env"
             },
             "voice": {
               "type": "string"
@@ -580,6 +591,36 @@
               "type": "number",
               "minimum": 0,
               "maximum": 5
+            },
+            "performance": {
+              "type": "object",
+              "description": "ElevenLabs interpretation: audio tags from each scene's narration.delivery (models with tag support), continuity between clips and voice settings",
+              "additionalProperties": false,
+              "properties": {
+                "tags": {
+                  "type": "boolean",
+                  "description": "Compile scene deliveries into audio tags when the model supports them (default true)"
+                },
+                "continuity": {
+                  "type": "boolean",
+                  "description": "Send the neighbouring phrases as previous_text/next_text when the model supports it (default false)"
+                },
+                "stability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "similarity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "seed": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4294967295
+                }
+              }
             }
           }
         }
@@ -657,6 +698,32 @@
                 "items": {
                   "type": "string",
                   "minLength": 1
+                }
+              },
+              "delivery": {
+                "type": "object",
+                "description": "How the phrase is spoken (never shown in subtitles). Compiled into audio tags only for models that support them.",
+                "additionalProperties": false,
+                "properties": {
+                  "emotion": {
+                    "enum": ["neutral", "curious", "intrigued", "excited", "amazed", "surprised", "serious", "mysterious", "suspenseful", "tense", "dramatic", "playful", "warm", "thoughtful", "urgent", "whispering"]
+                  },
+                  "intonation": {
+                    "enum": ["neutral", "rising", "falling", "suspended"]
+                  },
+                  "pause": {
+                    "enum": ["none", "short", "long"],
+                    "description": "Pause after the phrase"
+                  },
+                  "emphasis": {
+                    "type": "array",
+                    "maxItems": 2,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Words of the phrase to stress"
+                  }
                 }
               }
             },
@@ -1078,6 +1145,54 @@
         },
         "voice": {
           "type": "boolean"
+        }
+      }
+    },
+    "production": {
+      "type": "object",
+      "description": "Layered 2D production (engine \"layers\"): which illustrations are shown in each scene and how the camera, transitions and effects behave. Paths are relative to the project folder.",
+      "required": ["engine", "characters", "backgrounds", "shots"],
+      "additionalProperties": false,
+      "properties": {
+        "engine": { "enum": ["layers"] },
+        "characters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["expressions"],
+            "additionalProperties": false,
+            "properties": {
+              "height": { "type": "number", "minimum": 300, "maximum": 1600 },
+              "expressions": { "type": "object", "minProperties": 1, "additionalProperties": { "type": "string" } }
+            }
+          }
+        },
+        "backgrounds": { "type": "object", "description": "Full-frame illustrations (a background plate or a complete scene illustration), by id.", "additionalProperties": { "type": "string" } },
+        "shots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["scene", "background"],
+            "additionalProperties": false,
+            "properties": {
+              "scene": { "type": "string" },
+              "background": { "type": "string" },
+              "character": { "type": "string" },
+              "expression": { "type": "string" },
+              "position": { "enum": ["left", "center", "right"] },
+              "focus": {
+                "type": "object",
+                "description": "Point of interest of the illustration (0-1, from the top-left corner); the camera moves towards it.",
+                "required": ["x", "y"],
+                "additionalProperties": false,
+                "properties": { "x": { "type": "number", "minimum": 0, "maximum": 1 }, "y": { "type": "number", "minimum": 0, "maximum": 1 } }
+              },
+              "camera": { "enum": ["push-in", "pull-out", "pan-left", "pan-right", "hold"] },
+              "transition": { "enum": ["cut", "flash", "fade"] },
+              "effect": { "enum": ["none", "glow", "sparkles", "dust"] }
+            }
+          }
         }
       }
     },

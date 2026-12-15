@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "puerta-8s",
+  "size": { "width": 1080, "height": 1920 },
+  "fps": 30,
+  "duration": 8,
+  "output": ".studio/animation/demo-cartoon-puerta/puerta-8s.mp4",
+  "cuts": [3.0, 5.6],
+  "assets": {
+    "bg": ".studio/ai/demo-cartoon-puerta/dormitorio-nocturno-puerta-secreta.bg.png",
+    "nico-feliz": ".studio/ai/demo-cartoon-puerta/nico-puerta.expr-feliz.png",
+    "nico-sorprendido": ".studio/ai/demo-cartoon-puerta/nico-puerta.expr-sorprendido.png"
+  },
+  "camera": {
+    "x": [[0, 540], [3.0, 515], [3.0, 440], [5.6, 455], [5.6, 400], [8, 430]],
+    "y": [[0, 960], [3.0, 925], [3.0, 900], [5.6, 880], [5.6, 850], [8, 840]],
+    "zoom": [[0, 1.0], [3.0, 1.09], [3.0, 1.45], [5.6, 1.9], [5.6, 1.95], [8, 2.3]],
+    "rotation": [[0, 0], [3.0, -0.6], [3.0, 0], [5.6, 0.8], [5.6, -1.5], [8, -2.5]],
+    "shake": [[0, 0, "hold"], [3.0, 9, "outCubic"], [3.55, 0, "hold"], [5.6, 5, "outCubic"], [6.0, 0]]
+  },
+  "layers": [
+    { "id": "bg", "type": "image", "src": "bg", "fit": "cover", "overscan": 1.04, "depth": 0.88, "z": 0 },
+    { "id": "darkness", "type": "fill", "color": "#1b2748", "blend": "multiply", "opacity": [[0, 0.55], [4.0, 0.12], [8, 0.05]], "z": 1 },
+
+    { "id": "motes", "type": "particles", "z": 2, "depth": 0.9, "seed": 11, "shape": "dot", "rate": 7, "life": [4, 7], "speed": [4, 14], "angle": [250, 290], "gravity": -3,
+      "size": [2, 4], "colors": ["#ffe2a8", "#fff3d6"], "emitter": { "x": 540, "y": 1000, "w": 1100, "h": 1500 }, "swirl": { "amp": 12, "hz": 0.3 }, "opacity": 0.7 },
+
+    { "id": "closet-glow", "type": "light", "z": 3, "depth": 0.88, "x": 583, "y": 745, "aspect": 0.32, "color": "#ffa43a",
+      "r": [[0, 150, "inQuad"], [4.0, 480], [8, 560]], "opacity": [[0, 0.12, "inQuad"], [4.0, 0.7], [8, 0.8]], "flicker": { "amp": 0.06, "hz": 6 } },
+    { "id": "floor-light", "type": "cone", "z": 3, "depth": 0.88, "x": 583, "y": 1210, "angle": 90, "color": "#ffb85c",
+      "length": [[0, 80, "inQuad"], [4.0, 650]], "widthStart": 40, "widthEnd": [[0, 100], [4.0, 620]], "opacity": [[0, 0.2], [4.0, 0.7], [8, 0.85]], "flicker": { "amp": 0.05, "hz": 5 } },
+
+    { "id": "nico", "type": "null", "x": [[0, 230, "outCubic"], [1.4, 330, "hold"], [3.0, 330, "outCubic"], [3.4, 300, "inOutSine"], [8, 318]],
+      "y": [[0, 1640], [0.35, 1626], [0.7, 1640], [1.05, 1626], [1.4, 1640, "hold"], [3.0, 1600, "outQuad"], [3.15, 1640]],
+      "opacity": [[0, 0, "outQuad"], [0.5, 1]] },
+    { "id": "nico-shadow", "type": "shadow", "z": 4, "parent": "nico", "x": [[0, -20], [6, -70]], "rx": [[0, 170], [6, 270]], "ry": [[0, 26], [6, 34]], "opacity": [[0, 0.4], [4.5, 0.6]] },
+
+    { "id": "nico-feliz", "type": "image", "src": "nico-feliz", "group": "nico-variants", "z": 5, "parent": "nico", "from": 0, "to": 3.0, "height": 1000, "anchor": { "x": 0.5, "y": 0.973 },
+      "scale": [[0, 0.88, "outBack"], [0.7, 1]], "breathe": { "amp": 0.012, "hz": 0.55 }, "sway": { "deg": 1.0, "hz": 0.3 },
+      "lit": [[0, 0.25], [4.5, 0.9], [8, 1]], "shading": { "dark": "#0b1226", "darkAlpha": 0.5, "rim": { "color": "#ffb04a", "side": "right", "alpha": 0.6, "reach": 0.55 } } },
+    { "id": "nico-sorprendido", "type": "image", "src": "nico-sorprendido", "group": "nico-variants", "z": 5, "parent": "nico", "from": 3.0, "to": 8, "height": 1000, "anchor": { "x": 0.5, "y": 0.973 },
+      "scaleY": [[3.0, 1.06, "outElastic"], [3.7, 1]], "scaleX": [[3.0, 0.96, "outElastic"], [3.7, 1]], "rotation": [[3.0, -3, "outBack"], [3.5, 0]],
+      "breathe": { "amp": 0.02, "hz": 0.9 }, "sway": { "deg": 0.8, "hz": 0.35 },
+      "lit": [[0, 0.25], [4.5, 0.9], [8, 1]], "shading": { "dark": "#0b1226", "darkAlpha": 0.5, "rim": { "color": "#ffb04a", "side": "right", "alpha": 0.6, "reach": 0.55 } } },
+
+    { "id": "magic-far", "type": "particles", "z": 6, "depth": 0.88, "seed": 21, "from": 4.0, "shape": "star",
+      "rate": [[4.0, 0, "linear"], [5.0, 25], [5.55, 30], [5.6, 160, "linear"], [6.2, 45], [8, 40]], "life": [1.6, 3], "speed": [30, 90], "angle": [170, 260], "gravity": -40,
+      "size": [5, 10], "colors": ["#ffd166", "#fff1b0", "#7ee8fa", "#ff9ad5"], "emitter": { "x": 583, "y": 700, "w": 14, "h": 700 }, "swirl": { "amp": 30, "hz": 0.8 } },
+    { "id": "magic-near", "type": "particles", "z": 7, "depth": 1.3, "seed": 33, "from": 5.6, "shape": "star", "opacity": 0.75,
+      "rate": [[5.6, 0, "linear"], [6.0, 20], [8, 24]], "life": [2, 3.5], "speed": [60, 160], "angle": [150, 270], "gravity": -30,
+      "size": [10, 20], "colors": ["#ffe9a6", "#9ff3ff", "#ffc2e8"], "emitter": { "x": 583, "y": 800, "w": 20, "h": 600 }, "swirl": { "amp": 45, "hz": 0.6 } },
+
+    { "id": "front-bloom", "type": "light", "z": 8, "depth": 0.95, "x": 583, "y": 900, "color": "#ffb866", "r": [[0, 100], [8, 380]], "opacity": [[0, 0.1], [5, 0.25], [8, 0.3]] },
+    { "id": "vignette", "type": "vignette", "z": 98, "strength": [[0, 0.65], [8, 0.55]], "color": "#050a18" },
+    { "id": "flash", "type": "fill", "z": 99, "color": "#fff3d6", "blend": "lighter",
+      "opacity": [[0, 0, "hold"], [2.9, 0, "linear"], [3.0, 0.55, "outQuad"], [3.35, 0, "hold"], [5.5, 0, "linear"], [5.6, 0.3, "outQuad"], [5.9, 0]] }
+  ]
+}

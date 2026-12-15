@@ -1,0 +1,563 @@
+{
+  "id": "luna-v1",
+  "title": "¿Y si la Luna desapareciera de repente?",
+  "style": {
+    "look": "Ilustración cartoon 2D profesional, contornos limpios y expresivos, sombreado suave en bloques, textura sutil de papel, detalle claro y composición vertical; ciencia contemporánea con iluminación cinematográfica.",
+    "palette": [
+      "#101B3A",
+      "#263C68",
+      "#D7E6F2",
+      "#F4C96B",
+      "#4F9C9A"
+    ]
+  },
+  "entities": [],
+  "estimatedSeconds": 48.2,
+  "seconds": 58.8,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "¿Y si la Luna desapareciera ahora?",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "Luna"
+        ]
+      },
+      "shows": "La Luna se esfuma sobre una ciudad nocturna; una silueta de la Tierra domina el cielo.",
+      "elements": [
+        "cielo nocturno",
+        "Luna desapareciendo",
+        "ciudad",
+        "Tierra"
+      ],
+      "emotion": "desconcierto",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-01.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 0,
+      "end": 2.9,
+      "seconds": 2.9
+    },
+    {
+      "scene": "escena-02",
+      "says": "La noche cambiaría de golpe.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "golpe"
+        ]
+      },
+      "shows": "Una calle queda a oscuras cuando desaparece el resplandor lunar; farolas aisladas apenas iluminan.",
+      "elements": [
+        "calle nocturna",
+        "farolas",
+        "ventanas oscuras"
+      ],
+      "emotion": "inquietud",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-02.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 2.9,
+      "end": 5.5,
+      "seconds": 2.6
+    },
+    {
+      "scene": "escena-03",
+      "says": "Sin su luz, habría mucha más oscuridad.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "oscuridad"
+        ]
+      },
+      "shows": "Un campo abierto sin luz lunar, con cielo estrellado y un horizonte apenas visible.",
+      "elements": [
+        "campo nocturno",
+        "cielo estrellado",
+        "horizonte oscuro"
+      ],
+      "emotion": "asombro",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-03.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 5.5,
+      "end": 8.9,
+      "seconds": 3.4
+    },
+    {
+      "scene": "escena-04",
+      "says": "Pero no saldríamos volando al espacio.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "no"
+        ]
+      },
+      "shows": "Personas permanecen firmes en una plaza mientras la Tierra aparece grande en el cielo.",
+      "elements": [
+        "personas en una plaza",
+        "suelo",
+        "Tierra en el cielo"
+      ],
+      "emotion": "alivio",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-04.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 8.9,
+      "end": 11.63,
+      "seconds": 2.73
+    },
+    {
+      "scene": "escena-05",
+      "says": "La gravedad terrestre seguiría sujetándonos.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "gravedad"
+        ]
+      },
+      "shows": "La Tierra y varias personas sobre su superficie, con flechas apuntando hacia el centro del planeta.",
+      "elements": [
+        "Tierra",
+        "personas en superficie",
+        "flechas de gravedad"
+      ],
+      "emotion": "claridad",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-05.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 11.63,
+      "end": 14.97,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-06",
+      "says": "Las mareas solares continuarían, más débiles.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Desde arriba, el Sol tira del océano y forma mareas; una flecha lunar ausente deja el efecto menor.",
+      "elements": [
+        "océano",
+        "Sol",
+        "flechas gravitatorias",
+        "costa"
+      ],
+      "emotion": "curiosidad",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-06.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 14.97,
+      "end": 18.6,
+      "seconds": 3.63
+    },
+    {
+      "scene": "escena-07",
+      "says": "Muchos litorales cambiarían sus ritmos.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "ritmos"
+        ]
+      },
+      "shows": "Una costa rocosa muestra una línea de marea baja junto a charcas y algas expuestas.",
+      "elements": [
+        "costa rocosa",
+        "charcas",
+        "algas",
+        "línea de marea"
+      ],
+      "emotion": "extrañeza",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-07.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 18.6,
+      "end": 21.43,
+      "seconds": 2.83
+    },
+    {
+      "scene": "escena-08",
+      "says": "Algunos animales notarían el desconcierto.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "animales"
+        ]
+      },
+      "shows": "Crías de tortuga marina avanzan por la playa nocturna hacia el horizonte oscuro.",
+      "elements": [
+        "crías de tortuga marina",
+        "playa",
+        "horizonte marino"
+      ],
+      "emotion": "vulnerabilidad",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-08.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 21.43,
+      "end": 24.77,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-09",
+      "says": "Las tortugas usan señales luminosas naturales.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "señales"
+        ]
+      },
+      "shows": "Una cría de tortuga orienta su marcha por el brillo del horizonte marino, con dunas oscuras detrás.",
+      "elements": [
+        "cría de tortuga",
+        "horizonte marino",
+        "dunas"
+      ],
+      "emotion": "delicadeza",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-09.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 24.77,
+      "end": 27.87,
+      "seconds": 3.1
+    },
+    {
+      "scene": "escena-10",
+      "says": "Ciertos corales sincronizan sus desoves.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "desoves"
+        ]
+      },
+      "shows": "Corales bajo el agua liberan nubes de huevos y esperma sobre un arrecife.",
+      "elements": [
+        "corales",
+        "arrecife",
+        "nube de desove",
+        "agua marina"
+      ],
+      "emotion": "fascinación",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-10.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 27.87,
+      "end": 31.27,
+      "seconds": 3.4
+    },
+    {
+      "scene": "escena-11",
+      "says": "Y no habría eclipses lunares ni fases.",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Esquema del Sol y la Tierra con la órbita lunar vacía; no hay Luna que proyecte sombra.",
+      "elements": [
+        "Sol",
+        "Tierra",
+        "órbita lunar vacía",
+        "trayectoria orbital"
+      ],
+      "emotion": "sorpresa",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-11.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 31.27,
+      "end": 34.43,
+      "seconds": 3.17
+    },
+    {
+      "scene": "escena-12",
+      "says": "Las estrellas destacarían mucho más.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "estrellas"
+        ]
+      },
+      "shows": "Un cielo oscuro y nítido sobre un observatorio, con la Vía Láctea visible.",
+      "elements": [
+        "observatorio",
+        "cielo estrellado",
+        "Vía Láctea"
+      ],
+      "emotion": "maravilla",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "sparkles",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-12.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 34.43,
+      "end": 37.6,
+      "seconds": 3.17
+    },
+    {
+      "scene": "escena-13",
+      "says": "Pero el efecto más profundo tardaría.",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "long",
+        "emphasis": [
+          "profundo"
+        ]
+      },
+      "shows": "Una científica observa un modelo de la Tierra girando lentamente en una sala de investigación.",
+      "elements": [
+        "científica",
+        "modelo terrestre",
+        "sala de investigación"
+      ],
+      "emotion": "anticipación",
+      "shotType": "over-the-shoulder",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-13.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 37.6,
+      "end": 41.17,
+      "seconds": 3.57
+    },
+    {
+      "scene": "escena-14",
+      "says": "La Luna ayuda a estabilizar la inclinación",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "estabilizar"
+        ]
+      },
+      "shows": "La Tierra inclinada aparece junto a la Luna, con un eje marcado y una línea de estabilidad.",
+      "elements": [
+        "Tierra inclinada",
+        "Luna",
+        "eje terrestre",
+        "línea de estabilidad"
+      ],
+      "emotion": "revelación",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-14.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 41.17,
+      "end": 43.83,
+      "seconds": 2.67
+    },
+    {
+      "scene": "escena-15",
+      "says": "del eje terrestre a largo plazo.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Primer plano del globo terrestre inclinado, con su eje atravesando los polos y la Luna al fondo.",
+      "elements": [
+        "globo terrestre",
+        "eje inclinado",
+        "polos",
+        "Luna"
+      ],
+      "emotion": "asombro",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-15.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 43.83,
+      "end": 46.57,
+      "seconds": 2.73
+    },
+    {
+      "scene": "escena-16",
+      "says": "Sin ella, podría variar más.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "podría"
+        ]
+      },
+      "shows": "Dos diagramas comparan el eje terrestre estable con otro que oscila más, sin Luna presente.",
+      "elements": [
+        "dos Tierras",
+        "ejes inclinados",
+        "órbita lunar vacía"
+      ],
+      "emotion": "incertidumbre",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-16.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 46.57,
+      "end": 49.9,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-17",
+      "says": "Pero solo a escalas geológicas, según modelos.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "modelos"
+        ]
+      },
+      "shows": "Capas de roca y un paisaje cambiante ilustran enormes lapsos; al fondo, un esquema científico del eje terrestre.",
+      "elements": [
+        "estratos rocosos",
+        "paisaje",
+        "esquema del eje",
+        "gráfico científico"
+      ],
+      "emotion": "perspectiva",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/luna-v1/escena-17.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 49.9,
+      "end": 53.7,
+      "seconds": 3.8
+    },
+    {
+      "scene": "escena-18",
+      "says": "¿Preferirías noches oscuras o estaciones impredecibles?",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": [
+          "oscuras",
+          "impredecibles"
+        ]
+      },
+      "shows": "Composición dividida: cielo estrellado sobre una ciudad oscura a un lado, estaciones extremas sobre un paisaje al otro.",
+      "elements": [
+        "ciudad nocturna",
+        "cielo estrellado",
+        "paisaje estacional",
+        "árboles"
+      ],
+      "emotion": "intriga",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/luna-v1/escena-18.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 53.7,
+      "end": 58.8,
+      "seconds": 5.1
+    }
+  ]
+}

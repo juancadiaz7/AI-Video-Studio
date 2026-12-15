@@ -6,3 +6,7 @@ output/
 .env.*
 !.env.example
 *.log
+supabase/.temp/
+supabase/.branches/
+
+.secrets/

@@ -1,0 +1,30 @@
+{
+  "id": "el-puente-de-papel",
+  "kind": "example",
+  "quality": "approved",
+  "version": 1,
+  "review": {
+    "authority": "implementation-fixture",
+    "scope": "synthetic-editorial-example",
+    "note": "Ejemplo original de calibración, revisado para los criterios de esta iteración. No es aprobación del usuario para producir ni una fuente factual."
+  },
+  "lessons": ["Una decisión causa el siguiente cambio.", "El desenlace resuelve la promesa inicial.", "La prosa conserva artículos y conectores al convertirse en planos."],
+  "document": {
+    "title": "El puente que no tenía que aguantar",
+    "language": "es-ES",
+    "genre": "fiction",
+    "audience": "Público general que disfruta de historias breves con una resolución visual.",
+    "question": "¿Cómo puede ayudar un puente de papel si nadie puede cruzarlo?",
+    "hook": "Aquel puente no podía sostener a nadie.",
+    "promise": "Descubrir por qué construirlo cambió el problema del pueblo.",
+    "narration": "Aquel puente no podía sostener a nadie. En este cuento, una niña une las dos orillas de un charco con una hoja doblada. Su hermano se ríe: el papel se hundirá en cuanto lo pise. Ella no intenta cruzarlo. Coloca una pequeña campana en el centro y espera bajo un árbol. Durante días, todos habían discutido por dónde sacar el agua de la plaza. Cada vecino defendía el camino que pasaba más lejos de su casa. Cuando empieza a llover, el agua empuja el puente hacia una esquina y la campana suena. La niña lo recoge y vuelve a colocarlo. La corriente lo lleva otra vez al mismo sitio. Entonces los vecinos dejan de señalar sus propias puertas y siguen el recorrido del papel. Detrás de un cubo encuentran el desagüe tapado. Retiran las hojas y la plaza empieza a vaciarse. El hermano mira el puente mojado y comprende la trampa de su pregunta. No hacía falta que aguantara el peso de una persona. Hacía falta que mostrara un camino que nadie estaba mirando.",
+    "payoff": "No hacía falta que aguantara el peso de una persona. Hacía falta que mostrara un camino que nadie estaba mirando.",
+    "arc": {
+      "setup": "Un puente de papel parece inútil porque no soporta a nadie.",
+      "complication": "El pueblo discute sin observar por dónde se mueve el agua.",
+      "causalTurn": "La niña utiliza el puente como indicador del recorrido de la corriente.",
+      "resolution": "Los vecinos encuentran el desagüe: el objeto sirve para observar, no para cruzar."
+    },
+    "claims": []
+  }
+}

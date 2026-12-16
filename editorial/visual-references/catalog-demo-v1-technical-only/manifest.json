@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "catalog-demo-v1-technical-only",
+  "authority": "user",
+  "scope": "technical-validity-only",
+  "permanent": true,
+  "verdict": {
+    "technical": "valid",
+    "creative": "insufficient"
+  },
+  "registeredAt": "2026-12-15T22:03:07.504Z",
+  "original": "output/egypt-catalog-demo-layers",
+  "contract": "plotrush-catalog v1",
+  "files": {
+    "demo.mp4": "f69210da5a88d4eaee19ae41df01429cef0de30969bc6aa571d3e7cdd53fd959",
+    "storyboard.json": "6e01dbc7ddb359f7ac57198e32fc2fbdae3c03e9d063d52359843099345bff40",
+    "scene.json": "0af96a5e05fc2c268e5b5fa1fb2c556ea48e1a6fbb118f044481694ac7b1ef09",
+    "frame-gancho.jpg": "267da6fea6dc8630f76cac1d23153cd4bbe95644f049c35bd9814993dc90cd56",
+    "frame-accion.jpg": "ec5f8b5a625a05b9f8776f3ca133f1216361ab15500acd470774050a6cb8580f",
+    "frame-desenlace.jpg": "85a2641e6045f84ca423107095979556cbc466961d1ef869fc14cf75e3352b2a"
+  },
+  "deficiencies": [
+    "Near-identical composition for the whole video: one fixed camera, two characters flanking floating objects.",
+    "Actions are synchronised in time but not tied to the meaning of the narration.",
+    "No shot variety (wide/medium/close-up/detail), no camera cuts, no real change of composition.",
+    "No character-object interaction; objects float without support.",
+    "Flat backgrounds without independent depth elements; no outfits adapted to context.",
+    "No explanatory diagrams or visual metaphors; on-screen titles used as decoration."
+  ],
+  "positiveReference": "plotrush-approved-v1",
+  "apiCostEur": 0
+}

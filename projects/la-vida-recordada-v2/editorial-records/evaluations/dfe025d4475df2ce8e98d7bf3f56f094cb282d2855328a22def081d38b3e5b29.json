@@ -1,0 +1,26 @@
+{
+  "version": "studio-editorial-rubric-v1",
+  "narrationHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+  "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+  "reviewedAt": "2026-12-15T17:50:22.966Z",
+  "local": {
+    "version": "studio-editorial-rubric-v1",
+    "narrationHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+    "passed": false,
+    "errors": [
+      {
+        "code": "payoff",
+        "message": "El cierre debe coincidir con el final íntegro de la narración.",
+        "quote": "La vida ya ocurrió dentro de la ficción: Ada la recorre desde su último instante, y ella misma guardó los recuerdos para reconocerla al volver."
+      }
+    ],
+    "warnings": [],
+    "wordCount": 182,
+    "estimatedSpeechSeconds": 72.8,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": null,
+  "passed": false,
+  "requiresSemanticReview": true,
+  "promptHash": "acad25126c584dd53f66bbd073dc72e48c5af5d35a441570a4bc7e5700d633cb"
+}

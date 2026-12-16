@@ -1,0 +1,1896 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "reflejo-parte-2-hd",
+  "title": "El cuaderno detrás del espejo · Parte 2",
+  "language": "es-ES",
+  "narration": "Detrás del espejo de mi baño había un cuaderno. Y la letra... era la mía. Ayer mi reflejo dijo \"ya casi\". Hoy quise saber por qué. Cada página tenía una fecha y un número. Dos segundos. Uno y medio. Uno. Medio. La última decía: cero. La primera fecha: mil novecientos ochenta y siete. La vecina me lo explicó. Los inquilinos de este piso entran con ojeras y un día salen sonriendo, descansados, perfectos. Los de antes... desaparecen. Lo llaman el Inquilino del Cristal. ¿Y si cada espejo esperara su turno? En la última hoja: \"Si dudas, haz la prueba\". Hazla conmigo. Levanta la mano ante tu pantalla. Cuenta: uno... dos... Comenta cuánto tardó. Esta noche mi retraso es de cero coma cinco. Solo queda una página en blanco. ¿Rompo el espejo o lo tapo? Comenta MARTILLO o SÁBANA. La más votada será la Parte 3. Pero mientras votas... él ya ha levantado la mano. Antes que yo.",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "performance": {
+    "shade": 0.27,
+    "captionSize": 0.073,
+    "tail": 1.35,
+    "reprise": [
+      {
+        "clip": "ya-casi",
+        "word": 19
+      }
+    ],
+    "pauses": [
+      {
+        "beforeWord": 9,
+        "seconds": 0.5
+      },
+      {
+        "beforeWord": 83,
+        "seconds": 0.5
+      },
+      {
+        "beforeWord": 110,
+        "seconds": 3
+      },
+      {
+        "beforeWord": 154,
+        "seconds": 0.5
+      }
+    ]
+  },
+  "score": {
+    "humHz": 50,
+    "ticks": [
+      {
+        "word": 110,
+        "edge": "start",
+        "offset": 0.05
+      }
+    ],
+    "silence": [
+      {
+        "beforeWord": 110,
+        "seconds": 3
+      },
+      {
+        "beforeWord": 154,
+        "seconds": 0.5
+      }
+    ],
+    "hits": [
+      {
+        "word": 8,
+        "edge": "start",
+        "offset": -0.1,
+        "kind": "thud",
+        "gain": 1
+      },
+      {
+        "word": 34,
+        "edge": "start",
+        "offset": -0.12,
+        "kind": "page",
+        "gain": 1
+      },
+      {
+        "word": 34,
+        "edge": "start",
+        "offset": 0,
+        "kind": "thud",
+        "gain": 1
+      },
+      {
+        "word": 36,
+        "edge": "start",
+        "offset": -0.12,
+        "kind": "page",
+        "gain": 1
+      },
+      {
+        "word": 36,
+        "edge": "start",
+        "offset": 0,
+        "kind": "thud",
+        "gain": 1
+      },
+      {
+        "word": 39,
+        "edge": "start",
+        "offset": -0.12,
+        "kind": "page",
+        "gain": 1
+      },
+      {
+        "word": 39,
+        "edge": "start",
+        "offset": 0,
+        "kind": "thud",
+        "gain": 1
+      },
+      {
+        "word": 40,
+        "edge": "start",
+        "offset": -0.12,
+        "kind": "page",
+        "gain": 1
+      },
+      {
+        "word": 40,
+        "edge": "start",
+        "offset": 0,
+        "kind": "thud",
+        "gain": 1
+      },
+      {
+        "word": 44,
+        "edge": "start",
+        "offset": -0.12,
+        "kind": "page",
+        "gain": 1
+      },
+      {
+        "word": 44,
+        "edge": "start",
+        "offset": 0,
+        "kind": "thud",
+        "gain": 1.2
+      },
+      {
+        "word": 82,
+        "edge": "end",
+        "offset": 0.05,
+        "kind": "door",
+        "gain": 0.9
+      },
+      {
+        "word": 154,
+        "edge": "start",
+        "offset": 0,
+        "kind": "sharp",
+        "gain": 1
+      }
+    ],
+    "swell": [
+      {
+        "fromWord": 113,
+        "toWord": 145,
+        "gain": 3
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "cuaderno",
+      "labels": [],
+      "diagrams": [],
+      "environment": "bathroom",
+      "fromWord": 0,
+      "toWord": 15,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.56,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "hueco",
+          "resource": "cavity",
+          "x": 0.72,
+          "y": 0.4,
+          "scale": 1.45,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "espejo-suelo",
+          "resource": "mirror",
+          "x": 0.16,
+          "y": 0.6,
+          "scale": 0.5,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "cuaderno",
+          "resource": "notebook",
+          "x": 0.72,
+          "y": 0.42,
+          "scale": 1.5,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": null
+        }
+      ],
+      "actions": [
+        {
+          "id": "apunta",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Señala el hueco que dejó el espejo.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 6
+          }
+        },
+        {
+          "id": "firme",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 5,
+            "edge": "start",
+            "offset": 0.1
+          },
+          "duration": 0.2,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se recompone antes de sacar el cuaderno.",
+          "illustrates": {
+            "fromWord": 4,
+            "toWord": 9
+          }
+        },
+        {
+          "id": "saca",
+          "target": "alex",
+          "action": "take",
+          "when": {
+            "word": 6,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {
+            "object": "cuaderno"
+          },
+          "purpose": "illustrate",
+          "intent": "La mano saca el cuaderno del hueco.",
+          "illustrates": {
+            "fromWord": 4,
+            "toWord": 9
+          }
+        },
+        {
+          "id": "reconoce",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 9,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "react",
+          "intent": "Reconoce su propia letra.",
+          "illustrates": {
+            "fromWord": 9,
+            "toWord": 15
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "hueco",
+          "fromWord": 0,
+          "toWord": 9,
+          "type": "detail",
+          "angle": "low",
+          "move": "push",
+          "transition": "cut",
+          "focus": [
+            "cuaderno"
+          ],
+          "purpose": "Manos y hueco: la cámara se acerca a lo escondido."
+        },
+        {
+          "id": "reaccion",
+          "fromWord": 9,
+          "toWord": 15,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Reacción al ver la letra."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "LETRA IDÉNTICA",
+            "fromWord": 11,
+            "toWord": 15,
+            "x": 0.5,
+            "y": 0.16,
+            "size": 0.075,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eco",
+      "labels": [],
+      "diagrams": [],
+      "environment": "bathroom",
+      "fromWord": 15,
+      "toWord": 26,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.3,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral"
+        }
+      ],
+      "objects": [
+        {
+          "id": "espejo",
+          "resource": "mirror",
+          "x": 0.7,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "estante",
+          "resource": "shelf",
+          "x": 0.46,
+          "y": 0.62,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "cuaderno",
+          "resource": "notebook",
+          "x": 0.46,
+          "y": 0.45,
+          "scale": 1.1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "estante",
+          "metaphor": null
+        }
+      ],
+      "actions": [
+        {
+          "id": "mira-reflejo",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 15,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Recuerda lo que dijo el reflejo.",
+          "illustrates": {
+            "fromWord": 15,
+            "toWord": 19
+          }
+        },
+        {
+          "id": "sonrie",
+          "target": "echo",
+          "action": "express",
+          "when": {
+            "word": 19,
+            "edge": "start",
+            "offset": -0.05
+          },
+          "duration": 0.2,
+          "params": {
+            "expression": "happy"
+          },
+          "purpose": "emphasize",
+          "intent": "La sonrisa del reflejo se ensancha.",
+          "illustrates": {
+            "fromWord": 18,
+            "toWord": 21
+          }
+        },
+        {
+          "id": "dice",
+          "target": "echo",
+          "action": "talk",
+          "when": {
+            "word": 19,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Los labios del reflejo dicen \"ya casi\".",
+          "illustrates": {
+            "fromWord": 18,
+            "toWord": 21
+          }
+        },
+        {
+          "id": "coge",
+          "target": "alex",
+          "action": "take",
+          "when": {
+            "word": 22,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.7,
+          "params": {
+            "object": "cuaderno"
+          },
+          "purpose": "illustrate",
+          "intent": "Coge el cuaderno para saber por qué.",
+          "illustrates": {
+            "fromWord": 21,
+            "toWord": 26
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "recuerdo",
+          "fromWord": 15,
+          "toWord": 18,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "espejo"
+          ],
+          "purpose": "Cuarto y espejo: el recuerdo de ayer."
+        },
+        {
+          "id": "labios",
+          "fromWord": 18,
+          "toWord": 21,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "echo"
+          ],
+          "purpose": "Flash de los labios del reflejo."
+        },
+        {
+          "id": "vuelta",
+          "fromWord": 21,
+          "toWord": 26,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Vuelta al protagonista con el cuaderno."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "espejo",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": []
+          }
+        ],
+        "flicker": [],
+        "titles": []
+      }
+    },
+    {
+      "id": "numeros",
+      "labels": [],
+      "diagrams": [],
+      "environment": "desk",
+      "fromWord": 26,
+      "toWord": 53,
+      "actors": [],
+      "objects": [
+        {
+          "id": "p1",
+          "resource": "page",
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Vista cenital: la hoja descansa sobre el cuaderno abierto."
+        },
+        {
+          "id": "p2",
+          "resource": "page",
+          "x": 0.93,
+          "y": 0.5,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Vista cenital: la hoja descansa sobre el cuaderno abierto."
+        },
+        {
+          "id": "p3",
+          "resource": "page",
+          "x": 0.93,
+          "y": 0.5,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Vista cenital: la hoja descansa sobre el cuaderno abierto."
+        },
+        {
+          "id": "p4",
+          "resource": "page",
+          "x": 0.93,
+          "y": 0.5,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Vista cenital: la hoja descansa sobre el cuaderno abierto."
+        },
+        {
+          "id": "p5",
+          "resource": "page",
+          "x": 0.93,
+          "y": 0.5,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Vista cenital: la hoja descansa sobre el cuaderno abierto."
+        }
+      ],
+      "actions": [
+        {
+          "id": "abre",
+          "target": "p1",
+          "action": "reveal",
+          "when": {
+            "word": 26,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La primera hoja aparece al nombrar la página.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "pasa-2",
+          "target": "p2",
+          "action": "reveal",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La página siguiente pasa sobre la anterior.",
+          "illustrates": {
+            "fromWord": 36,
+            "toWord": 39
+          }
+        },
+        {
+          "id": "desliza-2",
+          "target": "p2",
+          "action": "move",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.35,
+          "params": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "purpose": "illustrate",
+          "intent": "La hoja se desliza hasta cubrir la anterior.",
+          "illustrates": {
+            "fromWord": 36,
+            "toWord": 39
+          }
+        },
+        {
+          "id": "pasa-3",
+          "target": "p3",
+          "action": "reveal",
+          "when": {
+            "word": 39,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La página siguiente pasa sobre la anterior.",
+          "illustrates": {
+            "fromWord": 39,
+            "toWord": 42
+          }
+        },
+        {
+          "id": "desliza-3",
+          "target": "p3",
+          "action": "move",
+          "when": {
+            "word": 39,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.35,
+          "params": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "purpose": "illustrate",
+          "intent": "La hoja se desliza hasta cubrir la anterior.",
+          "illustrates": {
+            "fromWord": 39,
+            "toWord": 42
+          }
+        },
+        {
+          "id": "pasa-4",
+          "target": "p4",
+          "action": "reveal",
+          "when": {
+            "word": 40,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La página siguiente pasa sobre la anterior.",
+          "illustrates": {
+            "fromWord": 40,
+            "toWord": 43
+          }
+        },
+        {
+          "id": "desliza-4",
+          "target": "p4",
+          "action": "move",
+          "when": {
+            "word": 40,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.35,
+          "params": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "purpose": "illustrate",
+          "intent": "La hoja se desliza hasta cubrir la anterior.",
+          "illustrates": {
+            "fromWord": 40,
+            "toWord": 43
+          }
+        },
+        {
+          "id": "pasa-5",
+          "target": "p5",
+          "action": "reveal",
+          "when": {
+            "word": 44,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La página siguiente pasa sobre la anterior.",
+          "illustrates": {
+            "fromWord": 44,
+            "toWord": 47
+          }
+        },
+        {
+          "id": "desliza-5",
+          "target": "p5",
+          "action": "move",
+          "when": {
+            "word": 44,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.35,
+          "params": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "purpose": "illustrate",
+          "intent": "La hoja se desliza hasta cubrir la anterior.",
+          "illustrates": {
+            "fromWord": 44,
+            "toWord": 47
+          }
+        },
+        {
+          "id": "vuelve-2",
+          "target": "p2",
+          "action": "hide",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.2,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Vuelve atrás hasta la primera fecha.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 53
+          }
+        },
+        {
+          "id": "vuelve-3",
+          "target": "p3",
+          "action": "hide",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.2,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Vuelve atrás hasta la primera fecha.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 53
+          }
+        },
+        {
+          "id": "vuelve-4",
+          "target": "p4",
+          "action": "hide",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.2,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Vuelve atrás hasta la primera fecha.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 53
+          }
+        },
+        {
+          "id": "vuelve-5",
+          "target": "p5",
+          "action": "hide",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.2,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Vuelve atrás hasta la primera fecha.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 53
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "hojas",
+          "fromWord": 26,
+          "toWord": 44,
+          "type": "wide",
+          "angle": "top",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "p1"
+          ],
+          "purpose": "Plano cenital sobre el cuaderno."
+        },
+        {
+          "id": "cero",
+          "fromWord": 44,
+          "toWord": 48,
+          "type": "detail",
+          "angle": "top",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "p5"
+          ],
+          "purpose": "El cero subrayado."
+        },
+        {
+          "id": "fecha",
+          "fromWord": 48,
+          "toWord": 53,
+          "type": "medium",
+          "angle": "top",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "p1"
+          ],
+          "purpose": "La primera fecha."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "2,0",
+            "fromWord": 34,
+            "toWord": 36,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "1,5",
+            "fromWord": 36,
+            "toWord": 39,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "1,0",
+            "fromWord": 39,
+            "toWord": 40,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "0,5",
+            "fromWord": 40,
+            "toWord": 44,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "0,0",
+            "fromWord": 44,
+            "toWord": 48,
+            "x": 0.5,
+            "y": 0.36,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "_____",
+            "fromWord": 44,
+            "toWord": 48,
+            "x": 0.5,
+            "y": 0.43,
+            "size": 0.3,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "1987",
+            "fromWord": 48,
+            "toWord": 53,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.2,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "inquilinos",
+      "labels": [],
+      "diagrams": [],
+      "environment": "landing",
+      "fromWord": 53,
+      "toWord": 90,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.22,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "foto",
+          "resource": "photo",
+          "x": 0.46,
+          "y": 0.25,
+          "scale": 1.25,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "puerta",
+          "resource": "door",
+          "x": 0.88,
+          "y": 0.56,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "vecina",
+          "resource": "neighbour",
+          "x": 0.64,
+          "y": 0.6,
+          "scale": 1.05,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "actions": [
+        {
+          "id": "atiende",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 53,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Escucha a la vecina.",
+          "illustrates": {
+            "fromWord": 53,
+            "toWord": 58
+          }
+        },
+        {
+          "id": "duda",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 58,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Procesa lo que explica sobre los inquilinos.",
+          "illustrates": {
+            "fromWord": 58,
+            "toWord": 64
+          }
+        },
+        {
+          "id": "foto-apunta",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 65,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Señala la foto de los inquilinos de antes.",
+          "illustrates": {
+            "fromWord": 63,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "sonrisas",
+          "target": "foto",
+          "action": "pulse",
+          "when": {
+            "word": 70,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "scale": 1.1
+          },
+          "purpose": "emphasize",
+          "intent": "La foto marca las sonrisas idénticas.",
+          "illustrates": {
+            "fromWord": 69,
+            "toWord": 73
+          }
+        },
+        {
+          "id": "se-va",
+          "target": "vecina",
+          "action": "move",
+          "when": {
+            "word": 73,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 2.6,
+          "params": {
+            "x": 0.84,
+            "y": 0.6
+          },
+          "purpose": "illustrate",
+          "intent": "La vecina se aleja hacia su puerta.",
+          "illustrates": {
+            "fromWord": 73,
+            "toWord": 82
+          }
+        },
+        {
+          "id": "entra",
+          "target": "vecina",
+          "action": "hide",
+          "when": {
+            "word": 81,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.3,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Entra en su piso y desaparece.",
+          "illustrates": {
+            "fromWord": 80,
+            "toWord": 83
+          }
+        },
+        {
+          "id": "teme",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 83,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Se pregunta por su espejo.",
+          "illustrates": {
+            "fromWord": 83,
+            "toWord": 90
+          }
+        },
+        {
+          "id": "espera",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 86,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Imagina al espejo esperando su turno.",
+          "illustrates": {
+            "fromWord": 85,
+            "toWord": 90
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "rellano",
+          "fromWord": 53,
+          "toWord": 58,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "vecina"
+          ],
+          "purpose": "El rellano y la vecina de espaldas."
+        },
+        {
+          "id": "pareja",
+          "fromWord": 58,
+          "toWord": 66,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "vecina"
+          ],
+          "purpose": "La explicación entre los dos."
+        },
+        {
+          "id": "foto-cerca",
+          "fromWord": 66,
+          "toWord": 77,
+          "type": "detail",
+          "angle": "level",
+          "move": "push",
+          "transition": "cut",
+          "focus": [
+            "foto"
+          ],
+          "purpose": "Zoom a las cuatro sonrisas idénticas."
+        },
+        {
+          "id": "se-aleja",
+          "fromWord": 77,
+          "toWord": 83,
+          "type": "wide",
+          "angle": "high",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "vecina",
+            "puerta"
+          ],
+          "purpose": "La vecina entra y cierra."
+        },
+        {
+          "id": "pregunta",
+          "fromWord": 83,
+          "toWord": 90,
+          "type": "closeup",
+          "angle": "low",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "La pregunta sin respuesta."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "EL INQUILINO DEL CRISTAL",
+            "fromWord": 80,
+            "toWord": 83,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.07,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prueba",
+      "labels": [],
+      "diagrams": [],
+      "environment": "mirror-void",
+      "fromWord": 90,
+      "toWord": 113,
+      "actors": [],
+      "objects": [
+        {
+          "id": "hoja",
+          "resource": "card",
+          "x": 0.5,
+          "y": 0.42,
+          "scale": 1.35,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "La última hoja del cuaderno, con la frase que cita la narración."
+        },
+        {
+          "id": "mano",
+          "resource": "palm",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.35,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "La mano del espectador levantada ante la pantalla."
+        }
+      ],
+      "actions": [
+        {
+          "id": "hoja-in",
+          "target": "hoja",
+          "action": "reveal",
+          "when": {
+            "word": 90,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La última hoja aparece al nombrarla.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 99
+          }
+        },
+        {
+          "id": "hoja-out",
+          "target": "hoja",
+          "action": "hide",
+          "when": {
+            "word": 99,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.3,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se retira para dejar sitio al espectador.",
+          "illustrates": {
+            "fromWord": 99,
+            "toWord": 101
+          }
+        },
+        {
+          "id": "mano-in",
+          "target": "mano",
+          "action": "reveal",
+          "when": {
+            "word": 101,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La mano del espectador aparece al pedirle que la levante.",
+          "illustrates": {
+            "fromWord": 101,
+            "toWord": 107
+          }
+        },
+        {
+          "id": "mano-out",
+          "target": "mano",
+          "action": "hide",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.3,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La mano se baja para empezar la cuenta.",
+          "illustrates": {
+            "fromWord": 107,
+            "toWord": 109
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "nota",
+          "fromWord": 90,
+          "toWord": 99,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "hoja"
+          ],
+          "purpose": "La frase de la última hoja."
+        },
+        {
+          "id": "marco",
+          "fromWord": 99,
+          "toWord": 113,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "Marco de espejo vacío para la cuenta atrás."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "3",
+            "fromWord": 109,
+            "toWord": 109,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.35,
+            "color": "#D9C36A",
+            "fromEdge": "end",
+            "toEdge": "end",
+            "toOffset": 1
+          },
+          {
+            "text": "2",
+            "fromWord": 109,
+            "toWord": 109,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.35,
+            "color": "#D9C36A",
+            "fromEdge": "end",
+            "fromOffset": 1,
+            "toEdge": "end",
+            "toOffset": 2
+          },
+          {
+            "text": "1",
+            "fromWord": 109,
+            "toWord": 110,
+            "x": 0.5,
+            "y": 0.4,
+            "size": 0.35,
+            "color": "#D9C36A",
+            "fromEdge": "end",
+            "fromOffset": 2,
+            "toEdge": "start"
+          },
+          {
+            "text": "¿CUÁNTO TARDÓ EL TUYO?",
+            "fromWord": 110,
+            "toWord": 113,
+            "x": 0.5,
+            "y": 0.2,
+            "size": 0.06,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eleccion",
+      "labels": [],
+      "diagrams": [],
+      "environment": "bathroom",
+      "fromWord": 113,
+      "toWord": 145,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.42,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mesa",
+          "resource": "table",
+          "x": 0.17,
+          "y": 0.6,
+          "scale": 1.5,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "martillo",
+          "resource": "hammer",
+          "x": 0.11,
+          "y": 0.45,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        },
+        {
+          "id": "cronometro",
+          "resource": "stopwatch",
+          "x": 0.17,
+          "y": 0.45,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        },
+        {
+          "id": "sabana",
+          "resource": "sheet",
+          "x": 0.235,
+          "y": 0.45,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        },
+        {
+          "id": "espejo",
+          "resource": "mirror",
+          "x": 0.76,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "actions": [
+        {
+          "id": "levanta",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 114,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Levanta la mano y su reflejo la repite con medio segundo de retraso.",
+          "illustrates": {
+            "fromWord": 113,
+            "toWord": 119
+          }
+        },
+        {
+          "id": "baja",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 118,
+            "edge": "start",
+            "offset": 0.1
+          },
+          "duration": 0.3,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Baja la mano.",
+          "illustrates": {
+            "fromWord": 118,
+            "toWord": 122
+          }
+        },
+        {
+          "id": "mide",
+          "target": "cronometro",
+          "action": "pulse",
+          "when": {
+            "word": 119,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "scale": 1.25
+          },
+          "purpose": "emphasize",
+          "intent": "El cronómetro marca 0,5.",
+          "illustrates": {
+            "fromWord": 118,
+            "toWord": 122
+          }
+        },
+        {
+          "id": "piensa",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 122,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Duda ante la última página.",
+          "illustrates": {
+            "fromWord": 122,
+            "toWord": 128
+          }
+        },
+        {
+          "id": "martillo",
+          "target": "alex",
+          "action": "take",
+          "when": {
+            "word": 128,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.7,
+          "params": {
+            "object": "martillo",
+            "hand": "front"
+          },
+          "purpose": "illustrate",
+          "intent": "Agarra el martillo: romper el espejo.",
+          "illustrates": {
+            "fromWord": 128,
+            "toWord": 132
+          }
+        },
+        {
+          "id": "sabana",
+          "target": "alex",
+          "action": "take",
+          "when": {
+            "word": 132,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.7,
+          "params": {
+            "object": "sabana",
+            "hand": "back"
+          },
+          "purpose": "illustrate",
+          "intent": "Agarra la sábana con la otra mano: taparlo.",
+          "illustrates": {
+            "fromWord": 131,
+            "toWord": 135
+          }
+        },
+        {
+          "id": "elige",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 135,
+            "edge": "start",
+            "offset": 0.05
+          },
+          "duration": 0.6,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Eleva las dos opciones ante el espectador.",
+          "illustrates": {
+            "fromWord": 135,
+            "toWord": 138
+          }
+        },
+        {
+          "id": "espera",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 138,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Espera el voto con miedo.",
+          "illustrates": {
+            "fromWord": 138,
+            "toWord": 145
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "noche",
+          "fromWord": 113,
+          "toWord": 123,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "cronometro"
+          ],
+          "purpose": "La noche: personaje, mesa, cronómetro y espejo."
+        },
+        {
+          "id": "opciones",
+          "fromWord": 123,
+          "toWord": 145,
+          "type": "medium",
+          "angle": "level",
+          "move": "tremor",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Plano medio con ligero temblor mientras elige."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "espejo",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "levanta",
+                "delay": 0.5
+              },
+              {
+                "action": "baja",
+                "delay": 0.5
+              }
+            ]
+          }
+        ],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "MARTILLO",
+            "fromWord": 135,
+            "toWord": 145,
+            "x": 0.26,
+            "y": 0.2,
+            "size": 0.075,
+            "color": "#D9C36A"
+          },
+          {
+            "text": "SÁBANA",
+            "fromWord": 135,
+            "toWord": 145,
+            "x": 0.76,
+            "y": 0.2,
+            "size": 0.075,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "giro",
+      "labels": [],
+      "diagrams": [],
+      "environment": "bathroom",
+      "fromWord": 145,
+      "toWord": 154,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "espejo",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "actions": [
+        {
+          "id": "levanta-yo",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 153,
+            "edge": "end",
+            "offset": 0.05
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex levanta la mano cuando su reflejo ya la tenía levantada.",
+          "illustrates": {
+            "fromWord": 151,
+            "toWord": 154
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "frontal",
+          "fromWord": 145,
+          "toWord": 154,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "Plano fijo del espejo: el reflejo se adelanta."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "espejo",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "levanta-yo",
+                "delay": -1.4
+              }
+            ]
+          }
+        ],
+        "flicker": [],
+        "titles": []
+      }
+    },
+    {
+      "id": "negro",
+      "labels": [],
+      "diagrams": [],
+      "environment": "blackout",
+      "fromWord": 154,
+      "toWord": 157,
+      "actors": [],
+      "objects": [],
+      "actions": [],
+      "shots": [
+        {
+          "id": "corte",
+          "fromWord": 154,
+          "toWord": 157,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "Corte a negro con el golpe final."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "flicker": [],
+        "titles": [
+          {
+            "text": "PARTE 3 · FINAL: TÚ ELIGES",
+            "fromWord": 154,
+            "toWord": 157,
+            "x": 0.5,
+            "y": 0.45,
+            "size": 0.06,
+            "color": "#D9C36A"
+          }
+        ]
+      }
+    }
+  ]
+}

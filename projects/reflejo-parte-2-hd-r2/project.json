@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "reflejo-parte-2-hd-r2",
+  "title": "El cuaderno detrás del espejo · Parte 2",
+  "topic": "El cuaderno detrás del espejo · Parte 2",
+  "audience": "PlotRush",
+  "language": "es-ES",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 1.35,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 9,
+        "seconds": 0.5
+      },
+      {
+        "beforeWord": 83,
+        "seconds": 0.5
+      },
+      {
+        "beforeWord": 110,
+        "seconds": 3
+      },
+      {
+        "beforeWord": 154,
+        "seconds": 0.5
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "cuaderno",
+      "name": "cuaderno",
+      "narration": {
+        "text": "Detrás del espejo de mi baño había un cuaderno. Y la letra... era la mía."
+      }
+    },
+    {
+      "id": "eco",
+      "name": "eco",
+      "narration": {
+        "text": "Ayer mi reflejo dijo \"ya casi\". Hoy quise saber por qué."
+      }
+    },
+    {
+      "id": "numeros",
+      "name": "numeros",
+      "narration": {
+        "text": "Cada página tenía una fecha y un número. Dos segundos. Uno y medio. Uno. Medio. La última decía: cero. La primera fecha: mil novecientos ochenta y siete."
+      }
+    },
+    {
+      "id": "inquilinos",
+      "name": "inquilinos",
+      "narration": {
+        "text": "La vecina me lo explicó. Los inquilinos de este piso entran con ojeras y un día salen sonriendo, descansados, perfectos. Los de antes... desaparecen. Lo llaman el Inquilino del Cristal. ¿Y si cada espejo esperara su turno?"
+      }
+    },
+    {
+      "id": "prueba",
+      "name": "prueba",
+      "narration": {
+        "text": "En la última hoja: \"Si dudas, haz la prueba\". Hazla conmigo. Levanta la mano ante tu pantalla. Cuenta: uno... dos... Comenta cuánto tardó."
+      }
+    },
+    {
+      "id": "eleccion",
+      "name": "eleccion",
+      "narration": {
+        "text": "Esta noche mi retraso es de cero coma cinco. Solo queda una página en blanco. ¿Rompo el espejo o lo tapo? Comenta MARTILLO o SÁBANA. La más votada será la Parte 3."
+      }
+    },
+    {
+      "id": "giro",
+      "name": "giro",
+      "narration": {
+        "text": "Pero mientras votas... él ya ha levantado la mano."
+      }
+    },
+    {
+      "id": "negro",
+      "name": "negro",
+      "narration": {
+        "text": "Antes que yo."
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "fdd1ea6ea31a7e972e1ba50022d8ee01d3ab06b384ce4afdb1f29c72dee32475",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 78.83999999999999,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 0.25
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/reflejo-parte-2-hd-r2",
+    "filename": "reflejo-parte-2-hd-r2.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

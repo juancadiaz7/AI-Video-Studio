@@ -13,8 +13,8 @@ const DEFAULT_STALL_MS = 120000;
 let codeHash;
 function animationCodeHash() {
   if (codeHash) return codeHash;
-  const dir = path.join(ROOT, 'studio', 'animation');
-  codeHash = hashValue(fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => [f, sha256File(path.join(dir, f))]));
+  const roots = ['animation', 'integrations/schu', 'integrations/givemotion'];
+  codeHash = hashValue(roots.flatMap(root => { const dir = path.join(ROOT, 'studio', root); return fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => [root + '/' + f, sha256File(path.join(dir, f))]); }));
   return codeHash;
 }
 
@@ -33,7 +33,7 @@ function imageHashes(prod) {
 }
 
 module.exports = {
-  id: 'animation.render', version: 1, title: 'Render 2D animation',
+  id: 'animation.render', version: 2, title: 'Render 2D animation',
   description: 'Directs the shots (camera, transitions, effects) from the narration timeline, draws every frame with the layered animation engine, burns subtitles and encodes a video-only file.',
   permissions: ['fs:read-work', 'fs:write-work', 'cpu:heavy'], cost: 'local',
   deps: ['narration.sync', 'captions.build'],
@@ -55,4 +55,5 @@ module.exports = {
     return { frames: res.frames, duration: res.duration, shots: prod.shots.length };
   },
   resolveProduction,
+  animationCodeHash,
 };

@@ -1,0 +1,44 @@
+{
+  "title": "¿Y si tu reflejo se retrasara 2 segundos?",
+  "source": "original.md",
+  "sha256": "0db97f6cab286ba845675d8a76b266ac618d342241272451809e55ac357e74ff",
+  "creativeAuthority": "Claude Sonnet 5.5",
+  "userApproval": "script",
+  "continuity": "continuidad.md",
+  "backend": "layers",
+  "narration": {
+    "engine": "elevenlabs",
+    "mode": "continuous",
+    "requestsPerEpisode": 1
+  },
+  "episodes": [
+    {
+      "title": "¿Y si tu reflejo se retrasara 2 segundos? (Parte 1/2)",
+      "storyboard": "reflejo-uno.json",
+      "sha256": "317384612a3d8320c8a70ae62b4b2c14f07b0b64f407e610898ad6e6eaec2392",
+      "words": 100,
+      "characters": 528,
+      "scenes": 9,
+      "shots": 13,
+      "estimateEur": 0.1056
+    },
+    {
+      "title": "Mi reflejo tarda 2 segundos... y por fin sé por qué (Parte 2/2)",
+      "storyboard": "reflejo-dos.json",
+      "sha256": "61ea51836edb964f3f511eb8568077d456a2f09874e0c981257be406cc4328c0",
+      "words": 101,
+      "characters": 554,
+      "scenes": 9,
+      "shots": 13,
+      "estimateEur": 0.1108
+    }
+  ],
+  "budget": {
+    "authorizedEur": 0,
+    "spentEur": 0,
+    "apiCalls": 0,
+    "pricing": "studio.config.json / pricing.elevenlabs",
+    "eurPerCharacter": 0.0002,
+    "estimatedTotalEur": 0.2164
+  }
+}

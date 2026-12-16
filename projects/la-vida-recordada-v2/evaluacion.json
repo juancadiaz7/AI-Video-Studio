@@ -1,0 +1,54 @@
+{
+  "version": "studio-editorial-rubric-v1",
+  "narrationHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+  "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+  "reviewedAt": "2026-12-15T18:09:25.768Z",
+  "local": {
+    "version": "studio-editorial-rubric-v1",
+    "narrationHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "La vida ya ocurrió dentro de la ficción: Ada la recorre desde su último instante, y ella misma guardó los recuerdos para reconocerla al volver."
+      }
+    ],
+    "wordCount": 182,
+    "estimatedSpeechSeconds": 72.8,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": {
+    "verdict": "pass",
+    "summary": "La narración plantea con claridad el misterio de una vida recordada desde el final y lo resuelve con una revelación emocional que conecta el archivo con Ada. La lógica circular funciona como recurso fantástico; queda una pequeña ambigüedad sobre qué recipiente contiene la nota.",
+    "scores": {
+      "hook": 4,
+      "causality": 4,
+      "fluency": 4,
+      "payoff": 4,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 3
+    },
+    "strengths": [
+      "El hallazgo de los frascos introduce de inmediato una premisa misteriosa y visual.",
+      "La regla de que los recuerdos no pueden cambiarse y la ausencia del frasco del día siguiente hacen progresar la investigación de Ada.",
+      "La nota revela quién guardó los recuerdos y para qué, y enlaza el archivo con la imagen final de Ada recordando el principio.",
+      "La premisa se presenta como ficción y no incluye afirmaciones factuales que requieran respaldo.",
+      "Los frascos, las escenas evocadas y la sala que se apaga ofrecen imágenes claras para una animación minimalista."
+    ],
+    "issues": [
+      {
+        "criterion": "fluency",
+        "severity": "warning",
+        "quote": "En el fondo del recipiente vacío, Ada encuentra una nota escrita con su letra",
+        "reason": "“El recipiente vacío” no tiene un referente inequívoco: puede aludir al último frasco, al frasco sin fecha o a otro recipiente. La duda puede hacer que el público se detenga justo antes de la revelación.",
+        "suggestion": "Aclara en la narración a qué frasco o recipiente se refiere, conservando la revelación y el ritmo del cierre."
+      }
+    ]
+  },
+  "passed": true,
+  "requiresSemanticReview": false,
+  "promptHash": "e73bd353937881a3981a357a72e7d07f964e9dda005abff0806bb2692be6264d"
+}

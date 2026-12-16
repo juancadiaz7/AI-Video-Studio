@@ -485,6 +485,7 @@
         "file": {
           "type": "string"
         },
+        "alignment": { "type": "string", "description": "Reviewed exact word timing sidecar for an existing recording; permits visual cuts independent of speech pauses." },
         "analysis": {
           "type": "object",
           "additionalProperties": false,
@@ -522,6 +523,7 @@
           "type": "object",
           "additionalProperties": false,
           "properties": {
+            "mode": { "enum": ["scenes", "continuous"], "description": "Continuous: one spoken take, independent of visual cuts. Unset preserves existing scene clips and cache keys." },
             "engine": {
               "enum": [
                 "edge",
@@ -635,6 +637,16 @@
             "narration",
             "fixed"
           ]
+        },
+        "dramaticPauses": {
+          "type": "array", "maxItems": 12,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["beforeWord","seconds"],
+            "properties": {
+              "beforeWord": {"type":"integer","minimum":1},
+              "seconds": {"type":"number","minimum":0.1,"maximum":3}
+            }
+          }
         },
         "minSceneDuration": {
           "type": "number",
@@ -849,6 +861,7 @@
           "enum": [
             "phrases",
             "karaoke",
+            "dynamic",
             "none"
           ]
         },
@@ -1154,7 +1167,11 @@
       "required": ["engine", "characters", "backgrounds", "shots"],
       "additionalProperties": false,
       "properties": {
-        "engine": { "enum": ["layers"] },
+        "engine": { "enum": ["layers", "catalog"] },
+        "storyboard": { "type": "string" },
+        "catalogHash": { "type": "string" },
+        "backend": { "enum": ["layers", "motion-canvas"] },
+        "visualProfile": { "enum": ["minimal-cartoon-v1", "legacy"] },
         "characters": {
           "type": "object",
           "additionalProperties": {
@@ -1170,7 +1187,7 @@
         "backgrounds": { "type": "object", "description": "Full-frame illustrations (a background plate or a complete scene illustration), by id.", "additionalProperties": { "type": "string" } },
         "shots": {
           "type": "array",
-          "minItems": 1,
+          "minItems": 0,
           "items": {
             "type": "object",
             "required": ["scene", "background"],

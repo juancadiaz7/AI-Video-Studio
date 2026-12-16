@@ -1,0 +1,22 @@
+{
+  "id": "plotrush-approved-v1",
+  "kind": "audiovisual",
+  "quality": "approved",
+  "version": 1,
+  "title": "Estilo audiovisual aprobado de PlotRush",
+  "review": {
+    "authority": "user",
+    "scope": "visual-style-only",
+    "permanent": true,
+    "note": "Aprobación visual explícita de editorial-demo-local-1797368905051; no implica aprobación factual de cualquier guion."
+  },
+  "origin": {
+    "file": "editorial/visual-references/plotrush-approved-v1/manifest.json",
+    "sha256": "46614f56ae3cb70e92132002df23c4dc5a8bb22cd1b6cbf88cd90bb24d2c4d59"
+  },
+  "lessons": [
+    "Cartoon 2D minimalista, contornos definidos y colores planos.",
+    "Personajes articulados con gestos y expresiones; no sustituir acciones por zooms.",
+    "Composición legible, subtítulos breves con resaltado y voz independiente de los cortes."
+  ]
+}

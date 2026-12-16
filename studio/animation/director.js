@@ -8,7 +8,7 @@ const { StudioError } = require('../core/errors');
 
 const CHAR_X = { left: 380, center: 540, right: 700 };
 const FEET_Y = 1640, ANCHOR_Y = 0.973, DEFAULT_HEIGHT = 1000, BG_OVERSCAN = 1.12, BG_DEPTH = 0.9;
-const GLOW_COLOR = '#ffb866', SPARKLES = ['#ffd166', '#fff1b0', '#7ee8fa', '#ff9ad5'], DUST = ['#fff3d6', '#ffe2a8'];
+const GLOW_COLOR = '#ffffff', SPARKLES = ['#ffd166', '#fff1b0', '#7ee8fa', '#ff9ad5'], DUST = ['#fff3d6', '#ffe2a8'];
 const FOCUS_MAX_X = 90, FOCUS_MAX_Y = 130;
 const r2 = n => Math.round(n * 100) / 100;
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
@@ -69,9 +69,11 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
     });
     prevBackground = shot.background;
 
-    const effect = shot.effect ?? 'none';
+    const effect = production.visualProfile === 'minimal-cartoon-v1' ? 'none' : shot.effect ?? 'none';
     if (effect === 'glow') {
-      layers.push({ id: `glow${i}`, type: 'light', z: 3, depth: BG_DEPTH, x: CHAR_X[shot.position ?? 'center'], y: 900, color: GLOW_COLOR, r: [[a, 260], [e, 520]], opacity: [[a, 0.1, 'outQuad'], [r2(a + dur * 0.6), 0.5]], flicker: { amp: 0.05, hz: 5 } });
+      // Scope the effect to its shot. Unbounded lights used to accumulate (including future shots)
+      // and add a permanent yellow burn over the original PNGs.
+      layers.push({ id: `glow${i}`, type: 'light', from: a, to: e, z: 3, depth: BG_DEPTH, x: CHAR_X[shot.position ?? 'center'], y: height * 0.47, color: GLOW_COLOR, r: [[a, width * 0.16], [e, width * 0.22]], opacity: [[a, 0.03, 'outQuad'], [r2(a + dur * 0.6), 0.12]] });
     } else if (effect === 'sparkles') {
       layers.push({ id: `sparks${i}`, type: 'particles', z: 6, depth: 1.1, seed: 100 + i, from: a, to: e, shape: 'star', rate: 14, life: [1.5, 3], speed: [30, 90], angle: [200, 340], gravity: -30, size: [5, 12], colors: SPARKLES, emitter: { x: cx, y: 1000, w: 900, h: 1100 }, swirl: { amp: 30, hz: 0.7 } });
     } else if (effect === 'dust') {
@@ -105,7 +107,7 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
     }
   });
 
-  layers.push({ id: 'vignette', type: 'vignette', z: 98, strength: 0.5, color: '#050a18' });
+  if (production.visualProfile !== 'minimal-cartoon-v1') layers.push({ id: 'vignette', type: 'vignette', z: 98, strength: 0.5, color: '#050a18' });
   return {
     version: 1, id, size: { width, height }, fps, duration: timeline.duration, ...(output ? { output } : {}),
     cuts, assets, camera: cam, layers,

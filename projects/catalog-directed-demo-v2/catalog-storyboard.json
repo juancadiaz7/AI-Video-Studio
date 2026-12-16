@@ -1,0 +1,743 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "catalog-directed-demo",
+  "title": "El secreto de las momias",
+  "language": "es-ES",
+  "narration": "Los órganos se secaban y guardaban aparte. Cubrían el cuerpo con natrón, una sal. La sal absorbía humedad durante semanas. Después, envolvían la piel con lino. Añadían amuletos entre las vendas protectoras. La máscara mostraba el rostro idealizado. Luego, colocaban la momia en ataúd.",
+  "format": {
+    "width": 540,
+    "height": 960,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "laboratorio",
+      "environment": "laboratory",
+      "fromWord": 0,
+      "toWord": 14,
+      "actors": [
+        {
+          "id": "nora",
+          "resource": "nora",
+          "x": 0.2,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "lab"
+        },
+        {
+          "id": "sami",
+          "resource": "sami",
+          "x": 0.7,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "lab"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mesa",
+          "resource": "table",
+          "x": 0.46,
+          "y": 0.58,
+          "scale": 1.1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "vasija",
+          "resource": "jar",
+          "x": 0.44,
+          "y": 0.5119,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        },
+        {
+          "id": "sal",
+          "resource": "salt",
+          "x": 0.52,
+          "y": 0.537,
+          "scale": 0.6,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        },
+        {
+          "id": "estante",
+          "resource": "shelf",
+          "x": 0.88,
+          "y": 0.6,
+          "scale": 0.9,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [
+        {
+          "id": "termino",
+          "text": "natrón",
+          "x": 0.5,
+          "y": 0.25,
+          "size": 0.06,
+          "purpose": "term",
+          "fromWord": 11,
+          "toWord": 14
+        }
+      ],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "abre",
+          "fromWord": 0,
+          "toWord": 5,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "establish the place and both people"
+        },
+        {
+          "id": "guarda",
+          "fromWord": 5,
+          "toWord": 11,
+          "type": "medium",
+          "angle": "level",
+          "move": "push",
+          "transition": "cut",
+          "focus": [
+            "sami"
+          ],
+          "purpose": "follow the jar being put aside"
+        },
+        {
+          "id": "sal",
+          "fromWord": 11,
+          "toWord": 14,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "sal"
+          ],
+          "purpose": "the salt is the subject"
+        }
+      ],
+      "actions": [
+        {
+          "id": "senala-organos",
+          "target": "nora",
+          "action": "point",
+          "when": {
+            "word": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "nora points at the vessel the organs go in",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 4
+          }
+        },
+        {
+          "id": "coge-vasija",
+          "target": "sami",
+          "action": "take",
+          "when": {
+            "word": 5,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.3,
+          "params": {
+            "object": "vasija"
+          },
+          "purpose": "illustrate",
+          "intent": "sami picks the jar up",
+          "illustrates": {
+            "fromWord": 4,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "guarda-vasija",
+          "target": "sami",
+          "action": "place",
+          "when": {
+            "word": 6,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "object": "vasija",
+            "x": 0.88,
+            "y": 0.5538
+          },
+          "purpose": "illustrate",
+          "intent": "the jar is put aside on the shelf",
+          "illustrates": {
+            "fromWord": 4,
+            "toWord": 8
+          }
+        },
+        {
+          "id": "coge-sal",
+          "target": "nora",
+          "action": "take",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "object": "sal"
+          },
+          "purpose": "emphasize",
+          "intent": "nora brings the salt",
+          "illustrates": {
+            "fromWord": 10,
+            "toWord": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "taller",
+      "environment": "workshop",
+      "fromWord": 14,
+      "toWord": 32,
+      "actors": [
+        {
+          "id": "nora",
+          "resource": "nora",
+          "x": 0.28,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "workshop"
+        },
+        {
+          "id": "sami",
+          "resource": "sami",
+          "x": 0.72,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "workshop"
+        }
+      ],
+      "objects": [
+        {
+          "id": "caja",
+          "resource": "crate",
+          "x": 0.5,
+          "y": 0.6,
+          "scale": 1.4,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "lino",
+          "resource": "linen",
+          "x": 0.45,
+          "y": 0.5347,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "caja",
+          "metaphor": null
+        },
+        {
+          "id": "amuleto",
+          "resource": "amulet",
+          "x": 0.56,
+          "y": 0.5324,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "caja",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [
+        {
+          "id": "secado",
+          "kind": "meter",
+          "x": 0.5,
+          "y": 0.3,
+          "width": 0.7,
+          "height": 0.25,
+          "size": 0.04,
+          "polarity": "good",
+          "nodes": [
+            {
+              "text": "Húmedo",
+              "word": 15,
+              "level": 0.9,
+              "side": null
+            },
+            {
+              "text": "Menos",
+              "word": 17,
+              "level": 0.5,
+              "side": null
+            },
+            {
+              "text": "Seco",
+              "word": 19,
+              "level": 0.1,
+              "side": null
+            }
+          ],
+          "toWord": 20
+        }
+      ],
+      "shots": [
+        {
+          "id": "absorbe",
+          "fromWord": 14,
+          "toWord": 20,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "the diagram carries the idea of drying"
+        },
+        {
+          "id": "envuelve",
+          "fromWord": 20,
+          "toWord": 26,
+          "type": "medium",
+          "angle": "level",
+          "move": "push",
+          "transition": "cut",
+          "focus": [
+            "nora"
+          ],
+          "purpose": "wrapping happens in the hands"
+        },
+        {
+          "id": "protege",
+          "fromWord": 26,
+          "toWord": 32,
+          "type": "medium",
+          "angle": "tilt-right",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "sami",
+            "nora"
+          ],
+          "purpose": "the amulet changes hands"
+        }
+      ],
+      "actions": [
+        {
+          "id": "humedad",
+          "target": "sami",
+          "action": "express",
+          "when": {
+            "word": 16,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "react",
+          "intent": "sami notices the drying",
+          "illustrates": {
+            "fromWord": 15,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "coge-lino",
+          "target": "nora",
+          "action": "take",
+          "when": {
+            "word": 21,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "object": "lino"
+          },
+          "purpose": "illustrate",
+          "intent": "nora lifts the linen",
+          "illustrates": {
+            "fromWord": 20,
+            "toWord": 24
+          }
+        },
+        {
+          "id": "envuelve",
+          "target": "lino",
+          "action": "rotate",
+          "when": {
+            "word": 22,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "angle": 40
+          },
+          "purpose": "metaphor",
+          "intent": "winding the linen",
+          "illustrates": {
+            "fromWord": 22,
+            "toWord": 25
+          }
+        },
+        {
+          "id": "deja-lino",
+          "target": "nora",
+          "action": "place",
+          "when": {
+            "word": 25,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "object": "lino",
+            "x": 0.45,
+            "y": 0.5347
+          },
+          "purpose": "illustrate",
+          "intent": "the wrapped linen goes back",
+          "illustrates": {
+            "fromWord": 24,
+            "toWord": 27
+          }
+        },
+        {
+          "id": "coge-amuleto",
+          "target": "sami",
+          "action": "take",
+          "when": {
+            "word": 27,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "object": "amuleto"
+          },
+          "purpose": "illustrate",
+          "intent": "sami takes the amulet",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 29
+          }
+        },
+        {
+          "id": "da-amuleto",
+          "target": "sami",
+          "action": "give",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "object": "amuleto",
+            "to": "nora"
+          },
+          "purpose": "illustrate",
+          "intent": "the amulet is added by the other person",
+          "illustrates": {
+            "fromWord": 29,
+            "toWord": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "camara",
+      "environment": "tomb",
+      "fromWord": 32,
+      "toWord": 44,
+      "actors": [
+        {
+          "id": "nora",
+          "resource": "nora",
+          "x": 0.22,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "expedition"
+        },
+        {
+          "id": "sami",
+          "resource": "sami",
+          "x": 0.6,
+          "y": 0.62,
+          "scale": 0.84,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "expedition"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mesa",
+          "resource": "table",
+          "x": 0.43,
+          "y": 0.6,
+          "scale": 0.9,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "estante",
+          "resource": "shelf",
+          "x": 0.88,
+          "y": 0.6,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "mascara",
+          "resource": "mask",
+          "x": 0.88,
+          "y": 0.5716,
+          "scale": 0.55,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "estante",
+          "metaphor": null
+        },
+        {
+          "id": "ataud",
+          "resource": "coffin",
+          "x": 0.72,
+          "y": 0.56,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "back",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [
+        {
+          "id": "orden",
+          "kind": "flow",
+          "x": 0.5,
+          "y": 0.3,
+          "width": 0.6,
+          "height": 0.3,
+          "size": 0.04,
+          "polarity": null,
+          "nodes": [
+            {
+              "text": "Máscara",
+              "word": 36,
+              "level": null,
+              "side": null
+            },
+            {
+              "text": "Momia",
+              "word": 41,
+              "level": null,
+              "side": null
+            },
+            {
+              "text": "Ataúd",
+              "word": 43,
+              "level": null,
+              "side": null
+            }
+          ],
+          "toWord": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "rostro",
+          "fromWord": 32,
+          "toWord": 36,
+          "type": "closeup",
+          "angle": "low",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "nora"
+          ],
+          "purpose": "the face of the mask is the idea"
+        },
+        {
+          "id": "traspaso",
+          "fromWord": 36,
+          "toWord": 40,
+          "type": "wide",
+          "angle": "level",
+          "move": "pull",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "the whole room, the mask travels"
+        },
+        {
+          "id": "final",
+          "fromWord": 40,
+          "toWord": 44,
+          "type": "medium",
+          "angle": "high",
+          "move": "push",
+          "transition": "glide",
+          "focus": [
+            "sami"
+          ],
+          "purpose": "final placement"
+        }
+      ],
+      "actions": [
+        {
+          "id": "coge-mascara",
+          "target": "nora",
+          "action": "take",
+          "when": {
+            "word": 33,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "object": "mascara"
+          },
+          "purpose": "illustrate",
+          "intent": "nora takes the mask",
+          "illustrates": {
+            "fromWord": 32,
+            "toWord": 36
+          }
+        },
+        {
+          "id": "pasa-mascara",
+          "target": "nora",
+          "action": "give",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "object": "mascara",
+            "to": "sami"
+          },
+          "purpose": "illustrate",
+          "intent": "the mask is passed on",
+          "illustrates": {
+            "fromWord": 35,
+            "toWord": 38
+          }
+        },
+        {
+          "id": "coloca-mascara",
+          "target": "sami",
+          "action": "place",
+          "when": {
+            "word": 39,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "object": "mascara",
+            "x": 0.43,
+            "y": 0.554
+          },
+          "purpose": "illustrate",
+          "intent": "the mask is put in place",
+          "illustrates": {
+            "fromWord": 38,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "contento",
+          "target": "sami",
+          "action": "express",
+          "when": {
+            "word": 42,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.15,
+          "params": {
+            "expression": "happy"
+          },
+          "purpose": "react",
+          "intent": "satisfied with the result",
+          "illustrates": {
+            "fromWord": 41,
+            "toWord": 44
+          }
+        },
+        {
+          "id": "destaca-ataud",
+          "target": "ataud",
+          "action": "pulse",
+          "when": {
+            "word": 43,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "scale": 1.08
+          },
+          "purpose": "emphasize",
+          "intent": "the coffin is the destination",
+          "illustrates": {
+            "fromWord": 41,
+            "toWord": 44
+          }
+        }
+      ]
+    }
+  ]
+}

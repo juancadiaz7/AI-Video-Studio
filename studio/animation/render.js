@@ -21,8 +21,10 @@ const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const { ROOT, replaceFile } = require('../core/fsx');
 const { evalTrack, normalizeTrack, fail } = require('./timeline');
 const { buildParticles, particleAt } = require('./particles');
+const { drawCharacter, actingAt } = require('../integrations/schu/acting');
+const { captionPages, drawCaptions } = require('../integrations/givemotion/captions');
 
-const LAYER_TYPES = new Set(['null', 'image', 'fill', 'vignette', 'light', 'cone', 'shadow', 'particles']);
+const LAYER_TYPES = new Set(['null', 'image', 'fill', 'vignette', 'light', 'cone', 'shadow', 'particles', 'character', 'captions', 'label', 'diagram']);
 const TRACK_KEYS = ['x', 'y', 'scale', 'scaleX', 'scaleY', 'rotation', 'opacity', 'r', 'length', 'widthStart', 'widthEnd', 'angle', 'rx', 'ry', 'strength', 'lit', 'rate'];
 const BLENDS = new Set(['source-over', 'lighter', 'multiply', 'screen', 'overlay']);
 const MAX_DURATION = 120, EPS = 1e-6;
@@ -61,6 +63,20 @@ function compileScene(spec) {
     L.from = L.from ?? 0; L.to = L.to ?? duration;
     if (!(L.to > L.from)) throw fail('ANIM_BAD_LAYER', `${where}: "to" must be greater than "from".`);
     for (const c of [L.color, ...(L.colors ?? [])]) if (typeof c === 'string') rgb(c);
+    if (L.type === 'character') {
+      if (!Array.isArray(L.cues ?? [])) throw fail('ANIM_BAD_LAYER', `${where}: cues must be an array.`);
+      let previous = -Infinity;
+      for (const cue of L.cues ?? []) { if (!Number.isFinite(cue.at) || cue.at < previous || cue.at < 0 || cue.at >= duration || cue.transition != null && !(cue.transition >= 0)) throw fail('ANIM_BAD_LAYER', `${where}: invalid acting cue.`); actingAt([cue], cue.at + 1); previous = cue.at; }
+    }
+    if (L.type === 'captions') {
+      if (!Array.isArray(L.words)) throw fail('ANIM_BAD_LAYER', `${where}: captions need measured words.`);
+      L._pages = captionPages(L.words, { maxWords: L.maxWords ?? 3 });
+    }
+    if (L.type === 'diagram') {
+      const need = { flow: 2, compare: 2, cycle: 3, meter: 1, barrier: 3 }[L.kind];
+      if (!need || !Array.isArray(L.nodes) || L.nodes.length < need || (L.kind === 'barrier' && L.nodes.length !== 3) || !(L.width > 0) || !(L.height > 0) || L.nodes.some(nd => typeof nd.text !== 'string' || !nd.text.trim() || !Number.isFinite(nd.at) || (L.kind === 'meter' && !(nd.level >= 0 && nd.level <= 1)))) throw fail('ANIM_BAD_LAYER', `${where}: invalid diagram (kind, nodes with text and "at", width, height).`);
+    }
+    if (L.type === 'label' && (typeof L.text !== 'string' || !L.text.trim() || L.text.length > 200 || !(L.fontSize > 0) || !(L.maxWidth > 0))) throw fail('ANIM_BAD_LAYER', `${where}: label needs text, fontSize and maxWidth.`);
     if (L.shading) { rgb(L.shading.dark ?? '#000000'); if (L.shading.rim) rgb(L.shading.rim.color); }
     return L;
   });
@@ -128,6 +144,73 @@ function radial(ctx, r, color, stops = [[0, 1], [0.4, 0.45], [1, 0]]) {
 
 const DRAW = {
   null() {},
+  character(ctx, scene, L, t, st) {
+    if (L.mask) { ctx.beginPath();ctx.roundRect(...L.mask);ctx.clip(); }
+    ctx.translate(st.x, st.y);ctx.rotate(evalTrack(L.rotation, t, 0) * Math.PI / 180);
+    const scale = evalTrack(L.scale, t, 1);ctx.scale(scale * (L.flipX ? -1 : 1), scale);
+    drawCharacter(ctx, { time: t, gaze:L.gaze, staged: L.staged, rear: L.rear, cues: L.cues, faceCues: L.faceCues, walk: L.walk, words: L.words, shirt: L.shirt, skin: L.skin, pants: L.pants, accessories: L.accessories, trim: L.trim });
+  },
+  /** Explanatory diagram revealed node by node at measured times (nodes[].at, seconds). */
+  diagram(ctx, scene, L, t, st) {
+    const ink = L.ink ?? '#17263D', accent = L.accent ?? '#66D9CC', warn = '#F07472', w = L.width, h = L.height, n = L.nodes.length, clamp01 = x => Math.max(0, Math.min(1, x));
+    const ease = x => 1 - (1 - clamp01(x)) ** 3, appear = node => ease((t - node.at) / 0.35), fs = L.fontSize ?? 30;
+    ctx.translate(st.x, st.y); ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    const box = (cx, cy, bw, bh, node, fill = '#FFFFFF', edge = ink) => {
+      const p = appear(node); if (p <= 0) return;
+      ctx.save(); ctx.translate(cx, cy); ctx.scale(0.85 + 0.15 * p, 0.85 + 0.15 * p); ctx.globalAlpha *= p;
+      ctx.fillStyle = fill; ctx.strokeStyle = edge; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(-bw / 2, -bh / 2, bw, bh, 14); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `bold ${fs}px Arial`;
+      ctx.font = `bold ${fs * Math.min(1, (bw - 18) / Math.max(1, ctx.measureText(node.text).width))}px Arial`; ctx.fillText(node.text, 0, 2); ctx.restore();
+    };
+    const arrow = (x1, y1, x2, y2, p, color = ink) => {
+      if (p <= 0) return; const x = x1 + (x2 - x1) * p, y = y1 + (y2 - y1) * p, a = Math.atan2(y2 - y1, x2 - x1);
+      ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x, y); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - Math.cos(a - 0.5) * 16, y - Math.sin(a - 0.5) * 16); ctx.lineTo(x - Math.cos(a + 0.5) * 16, y - Math.sin(a + 0.5) * 16); ctx.closePath(); ctx.fill();
+    };
+    if (L.kind === 'flow') {
+      const bh = Math.min(86, h / n * 0.66), step = n > 1 ? (h - bh) / (n - 1) : 0;
+      L.nodes.forEach((node, i) => { const y = -h / 2 + bh / 2 + i * step; box(0, y, w, bh, node, i === n - 1 ? accent : '#FFFFFF'); if (i) arrow(0, y - step + bh / 2 + 4, 0, y - bh / 2 - 4, appear(node)); });
+    } else if (L.kind === 'compare') {
+      const cols = [L.nodes.filter(x => x.side === 'left'), L.nodes.filter(x => x.side !== 'left')], bw = w / 2 - 14, rows = Math.max(...cols.map(c => c.length), 1), bh = Math.min(80, h / rows * 0.7), step = rows > 1 ? (h - bh) / (rows - 1) : 0;
+      cols.forEach((col, c) => col.forEach((node, i) => box((c ? 1 : -1) * (w / 4 + 1), -h / 2 + bh / 2 + i * step, bw, bh, node, c ? accent : '#FFFFFF')));
+    } else if (L.kind === 'cycle') {
+      const bw = w * 0.5, bh = 60, rx = w / 2 - bw / 2, ry = h / 2 - bh / 2, pos = L.nodes.map((_, i) => [Math.cos(-Math.PI / 2 + i * 2 * Math.PI / n) * rx, Math.sin(-Math.PI / 2 + i * 2 * Math.PI / n) * ry]);
+      L.nodes.forEach((node, i) => { const [x, y] = pos[i], [nx, ny] = pos[(i + 1) % n], d = Math.hypot(nx - x, ny - y) || 1, ux = (nx - x) / d, uy = (ny - y) / d, gap = Math.min(bh, d / 3);
+        if (i + 1 < n || L.closed !== false) arrow(x + ux * gap, y + uy * gap, nx - ux * gap, ny - uy * gap, appear(L.nodes[(i + 1) % n].at <= node.at ? node : L.nodes[(i + 1) % n])); });
+      L.nodes.forEach((node, i) => box(pos[i][0], pos[i][1], bw, bh, node, i === 0 ? accent : '#FFFFFF'));
+    } else if (L.kind === 'meter') {
+      let level = L.startLevel ?? 0, current = null, prev = level;
+      for (const node of L.nodes) { const p = ease((t - node.at) / 0.7); if (t >= node.at) { level = prev + (node.level - prev) * p; current = node; } prev = t >= node.at ? node.level : prev; }
+      const gw = w * 0.28, gx = -w / 2 + gw / 2;
+      ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = ink; ctx.lineWidth = 5; ctx.beginPath(); ctx.roundRect(gx - gw / 2, -h / 2, gw, h, 18); ctx.fill(); ctx.stroke();
+      ctx.save(); ctx.beginPath(); ctx.roundRect(gx - gw / 2 + 4, -h / 2 + 4, gw - 8, h - 8, 14); ctx.clip();
+      ctx.fillStyle = L.polarity === 'bad' ? warn : accent; ctx.fillRect(gx - gw / 2, h / 2 - h * clamp01(level), gw, h * clamp01(level)); ctx.restore();
+      if (current) box(w / 2 - (w - gw) / 2 + 8, h / 2 - h * clamp01(level), w - gw - 16, 70, current);
+    } else if (L.kind === 'barrier') {
+      const [threat, shield, target] = L.nodes, bh = 70, bw = w * 0.9, yT = -h / 2 + bh / 2, yS = 0, yG = h / 2 - bh / 2;
+      box(0, yG, bw, bh, target, accent); box(0, yT, bw, bh, threat, '#FFFFFF', warn);
+      const blocked = t >= shield.at, travel = ease((t - threat.at) / 0.9), stop = blocked ? 0.46 : 1;
+      arrow(0, yT + bh / 2 + 6, 0, yT + bh / 2 + 6 + (yG - yT - bh - 12) * Math.min(travel, stop) , 1, warn);
+      if (blocked) { const p = appear(shield); ctx.save(); ctx.globalAlpha *= p; ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = ink; ctx.lineWidth = 5; ctx.beginPath(); ctx.roundRect(-bw / 2, yS - 22, bw, 44, 10); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `bold ${fs * 0.9}px Arial`; ctx.fillText(shield.text, 0, yS + 2); ctx.restore(); }
+    }
+  },
+  label(ctx, scene, L, t, st) {
+    ctx.translate(st.x, st.y);const scale = evalTrack(L.scale, t, 1);ctx.scale(scale, scale);
+    ctx.textAlign = 'center';ctx.textBaseline = 'middle';ctx.fillStyle = L.color ?? '#17263D';
+    ctx.font = `bold ${L.fontSize}px Arial`;
+    const size = L.fontSize * Math.min(1, L.maxWidth / Math.max(1, ctx.measureText(L.text).width));
+    if (L.timer) {
+      ctx.save();ctx.scale(size,size);
+      ctx.fillStyle='#132237';ctx.strokeStyle='#91E6D7';ctx.lineWidth=.07;
+      ctx.beginPath();ctx.roundRect(-2.55,-.84,5.1,1.68,.36);ctx.fill();ctx.stroke();
+      ctx.beginPath();ctx.arc(-1.72,0,.49,0,Math.PI*2);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-1.88,-.61);ctx.lineTo(-1.56,-.61);ctx.moveTo(-1.72,-.34);ctx.lineTo(-1.72,0);ctx.lineTo(-1.48,.1);ctx.stroke();
+      ctx.restore();ctx.translate(size*.5,0);
+    }
+    ctx.font = `bold ${size}px Arial`;ctx.fillText(L.text, 0, 0);
+  },
+  captions(ctx, scene, L, t) { drawCaptions(ctx, L._pages, t, { width: scene.W, height: scene.H, ...(L.captionStyle ?? {}) }); },
   image(ctx, scene, L, t, st, assets) {
     const img = assets[L.src], cover = L.fit === 'cover';
     const base = cover ? Math.max(scene.W / img.width, scene.H / img.height) * (L.overscan ?? 1) : L.height / img.height;
@@ -189,7 +272,7 @@ const DRAW = {
     }
   },
 };
-const SCREEN_SPACE = new Set(['fill', 'vignette']);
+const SCREEN_SPACE = new Set(['fill', 'vignette', 'captions']);
 const DEFAULT_BLEND = { light: 'lighter', cone: 'lighter', particles: 'lighter' };
 
 /** Opens a scene for drawing: frame(t) paints into `ctx`. Assets are decoded once. */
@@ -207,7 +290,7 @@ async function createAnimator(spec) {
       if (st.opacity <= 0.002) continue;
       ctx.save();
       ctx.globalAlpha = st.opacity; ctx.globalCompositeOperation = L.blend ?? DEFAULT_BLEND[L.type] ?? 'source-over';
-      if (!SCREEN_SPACE.has(L.type)) applyCamera(ctx, cam, L.depth ?? 1, scene.W, scene.H);
+      if (!SCREEN_SPACE.has(L.type) && !L.screen) applyCamera(ctx, cam, L.depth ?? 1, scene.W, scene.H);
       DRAW[L.type](ctx, scene, L, t, st, assets);
       ctx.restore();
     }

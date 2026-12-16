@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+<defs>
+<linearGradient id="wall" x2="1" y2="1"><stop stop-color="#58798A"/><stop offset=".58" stop-color="#38536A"/><stop offset="1" stop-color="#1D3047"/></linearGradient>
+<linearGradient id="floor" x2="0" y2="1"><stop stop-color="#34495A"/><stop offset="1" stop-color="#19283C"/></linearGradient>
+<linearGradient id="mirror" x2="1" y2="1"><stop stop-color="#B8D3D7"/><stop offset=".5" stop-color="#7197A7"/><stop offset="1" stop-color="#334C66"/></linearGradient>
+</defs>
+<path fill="url(#wall)" d="M0 0h540v960H0z"/>
+<path fill="#547788" opacity=".38" d="M0 160h540v437H0z"/>
+<path stroke="#425F71" stroke-width="2" opacity=".7" d="M0 250h540M0 340h540M0 430h540M0 520h540M0 610h540M90 160v540M180 160v540M270 160v540M360 160v540M450 160v540"/>
+<path fill="#20354A" d="M0 130h540v46H183L0 456Z" opacity=".55"/>
+<path fill="url(#floor)" d="M0 642h540v318H0z"/>
+<path d="M0 653h540M0 744h540M0 850h540M64 653l-64 307M248 653l-12 307M434 653l80 307" stroke="#101E31" stroke-width="5" opacity=".68"/>
+<path d="M0 636h540v18H0z" fill="#17283D"/>
+<rect x="218" y="234" width="226" height="22" rx="8" fill="#18374E"/><rect x="228" y="237" width="206" height="12" rx="6" fill="#C5D8D8" stroke="none"/>
+<path d="M30 326h109" stroke-width="10"/><path fill="#28495F" d="M42 321h82v188H42z"/><path stroke="#639395" d="M44 490h77"/>
+<path d="M38 511h92v14H38z" fill="#15263A" stroke="none"/>
+<path fill="#15263A" d="M220 633h320v190H220z"/><path fill="#7793A2" d="M212 617h328v24H212z"/>
+<path d="M252 577h205q-8 43-50 43H302q-42 0-50-43z" fill="#B5CDCE"/>
+<path d="M341 575v-19q0-24 24-10v12" fill="none" stroke-width="11"/><path d="M341 575v-19q0-24 24-10v12" fill="none" stroke="#92B4BC" stroke-width="5"/>
+<rect x="470" y="562" width="34" height="54" rx="7" fill="#57ADA9"/><path d="M487 561v-12h14" fill="none"/>
+<path d="M238 667h283v123H238z" fill="#30495C"/><path d="M350 685h55" stroke-width="9"/>
+<path d="M208 824h332v22H208z" fill="#101E31" stroke="none"/>
+<ellipse cx="371" cy="646" rx="205" ry="20" fill="#0B1422" opacity=".27"/>
+</svg>

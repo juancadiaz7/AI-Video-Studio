@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ffmpeg } = require('../core/ffmpeg');
-const { writeJson } = require('../core/fsx');
+const { writeJson, readJson, sha256File } = require('../core/fsx');
 const { StudioError } = require('../core/errors');
 
 const frameCeil = (t, fps) => Math.ceil(t * fps - 1e-6) / fps;
@@ -23,6 +23,12 @@ function validatePhrases(phrases) {
 }
 
 function fileTimeline(project, inspect) {
+  if (project.narration.alignment) {
+    const record = readJson(project.narration.alignment);
+    if (record.audioHash && record.audioHash !== inspect.sourceSha256) throw new StudioError('NARRATION_ALIGNMENT', 'Alignment was prepared for different audio bytes.');
+    const timeline = require('../core/continuous-narration').continuousTimeline({ ...project, narration: { ...project.narration, tts: { ...project.narration.tts, leadIn: 0, tail: project.narration.analysis.tail } } }, { audio: project.narration.file, duration: inspect.decodedDuration, words: record.words.map(w => ({ text: w.text, offset: w.start, duration: w.end - w.start })) });
+    return { ...timeline, sourceSha256: inspect.sourceSha256, decodedDuration: inspect.decodedDuration };
+  }
   const groups = project.scenes.map(s => s.narration.phrases), texts = groups.flat(), speech = inspect.speech;
   if (speech.length !== texts.length) {
     throw new StudioError('NARRATION_SEGMENTATION', `The recording has ${speech.length} pause-delimited speech intervals but the project lists ${texts.length} phrases.`, {
@@ -51,6 +57,7 @@ function sentencePhrases(text, words, sceneIndex) {
 }
 
 function ttsTimeline(project, tts) {
+  if (tts.mode === 'continuous') return require('../core/continuous-narration').continuousTimeline(project, tts.narration);
   const cfg = project.narration.tts, fps = project.format.fps, fixed = project.timing.mode === 'fixed';
   const byId = Object.fromEntries(tts.scenes.map(s => [s.id, s]));
   const scenes = [], phrases = [], words = [];
@@ -95,6 +102,20 @@ async function buildNarrationTrack(project, timeline, work) {
     // Preserve the supplied voice. Reset timestamps and pad by sample count rather than by presentation time.
     await ffmpeg(['-i', project.narration.file, '-af', `aresample=48000,asetpts=N/SR/TB,apad=whole_len=${samples},atrim=end_sample=${samples},asetpts=N/SR/TB`, '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', out]);
   } else if (project.narration.provider === 'tts') {
+    if (timeline.mode === 'continuous') {
+      if (timeline.recording.gaps?.length) {
+        const {audio,leadIn,gaps}=timeline.recording;
+        const {stdout}=await ffmpeg(['-i',audio,'-ar','48000','-ac','2','-f','s16le','pipe:1'],{capture:true});
+        const raw=work('continuous-padded.pcm');
+        fs.writeFileSync(raw,insertSilence(stdout,gaps));
+        await ffmpeg(['-f','s16le','-ar','48000','-ac','2','-i',raw,'-af',
+          `adelay=${Math.round(leadIn*48000)}S:all=1,apad=whole_len=${samples},atrim=end_sample=${samples}`,'-c:a','pcm_s16le',out]);
+        return;
+      }
+      // Decode the single take once. No per-shot adelay/apad/atempo/concat operations.
+      await ffmpeg(['-i', timeline.recording.audio, '-af', `aresample=48000,adelay=${Math.round(timeline.recording.leadIn * 1000)}:all=1,apad=whole_len=${samples},atrim=end_sample=${samples},asetpts=N/SR/TB`, '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', out]);
+      return;
+    }
     const lead = Math.round(project.narration.tts.leadIn * 1000), list = [];
     for (const [i, s] of timeline.scenes.entries()) {
       const part = work(`narration-${i}.wav`), n = Math.round((s.end - s.start) * 48000);
@@ -112,8 +133,43 @@ async function buildNarrationTrack(project, timeline, work) {
   }
 }
 
+function insertSilence(pcm,gaps) {
+  const parts=[];
+  let cursor=0;
+  for (const {sourceSample,samples} of gaps) {
+    const end=sourceSample*4;
+    if (end<cursor || end>pcm.length) throw new Error('Dramatic pause outside decoded take.');
+    parts.push(pcm.subarray(cursor,end),Buffer.alloc(samples*4));
+    cursor=end;
+  }
+  return Buffer.concat([...parts,pcm.subarray(cursor)]);
+}
+
+function storyOf(project) {
+  return project.production?.engine === 'catalog' ? readJson(path.resolve(project.meta.dir, project.production.storyboard)) : null;
+}
+
+/** Splices an archived clip over quoted words of the single take. Only the stored take changes; the cache stays untouched. */
+async function repriseTake(project, tts, work) {
+  const cues = storyOf(project)?.performance?.reprise ?? [];
+  if (!cues.length || tts.mode !== 'continuous') return tts;
+  const { replaceQuote } = require('../catalog/reprise'), { restoreWords } = require('../core/performance');
+  const text = project.scenes.map(s => s.narration.text).join(' ').normalize('NFC').replace(/\s+/gu, ' ').trim();
+  const { stdout } = await ffmpeg(['-i', tts.narration.audio, '-ar', '48000', '-ac', '2', '-f', 's16le', 'pipe:1'], { capture: true });
+  const aligned = restoreWords(tts.narration.words, text);
+  if (!aligned?.length) throw new StudioError('NARRATION_ALIGNMENT', 'The archived clip needs exact word timings for the complete text.');
+  let take = { ...tts.narration, words: aligned }, pcm = stdout;
+  for (const cue of [...cues].sort((a, b) => a.word - b.word)) ({ pcm, take } = replaceQuote(cue, text, take, pcm));
+  const raw = work('reprise.pcm'), wav = work('reprise.wav');
+  fs.writeFileSync(raw, pcm);
+  await ffmpeg(['-f', 's16le', '-ar', '48000', '-ac', '2', '-i', raw, '-c:a', 'pcm_s16le', wav]);
+  fs.rmSync(raw, { force: true });
+  return { ...tts, narration: { ...take, duration: pcm.length / 4 / 48000, audio: wav } };
+}
+
 module.exports = {
-  id: 'narration.sync', version: 1, title: 'Synchronise narration and scenes',
+  insertSilence,
+  id: 'narration.sync', version: 3, title: 'Synchronise narration and scenes',
   description: 'Produces timeline.json (scene boundaries, phrases, words) and the full-length narration track.',
   permissions: ['fs:read-work', 'fs:write-work'], cost: 'local',
   deps: ['audio.inspect', 'tts.synthesize'],
@@ -122,11 +178,14 @@ module.exports = {
     narration: { provider: project.narration.provider, tail: project.narration.analysis.tail, tts: project.narration.provider === 'tts' ? project.narration.tts : null },
     timing: project.timing, fps: project.format.fps,
     scenes: project.scenes.map(s => ({ id: s.id, name: s.name, duration: s.duration, narration: s.narration })),
+    ...(project.narration.alignment ? { alignment: sha256File(project.narration.alignment) } : {}),
+    ...(storyOf(project)?.performance?.reprise ? { reprise: storyOf(project).performance.reprise, repriseCode: sha256File(path.join(__dirname, '../catalog/reprise.js')) } : {}),
   }),
   outputs: ({ work }) => [work('timeline.json'), work('narration.wav')],
   async run({ project, work, result, log }) {
     const provider = project.narration.provider;
-    const timeline = provider === 'file' ? fileTimeline(project, result('audio.inspect')) : provider === 'tts' ? ttsTimeline(project, result('tts.synthesize')) : fixedTimeline(project);
+    const tts = provider === 'tts' ? await repriseTake(project, result('tts.synthesize'), work) : null;
+    const timeline = provider === 'file' ? fileTimeline(project, result('audio.inspect')) : provider === 'tts' ? ttsTimeline(project, tts) : fixedTimeline(project);
     timeline.provider = provider; timeline.fps = project.format.fps; timeline.voice = 'narration.wav';
     for (const s of timeline.scenes) if (s.end - s.start < project.timing.minSceneDuration) log(`  Warning: scene ${s.id} lasts only ${(s.end - s.start).toFixed(2)} s`);
     await buildNarrationTrack(project, timeline, work);

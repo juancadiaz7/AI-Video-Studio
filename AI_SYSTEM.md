@@ -87,10 +87,16 @@ El coste por vídeo es la suma de `costs` por `projectId`. La calidad del result
 - El PNG transparente solo está garantizado con modelos `gpt-image-*`; con otros se pide opaco y el manifiesto lo refleja (`transparent: false`).
 - El modelo solo devuelve datos validados por esquema; nunca ejecuta comandos. Pendiente: selección multi-proveedor por tarea, intérprete de instrucciones y consumo de los manifiestos por el motor de animación por capas.
 
-## Qué no se hará todavía
+## Inteligencia editorial de guiones
+
+La rúbrica v2 añade entretenimiento, curiosidad, ritmo, claridad y calidad del desenlace: la coherencia no basta. Se exige 4/5 en entretenimiento, originalidad, curiosidad y desenlace. `la-vida-recordada-v2` conserva el rechazo humano y los hashes del original como referencia negativa permanente, sin modificar sus artefactos. Las guías de arte piden cartoon 2D minimalista y expresivo. La modalidad de voz continua deja las pausas a la narración íntegra; los cortes visuales no insertan acotaciones ni llamadas TTS. La demo local y las adaptaciones selectivas se describen en [docs/editorial-audiovisual.md](docs/editorial-audiovisual.md).
+
+`studio/editorial/` aplica tres etapas estructuradas: narración completa, evaluación y storyboard literal compatible con `produce`. Reutiliza el proveedor y sesiones de coste existentes; las guías activas adaptan conocimiento MIT de ManimVox y animation-skills, con originales, licencias y hashes conservados. Una biblioteca versionada distingue ejemplos aprobados/rechazados de fuentes factuales. `la-vida-recordada` es el benchmark negativo indicado por el usuario, sin modificar su original. Las evaluaciones y su aprobación quedan ligadas por hashes a texto, referencias y prompts. Promptfoo se prepara aparte, con proveedor local de coste cero, sin alterar Node ni dependencias del motor. Controles locales y un crítico LLM no equivalen a verificación factual ni a calidad audiovisual demostrada. Ver [docs/editorial.md](docs/editorial.md).
 
 ## Análisis editorial de tendencias
 
 `trends analyze` reutiliza `openai-text` y `createSession` para clasificar metadatos por lotes, agrupar temas y proponer diez ideas en español para cartoon 2D. No envía estadísticas al modelo ni calcula puntuaciones de rendimiento. Prompts versionados, respuestas estructuradas y referencias comprobadas evitan que el modelo ejecute acciones o invente URLs. Muestra un plan gratuito sin `--allow-spend`; los costes, incluso los de fallos facturados, siguen el guardián existente. Los informes y las respuestas cacheadas tienen retención ligada a las fuentes, separada de la caché creativa. Ver [docs/trends.md](docs/trends.md), incluidas las limitaciones de retención externa y revisión editorial. No se modifica la hoja de ruta oficial.
+
+## Qué no se hará todavía
 
 Sistemas multiagente, *fine-tuning*, embeddings o pgvector e infraestructura distribuida. Se reconsiderarán cuando haya datos que lo justifiquen; por ejemplo, embeddings cuando la búsqueda de memorias por texto deje de ser suficiente.

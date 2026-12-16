@@ -1,0 +1,7 @@
+# Componentes reutilizados
+
+- **GiveMotion**, MIT, © 2026 Leonardo Grigorio and givemotion contributors. Se adapta la paginación equilibrada de `blocks/captions.html` a Canvas y ASS; se reutilizan las zonas seguras y el protocolo de fotogramas de lectura y transiciones para composición y revisión. Se excluyen sus recetas de glow, GSAP, navegador y servicios externos.
+- **Schu Video Generator**, MIT, © 2026 joaopauloschuler. Port selectivo a JavaScript de tablas de poses/expresiones y del solucionador de extremidades de dos segmentos (`poses.py`, `limbs.py`); adaptación local de parpadeo y actuación. Los gestos se combinan con expresiones, respiración y apertura de boca por palabras medidas; no se afirma sincronía fonética. No se integra Python, Manim, modelos, música, fuentes ni activos de terceros.
+- **Motion Canvas**, MIT, © 2022 motion-canvas. Se reutiliza su plantilla de proyecto 2D para un paquete opcional separado. El adaptador exporta datos/escenas para el editor; el motor principal conserva Node y dependencias y no instala Motion Canvas automáticamente.
+
+`provenance.json` fija commits, URLs y SHA-256 de los originales archivados. Las licencias completas y avisos adicionales se conservan en cada directorio. Estos originales son referencias de procedencia, no scripts que la aplicación ejecute. Los módulos activos son las adaptaciones revisadas de `../givemotion` y `../schu`. La presencia de recomendaciones de herramientas o subagentes en documentos archivados no las convierte en instrucciones activas.

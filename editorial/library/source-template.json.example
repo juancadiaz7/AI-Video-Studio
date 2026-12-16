@@ -1,0 +1,10 @@
+{
+  "id": "fuente-primaria-identificador",
+  "kind": "source",
+  "quality": "reference",
+  "version": 1,
+  "title": "Título de la fuente",
+  "url": "https://example.org/documento",
+  "evidence": "Contenido comprobado por el curador que respalda la afirmación; el enlace aislado no basta.",
+  "review": { "authority": "user", "scope": "factual-source", "note": "Indicar aquí fecha, sección y limitaciones de lo verificado." }
+}

@@ -1,0 +1,743 @@
+{
+  "prompt": {
+    "version": "verbatim-storyboard-v1",
+    "requestHash": "3d1784d1a87cae48f1a9727adf365a39559994fb1f05a5e016417cfe1d745b10",
+    "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+  },
+  "data": {
+    "direction": {
+      "medium": "Ilustración cartoon 2D minimalista, con contornos limpios, formas geométricas y fondos de profundidad sencilla.",
+      "visualDevice": "Una sala de archivo donde cada frasco abre una experiencia y el recorrido avanza desde recuerdos familiares hacia el último instante.",
+      "continuityMotif": "Frascos de vidrio con una pequeña línea dorada en el borde; el frasco sin fecha refleja la sala y a Ada.",
+      "openingFrame": "Plano amplio simétrico de la sala oscura; Ada, pequeña ante estantes de frascos, sostiene uno que brilla tenuemente.",
+      "closingFrame": "Primer plano de Ada cerrando los ojos; en el reflejo de un frasco reaparece la sala del encuadre inicial, preparada para comenzar de nuevo.",
+      "motionRules": "Movimientos lentos y motivados: acercarse al abrir un frasco, alejarse al revelar la sala completa y paneos para seguir la mirada de Ada. Mantener la geografía de los estantes y reservar el tercio inferior para subtítulos."
+    },
+    "storyboard": {
+      "title": "El último recuerdo: la sala de los frascos",
+      "musicMood": "mystery",
+      "style": {
+        "look": "Cartoon 2D minimalista con línea oscura uniforme, sombras planas suaves, textura sutil de papel y luz cálida contenida en los recuerdos; sala de archivo de aire atemporal, composición clara y pocos detalles por plano.",
+        "palette": [
+          "#172333",
+          "#E8D9B8",
+          "#C88B54",
+          "#8FA6A1",
+          "#D9B76E"
+        ]
+      },
+      "entities": [
+        {
+          "id": "ada",
+          "description": "Ada adulta, piel morena clara, pelo oscuro corto y ligeramente ondulado, chaqueta azul petróleo sencilla y pantalón oscuro; rasgos y ropa constantes."
+        },
+        {
+          "id": "leo",
+          "description": "Leo adulto joven, piel clara, pelo castaño rizado y camisa ocre lisa; aspecto sencillo y constante en el recuerdo de su encuentro."
+        },
+        {
+          "id": "frasco-sin-fecha",
+          "description": "Frasco de vidrio transparente, algo más alto que los demás, sin etiqueta, con una línea dorada fina en el borde y reflejos azulados."
+        }
+      ],
+      "beats": [
+        {
+          "narration": "Tu vida ya está escrita.",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "Ada contempla estantes repletos de frascos etiquetados, mientras uno destaca iluminado ante ella.",
+          "elements": [
+            "Ada",
+            "estantes",
+            "frascos",
+            "luz dorada"
+          ],
+          "emotion": "intrigante",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.52,
+          "focusY": 0.38,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "mysterious",
+            "intonation": "suspended",
+            "pause": "short",
+            "emphasis": [
+              "escrita"
+            ]
+          }
+        },
+        {
+          "narration": "Al menos, eso cree Ada cuando encuentra",
+          "seconds": 3.1,
+          "shotType": "medium",
+          "visual": "Ada, sorprendida, descubre una abertura entre estantes y mira hacia la sala oculta.",
+          "elements": [
+            "Ada",
+            "estantes",
+            "abertura",
+            "sala"
+          ],
+          "emotion": "descubrimiento cauteloso",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pan-right",
+          "focusX": 0.6,
+          "focusY": 0.4,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "curious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "Ada"
+            ]
+          }
+        },
+        {
+          "narration": "una sala llena de frascos, cada uno",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "La sala aparece abarrotada de frascos ordenados en estantes que alcanzan la pared.",
+          "elements": [
+            "sala",
+            "frascos",
+            "estantes",
+            "pared"
+          ],
+          "emotion": "asombro silencioso",
+          "entities": [],
+          "camera": "pull-out",
+          "focusX": 0.5,
+          "focusY": 0.37,
+          "transition": "cut",
+          "effect": "dust",
+          "delivery": {
+            "emotion": "amazed",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "frascos"
+            ]
+          }
+        },
+        {
+          "narration": "marcado con una fecha de su vida.",
+          "seconds": 3.1,
+          "shotType": "detail",
+          "visual": "Primer plano de una etiqueta fechada entre muchos frascos alineados en madera oscura.",
+          "elements": [
+            "etiqueta",
+            "fecha",
+            "frasco",
+            "estante"
+          ],
+          "emotion": "inquietud",
+          "entities": [],
+          "camera": "push-in",
+          "focusX": 0.47,
+          "focusY": 0.42,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "intrigued",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "fecha"
+            ]
+          }
+        },
+        {
+          "narration": "Al abrirlos, no ve imágenes: vuelve a sentir",
+          "seconds": 3.1,
+          "shotType": "close-up",
+          "visual": "Ada abre un frasco y una luz envolvente transforma el vidrio en recuerdos sensoriales.",
+          "elements": [
+            "Ada",
+            "frasco",
+            "luz",
+            "recuerdos"
+          ],
+          "emotion": "extrañeza íntima",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.5,
+          "focusY": 0.36,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "mysterious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "sentir"
+            ]
+          }
+        },
+        {
+          "narration": "cada momento. Su primer día de escuela.",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "La niña Ada cruza la entrada escolar con mochila pequeña mientras adultos la saludan.",
+          "elements": [
+            "Ada niña",
+            "escuela",
+            "mochila",
+            "adultos"
+          ],
+          "emotion": "ternura nostálgica",
+          "entities": [],
+          "camera": "pan-left",
+          "focusX": 0.48,
+          "focusY": 0.39,
+          "transition": "fade",
+          "effect": "none",
+          "delivery": {
+            "emotion": "warm",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "escuela"
+            ]
+          }
+        },
+        {
+          "narration": "Una discusión que aún le duele.",
+          "seconds": 3.1,
+          "shotType": "over-the-shoulder",
+          "visual": "Ada adulta recuerda una discusión tensa frente a otra persona, separadas por una mesa.",
+          "elements": [
+            "Ada",
+            "interlocutor",
+            "mesa",
+            "vaso"
+          ],
+          "emotion": "dolor contenido",
+          "entities": [
+            "ada"
+          ],
+          "camera": "hold",
+          "focusX": 0.54,
+          "focusY": 0.38,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "serious",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "duele"
+            ]
+          }
+        },
+        {
+          "narration": "La tarde en que conoció a Leo.",
+          "seconds": 3.1,
+          "shotType": "medium",
+          "visual": "Ada y Leo se encuentran junto a una ventana iluminada por el sol de tarde.",
+          "elements": [
+            "Ada",
+            "Leo",
+            "ventana",
+            "luz vespertina"
+          ],
+          "emotion": "calidez nostálgica",
+          "entities": [
+            "ada",
+            "leo"
+          ],
+          "camera": "pan-right",
+          "focusX": 0.52,
+          "focusY": 0.4,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "warm",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "Leo"
+            ]
+          }
+        },
+        {
+          "narration": "En la puerta, una inscripción establece la regla:",
+          "seconds": 3.1,
+          "shotType": "low-angle",
+          "visual": "Ada alza la vista hacia una inscripción tallada sobre la puerta de la sala.",
+          "elements": [
+            "Ada",
+            "puerta",
+            "inscripción",
+            "piedra"
+          ],
+          "emotion": "solemnidad",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.5,
+          "focusY": 0.32,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "serious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "regla"
+            ]
+          }
+        },
+        {
+          "narration": "ningún recuerdo puede cambiarse; solo puede ser visitado.",
+          "seconds": 3.1,
+          "shotType": "diagram",
+          "visual": "Un recuerdo aparece tras vidrio intacto; Ada lo observa sin poder tocar su escena.",
+          "elements": [
+            "recuerdo",
+            "vidrio",
+            "Ada",
+            "escena"
+          ],
+          "emotion": "limitación serena",
+          "entities": [
+            "ada"
+          ],
+          "camera": "hold",
+          "focusX": 0.5,
+          "focusY": 0.39,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "thoughtful",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "visitado"
+            ]
+          }
+        },
+        {
+          "narration": "Ada busca el frasco del día siguiente, pero no existe.",
+          "seconds": 3.1,
+          "shotType": "medium",
+          "visual": "Ada recorre etiquetas consecutivas y encuentra un hueco vacío donde debería seguir la serie.",
+          "elements": [
+            "Ada",
+            "etiquetas",
+            "hueco",
+            "estante"
+          ],
+          "emotion": "desasosiego",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pan-left",
+          "focusX": 0.56,
+          "focusY": 0.4,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "curious",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "no existe"
+            ]
+          }
+        },
+        {
+          "narration": "En su lugar, encuentra uno sin fecha, con su nombre.",
+          "seconds": 3.1,
+          "shotType": "close-up",
+          "visual": "El frasco sin etiqueta refleja a Ada mientras una pequeña placa lleva su nombre.",
+          "elements": [
+            "frasco sin fecha",
+            "reflejo",
+            "Ada",
+            "placa"
+          ],
+          "emotion": "reconocimiento inquietante",
+          "entities": [
+            "ada",
+            "frasco-sin-fecha"
+          ],
+          "camera": "push-in",
+          "focusX": 0.5,
+          "focusY": 0.37,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "surprised",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "nombre"
+            ]
+          }
+        },
+        {
+          "narration": "Al abrirlo, se ve a sí misma en esa sala,",
+          "seconds": 3.1,
+          "shotType": "over-the-shoulder",
+          "visual": "Desde detrás de Ada, el vidrio muestra otra Ada dentro de la misma sala.",
+          "elements": [
+            "Ada",
+            "frasco",
+            "reflejo",
+            "estantes"
+          ],
+          "emotion": "vértigo",
+          "entities": [
+            "ada",
+            "frasco-sin-fecha"
+          ],
+          "camera": "push-in",
+          "focusX": 0.53,
+          "focusY": 0.38,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "mysterious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "sí misma"
+            ]
+          }
+        },
+        {
+          "narration": "muchos años después, colocando el mismo frasco.",
+          "seconds": 3.1,
+          "shotType": "detail",
+          "visual": "La Ada reflejada, de rostro más maduro, coloca el frasco idéntico sobre el estante.",
+          "elements": [
+            "Ada mayor",
+            "frasco",
+            "estante",
+            "reflejo"
+          ],
+          "emotion": "revelación inquietante",
+          "entities": [
+            "ada",
+            "frasco-sin-fecha"
+          ],
+          "camera": "hold",
+          "focusX": 0.5,
+          "focusY": 0.4,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "amazed",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "mismo frasco"
+            ]
+          }
+        },
+        {
+          "narration": "Entonces comprende: no está descubriendo el futuro.",
+          "seconds": 3.1,
+          "shotType": "close-up",
+          "visual": "Ada aparta la mirada del frasco y comprende que el reflejo pertenece a su pasado.",
+          "elements": [
+            "Ada",
+            "frasco",
+            "reflejo",
+            "estante"
+          ],
+          "emotion": "claridad súbita",
+          "entities": [
+            "ada",
+            "frasco-sin-fecha"
+          ],
+          "camera": "push-in",
+          "focusX": 0.46,
+          "focusY": 0.35,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "thoughtful",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "comprende"
+            ]
+          }
+        },
+        {
+          "narration": "Está repasando su vida desde el último instante,",
+          "seconds": 3.1,
+          "shotType": "aerial",
+          "visual": "La sala y sus filas de frascos forman un recorrido circular alrededor de Ada.",
+          "elements": [
+            "Ada",
+            "sala",
+            "frascos",
+            "recorrido"
+          ],
+          "emotion": "asombro reflexivo",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pull-out",
+          "focusX": 0.5,
+          "focusY": 0.36,
+          "transition": "cut",
+          "effect": "dust",
+          "delivery": {
+            "emotion": "amazed",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "último instante"
+            ]
+          }
+        },
+        {
+          "narration": "y cada recuerdo la conduce al momento",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "Puntos de luz recorren los estantes y convergen en Ada junto a la entrada.",
+          "elements": [
+            "luces",
+            "estantes",
+            "Ada",
+            "entrada"
+          ],
+          "emotion": "inevitabilidad",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pan-right",
+          "focusX": 0.51,
+          "focusY": 0.39,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "mysterious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "conduce"
+            ]
+          }
+        },
+        {
+          "narration": "en que empezó a recordarla.",
+          "seconds": 3.1,
+          "shotType": "close-up",
+          "visual": "Ada sostiene el primer frasco que abrió, idéntico al del inicio de su recorrido.",
+          "elements": [
+            "Ada",
+            "frasco inicial",
+            "manos",
+            "estante"
+          ],
+          "emotion": "reconocimiento melancólico",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.5,
+          "focusY": 0.39,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "thoughtful",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "empezó"
+            ]
+          }
+        },
+        {
+          "narration": "Pero queda una última pregunta: ¿quién ha guardado los frascos?",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "Ada observa los estantes completos, buscando en el silencio quién preparó aquel archivo.",
+          "elements": [
+            "Ada",
+            "estantes",
+            "frascos",
+            "sala"
+          ],
+          "emotion": "suspense",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pull-out",
+          "focusX": 0.5,
+          "focusY": 0.38,
+          "transition": "cut",
+          "effect": "dust",
+          "delivery": {
+            "emotion": "suspenseful",
+            "intonation": "rising",
+            "pause": "short",
+            "emphasis": [
+              "quién"
+            ]
+          }
+        },
+        {
+          "narration": "En el fondo del recipiente vacío, Ada encuentra",
+          "seconds": 3.1,
+          "shotType": "top-down",
+          "visual": "Desde arriba, Ada inclina el recipiente vacío y descubre una nota doblada dentro.",
+          "elements": [
+            "Ada",
+            "recipiente",
+            "nota",
+            "mesa"
+          ],
+          "emotion": "expectación",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.49,
+          "focusY": 0.37,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "curious",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "nota"
+            ]
+          }
+        },
+        {
+          "narration": "una nota escrita con su letra: «Los guardé",
+          "seconds": 3.1,
+          "shotType": "detail",
+          "visual": "La letra reconocible de Ada aparece sobre papel envejecido, sostenido junto al frasco vacío.",
+          "elements": [
+            "nota",
+            "letra",
+            "Ada",
+            "frasco vacío"
+          ],
+          "emotion": "revelación íntima",
+          "entities": [
+            "ada"
+          ],
+          "camera": "hold",
+          "focusX": 0.5,
+          "focusY": 0.4,
+          "transition": "cut",
+          "effect": "none",
+          "delivery": {
+            "emotion": "surprised",
+            "intonation": "suspended",
+            "pause": "none",
+            "emphasis": [
+              "Los guardé"
+            ]
+          }
+        },
+        {
+          "narration": "para que, al volver, supieras que esta vida fue tuya».",
+          "seconds": 3.1,
+          "shotType": "close-up",
+          "visual": "Ada lee la nota y reconoce su propia escritura mientras los frascos brillan alrededor.",
+          "elements": [
+            "Ada",
+            "nota",
+            "frascos",
+            "luz"
+          ],
+          "emotion": "consuelo y asombro",
+          "entities": [
+            "ada"
+          ],
+          "camera": "push-in",
+          "focusX": 0.48,
+          "focusY": 0.37,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "warm",
+            "intonation": "falling",
+            "pause": "long",
+            "emphasis": [
+              "tuya"
+            ]
+          }
+        },
+        {
+          "narration": "La sala se apaga. Ada cierra los ojos.",
+          "seconds": 3.1,
+          "shotType": "silhouette",
+          "visual": "Las luces de los estantes desaparecen una a una mientras Ada cierra lentamente los ojos.",
+          "elements": [
+            "Ada",
+            "estantes",
+            "oscuridad",
+            "frascos"
+          ],
+          "emotion": "quietud",
+          "entities": [
+            "ada"
+          ],
+          "camera": "pull-out",
+          "focusX": 0.5,
+          "focusY": 0.39,
+          "transition": "fade",
+          "effect": "none",
+          "delivery": {
+            "emotion": "serious",
+            "intonation": "falling",
+            "pause": "short",
+            "emphasis": [
+              "apaga"
+            ]
+          }
+        },
+        {
+          "narration": "Y recuerda el principio.",
+          "seconds": 3.1,
+          "shotType": "wide",
+          "visual": "El encuadre vuelve a la sala inicial; Ada sostiene el frasco y el reflejo sugiere otro comienzo.",
+          "elements": [
+            "Ada",
+            "sala",
+            "frasco",
+            "reflejo"
+          ],
+          "emotion": "cierre circular",
+          "entities": [
+            "ada",
+            "frasco-sin-fecha"
+          ],
+          "camera": "hold",
+          "focusX": 0.5,
+          "focusY": 0.38,
+          "transition": "cut",
+          "effect": "glow",
+          "delivery": {
+            "emotion": "thoughtful",
+            "intonation": "falling",
+            "pause": "long",
+            "emphasis": [
+              "principio"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

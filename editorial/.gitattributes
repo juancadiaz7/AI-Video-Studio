@@ -1,0 +1,3 @@
+* text eol=lf
+# Preserve upstream bytes: provenance hashes include original line endings.
+vendor/** -text

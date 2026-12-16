@@ -45,6 +45,14 @@ Investigación de temas: `trends research|top|status` (YouTube Data API) y `tren
 3. Skills generativas: ideas, guion, storyboard (genera `scenes` y `components` válidos), personajes y consistencia visual.
 4. Integración del primer proveedor de imagen de pago, solo con autorización y precio configurado.
 
+### Producción autónoma desde Markdown 🟡
+
+- ✅ Importación por episodio, separación entre narración aprobada e instrucciones, pausas, crítica narrativa, inventario de recursos, dirección de storyboard v2, continuidad de serie y validación con reparación acotada.
+- ✅ Reutiliza el proveedor LLM, caché, contabilidad, guardián de presupuesto, catálogo, TTS y producción existentes; incluye un modo `--dry-run` sin llamadas.
+- ✅ Pruebas simuladas de fidelidad de narración y continuidad con Reflejo Parte 1; la narración definitiva de Parte 2 coincide palabra por palabra y conserva sus anclajes temporales.
+- ✅ Suite completa: `npm test` (239 correctas, 1 prueba de Supabase live omitida por falta de credenciales de integración).
+- ⬜ Pendiente: demostración audiovisual de extremo a extremo desde Markdown con autorización explícita; no se ha hecho ninguna llamada externa como parte de esta implementación.
+
 ## Fase E: Documentación 🟡 (continua)
 
 README, CLAUDE, ARCHITECTURE, ROADMAP, DECISIONS, AI_SYSTEM y SKILLS. Se actualizan en cada fase.

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "name": "manimvox",
+      "repository": "https://github.com/LaplacianAI/manimvox",
+      "commit": "7effb3c16bc924d8736538c435597c3dfd165612",
+      "license": "MIT",
+      "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "56fd265bbaeae15e52012a04a24adb05b222d5f88aac7314fc026992ab69e03b",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/LICENSE"
+        },
+        {
+          "path": "skills/manimvox-creative/references/brief.md",
+          "sha256": "6dce2e832041c950ae6095464ff46cb5a7a429975f4076ceb759e61fbe6ff73e",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/brief.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/direction.md",
+          "sha256": "908d3abbc34356c60990dd794b9604620aa75c30dbfed42f21d4232d2ba9f2f3",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/direction.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/facts.md",
+          "sha256": "61b4aec205a809f4d924294de530932c5a55a5caf4a3efe1c387e2a108022a25",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/facts.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/narration.md",
+          "sha256": "43726ec3854c719150556b33cfd3c6d9d49356ce36e15d523b65105b074125f7",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/narration.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/script.md",
+          "sha256": "a26ebbae01c68023df18b7d243e415b8d9293d0486f0878ccca1bfc6122f6cac",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/script.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/story.md",
+          "sha256": "657323437362af6fbac51fa23082bbb65aeeca9602aa7e92f5b3717fa84c6cff",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/story.md"
+        },
+        {
+          "path": "skills/manimvox-creative/references/theming.md",
+          "sha256": "a9639f99fd4a4133634518af3d897ad8247145505ff531fff4d9fe758803df10",
+          "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/theming.md"
+        }
+      ]
+    },
+    {
+      "name": "animation-skills",
+      "repository": "https://github.com/Hmzbo/animation-skills",
+      "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
+      "license": "MIT",
+      "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+          "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/LICENSE"
+        },
+        {
+          "path": "skills/oss/manim/LICENSE",
+          "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+          "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/LICENSE"
+        },
+        {
+          "path": "skills/oss/manim/SKILL.md",
+          "sha256": "7c44eb2491156426678551e562d0f275191a7129a70f7621cc5e504009c45410",
+          "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/SKILL.md"
+        },
+        {
+          "path": "skills/oss/manim/references/creative-direction.md",
+          "sha256": "ecf58774fd1c40b98601707b66e4c39f4d56b9ef45780db2bbc357d4a28b66ee",
+          "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/references/creative-direction.md"
+        }
+      ]
+    }
+  ]
+}

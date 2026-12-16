@@ -1,0 +1,17 @@
+{
+  "id": "editorial-demo-local",
+  "title": "¿Saldrías volando? Cinco segundos sin gravedad",
+  "description": "Demostración técnica con una toma de voz existente, personajes articulados y composición vectorial minimalista. Se conserva el audio y el texto del experimento mental del proyecto original.",
+  "audioRecord": ".studio/cache/steps/gravedad-cinco-segundos/tts.synthesize.json",
+  "audioScene": "giro",
+  "format": { "width": 540, "height": 960, "fps": 30 },
+  "cuts": [6.30, 10.97],
+  "acting": [
+    { "at": 0, "pose": "waving", "expression": "happy" },
+    { "at": 2.12, "pose": "pointing", "expression": "neutral" },
+    { "at": 6.30, "pose": "shrug", "expression": "surprised" },
+    { "at": 8.55, "pose": "thinking", "expression": "thinking" },
+    { "at": 10.97, "pose": "pointing", "expression": "happy" }
+  ],
+  "apiBudgetEur": 0
+}

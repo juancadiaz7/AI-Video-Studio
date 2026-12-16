@@ -1,0 +1,20 @@
+description: "Calibración editorial local: controles de contrato y evidencia, sin llamadas LLM"
+prompts:
+  - "{{referenceId}}"
+providers:
+  - id: file://./provider.cjs
+tests:
+  - description: "Referencia rechazada por el usuario: la-vida-recordada"
+    vars:
+      referenceId: la-vida-recordada
+    assert:
+      - type: javascript
+        value: JSON.parse(output).passed === false
+      - type: javascript
+        value: JSON.parse(output).errors.some(e => e.code === 'factualCare')
+  - description: "Ejemplo sintético con causalidad, cierre y ficción explícita"
+    vars:
+      referenceId: el-puente-de-papel
+    assert:
+      - type: javascript
+        value: JSON.parse(output).passed === true

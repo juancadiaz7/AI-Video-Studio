@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "workflowVersion": "narration-review-storyboard-v1",
+  "createdAt": "2026-12-15T17:50:06.485Z",
+  "updatedAt": "2026-12-15T18:17:25.368Z",
+  "input": {
+    "idea": "¿Y si toda tu vida ya hubiera ocurrido y solamente estuvieras recordándola? Historia filosófica original con misterio, paradojas temporales, metáforas visuales y un giro final inesperado. Cartoon 2D minimalista, sin introducciones innecesarias.",
+    "seconds": 75,
+    "language": "es-ES",
+    "genre": "fiction",
+    "model": "gpt-6-luna",
+    "referenceIds": [
+      "el-puente-de-papel",
+      "la-vida-recordada"
+    ]
+  },
+  "inputHash": "f5a360ceb26a1a5347fd4934adb32bb0f26b499347f2a7bbd68d9aac60637ed5",
+  "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+  "references": [
+    {
+      "id": "el-puente-de-papel",
+      "version": 1,
+      "quality": "approved",
+      "kind": "example",
+      "hash": "5d08638580859fb0a9eb81a9eb2923a3239a2e897ec7c852c7e86d0aa2454427",
+      "review": {
+        "authority": "implementation-fixture",
+        "scope": "synthetic-editorial-example",
+        "note": "Ejemplo original de calibración, revisado para los criterios de esta iteración. No es aprobación del usuario para producir ni una fuente factual."
+      }
+    },
+    {
+      "id": "la-vida-recordada",
+      "version": 1,
+      "quality": "rejected",
+      "kind": "example",
+      "hash": "e272e379b565fa2528fbb42996b2f33fe025c06c7f33189c96610f1ed8e45dad",
+      "review": {
+        "authority": "user",
+        "scope": "editorial-benchmark",
+        "note": "El propietario indic? que este guion es una referencia de baja calidad. Se conserva sin modificar el original."
+      }
+    }
+  ],
+  "knowledgeHash": "dfc3e548c0cc63d59ff3b33310f6b60c6e98a5c8200087a8a9d1518a8720053a",
+  "upstream": {
+    "version": 1,
+    "packages": [
+      {
+        "name": "manimvox",
+        "repository": "https://github.com/LaplacianAI/manimvox",
+        "commit": "7effb3c16bc924d8736538c435597c3dfd165612",
+        "license": "MIT",
+        "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "56fd265bbaeae15e52012a04a24adb05b222d5f88aac7314fc026992ab69e03b",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/LICENSE"
+          },
+          {
+            "path": "skills/manimvox-creative/references/brief.md",
+            "sha256": "6dce2e832041c950ae6095464ff46cb5a7a429975f4076ceb759e61fbe6ff73e",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/brief.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/direction.md",
+            "sha256": "908d3abbc34356c60990dd794b9604620aa75c30dbfed42f21d4232d2ba9f2f3",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/direction.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/facts.md",
+            "sha256": "61b4aec205a809f4d924294de530932c5a55a5caf4a3efe1c387e2a108022a25",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/facts.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/narration.md",
+            "sha256": "43726ec3854c719150556b33cfd3c6d9d49356ce36e15d523b65105b074125f7",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/narration.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/script.md",
+            "sha256": "a26ebbae01c68023df18b7d243e415b8d9293d0486f0878ccca1bfc6122f6cac",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/script.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/story.md",
+            "sha256": "657323437362af6fbac51fa23082bbb65aeeca9602aa7e92f5b3717fa84c6cff",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/story.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/theming.md",
+            "sha256": "a9639f99fd4a4133634518af3d897ad8247145505ff531fff4d9fe758803df10",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/theming.md"
+          }
+        ]
+      },
+      {
+        "name": "animation-skills",
+        "repository": "https://github.com/Hmzbo/animation-skills",
+        "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
+        "license": "MIT",
+        "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/LICENSE"
+          },
+          {
+            "path": "skills/oss/manim/LICENSE",
+            "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/LICENSE"
+          },
+          {
+            "path": "skills/oss/manim/SKILL.md",
+            "sha256": "7c44eb2491156426678551e562d0f275191a7129a70f7621cc5e504009c45410",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/SKILL.md"
+          },
+          {
+            "path": "skills/oss/manim/references/creative-direction.md",
+            "sha256": "ecf58774fd1c40b98601707b66e4c39f4d56b9ef45780db2bbc357d4a28b66ee",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/references/creative-direction.md"
+          }
+        ]
+      }
+    ]
+  },
+  "promptVersions": {
+    "narration": "narration-first-v1",
+    "evaluation": "narrative-review-v2",
+    "storyboard": "verbatim-storyboard-v1"
+  },
+  "promptHash": "e73bd353937881a3981a357a72e7d07f964e9dda005abff0806bb2692be6264d",
+  "stages": [
+    {
+      "stage": "narration",
+      "prompt": {
+        "version": "narration-first-v1",
+        "requestHash": "bb1550a937c60887c726e5bab9493a4733c27511df0bf206548f79cf4f5bbb1b",
+        "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+      },
+      "inputHash": "676a62e8ecbea13e861469492bcfe736eb7e66216f1ca3b3d03f7cf33d5acfc2",
+      "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+      "at": "2026-12-15T17:50:06.490Z",
+      "status": "succeeded",
+      "outputHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+      "model": "gpt-6-luna",
+      "cached": false,
+      "tokens": {
+        "tokensIn": 1339,
+        "tokensOut": 877,
+        "cachedIn": 0,
+        "reasoningOut": 420
+      },
+      "costEur": 0.0005723999999999999,
+      "runId": "script-2026-12-15T17-50-06-496Z-a0a7c5"
+    },
+    {
+      "stage": "evaluation",
+      "prompt": {
+        "version": "narrative-review-v2",
+        "requestHash": "9cd65cedfccdec4fd08a4f40f9654eb3abc287ca8e9355e48ff09496985dc14a",
+        "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+      },
+      "inputHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+      "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+      "at": "2026-12-15T18:09:19.141Z",
+      "status": "succeeded",
+      "outputHash": "b005f3f4ed70377ecbf67863b8ddc950ba48bbf16ec1bbcf962c60568c4109f8",
+      "model": "gpt-6-luna",
+      "cached": false,
+      "tokens": {
+        "tokensIn": 1713,
+        "tokensOut": 617,
+        "cachedIn": 0,
+        "reasoningOut": 272
+      },
+      "costEur": 0.0004798,
+      "runId": "script-2026-12-15T18-09-19-144Z-b7eac0"
+    },
+    {
+      "stage": "storyboard",
+      "prompt": {
+        "version": "verbatim-storyboard-v1",
+        "requestHash": "3d1784d1a87cae48f1a9727adf365a39559994fb1f05a5e016417cfe1d745b10",
+        "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+      },
+      "inputHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+      "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+      "at": "2026-12-15T18:10:16.418Z",
+      "status": "succeeded",
+      "outputHash": "7c22117f26600474b4be0e47df415e8b346868559c1e2aee405e757767a3be0d",
+      "model": "gpt-6-luna",
+      "cached": false,
+      "tokens": {
+        "tokensIn": 2460,
+        "tokensOut": 4023,
+        "cachedIn": 0,
+        "reasoningOut": 490
+      },
+      "costEur": 0.0022575,
+      "runId": "script-2026-12-15T18-10-16-424Z-37bfc5"
+    },
+    {
+      "stage": "storyboard",
+      "prompt": {
+        "version": "verbatim-storyboard-v1",
+        "requestHash": "3d1784d1a87cae48f1a9727adf365a39559994fb1f05a5e016417cfe1d745b10",
+        "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+      },
+      "inputHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+      "referenceHash": "223ea32e91e019e55a9b42a176324595639223fbc824552ce660e80e9939d6a9",
+      "at": "2026-12-15T18:17:25.216Z",
+      "status": "succeeded",
+      "outputHash": "7c22117f26600474b4be0e47df415e8b346868559c1e2aee405e757767a3be0d",
+      "model": "gpt-6-luna",
+      "cached": true,
+      "tokens": {
+        "tokensIn": 2460,
+        "tokensOut": 4023,
+        "cachedIn": 0,
+        "reasoningOut": 490
+      },
+      "costEur": 0,
+      "runId": "script-2026-12-15T18-17-25-240Z-75abf8"
+    }
+  ],
+  "status": "ready",
+  "evaluationHash": "e8eaf286a78c2f5100b838d6de1d5f684ecd409e43f2558bb323725b1071508b",
+  "narrationHash": "58b8e96d677dcb1a21edfaf4f09f07b50707e71fed3ac0e5fec56e96d0b15502",
+  "storyboardHash": "b3d406aa1a7549024899b9912647906ef97f0018cbd1409b085af5b6e0538229",
+  "directionHash": "851fa2a2a39ac0f3cb896d7b2ee6ea1be1a46e156df70a43c10541b229bb0979",
+  "approval": {
+    "approvedAt": "2026-12-15T18:19:39.459Z",
+    "bundleHash": "cd849cab5e1490ff62b59be3474f96c011850c614b402bbdff39be4018d67d1c",
+    "authority": "user-cli"
+  }
+}

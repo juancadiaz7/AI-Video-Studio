@@ -9,8 +9,10 @@
  *   node studio/cli.js store status | store sync | store backfill [--dry-run]
  *   node studio/cli.js ai flow <project> --brief="..." [--expressions=a,b] [--allow-spend]
  *   node studio/cli.js animate <project>/<scene> [--frame=<seconds>]   (2D layered animation)
- *   node studio/cli.js produce "<topic>" | --storyboard=<file.json> [--id=] [--budget=EUR] [--seconds=52] [--voice=] [--voice-model=] [--only=2,9] [--allow-spend] [--dry-run] [--plan-only]
- *   node studio/cli.js script draft "<idea>" | show <id> | approve <id> | produce <id>   (script + storyboard first, production after approval)
+ *   node studio/cli.js produce "<topic>" | --storyboard=<file.json> [--id=] [--budget=EUR] [--seconds=52] [--voice=] [--voice-model=] [--only=2,9] [--loudnorm] [--allow-spend] [--dry-run] [--plan-only]
+ *   node studio/cli.js script draft "<idea>" | show/evaluate/storyboard/approve/produce <id> | references   (narration -> review -> storyboard)
+ *   node studio/cli.js catalog context | schema | validate <storyboard.json>   (contract v2 for the director)
+ *   node studio/cli.js editorial demo | backends | diagnose <project> | review <video.mp4> | export-motion-canvas <scene.json>
  *   node studio/cli.js ai models      (free GET /v1/models/{id} access check)
  *   node studio/cli.js trends research | top | status | analyze [--json] [--offline]
  *   node studio/cli.js youtube auth | status | channel | videos [--limit] | publish <project|file.mp4> [--apply]
@@ -25,7 +27,7 @@ const { readJson } = require('./core/fsx');
 const { toStudioError } = require('./core/errors');
 
 // Options that always take a value: accepted as "--id=x" and as "--id x". A missing value is an error, never silently `true`.
-const VALUE_FLAGS = new Set(['only', 'storyboard', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic']);
+const VALUE_FLAGS = new Set(['only', 'storyboard', 'document', 'episode', 'series', 'recording', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre']);
 function parseArgs(argv) {
   const args = { _: [], flags: {} };
   for (let i = 0; i < argv.length; i++) {
@@ -43,7 +45,7 @@ function parseArgs(argv) {
 const list = v => (typeof v === 'string' ? v.split(',').map(s => s.trim()).filter(Boolean) : undefined);
 const table = rows => console.table(rows);
 
-const KNOWN_FLAGS = new Set(['only', 'storyboard', 'preview', 'force', 'asr', 'allow-spend', 'offline', 'dry-run', 'apply', 'json', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'plan-only', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic']);
+const KNOWN_FLAGS = new Set(['only', 'storyboard', 'document', 'episode', 'series', 'recording', 'preview', 'force', 'asr', 'allow-spend', 'offline', 'dry-run', 'apply', 'json', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'loudnorm', 'plan-only', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre']);
 
 async function main(argv = process.argv.slice(2)) {
   const { _: positional, flags } = parseArgs(argv);
@@ -161,47 +163,42 @@ async function main(argv = process.argv.slice(2)) {
     }
     case 'produce': {
       const storyboard = typeof flags.storyboard === 'string' ? flags.storyboard : undefined;
-      if ((!ref && !storyboard) || positional.length > 2 || (flags.storyboard !== undefined && !storyboard)) throw Object.assign(new Error('Usage: produce "<topic>" | --storyboard=<file.json> [--id=<slug>] [--budget=<EUR>] [--seconds=52] [--language=es-ES] [--tts=elevenlabs|edge] [--voice=<id|name>] [--voice-model=<model>] [--only=2,9,17] [--allow-spend] [--dry-run] [--plan-only] [--offline] (quote the topic)'), { code: 'CLI_USAGE' });
+      const document = typeof flags.document === 'string' ? flags.document : undefined;
+      if ((!ref && !storyboard && !document) || positional.length > 2 || (flags.storyboard !== undefined && !storyboard) || (flags.document !== undefined && !document) || (document && (ref || storyboard)) || (!document && (flags.episode !== undefined || flags.series !== undefined || flags.recording !== undefined))) throw Object.assign(new Error('Usage: produce --document=<ruta.md> [--episode=2] [--series=reflejo] [--references=id,id] [--recording=id] [--id=<slug>] [--budget=<EUR>] [--allow-spend|--offline|--dry-run] [--loudnorm] | produce "<topic>" | --storyboard=<file.json>'), { code: 'CLI_USAGE' });
       const num = v => (v === undefined ? undefined : Number(v));
       const strFlag = v => (typeof v === 'string' ? v : undefined);
       const only = flags.only === undefined ? undefined : String(flags.only).split(',').map(s => s.trim()).filter(Boolean).map(Number);
       const res = await require('./ai/produce').produce({
-        topic: ref, storyboard, only, id: strFlag(flags.id), budget: num(flags.budget), seconds: num(flags.seconds), language: strFlag(flags.language), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']),
-        allowSpend: Boolean(flags['allow-spend']), dryRun: Boolean(flags['dry-run']), planOnly: Boolean(flags['plan-only']), offline: Boolean(flags.offline), log: m => console.log(m),
+        topic: ref, storyboard, document, episode: num(flags.episode), series: strFlag(flags.series), recording: strFlag(flags.recording), referenceIds: list(flags.references), only, id: strFlag(flags.id), budget: num(flags.budget), seconds: num(flags.seconds), language: strFlag(flags.language), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']), model: strFlag(flags.model),
+        allowSpend: Boolean(flags['allow-spend']), dryRun: Boolean(flags['dry-run']), planOnly: Boolean(flags['plan-only']), offline: Boolean(flags.offline), loudnorm: Boolean(flags.loudnorm), log: m => console.log(m),
       });
-      if (res.dryRun) console.log(`\nDry run: estimated €${res.estimateEur.toFixed(4)} of €${res.budget}. Nothing was billed.`);
+      if (res.status === 'planned') console.log(`\nEditorial plan [${res.id}]: ${res.approvedNarration ? 'approved narration preserved' : 'narration to be drafted'} · ${res.words ?? 'estimated'} words · up to ${res.maximumTextCalls} text calls · estimated €${res.estimateEur?.toFixed(4) ?? 'unknown'}. No provider calls or rendering performed.`);
+      else if (res.status === 'needs_revision') console.log(`\nEditorial review needs revision [${res.id}]. Narration: ${res.narration} · Evaluation: ${res.evaluation}. Video was not produced.`);
+      else if (res.status === 'ready') console.log(`\nEditorial planning complete [${res.id}] · ${res.words} words · €${res.costEur?.toFixed(4) ?? '0.0000'} editorial cost.\nEditable storyboard: ${res.storyboard}\nProduce later with: node studio/cli.js produce --storyboard="${res.storyboard}" --id=${res.id} --budget=${num(flags.budget) ?? 1} --allow-spend --loudnorm`);
+      else if (res.dryRun) console.log(`\nDry run: estimated €${res.estimateEur.toFixed(4)} of €${res.budget}. Nothing was billed.`);
+      else if (res.catalogHash) console.log(`\nVideo: ${res.output}\n${res.backend} · €${res.costEur.toFixed(4)} · ${res.sceneFile}`);
       else if (res.only) console.log(`\nTest illustrations for beats ${res.only.join(', ')} ready in .studio/ai/${res.id}/ (€${res.costEur.toFixed(4)} spent). Review them, then run again without --only.`);
       else if (res.planOnly) console.log(`\nPlan and illustrations ready (€${res.costEur.toFixed(4)} spent): ${res.projectFile}\nContinue with: node studio/cli.js run ${res.id} --allow-spend`);
       else console.log(`\nVideo: ${res.output}\n${res.verification.duration.toFixed(1)} s · ${res.verification.width}x${res.verification.height} · total cost €${res.costEur.toFixed(4)} · report: output/${res.id}/produccion.json`);
       return;
     }
     case 'script': {
-      const [, sub, arg] = positional, S = require('./ai/script');
-      const usage = 'Usage: script draft "<idea>" [--id=<slug>] [--seconds=75] [--language=es-ES] [--budget=<EUR>] [--allow-spend] [--dry-run] [--force] | script show <id> [--budget=<EUR>] [--tts=] | script approve <id> | script produce <id> [--budget=<EUR>] [--tts=] [--voice=] [--allow-spend] [--dry-run]';
-      if (!['draft', 'show', 'approve', 'produce'].includes(sub) || !arg || positional.length > 3) throw Object.assign(new Error(usage), { code: 'CLI_USAGE' });
-      const num = v => (v === undefined ? undefined : Number(v)), strFlag = v => (typeof v === 'string' ? v : undefined);
-      const log = m => console.log(m);
-      if (sub === 'draft') {
-        const res = await S.draft({ idea: arg, id: strFlag(flags.id), seconds: num(flags.seconds), language: strFlag(flags.language), budget: num(flags.budget), allowSpend: Boolean(flags['allow-spend']), dryRun: Boolean(flags['dry-run']), force: Boolean(flags.force), offline: Boolean(flags.offline), log });
-        if (!res.dryRun) console.log(`\nScript saved (€${res.costEur.toFixed(4)}): ${res.file}\nReview: node studio/cli.js script show ${res.id}\nEdit the file by hand if you want changes, then: node studio/cli.js script approve ${res.id}`);
-      } else if (sub === 'show') await S.show(arg, { budget: num(flags.budget), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']), language: strFlag(flags.language) });
-      else if (sub === 'approve') {
-        const res = S.approve(arg);
-        console.log(`Approved "${res.title}" (${res.beats} scenes, ~${res.seconds} s).\nProduce it with: node studio/cli.js script produce ${res.id} --allow-spend`);
-      } else {
-        const res = await S.produceApproved(arg, { budget: num(flags.budget), language: strFlag(flags.language), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']), only: flags.only === undefined ? undefined : String(flags.only).split(',').map(s => s.trim()).filter(Boolean).map(Number), allowSpend: Boolean(flags['allow-spend']), dryRun: Boolean(flags['dry-run']), planOnly: Boolean(flags['plan-only']), offline: Boolean(flags.offline), log });
-        if (res.dryRun) console.log(`\nDry run: estimated €${res.estimateEur.toFixed(4)} of €${res.budget}. Nothing was billed.`);
-        else if (res.planOnly || res.only) console.log(`\nIllustrations ready (€${res.costEur.toFixed(4)} spent): ${res.projectFile}`);
-        else console.log(`\nVideo: ${res.output}\n${res.verification.duration.toFixed(1)} s · total cost €${res.costEur.toFixed(4)}`);
-      }
-      return;
+      return require('./editorial/cli').runScriptCommand({ positional, flags });
+    }
+    case 'editorial': return require('./editorial/local-cli').runLocalEditorial({ positional, flags });
+    case 'catalog': {
+      const sub = positional[1];
+      if (sub === 'context') return console.log(JSON.stringify(require('./catalog').catalogContext(), null, 2));
+      if (sub === 'schema') return console.log(JSON.stringify(require('./catalog/schema').structured(require('./catalog/schema').STORY_SCHEMA_V2), null, 2));
+      if (sub === 'validate' && positional[2]) { const { validateStory } = require('./catalog/compiler'); const r = validateStory(JSON.parse(require('fs').readFileSync(positional[2], 'utf8'))); return console.log(`Valid: ${r.words} words, ${r.warnings?.length ?? 0} warnings.`); }
+      throw Object.assign(new Error('Usage: catalog context | catalog schema | catalog validate <storyboard.json>'), { code: 'CLI_USAGE' });
     }
     case 'runs':
       table(getStore().all('runs').filter(r => !ref || r.projectId === ref).sort((a, b) => a.startedAt.localeCompare(b.startedAt)).slice(-20)
         .map(r => ({ run: r.runId, project: r.projectId, status: r.status, seconds: +(r.durationMs / 1000).toFixed(1), executed: r.steps.filter(s => s.status === 'ran').length, eur: r.costEur, error: r.error?.code ?? '' })));
       return;
     default:
-      console.log(require('fs').readFileSync(__filename, 'utf8').split('\n').slice(3, 16).map(l => l.replace(/^ \* ?/, '')).join('\n'));
+      console.log(require('fs').readFileSync(__filename, 'utf8').split('\n').slice(3, 17).map(l => l.replace(/^ \* ?/, '')).join('\n'));
   }
 }
 

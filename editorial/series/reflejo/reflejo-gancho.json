@@ -1,0 +1,251 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "reflejo-gancho",
+  "title": "¿Y si tu reflejo se retrasara 2 segundos? (Parte 1/2)",
+  "language": "es",
+  "narration": "Anoche descubrí que mi reflejo se mueve... dos segundos después que yo.",
+  "format": {
+    "width": 540,
+    "height": 960,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "espera",
+      "environment": "bathroom",
+      "fromWord": 0,
+      "toWord": 8,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alzar la palma y sostenerla frente al cristal.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 8
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 0,
+          "toWord": 8,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "Ambas manos y el borde del espejo en el mismo plano."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "text": "2 SEGUNDOS",
+            "fromWord": 7,
+            "toWord": 8,
+            "x": 0.5,
+            "y": 0.17,
+            "size": 0.086,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": []
+      }
+    },
+    {
+      "id": "reaccion",
+      "environment": "bathroom",
+      "fromWord": 8,
+      "toWord": 12,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.49,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "raised",
+          "expression": "worried"
+        }
+      ],
+      "objects": [],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 8,
+            "edge": "start",
+            "offset": 0.22
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "react",
+          "intent": "Ojos abiertos al ver la copia.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 12
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 9,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Baja la mano lentamente.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 12
+          }
+        },
+        {
+          "id": "cue-2",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Asimila lo que acaba de ver.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 12
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 8,
+          "toWord": 12,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Contraplano del rostro al entender el retraso."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": []
+      }
+    }
+  ],
+  "score": {
+    "humHz": 50,
+    "ticks": [
+      {
+        "word": 1,
+        "edge": "start",
+        "offset": 0
+      },
+      {
+        "word": 3,
+        "edge": "start",
+        "offset": 0.1
+      },
+      {
+        "word": 5,
+        "edge": "start",
+        "offset": 0
+      }
+    ],
+    "silence": [
+      {
+        "beforeWord": 8,
+        "seconds": 0.56
+      }
+    ]
+  }
+}

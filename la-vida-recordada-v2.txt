@@ -1,0 +1,61 @@
+﻿
+"El último recuerdo" [la-vida-recordada-v2] · ready
+
+Narration:
+Tu vida ya está escrita. Al menos, eso cree Ada cuando encuentra una sala llena de frascos, cada uno marcado con una fecha de su vida. Al abrirlos, no ve imágenes: vuelve a sentir cada momento. Su primer día de escuela. Una discusión que aún le duele. La tarde en que conoció a Leo. En la puerta, una inscripción establece la regla: ningún recuerdo puede cambiarse; solo puede ser visitado. Ada busca el frasco del día siguiente, pero no existe. En su lugar, encuentra uno sin fecha, con su nombre. Al abrirlo, se ve a sí misma en esa sala, muchos años después, colocando el mismo frasco. Entonces comprende: no está descubriendo el futuro. Está repasando su vida desde el último instante, y cada recuerdo la conduce al momento en que empezó a recordarla. Pero queda una última pregunta: ¿quién ha guardado los frascos? En el fondo del recipiente vacío, Ada encuentra una nota escrita con su letra: «Los guardé para que, al volver, supieras que esta vida fue tuya». La sala se apaga. Ada cierra los ojos. Y recuerda el principio.
+
+Editorial: passed · narration-review-storyboard-v1 · references: el-puente-de-papel@1, la-vida-recordada@1
+  [warning/fluency] “El recipiente vacío” no tiene un referente inequívoco: puede aludir al último frasco, al frasco sin fecha o a otro recipiente. La duda puede hacer que el público se detenga justo antes de la revelación. «En el fondo del recipiente vacío, Ada encuentra una nota escrita con su letra» → Aclara en la narración a qué frasco o recipiente se refiere, conservando la revelación y el ritmo del cierre.
+Review: La narración plantea con claridad el misterio de una vida recordada desde el final y lo resuelve con una revelación emocional que conecta el archivo con Ada. La lógica circular funciona como recurso fantástico; queda una pequeña ambigüedad sobre qué recipiente contiene la nota.
+Art direction: Ilustración cartoon 2D minimalista, con contornos limpios, formas geométricas y fondos de profundidad sencilla.
+Continuity: Frascos de vidrio con una pequeña línea dorada en el borde; el frasco sin fecha refleja la sala y a Ada.
+   1. Tu vida ya está escrita.
+      [wide/push-in] Ada contempla estantes repletos de frascos etiquetados, mientras uno destaca iluminado ante ella.
+   2. Al menos, eso cree Ada cuando encuentra
+      [medium/pan-right] Ada, sorprendida, descubre una abertura entre estantes y mira hacia la sala oculta.
+   3. una sala llena de frascos, cada uno
+      [wide/pull-out] La sala aparece abarrotada de frascos ordenados en estantes que alcanzan la pared.
+   4. marcado con una fecha de su vida.
+      [detail/push-in] Primer plano de una etiqueta fechada entre muchos frascos alineados en madera oscura.
+   5. Al abrirlos, no ve imágenes: vuelve a sentir
+      [close-up/push-in] Ada abre un frasco y una luz envolvente transforma el vidrio en recuerdos sensoriales.
+   6. cada momento. Su primer día de escuela.
+      [wide/pan-left] La niña Ada cruza la entrada escolar con mochila pequeña mientras adultos la saludan.
+   7. Una discusión que aún le duele.
+      [over-the-shoulder/hold] Ada adulta recuerda una discusión tensa frente a otra persona, separadas por una mesa.
+   8. La tarde en que conoció a Leo.
+      [medium/pan-right] Ada y Leo se encuentran junto a una ventana iluminada por el sol de tarde.
+   9. En la puerta, una inscripción establece la regla:
+      [low-angle/push-in] Ada alza la vista hacia una inscripción tallada sobre la puerta de la sala.
+  10. ningún recuerdo puede cambiarse; solo puede ser visitado.
+      [diagram/hold] Un recuerdo aparece tras vidrio intacto; Ada lo observa sin poder tocar su escena.
+  11. Ada busca el frasco del día siguiente, pero no existe.
+      [medium/pan-left] Ada recorre etiquetas consecutivas y encuentra un hueco vacío donde debería seguir la serie.
+  12. En su lugar, encuentra uno sin fecha, con su nombre.
+      [close-up/push-in] El frasco sin etiqueta refleja a Ada mientras una pequeña placa lleva su nombre.
+  13. Al abrirlo, se ve a sí misma en esa sala,
+      [over-the-shoulder/push-in] Desde detrás de Ada, el vidrio muestra otra Ada dentro de la misma sala.
+  14. muchos años después, colocando el mismo frasco.
+      [detail/hold] La Ada reflejada, de rostro más maduro, coloca el frasco idéntico sobre el estante.
+  15. Entonces comprende: no está descubriendo el futuro.
+      [close-up/push-in] Ada aparta la mirada del frasco y comprende que el reflejo pertenece a su pasado.
+  16. Está repasando su vida desde el último instante,
+      [aerial/pull-out] La sala y sus filas de frascos forman un recorrido circular alrededor de Ada.
+  17. y cada recuerdo la conduce al momento
+      [wide/pan-right] Puntos de luz recorren los estantes y convergen en Ada junto a la entrada.
+  18. en que empezó a recordarla.
+      [close-up/push-in] Ada sostiene el primer frasco que abrió, idéntico al del inicio de su recorrido.
+  19. Pero queda una última pregunta: ¿quién ha guardado los frascos?
+      [wide/pull-out] Ada observa los estantes completos, buscando en el silencio quién preparó aquel archivo.
+  20. En el fondo del recipiente vacío, Ada encuentra
+      [top-down/push-in] Desde arriba, Ada inclina el recipiente vacío y descubre una nota doblada dentro.
+  21. una nota escrita con su letra: «Los guardé
+      [detail/hold] La letra reconocible de Ada aparece sobre papel envejecido, sostenido junto al frasco vacío.
+  22. para que, al volver, supieras que esta vida fue tuya».
+      [close-up/push-in] Ada lee la nota y reconoce su propia escritura mientras los frascos brillan alrededor.
+  23. La sala se apaga. Ada cierra los ojos.
+      [silhouette/pull-out] Las luces de los estantes desaparecen una a una mientras Ada cierra lentamente los ojos.
+  24. Y recuerda el principio.
+      [wide/hold] El encuadre vuelve a la sala inicial; Ada sostiene el frasco y el reflejo sugiere otro comienzo.
+182 words · 24 scenes · ~81 s · script cost €0.0033
+Expected production cost: €0.9872 (estimate only).

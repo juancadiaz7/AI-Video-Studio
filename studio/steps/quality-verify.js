@@ -2,8 +2,8 @@
 /**
  * Automated quality gate. Verifies the deliverable rather than trusting the
  * pipeline: source narration unchanged, durations, the voice really present
- * in the final mix (waveform correlation at the longest phrase of every scene
- * and at the last phrase), loudness, subtitles, and review frames.
+ * in the final mix, loudness, subtitles, and review frames. Continuous takes
+ * use all aligned speech spans, independent of cuts and dramatic pauses.
  */
 const fs = require('fs');
 const { ffmpeg, probe, decodePcm, volumeStats } = require('../core/ffmpeg');
@@ -33,15 +33,93 @@ function voiceCheckpoints(timeline) {
   return checks;
 }
 
+// Sum the dot products over real word intervals at ONE common lag. Do not
+// concatenate samples across pauses or include the musical tail of a short line.
+function alignedCorrelation(reference, signal, words, rate = 16000) {
+  const spans = words.map(w => [Math.round(w.start * rate), Math.round(w.end * rate)]);
+  const invalid = { correlation: 0, offsetSeconds: 0 };
+  if (!spans.length || spans.some(([a,b],i) => !(a >= 0 && b > a && b <= reference.length && b <= signal.length)
+    || (i && a < spans[i-1][1] - rate*.002))) return invalid;
+  let best = -1, lag = 0;
+  for (let offset=-160; offset<=160; offset+=4) {
+    let xx=0, xy=0, yy=0;
+    for (const [a,b] of spans) for (let i=a; i<b; i++) {
+      const x=reference[i], y=signal[i+offset] ?? 0;
+      xx+=x*x; xy+=x*y; yy+=y*y;
+    }
+    if (!xx || !yy) continue;
+    const r=xy/Math.sqrt(xx*yy);
+    if (r>best) { best=r; lag=offset; }
+  }
+  return { correlation:+best.toFixed(4), offsetSeconds:lag/rate };
+}
+
+function estimateMasterGain(reference, score, signal, word, rate = 16000) {
+  const margin = Math.round(0.3 * rate);
+  const start = Math.max(0, Math.round(word.start * rate) - margin);
+  const end = Math.min(reference.length, score.length, signal.length, Math.round(word.end * rate) + margin);
+  let xy = 0, xx = 0;
+  for (let i = start; i < end; i++) {
+    const expected = reference[i] + score[i];
+    xy += expected * signal[i];
+    xx += expected * expected;
+  }
+  if (!xx || !Number.isFinite(xy / xx)) throw new StudioError('QUALITY_ALIGNMENT', `Cannot estimate master gain around word at ${word.start}s.`);
+  return xy / xx;
+}
+
+function alignedCorrelationWithScore(reference, signal, words, score, rate = 16000) {
+  const spans = words.map(w => [Math.round(w.start * rate), Math.round(w.end * rate)]);
+  const invalid = { correlation: 0, offsetSeconds: 0 };
+  if (!spans.length || spans.some(([a,b],i) => !(a >= 0 && b > a && b <= reference.length && b <= signal.length && b <= score.length)
+    || (i && a < spans[i-1][1] - rate*.002))) return invalid;
+  const gains = words.map(w => estimateMasterGain(reference, score, signal, w, rate));
+  let best = -1, lag = 0;
+  for (let offset=-160; offset<=160; offset+=4) {
+    let xx=0, xy=0, yy=0;
+    for (const [index,[a,b]] of spans.entries()) for (let i=a; i<b; i++) {
+      const sample = i + offset;
+      const x=reference[i], y=(signal[sample] ?? 0)-(score[sample] ?? 0)*gains[index];
+      xx+=x*x; xy+=x*y; yy+=y*y;
+    }
+    if (!xx || !yy) continue;
+    const r=xy/Math.sqrt(xx*yy);
+    if (r>best) { best=r; lag=offset; }
+  }
+  return { correlation:+best.toFixed(4), offsetSeconds:lag/rate };
+}
+
+function continuousChecks(timeline, reference, mix, score) {
+  const {words, scenes, phrases} = timeline;
+  if (!words?.length || !scenes.length || !phrases.length || words.some(w => !Number.isInteger(w.scene) || !scenes[w.scene]))
+    throw new StudioError('QUALITY_ALIGNMENT','Missing or invalid continuous word alignment.');
+  const check = (name, spans) => ({
+    name, start:spans[0]?.start, end:spans.at(-1)?.end, words:spans.length,
+    ...alignedCorrelation(reference,mix,spans),
+  });
+  const checks=scenes.map((s,i)=>check(s.name ?? s.id,words.filter(w=>w.scene===i)));
+  const last=phrases.at(-1);
+  checks.push(check('last phrase',words.filter(w=>w.start>=last.start && w.end<=last.end)));
+  if (score) {
+    // Master loudness processing scales the score with the narration. Estimate
+    // that gain around each word before isolating it from the final mix.
+    for (const [i,w] of words.entries()) checks.push({
+      name:'word '+(i+1), start:w.start, end:w.end, source:'mp4-minus-score',
+      ...alignedCorrelationWithScore(reference,mix,[w],score),
+    });
+  }
+  return checks;
+}
+
 module.exports = {
-  id: 'quality.verify', version: 1, title: 'Verify deliverable',
+  id: 'quality.verify', version: 3, title: 'Verify deliverable',
   description: 'Automatic QA of the final file: durations, voice presence and sync, loudness, subtitles, review frames.',
   permissions: ['fs:read-output', 'fs:write-output'], cost: 'local',
   deps: ['video.mux'],
   enabled: () => true,
   key: ({ project }) => ({ verify: project.verify, reviewFrames: project.export.reviewFrames }),
   outputs: ({ out }) => [out('comprobacion.json')],
-  async run({ project, work, out, log }) {
+  async run({ project, work, out, log, result }) {
     const timeline = readJson(work('timeline.json')), file = out(project.export.filename), v = project.verify, problems = [];
     const info = probe(file), video = info.streams.find(s => s.codec_type === 'video'), audio = info.streams.find(s => s.codec_type === 'audio');
     writeJson(out('verificacion.json'), info);
@@ -55,9 +133,14 @@ module.exports = {
     fs.writeFileSync(out('niveles-audio.txt'), stats.log);
     if (!Number.isFinite(stats.meanDb) || stats.meanDb < v.minMeanDb) problems.push(`mean volume ${stats.meanDb} dB < ${v.minMeanDb} dB`);
     let voiceChecks = [];
-    if (v.voice && project.narration.provider !== 'none' && timeline.phrases.length) {
+    if (v.voice && project.narration.provider !== 'none' && (timeline.phrases.length || timeline.mode === 'continuous')) {
       const [reference, mix] = await Promise.all([decodePcm(work('narration.wav')), decodePcm(file)]);
-      voiceChecks = voiceCheckpoints(timeline).map(c => ({ ...c, ...correlate(reference, mix, c.start) }));
+      if (timeline.mode === 'continuous') {
+        const score = result?.('audio.mix')?.mode === 'catalog-score' ? await decodePcm(work('catalog-score.wav')) : null;
+        voiceChecks = continuousChecks(timeline,reference,mix,score);
+      } else {
+        voiceChecks = voiceCheckpoints(timeline).map(c => ({ ...c, ...correlate(reference, mix, c.start) }));
+      }
       for (const c of voiceChecks) if (c.correlation < v.minCorrelation) problems.push(`voice correlation ${c.correlation} at ${c.name}`);
     }
     let captionEvents = 0;
@@ -77,8 +160,9 @@ module.exports = {
     };
     writeJson(out('comprobacion.json'), audit);
     if (problems.length) throw new StudioError('QUALITY_FAILED', `Quality checks failed: ${problems.join('; ')}`, { details: audit });
-    log(`  OK · ${audit.videoDuration.toFixed(2)} s · ${stats.meanDb} dB · voice ${voiceChecks.map(c => c.correlation).join('/') || 'n/a'}`);
+    const sceneChecks = voiceChecks.filter(c => !c.source);
+    log(`  OK · ${audit.videoDuration.toFixed(2)} s · ${stats.meanDb} dB · voice ${sceneChecks.map(c => c.correlation).join('/') || 'n/a'}`);
     return { passed: true, meanVolumeDb: stats.meanDb, minCorrelation: Math.min(...voiceChecks.map(c => c.correlation), 1) };
   },
-  correlate, voiceCheckpoints,
+  correlate, voiceCheckpoints, continuousChecks,
 };

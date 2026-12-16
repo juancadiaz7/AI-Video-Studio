@@ -49,8 +49,8 @@ Cada skill declara: `id`, `version`, `title`, `description`, entradas (`deps` y 
 | Interpretación de instrucciones | ⬜ | Fase D: intérprete hacia acciones validadas ([AI_SYSTEM.md](AI_SYSTEM.md)) |
 | Generación de ideas | ⬜ | Fase D |
 | Investigación de temáticas | ⬜ | Fase D. Solo fuentes citadas y sin inventar datos; requiere una herramienta de búsqueda autorizada. |
-| Generación de guiones | ⬜ | Fase D: produce `scenes[].narration` |
-| Creación de storyboards | ⬜ | Fase D: produce `scenes[].components` validados por el esquema |
+| Generación de guiones | 🟡 | `script draft`: narración completa con arco y evaluación; pendiente validar calidad con producciones reales |
+| Creación de storyboards | 🟡 | `script storyboard` tras evaluación: contrato `PLAN_SCHEMA` existente y narración literal |
 | Análisis de resultados | ⬜ | Fases C y D: sobre `metrics` |
 | Extracción de aprendizajes | ⬜ | Fase C: memorias candidatas a confirmar ([AI_SYSTEM.md](AI_SYSTEM.md#aprendizaje)) |
 
@@ -59,6 +59,12 @@ Las skills generativas de la fase D seguirán el mismo contrato y, además:
 - `promptVersion`;
 - `route` (tarea para el router LLM);
 - pruebas con el adaptador `mock`, que no gasta nada.
+
+## Guías editoriales adaptadas
+
+La iteración audiovisual añade adaptaciones MIT de GiveMotion (subtítulos equilibrados, composición y revisión de fotogramas) y Schu (poses, expresiones y cinemática), activas en las capas `captions` y `character`. Motion Canvas queda como exportador opcional separado. `editorial demo` genera una prueba local con recursos existentes y SVG programáticos, sin APIs. Véase [docs/editorial-audiovisual.md](docs/editorial-audiovisual.md).
+
+`editorial/skills/narrative`, `art-direction` y `editorial-review` incorporan recetas MIT de ManimVox y animation-skills para arco causal, promesa/cierre, progresión visual, continuidad y crítica con evidencia. Son conocimiento para `script`, sin nuevos pasos de render ni ejecución de herramientas externas. Originales, atribución, versiones fijadas y licencias en `editorial/vendor/` y [NOTICE.md](editorial/NOTICE.md). La biblioteca local separa ejemplos de calibración y fuentes factuales. Ver [docs/editorial.md](docs/editorial.md) para flujo, evaluación y límites; no cambia el estado de la hoja de ruta oficial.
 
 ## Investigación de tendencias (servicio independiente)
 

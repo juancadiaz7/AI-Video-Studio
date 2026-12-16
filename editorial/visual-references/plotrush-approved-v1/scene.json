@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "id": "editorial-demo-local",
+  "size": {
+    "width": 540,
+    "height": 960
+  },
+  "fps": 30,
+  "duration": 14.266666666666667,
+  "audio": ".studio/cache/tts/75ec0259607d4d1840f909b26ac73dc3ebc6b18800735cd9494b47aa3956bd0a/audio.mp3",
+  "assets": {
+    "earth": "output/editorial-demo-local-1797368905051/assets/earth.svg",
+    "first": "output/editorial-demo-local-1797368905051/assets/question.svg",
+    "second": "output/editorial-demo-local-1797368905051/assets/contrast.svg",
+    "last": "output/editorial-demo-local-1797368905051/assets/payoff.svg",
+    "speed": "output/editorial-demo-local-1797368905051/assets/speed.svg",
+    "arrow": "output/editorial-demo-local-1797368905051/assets/distance.svg"
+  },
+  "cuts": [
+    6.3,
+    10.97
+  ],
+  "camera": {
+    "x": 270,
+    "y": 480,
+    "zoom": 1
+  },
+  "layers": [
+    {
+      "id": "paper",
+      "type": "fill",
+      "color": "#F6F7FB",
+      "z": 0
+    },
+    {
+      "id": "earth",
+      "type": "image",
+      "src": "earth",
+      "x": 270,
+      "y": 920,
+      "height": 640,
+      "rotation": [
+        [
+          0,
+          -8
+        ],
+        [
+          14.266666666666667,
+          18
+        ]
+      ],
+      "z": 1
+    },
+    {
+      "id": "question",
+      "type": "image",
+      "src": "first",
+      "x": 270,
+      "y": 187,
+      "height": 112,
+      "from": 0,
+      "to": 6.3,
+      "z": 3
+    },
+    {
+      "id": "contrast",
+      "type": "image",
+      "src": "second",
+      "x": 270,
+      "y": 187,
+      "height": 112,
+      "from": 6.3,
+      "to": 10.97,
+      "z": 3
+    },
+    {
+      "id": "payoff",
+      "type": "image",
+      "src": "last",
+      "x": 270,
+      "y": 187,
+      "height": 112,
+      "from": 10.97,
+      "to": 14.266666666666667,
+      "z": 3
+    },
+    {
+      "id": "speed",
+      "type": "image",
+      "src": "speed",
+      "x": 270,
+      "y": 302,
+      "height": 58,
+      "from": 1.46,
+      "to": 6.3,
+      "z": 3
+    },
+    {
+      "id": "distance",
+      "type": "image",
+      "src": "arrow",
+      "x": 398,
+      "y": 568,
+      "height": 135,
+      "from": 10.97,
+      "to": 14.266666666666667,
+      "z": 4
+    },
+    {
+      "id": "actor",
+      "type": "character",
+      "x": 255,
+      "y": [
+        [
+          0,
+          605
+        ],
+        [
+          6.3,
+          605
+        ],
+        [
+          8,
+          591
+        ],
+        [
+          10.97,
+          595
+        ],
+        [
+          14.266666666666667,
+          590
+        ]
+      ],
+      "scale": 1.08,
+      "cues": [
+        {
+          "at": 0,
+          "pose": "waving",
+          "expression": "happy"
+        },
+        {
+          "at": 2.12,
+          "pose": "pointing",
+          "expression": "neutral"
+        },
+        {
+          "at": 6.3,
+          "pose": "shrug",
+          "expression": "surprised"
+        },
+        {
+          "at": 8.55,
+          "pose": "thinking",
+          "expression": "thinking"
+        },
+        {
+          "at": 10.97,
+          "pose": "pointing",
+          "expression": "happy"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hecho:",
+          "start": 0,
+          "end": 0.824
+        },
+        {
+          "text": "en",
+          "start": 1.463,
+          "end": 1.579
+        },
+        {
+          "text": "el",
+          "start": 1.637,
+          "end": 1.695
+        },
+        {
+          "text": "ecuador",
+          "start": 1.753,
+          "end": 2.078
+        },
+        {
+          "text": "giramos",
+          "start": 2.125,
+          "end": 2.473
+        },
+        {
+          "text": "a",
+          "start": 2.543,
+          "end": 2.566
+        },
+        {
+          "text": "unos",
+          "start": 2.612,
+          "end": 2.81
+        },
+        {
+          "text": "mil",
+          "start": 2.868,
+          "end": 3.019
+        },
+        {
+          "text": "seiscientos",
+          "start": 3.077,
+          "end": 3.808
+        },
+        {
+          "text": "setenta",
+          "start": 3.831,
+          "end": 4.389
+        },
+        {
+          "text": "kilómetros",
+          "start": 4.435,
+          "end": 5.062
+        },
+        {
+          "text": "por",
+          "start": 5.143,
+          "end": 5.306
+        },
+        {
+          "text": "hora.",
+          "start": 5.352,
+          "end": 5.77
+        },
+        {
+          "text": "Pero",
+          "start": 6.304,
+          "end": 6.502
+        },
+        {
+          "text": "no",
+          "start": 6.548,
+          "end": 6.606
+        },
+        {
+          "text": "saldrías",
+          "start": 6.653,
+          "end": 7.21
+        },
+        {
+          "text": "despedido:",
+          "start": 7.268,
+          "end": 8.092
+        },
+        {
+          "text": "en",
+          "start": 8.557,
+          "end": 8.684
+        },
+        {
+          "text": "cinco",
+          "start": 8.742,
+          "end": 9.021
+        },
+        {
+          "text": "segundos",
+          "start": 9.067,
+          "end": 9.497
+        },
+        {
+          "text": "el",
+          "start": 9.567,
+          "end": 9.636
+        },
+        {
+          "text": "suelo",
+          "start": 9.694,
+          "end": 9.985
+        },
+        {
+          "text": "solo",
+          "start": 10.043,
+          "end": 10.263
+        },
+        {
+          "text": "se",
+          "start": 10.31,
+          "end": 10.391
+        },
+        {
+          "text": "curvaría",
+          "start": 10.437,
+          "end": 10.925
+        },
+        {
+          "text": "unos",
+          "start": 10.971,
+          "end": 11.157
+        },
+        {
+          "text": "cuarenta",
+          "start": 11.204,
+          "end": 11.645
+        },
+        {
+          "text": "centímetros",
+          "start": 11.68,
+          "end": 12.527
+        },
+        {
+          "text": "bajo",
+          "start": 12.608,
+          "end": 12.922
+        },
+        {
+          "text": "ti.",
+          "start": 12.98,
+          "end": 14.211
+        }
+      ],
+      "z": 4
+    },
+    {
+      "id": "captions",
+      "type": "captions",
+      "words": [
+        {
+          "text": "Hecho:",
+          "start": 0,
+          "end": 0.824
+        },
+        {
+          "text": "en",
+          "start": 1.463,
+          "end": 1.579
+        },
+        {
+          "text": "el",
+          "start": 1.637,
+          "end": 1.695
+        },
+        {
+          "text": "ecuador",
+          "start": 1.753,
+          "end": 2.078
+        },
+        {
+          "text": "giramos",
+          "start": 2.125,
+          "end": 2.473
+        },
+        {
+          "text": "a",
+          "start": 2.543,
+          "end": 2.566
+        },
+        {
+          "text": "unos",
+          "start": 2.612,
+          "end": 2.81
+        },
+        {
+          "text": "mil",
+          "start": 2.868,
+          "end": 3.019
+        },
+        {
+          "text": "seiscientos",
+          "start": 3.077,
+          "end": 3.808
+        },
+        {
+          "text": "setenta",
+          "start": 3.831,
+          "end": 4.389
+        },
+        {
+          "text": "kilómetros",
+          "start": 4.435,
+          "end": 5.062
+        },
+        {
+          "text": "por",
+          "start": 5.143,
+          "end": 5.306
+        },
+        {
+          "text": "hora.",
+          "start": 5.352,
+          "end": 5.77
+        },
+        {
+          "text": "Pero",
+          "start": 6.304,
+          "end": 6.502
+        },
+        {
+          "text": "no",
+          "start": 6.548,
+          "end": 6.606
+        },
+        {
+          "text": "saldrías",
+          "start": 6.653,
+          "end": 7.21
+        },
+        {
+          "text": "despedido:",
+          "start": 7.268,
+          "end": 8.092
+        },
+        {
+          "text": "en",
+          "start": 8.557,
+          "end": 8.684
+        },
+        {
+          "text": "cinco",
+          "start": 8.742,
+          "end": 9.021
+        },
+        {
+          "text": "segundos",
+          "start": 9.067,
+          "end": 9.497
+        },
+        {
+          "text": "el",
+          "start": 9.567,
+          "end": 9.636
+        },
+        {
+          "text": "suelo",
+          "start": 9.694,
+          "end": 9.985
+        },
+        {
+          "text": "solo",
+          "start": 10.043,
+          "end": 10.263
+        },
+        {
+          "text": "se",
+          "start": 10.31,
+          "end": 10.391
+        },
+        {
+          "text": "curvaría",
+          "start": 10.437,
+          "end": 10.925
+        },
+        {
+          "text": "unos",
+          "start": 10.971,
+          "end": 11.157
+        },
+        {
+          "text": "cuarenta",
+          "start": 11.204,
+          "end": 11.645
+        },
+        {
+          "text": "centímetros",
+          "start": 11.68,
+          "end": 12.527
+        },
+        {
+          "text": "bajo",
+          "start": 12.608,
+          "end": 12.922
+        },
+        {
+          "text": "ti.",
+          "start": 12.98,
+          "end": 14.211
+        }
+      ],
+      "maxWords": 3,
+      "z": 10,
+      "captionStyle": {
+        "size": 36,
+        "y": 730,
+        "accent": "#66D9CC"
+      }
+    }
+  ]
+}

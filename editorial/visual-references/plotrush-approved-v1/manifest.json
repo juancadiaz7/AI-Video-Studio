@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "plotrush-approved-v1",
+  "authority": "user",
+  "scope": "visual-style-only",
+  "permanent": true,
+  "approvedAt": "2026-12-15T21:26:23.614Z",
+  "original": "output/editorial-demo-local-1797368905051",
+  "videoSha256": "a0091b5e61b693fc7520ab95eb52b0eb97d99d142b6486f462d4b369811bbdc3",
+  "sceneSha256": "98a6037b2da647a971bb5722943d001f7b877599c5f24d734b4d2a569e1db0bf",
+  "assets": [
+    {
+      "id": "earth",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/earth.svg",
+      "sha256": "07b1b8227b0454c1026de7f3e4a5009c045bc152209695490225d6151c222ce8"
+    },
+    {
+      "id": "first",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/question.svg",
+      "sha256": "4ea10f34c276f8a15b9fb00fdf76bf8ebbf95e6b8dac16d8d13d9ee344c6d2e3"
+    },
+    {
+      "id": "second",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/contrast.svg",
+      "sha256": "d30925f0172a3f2a4871626b10bfd8b3c279252c66b7705cd754a7b3c0c037a8"
+    },
+    {
+      "id": "last",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/payoff.svg",
+      "sha256": "2b6f0f9024842a07304948470fb6b880f1498b06492a3e0c13a5447fb8c8a06d"
+    },
+    {
+      "id": "speed",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/speed.svg",
+      "sha256": "cf86be54a5e9b0da453dc1fa8cc9de7a15c78b7605035fd38f62f05184cfe5ee"
+    },
+    {
+      "id": "arrow",
+      "file": "editorial/visual-references/plotrush-approved-v1/assets/distance.svg",
+      "sha256": "e7d18ccb8d9f1b23a37ed59e34b18788e69877a46a96a3fb5e2b38f6249cf74a"
+    }
+  ],
+  "frames": [
+    {
+      "time": 0.4,
+      "file": "frame-0.4.png",
+      "pixelSha256": "f163bab9a07160c57a0324e52cb587f9f1e4f85324dc196a23c6817488f71c78"
+    },
+    {
+      "time": 4,
+      "file": "frame-4.png",
+      "pixelSha256": "f2ce93202b8f5e415294af8c4bc75e520ffe29cd87162983288f8896195457db"
+    },
+    {
+      "time": 7,
+      "file": "frame-7.png",
+      "pixelSha256": "8798539913cb60ae020fb65430b3a5c19bd31e5d84b808143106e4d7266af18d"
+    },
+    {
+      "time": 11.8,
+      "file": "frame-11.8.png",
+      "pixelSha256": "bc43d531d0ee49b75c945402a8f4fe01171fe38199d0afd03fbbdf4cb5743db6"
+    }
+  ]
+}

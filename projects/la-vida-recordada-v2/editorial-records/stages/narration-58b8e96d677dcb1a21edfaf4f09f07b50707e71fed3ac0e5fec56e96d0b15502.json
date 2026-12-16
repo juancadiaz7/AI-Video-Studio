@@ -1,0 +1,25 @@
+{
+  "prompt": {
+    "version": "narration-first-v1",
+    "requestHash": "bb1550a937c60887c726e5bab9493a4733c27511df0bf206548f79cf4f5bbb1b",
+    "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+  },
+  "data": {
+    "title": "El último recuerdo",
+    "language": "es-ES",
+    "genre": "fiction",
+    "audience": "Público general interesado en historias filosóficas breves",
+    "question": "¿Y si toda tu vida ya hubiera ocurrido y solo la estuvieras recordando?",
+    "hook": "Tu vida ya está escrita.",
+    "promise": "Una regla misteriosa revelará quién recuerda y por qué.",
+    "narration": "Tu vida ya está escrita. Al menos, eso cree Ada cuando encuentra una sala llena de frascos, cada uno marcado con una fecha de su vida. Al abrirlos, no ve imágenes: vuelve a sentir cada momento. Su primer día de escuela. Una discusión que aún le duele. La tarde en que conoció a Leo. En la puerta, una inscripción establece la regla: ningún recuerdo puede cambiarse; solo puede ser visitado. Ada busca el frasco del día siguiente, pero no existe. En su lugar, encuentra uno sin fecha, con su nombre. Al abrirlo, se ve a sí misma en esa sala, muchos años después, colocando el mismo frasco. Entonces comprende: no está descubriendo el futuro. Está repasando su vida desde el último instante, y cada recuerdo la conduce al momento en que empezó a recordarla. Pero queda una última pregunta: ¿quién ha guardado los frascos? En el fondo del recipiente vacío, Ada encuentra una nota escrita con su letra: «Los guardé para que, al volver, supieras que esta vida fue tuya». La sala se apaga. Ada cierra los ojos. Y recuerda el principio.",
+    "payoff": "La vida ya ocurrió dentro de la ficción: Ada la recorre desde su último instante, y ella misma guardó los recuerdos para reconocerla al volver.",
+    "arc": {
+      "setup": "Ada descubre frascos que contienen experiencias de su vida.",
+      "complication": "La regla de la sala impide alterar recuerdos, y no hay un frasco para el día siguiente.",
+      "causalTurn": "El frasco sin fecha le muestra a Ada guardando los recuerdos en esa misma sala.",
+      "resolution": "La nota revela que ella preparó el archivo para reconocer su propia vida al recorrerla desde el final."
+    },
+    "claims": []
+  }
+}

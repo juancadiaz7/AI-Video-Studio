@@ -76,7 +76,7 @@ const runDoc = (project, runId, status, startedAt, options, extra = {}) => ({ ru
  */
 async function runWorkflow(project, options = {}) {
   const log = options.log ?? (() => {});
-  const store = getStore(), runId = `${new Date().toISOString().replace(/[:.]/g, '-')}-${crypto.randomBytes(3).toString('hex')}`;
+  const store = options.store ?? getStore(), runId = `${new Date().toISOString().replace(/[:.]/g, '-')}-${crypto.randomBytes(3).toString('hex')}`;
   const { active, steps } = plan(project, options);
   ensureDir(project.meta.workDir); ensureDir(project.export.dir);
   const release = acquireLock(project.id);

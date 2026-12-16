@@ -47,6 +47,19 @@ function buildCaptions(project, timeline) {
       ass += dialogue(start, end, 'Caption', marked);
       srt += srtEntry(index++, start, end, lines.join('\n'));
     });
+  } else if (c.mode === 'dynamic') {
+    if (!timeline.words.length) throw new StudioError('CAPTION_NO_WORDS', 'Dynamic captions need measured word timings.');
+    const { captionPages, captionLayout } = require('../integrations/givemotion/captions');
+    const pages = captionPages(timeline.words, { maxWords: c.groupSize });
+    for (const [pi, page] of pages.entries()) {
+      const layout = captionLayout(ctx, page.words.map(w => ({ ...w, text: upper(w.text) })), { width: W, height: H, size: style.size, font: style.font, margin: Math.max(style.marginL, style.marginR), y: H - style.marginV });
+      page.words.forEach((word, i) => {
+        const start = Math.max(0, word.start - 0.045), end = Math.min(page.words[i + 1] ? page.words[i + 1].start - 0.045 : page.end + 0.12, pages[pi + 1] ? pages[pi + 1].start - 0.045 : timeline.duration);
+        const content = page.words.map((w, j) => `{\\c${j === i ? highlight : normal}&}${escapeAss(upper(w.text))}`).join(' ');
+        if (end > start) ass += dialogue(start, end, 'Caption', `{\\an5\\pos(${W / 2},${layout.y})\\fs${layout.size.toFixed(2)}\\fscx97\\fscy97\\t(0,100,\\fscx100\\fscy100)}${content}`, 2);
+      });
+      srt += srtEntry(index++, page.start, page.end, page.words.map(w => upper(w.text)).join(' '));
+    }
   } else if (c.mode === 'karaoke') {
     if (!timeline.words.length) throw new StudioError('CAPTION_NO_WORDS', 'Karaoke captions need word timings (TTS narration).');
     timeline.scenes.forEach((scene, si) => {
@@ -72,7 +85,7 @@ function buildCaptions(project, timeline) {
 }
 
 module.exports = {
-  id: 'captions.build', version: 1, title: 'Build subtitles',
+  id: 'captions.build', version: 2, title: 'Build subtitles',
   description: 'Generates ASS (burned into the video) and SRT (for platform upload) from the timeline.',
   permissions: ['fs:write-work', 'fs:write-output'], cost: 'local',
   deps: ['narration.sync'],

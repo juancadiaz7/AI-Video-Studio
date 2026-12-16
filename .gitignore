@@ -1,12 +1,25 @@
+# Generated audiovisual content
+/output/
+/.studio/
+/tmp/
+
+# Local dependencies
 node_modules/
-tmp/
-output/
-.studio/
+
+# Environment and credentials
 .env
 .env.*
 !.env.example
-*.log
-supabase/.temp/
-supabase/.branches/
 
-.secrets/
+# Logs
+*.log
+
+# Generated audiovisual files
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.aac
+# Private credentials
+/.secrets/

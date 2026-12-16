@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "reflejo-parte-1-hd",
+  "title": "¿Y si tu reflejo se retrasara 2 segundos? (Parte 1/2)",
+  "topic": "¿Y si tu reflejo se retrasara 2 segundos? (Parte 1/2)",
+  "audience": "PlotRush",
+  "language": "es",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 1.35,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 7,
+        "seconds": 0.48
+      },
+      {
+        "beforeWord": 37,
+        "seconds": 0.55
+      },
+      {
+        "beforeWord": 38,
+        "seconds": 0.56
+      },
+      {
+        "beforeWord": 85,
+        "seconds": 1.1
+      },
+      {
+        "beforeWord": 98,
+        "seconds": 0.86
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "gancho",
+      "name": "gancho",
+      "narration": {
+        "text": "Anoche descubrí que mi reflejo se mueve... dos segundos después que yo."
+      }
+    },
+    {
+      "id": "premisa",
+      "name": "premisa",
+      "narration": {
+        "text": "¿Y si un día tu reflejo empezara a ir con retraso? No mucho. Solo lo justo para que no puedas ignorarlo."
+      }
+    },
+    {
+      "id": "prueba",
+      "name": "prueba",
+      "narration": {
+        "text": "Levanté la mano. Uno... dos... y entonces la levantó él. Pensé que era cansancio."
+      }
+    },
+    {
+      "id": "pasillo",
+      "name": "pasillo",
+      "narration": {
+        "text": "Fui al espejo del pasillo. Lo mismo. Lo grabé con"
+      }
+    },
+    {
+      "id": "video",
+      "name": "video",
+      "narration": {
+        "text": "el móvil. Al verlo... no había retraso. En el vídeo se movía a la vez que"
+      }
+    },
+    {
+      "id": "palidez",
+      "name": "palidez",
+      "narration": {
+        "text": "yo. Solo yo lo veía."
+      }
+    },
+    {
+      "id": "saludo",
+      "name": "saludo",
+      "narration": {
+        "text": "Esta noche dije en voz alta: \"hola\". Y dos segundos después, sus labios se movieron."
+      }
+    },
+    {
+      "id": "respuesta",
+      "name": "respuesta",
+      "narration": {
+        "text": "Pero no dijo \"hola\". Dijo..."
+      }
+    },
+    {
+      "id": "negro",
+      "name": "negro",
+      "narration": {
+        "text": "\"ya casi\"."
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "8f4a2e87c51520615208debcbc1413d861f60e2111bd3a96bbd7ffc92439305b",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 78.83999999999999,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 0.25
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/reflejo-parte-1-hd",
+    "filename": "reflejo-parte-1-hd.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

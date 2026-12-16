@@ -48,7 +48,8 @@ function validateProject(raw) {
     if (engine.startsWith('ai-') && !s.ai) problems.push(`/scenes/${i} engine "${engine}" requires an "ai" block with a prompt`);
     if (timing === 'fixed' && !s.duration) problems.push(`/scenes/${i} timing "fixed" requires a duration`);
     if (provider === 'tts' && !s.narration?.text) problems.push(`/scenes/${i} TTS narration requires narration.text`);
-    if (provider === 'file' && !s.narration?.phrases?.length) problems.push(`/scenes/${i} file narration requires narration.phrases (reviewed transcript per scene)`);
+    if (provider === 'file' && !raw.narration.alignment && !s.narration?.phrases?.length) problems.push(`/scenes/${i} file narration requires narration.phrases (reviewed transcript per scene)`);
+    if (provider === 'file' && raw.narration.alignment && !s.narration?.text) problems.push(`/scenes/${i} aligned narration requires the exact narration.text`);
     if (s.narration?.character && !chars.has(s.narration.character)) problems.push(`/scenes/${i} narration references unknown character "${s.narration.character}"`);
     for (const p of checkDelivery(s.narration?.delivery, s.narration?.text)) problems.push(`/scenes/${i}/narration/delivery ${p}`);
     for (const ref of findCharacterRefs(s.components)) if (!chars.has(ref)) problems.push(`/scenes/${i} references unknown character "${ref}"`);
@@ -57,7 +58,8 @@ function validateProject(raw) {
   if (provider === 'none' && timing !== 'fixed') problems.push('/timing narration provider "none" requires timing.mode "fixed"');
   if (provider === 'tts' && raw.narration.tts?.fit === 'slot' && !(timing === 'fixed')) problems.push('/narration/tts fit "slot" requires timing.mode "fixed"');
   if (provider === 'tts' && raw.narration.tts?.fit === 'slot' && !raw.narration.tts.slot?.length) problems.push('/narration/tts fit "slot" requires slot.length (seconds of speech per scene)');
-  if (raw.captions.mode === 'karaoke' && provider !== 'tts') problems.push('/captions karaoke captions need word timings, only available with TTS narration');
+  if (['karaoke', 'dynamic'].includes(raw.captions.mode) && provider !== 'tts' && !raw.narration.alignment) problems.push('/captions word captions need TTS or a reviewed alignment sidecar');
+  if (provider === 'tts' && raw.narration.tts?.mode === 'continuous' && (timing === 'fixed' || raw.narration.tts.fit === 'slot')) problems.push('/narration/tts continuous narration follows the recording; fixed/slot timing requires scenes mode');
   if (raw.music?.generator === 'file' && !raw.music.file) problems.push('/music generator "file" requires music.file');
   if (raw.production) problems.push(...validateProduction(raw.production, raw.scenes));
   return problems;
@@ -65,6 +67,10 @@ function validateProject(raw) {
 /** Every scene needs exactly one shot, and every shot may only reference declared backgrounds, characters and expressions. */
 function validateProduction(prod, scenes) {
   const problems = [], sceneIds = scenes.map(s => s.id), seen = new Set();
+  if (prod.engine === 'catalog') {
+    if (!prod.storyboard || !prod.catalogHash || !prod.backend) problems.push('/production catalog needs storyboard, catalogHash and backend');
+    return problems;
+  }
   prod.shots.forEach((s, i) => {
     const at = `/production/shots/${i}`;
     if (!sceneIds.includes(s.scene)) problems.push(`${at} references unknown scene "${s.scene}"`);
@@ -96,6 +102,7 @@ function resolvePaths(project, dir) {
   const abs = p => (p ? path.resolve(dir, p) : p);
   const fixComponents = list => (list ?? []).map(c => ({ ...c, ...(c.type === 'image' ? { src: abs(c.src) } : {}), ...(c.components ? { components: fixComponents(c.components) } : {}) }));
   project.narration.file = abs(project.narration.file);
+  if (project.narration.alignment) project.narration.alignment = abs(project.narration.alignment);
   if (project.music.file) project.music.file = abs(project.music.file);
   project.scenes = project.scenes.map(s => ({
     ...s,

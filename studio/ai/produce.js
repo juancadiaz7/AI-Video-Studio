@@ -151,7 +151,8 @@ function checkPlan(plan, { seconds, beatRange = { min: MIN_BEATS, max: MAX_BEATS
   });
   if (new Set(plan.beats.map(b => b.shotType)).size < MIN_SHOT_TYPES) problems.push(`use at least ${MIN_SHOT_TYPES} different shot types (compositions and perspectives)`);
   if (new Set(plan.beats.map(b => b.camera)).size < MIN_CAMERAS) problems.push(`use at least ${MIN_CAMERAS} different camera movements`);
-  for (const e of plan.entities) if (plan.beats.filter(b => b.entities.includes(e.id)).length > n * 0.5) problems.push(`entity "${e.id}" appears in most beats; the video must be scene-driven, not character-driven`);
+  // A written (narration-first) story may be carried by a protagonist; the scene-driven rule only constrains generated curiosity plans.
+  if (!written) for (const e of plan.entities) if (plan.beats.filter(b => b.entities.includes(e.id)).length > n * 0.5) problems.push(`entity "${e.id}" appears in most beats; the video must be scene-driven, not character-driven`);
   return problems;
 }
 
@@ -175,6 +176,10 @@ function planPrompt({ topic, language, seconds, beatRange, problems }) {
  * Reads a storyboard written by a person: the same shape as the planning call's answer (PLAN_SCHEMA). Every field the
  * model must return is required here too, so the rest of the pipeline cannot tell both apart.
  */
+function isCatalogStoryboard(file) {
+  try { return JSON.parse(fs.readFileSync(path.resolve(file), 'utf8')).kind === 'plotrush-catalog'; } catch { return false; }
+}
+
 function loadStoryboard(file) {
   const abs = path.resolve(file);
   if (!fs.existsSync(abs)) throw new StudioError('PRODUCE_STORYBOARD_INVALID', `Storyboard ${file} does not exist.`);
@@ -281,6 +286,8 @@ function buildProjectSpec({ id, topic, plan, budget, seconds, language, tts, voi
   const narrationTts = tts === 'edge'
     ? { engine: 'edge', voice: voice ?? EDGE_VOICES[lang] ?? EDGE_VOICES.es, rate: 1, fit: 'natural', leadIn: 0.1, tail: 0.2 }
     : { engine: 'elevenlabs', ...(voice ? { voiceId: voice } : {}), ...(voiceModel ? { modelId: voiceModel } : {}), rate: 1, fit: 'natural', leadIn: 0.1, tail: 0.2, ...(directed ? { performance: { continuity: true } } : {}) };
+  // New directed scripts use a single take. Existing projects/cache records are never migrated.
+  if (directed) Object.assign(narrationTts, { mode: 'continuous', leadIn: 0.08, tail: 0.12 });
   return {
     schemaVersion: 1, id, title: plan.title, topic, audience: 'Público general en TikTok y YouTube Shorts', language,
     targetDuration: seconds, platforms: ['tiktok', 'youtube-shorts'], format: { width: 1080, height: 1920, fps: 30 },
@@ -290,11 +297,11 @@ function buildProjectSpec({ id, topic, plan, budget, seconds, language, tts, voi
     timing: { mode: 'narration', minSceneDuration: 1.5, endPadding: END_PAD_SECONDS },
     scenes: plan.beats.map((b, i) => ({ id: beatId(i), name: `Escena ${i + 1}`, narration: { text: b.narration, ...(b.delivery ? { delivery: b.delivery } : {}) } })),
     production: {
-      engine: 'layers', characters: {},
+      engine: 'layers', characters: {}, ...(directed ? { visualProfile: 'minimal-cartoon-v1' } : {}),
       backgrounds: Object.fromEntries(plan.beats.map((_, i) => [beatId(i), relTo(imageFile(id, i))])),
       shots: plan.beats.map((b, i) => ({ scene: beatId(i), background: beatId(i), focus: { x: b.focusX, y: b.focusY }, camera: b.camera, transition: b.transition, effect: b.effect })),
     },
-    captions: { mode: 'karaoke', maxLines: 2, groupSize: 3, uppercase: true, style: { font: 'Arial', size: 66, color: '#FFFFFF', highlight: '#FFD166', outlineColor: '#2B2D42', bold: true, outline: 6, shadow: 0, alignment: 2, marginL: 90, marginR: 90, marginV: 430 } },
+    captions: { mode: directed ? 'dynamic' : 'karaoke', maxLines: 2, groupSize: 3, uppercase: false, style: { font: 'Arial', size: 66, color: '#FFFFFF', highlight: '#66D9CC', outlineColor: '#2B2D42', bold: true, outline: 5, shadow: 0, alignment: 2, marginL: 90, marginR: 90, marginV: 430 } },
     music: { generator: 'procedural', seed: parseInt(hashValue(id).slice(0, 6), 16) % 1000, beat: mood.beat, chords: mood.chords, energyEnd: mood.energyEnd, drums: mood.drums, fadeIn: 0.5, fadeOut: 3 },
     mix: { mode: 'sidechain', musicVolume: 0.4, loudnorm: true, fadeOut: 1.5 },
     export: { filename: `${id}.mp4`, crf: 20, preset: 'fast', audioBitrate: '160k', reviewFrames: [{ time: 1, label: 'gancho' }, { time: Math.round(seconds / 2), label: 'medio' }] },
@@ -362,6 +369,8 @@ function dryRunStoryboard({ o, id, topic, plan, budget, seconds, language, tts, 
  *   only: 1-based beats whose illustrations are rendered now (a style test); nothing else runs.
  */
 async function produce(o) {
+  if (o.document) return require('../editorial/markdown-produce').produceDocument(o);
+  if (o.storyboard && isCatalogStoryboard(o.storyboard)) return require('../catalog/produce').produceCatalog(o);
   const log = o.log ?? (() => {});
   const written = o.storyboard ? loadStoryboard(o.storyboard) : null, limits = written ? LIMITS.storyboard : LIMITS.topic;
   const topic = String(o.topic ?? written?.title ?? '').trim();

@@ -17,7 +17,7 @@ process.env.OPENAI_IMAGE_MODEL = 'gpt-image-test';
 const { openaiText, openaiImage } = require('../studio/providers/openai');
 const { loadConfig } = require('../studio/config');
 const { localStore } = require('../studio/store');
-const { ROOT, readJson } = require('../studio/core/fsx');
+const { ROOT, readJson, ensureDir } = require('../studio/core/fsx');
 const { produce, checkPlan, normalizePlan, illustrationPrompt, allocateQuality, SHOT_TYPES } = require('../studio/ai/produce');
 const { buildScene } = require('../studio/animation/director');
 const { compileScene, renderStill, cameraAt } = require('../studio/animation/render');
@@ -377,9 +377,11 @@ test('voice: --voice/--voice-model per production, directed delivery reaches the
   assert.equal(sb.beats[5].delivery.pause, 'long');
 
   const project = loadProject(o.id), reqs = step.key({ project }).requests;
-  assert.equal(reqs[0].text, `[intrigued] [questioning] ${spec.scenes[0].narration.text.replace('w0x1', 'W0X1')}`);
-  assert.equal(reqs[0].plain, spec.scenes[0].narration.text); assert.equal(reqs[0].voice, VOICE); assert.equal(reqs[0].model, 'eleven_v4');
-  assert.equal(reqs[1].previousText, spec.scenes[0].narration.text, 'one fluent narration across clips');
+  assert.equal(reqs.length, 1, 'directed scripts synthesize one continuous take');
+  assert.equal(spec.narration.tts.mode, 'continuous');
+  assert.equal(reqs[0].text, spec.scenes.map(s => s.narration.text).join(' '));
+  assert.equal(reqs[0].voice, VOICE); assert.equal(reqs[0].model, 'eleven_v4');
+  assert.equal(reqs[0].previousText, undefined); assert.equal(reqs[0].plain, undefined);
   const state = readJson(path.join(ROOT, '.studio', 'production', o.id, 'state.json'));
   assert.equal(state.voice, VOICE); assert.equal(state.voiceModel, 'eleven_v4');
 
@@ -402,24 +404,23 @@ test('voice: defaults are unchanged without flags, and bad voice options are ref
   assert.deepEqual(parseArgs(['produce', 'tema', '--voice', 'abc', '--voice-model=eleven_v3']).flags, { voice: 'abc', 'voice-model': 'eleven_v3' });
 });
 
-test('script: draft makes one text call and no media; approval gates production and any edit invalidates it', async () => {
+// Narration-first draft/review/storyboard contracts are tested without media in editorial.workflow.test.js.
+test('script: legacy approval still hands the original storyboard to production without text calls', async () => {
   const S = require('../studio/ai/script'), tag = tagOf(), o = options(tag);
-  const calls = mockHttp(() => { const p = makePlan(tag, { beats: 28 }); p.beats.forEach((b, i) => { b.narration = sentence(6, `w${i}x`); b.delivery = { emotion: 'tense', intonation: 'falling', pause: 'short', emphasis: [] }; }); return p; });
+  const calls = mockHttp(() => { throw new Error('Legacy storyboard must not call the LLM'); });
+  const original = makePlan(tag, { beats: 28 });
+  original.beats.forEach(b => { b.narration = sentence(6, b.narration.slice(0, 4)); b.delivery = { emotion: 'tense', intonation: 'falling', pause: 'short', emphasis: [] }; });
+  const file = S.fileOf(o.id);
+  ensureDir(path.dirname(file)); fs.writeFileSync(file, JSON.stringify(original));
   const logs = [];
-  const dry = await S.draft({ idea: o.topic, id: o.id, dryRun: true, store: o.store });
-  assert.ok(dry.dryRun && dry.estimateEur > 0); assert.equal(calls.text.length, 0);
-  const d = await S.draft({ idea: o.topic, id: o.id, allowSpend: true, store: o.store });
-  assert.equal(calls.text.length, 1); assert.equal(calls.image.length, 0); assert.equal(d.plan.beats.length, 28);
-  assert.ok(fs.existsSync(path.join(ROOT, 'projects', o.id, 'guion.json')));
-  assert.equal(fs.existsSync(path.join(ROOT, 'projects', o.id, 'project.json')), false, 'no project or media yet');
   await assert.rejects(S.draft({ idea: o.topic, id: o.id, allowSpend: true, store: o.store }), e => e.code === 'SCRIPT_EXISTS');
   const shown = await S.show(o.id, { log: m => logs.push(m), budget: 3 });
   assert.equal(shown.approved, false); assert.ok(logs.join('\n').includes('Expected production cost'));
   await assert.rejects(S.produceApproved(o.id, { ...o, dryRun: true }), e => e.code === 'SCRIPT_NOT_APPROVED');
   S.approve(o.id);
   const dryProd = await S.produceApproved(o.id, { ...o, budget: 3, dryRun: true, allowSpend: false });
-  assert.ok(dryProd.dryRun); assert.equal(calls.text.length, 1); assert.equal(calls.image.length, 0);
-  const file = S.fileOf(o.id), sb = readJson(file);
+  assert.ok(dryProd.dryRun); assert.equal(calls.text.length, 0); assert.equal(calls.image.length, 0);
+  const sb = readJson(file);
   sb.beats[2].narration = sentence(6, 'editado'); fs.writeFileSync(file, JSON.stringify(sb));
   await assert.rejects(S.produceApproved(o.id, { ...o, dryRun: true }), e => e.code === 'SCRIPT_CHANGED');
 });

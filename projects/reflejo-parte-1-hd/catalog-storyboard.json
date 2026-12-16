@@ -1,0 +1,1337 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "reflejo-parte-1-hd",
+  "title": "¿Y si tu reflejo se retrasara 2 segundos? (Parte 1/2)",
+  "language": "es",
+  "narration": "Anoche descubrí que mi reflejo se mueve... dos segundos después que yo. ¿Y si un día tu reflejo empezara a ir con retraso? No mucho. Solo lo justo para que no puedas ignorarlo. Levanté la mano. Uno... dos... y entonces la levantó él. Pensé que era cansancio. Fui al espejo del pasillo. Lo mismo. Lo grabé con el móvil. Al verlo... no había retraso. En el vídeo se movía a la vez que yo. Solo yo lo veía. Esta noche dije en voz alta: \"hola\". Y dos segundos después, sus labios se movieron. Pero no dijo \"hola\". Dijo... \"ya casi\".",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "gancho",
+      "environment": "bathroom",
+      "fromWord": 0,
+      "toWord": 12,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0.09
+          },
+          "duration": 0.65,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La mano se detiene mientras el reflejo espera.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 9
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 0,
+          "toWord": 12,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "La mano y su copia, sin cortes."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "text": "2 SEGUNDOS",
+            "fromWord": 7,
+            "toWord": 12,
+            "x": 0.5,
+            "y": 0.155,
+            "size": 0.076,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": []
+      }
+    },
+    {
+      "id": "premisa",
+      "environment": "bathroom",
+      "fromWord": 12,
+      "toWord": 33,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.21,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "raised",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 14,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Bajar la mano para descartar una ilusión.",
+          "illustrates": {
+            "fromWord": 12,
+            "toWord": 23
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "alex",
+          "action": "twist",
+          "when": {
+            "word": 18,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Torcer la cabeza ante el cristal.",
+          "illustrates": {
+            "fromWord": 18,
+            "toWord": 32
+          }
+        },
+        {
+          "id": "face-22",
+          "target": "echo",
+          "action": "express",
+          "params": {
+            "expression": "thinking"
+          },
+          "duration": 0.09,
+          "when": {
+            "word": 22,
+            "edge": "start",
+            "offset": 0
+          },
+          "purpose": "react",
+          "intent": "Examina la mano sin apartarse del espejo.",
+          "illustrates": {
+            "fromWord": 22,
+            "toWord": 27
+          }
+        },
+        {
+          "id": "face-30",
+          "target": "echo",
+          "action": "express",
+          "params": {
+            "expression": "worried"
+          },
+          "duration": 0.09,
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "purpose": "react",
+          "intent": "Vuelve a buscar sus propios ojos.",
+          "illustrates": {
+            "fromWord": 30,
+            "toWord": 33
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 12,
+          "toWord": 23,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "El fluorescente falla sobre el lavabo."
+        },
+        {
+          "id": "cut-1",
+          "fromWord": 23,
+          "toWord": 33,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "echo"
+          ],
+          "purpose": "Busca algún fallo en el espejo."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              },
+              {
+                "action": "cue-1",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [],
+        "flicker": [
+          17,
+          29
+        ],
+        "gaze": [
+          {
+            "word": 12,
+            "x": 0.7,
+            "y": 0.1,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 18,
+            "x": 0.9,
+            "y": 0.65,
+            "blink": true,
+            "target": "echo"
+          },
+          {
+            "word": 24,
+            "x": 0,
+            "y": -0.3,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 30,
+            "x": 0.88,
+            "y": 0,
+            "blink": false,
+            "target": "echo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prueba",
+      "environment": "bathroom",
+      "fromWord": 33,
+      "toWord": 47,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 33,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Segunda comprobación mientras cuenta.",
+          "illustrates": {
+            "fromWord": 33,
+            "toWord": 42
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "echo",
+          "action": "express",
+          "when": {
+            "word": 43,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "thinking"
+          },
+          "purpose": "react",
+          "intent": "Atribuye el retraso al cansancio.",
+          "illustrates": {
+            "fromWord": 38,
+            "toWord": 47
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 33,
+          "toWord": 43,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "Mantener la cuenta en plano."
+        },
+        {
+          "id": "cut-1",
+          "fromWord": 43,
+          "toWord": 47,
+          "type": "eyes",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "echo"
+          ],
+          "purpose": "El cansancio en la cara del reflejo."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "word": 39,
+            "x": 1,
+            "y": 0.65,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 43,
+            "x": 0,
+            "y": 0.2,
+            "blink": true,
+            "target": "echo"
+          },
+          {
+            "word": 45,
+            "x": 0.3,
+            "y": 0.85,
+            "blink": false,
+            "target": "echo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pasillo",
+      "environment": "hall",
+      "fromWord": 47,
+      "toWord": 57,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.18,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Repetir el gesto ante el otro espejo.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 54
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "alex",
+          "action": "walk",
+          "when": {
+            "word": 47,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.6,
+          "params": {
+            "x": 0.227,
+            "y": 0.65
+          },
+          "purpose": "illustrate",
+          "intent": "Se detiene en el pasillo.",
+          "illustrates": {
+            "fromWord": 47,
+            "toWord": 54
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 47,
+          "toWord": 57,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "Cambio de estancia, misma anomalía."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [],
+        "flicker": []
+      }
+    },
+    {
+      "id": "video",
+      "environment": "hall",
+      "fromWord": 57,
+      "toWord": 73,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.5,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mobile",
+          "resource": "mobile",
+          "x": 0.5,
+          "y": 0.46,
+          "scale": 1.2,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 61,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Reproducir la mano en el vídeo.",
+          "illustrates": {
+            "fromWord": 57,
+            "toWord": 64
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 65,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Bajan las dos manos a la vez.",
+          "illustrates": {
+            "fromWord": 57,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "cue-2",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 69,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Misma velocidad a ambos lados de la pantalla.",
+          "illustrates": {
+            "fromWord": 62,
+            "toWord": 73
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 57,
+          "toWord": 66,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "mobile"
+          ],
+          "purpose": "Teléfono vertical en reproducción."
+        },
+        {
+          "id": "cut-1",
+          "fromWord": 66,
+          "toWord": 73,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "mobile"
+          ],
+          "purpose": "Las dos mitades están sincronizadas."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [
+          "alex"
+        ],
+        "inserts": [
+          {
+            "id": "real",
+            "source": "alex",
+            "frame": "mobile",
+            "x": 0.185,
+            "y": 0.86,
+            "scale": 0.52,
+            "flip": false,
+            "rear": true,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 0
+              },
+              {
+                "action": "cue-1",
+                "delay": 0
+              },
+              {
+                "action": "cue-2",
+                "delay": 0
+              }
+            ]
+          },
+          {
+            "id": "film",
+            "source": "alex",
+            "frame": "mobile",
+            "x": 0.815,
+            "y": 0.86,
+            "scale": 0.52,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 0
+              },
+              {
+                "action": "cue-1",
+                "delay": 0
+              },
+              {
+                "action": "cue-2",
+                "delay": 0
+              }
+            ]
+          }
+        ],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "word": 61,
+            "x": -0.7,
+            "y": 0.2,
+            "blink": false,
+            "target": "real"
+          },
+          {
+            "word": 65,
+            "x": -0.9,
+            "y": 0.65,
+            "blink": true,
+            "target": "real"
+          },
+          {
+            "word": 67,
+            "x": -0.2,
+            "y": -0.25,
+            "blink": false,
+            "target": "real"
+          },
+          {
+            "target": "film",
+            "word": 61,
+            "x": 0.7,
+            "y": 0.2,
+            "blink": false
+          },
+          {
+            "target": "film",
+            "word": 65,
+            "x": 0.9,
+            "y": 0.65,
+            "blink": true
+          },
+          {
+            "target": "film",
+            "word": 67,
+            "x": 0.2,
+            "y": -0.25,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "palidez",
+      "environment": "hall",
+      "fromWord": 73,
+      "toWord": 78,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.51,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried",
+          "pallor": 0.6
+        }
+      ],
+      "objects": [],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 74,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "react",
+          "intent": "Sólo lo ve él.",
+          "illustrates": {
+            "fromWord": 74,
+            "toWord": 78
+          }
+        },
+        {
+          "id": "face-76",
+          "target": "alex",
+          "action": "express",
+          "params": {
+            "expression": "worried"
+          },
+          "duration": 0.09,
+          "when": {
+            "word": 76,
+            "edge": "start",
+            "offset": 0
+          },
+          "purpose": "react",
+          "intent": "Mira desde el teléfono hasta el cristal.",
+          "illustrates": {
+            "fromWord": 76,
+            "toWord": 78
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 73,
+          "toWord": 78,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Se queda sin color."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "word": 73,
+            "x": -0.6,
+            "y": 0.9,
+            "blink": false,
+            "target": "alex"
+          },
+          {
+            "word": 75,
+            "x": 0.75,
+            "y": -0.25,
+            "blink": true,
+            "target": "alex"
+          },
+          {
+            "word": 77,
+            "x": 0.1,
+            "y": -0.4,
+            "blink": false,
+            "target": "alex"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saludo",
+      "environment": "bathroom",
+      "fromWord": 78,
+      "toWord": 93,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "alex",
+          "action": "talk",
+          "when": {
+            "word": 84,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Pronunciar hola una vez.",
+          "illustrates": {
+            "fromWord": 79,
+            "toWord": 93
+          }
+        },
+        {
+          "id": "cue-1",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 79,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Prepara la prueba de voz.",
+          "illustrates": {
+            "fromWord": 78,
+            "toWord": 88
+          }
+        },
+        {
+          "id": "cue-2",
+          "target": "alex",
+          "action": "stand",
+          "when": {
+            "word": 82,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se acerca en silencio.",
+          "illustrates": {
+            "fromWord": 78,
+            "toWord": 91
+          }
+        },
+        {
+          "id": "face-85",
+          "target": "echo",
+          "action": "express",
+          "params": {
+            "expression": "neutral"
+          },
+          "duration": 0.09,
+          "when": {
+            "word": 85,
+            "edge": "start",
+            "offset": 0
+          },
+          "purpose": "react",
+          "intent": "Deja de fruncir el ceño. Espera sin parpadear.",
+          "illustrates": {
+            "fromWord": 85,
+            "toWord": 90
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 78,
+          "toWord": 85,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "echo"
+          ],
+          "purpose": "El protagonista habla al espejo."
+        },
+        {
+          "id": "cut-1",
+          "fromWord": 85,
+          "toWord": 93,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "echo"
+          ],
+          "purpose": "Los labios del reflejo se mueven dos segundos más tarde."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": [
+              {
+                "action": "cue-0",
+                "delay": 2
+              }
+            ]
+          }
+        ],
+        "titles": [],
+        "flicker": [
+          79
+        ],
+        "gaze": [
+          {
+            "word": 78,
+            "x": 0,
+            "y": 0.25,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 81,
+            "x": 0.75,
+            "y": -0.1,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 85,
+            "x": 0,
+            "y": 0,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 90,
+            "x": 0,
+            "y": 0.8,
+            "blink": false,
+            "target": "echo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "respuesta",
+      "environment": "bathroom",
+      "fromWord": 93,
+      "toWord": 98,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.227,
+          "y": 0.65,
+          "scale": 1.2,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mirror",
+          "resource": "mirror",
+          "x": 0.67,
+          "y": 0.43,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "cue-0",
+          "target": "echo",
+          "action": "talk",
+          "when": {
+            "word": 96,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.32,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Articulación independiente en el cristal.",
+          "illustrates": {
+            "fromWord": 93,
+            "toWord": 98
+          }
+        },
+        {
+          "id": "face-97",
+          "target": "echo",
+          "action": "express",
+          "params": {
+            "expression": "worried"
+          },
+          "duration": 0.09,
+          "when": {
+            "word": 97,
+            "edge": "start",
+            "offset": 0
+          },
+          "purpose": "react",
+          "intent": "Contiene el aliento antes de la respuesta.",
+          "illustrates": {
+            "fromWord": 97,
+            "toWord": 98
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 93,
+          "toWord": 98,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "echo"
+          ],
+          "purpose": "El cristal responde por su cuenta."
+        }
+      ],
+      "staging": {
+        "rear": [
+          "alex"
+        ],
+        "hidden": [],
+        "inserts": [
+          {
+            "id": "echo",
+            "source": "alex",
+            "frame": "mirror",
+            "x": 0.55,
+            "y": 1.24,
+            "scale": 0.92,
+            "flip": true,
+            "rear": false,
+            "replay": []
+          }
+        ],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "word": 93,
+            "x": 0,
+            "y": 0.75,
+            "blink": false,
+            "target": "echo"
+          },
+          {
+            "word": 95,
+            "x": 0,
+            "y": -0.35,
+            "blink": false,
+            "target": "echo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "negro",
+      "environment": "blackout",
+      "fromWord": 98,
+      "toWord": 100,
+      "actors": [],
+      "objects": [],
+      "labels": [],
+      "diagrams": [],
+      "actions": [],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 98,
+          "toWord": 100,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [],
+          "purpose": "Corte a negro."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "PARTE 2 MAÑANA",
+            "fromWord": 98,
+            "toWord": 100,
+            "x": 0.5,
+            "y": 0.46,
+            "size": 0.076,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": []
+      }
+    }
+  ],
+  "score": {
+    "humHz": 50,
+    "ticks": [
+      {
+        "word": 36,
+        "edge": "start",
+        "offset": 0
+      },
+      {
+        "word": 37,
+        "edge": "start",
+        "offset": 0
+      }
+    ],
+    "silence": [
+      {
+        "beforeWord": 93,
+        "seconds": 2.35
+      },
+      {
+        "beforeWord": 98,
+        "seconds": 0.8
+      }
+    ]
+  },
+  "performance": {
+    "shade": 0.27,
+    "captionSize": 0.073,
+    "tail": 1.35,
+    "pauses": [
+      {
+        "beforeWord": 7,
+        "seconds": 0.48
+      },
+      {
+        "beforeWord": 37,
+        "seconds": 0.55
+      },
+      {
+        "beforeWord": 38,
+        "seconds": 0.56
+      },
+      {
+        "beforeWord": 85,
+        "seconds": 1.1
+      },
+      {
+        "beforeWord": 98,
+        "seconds": 0.86
+      }
+    ]
+  }
+}

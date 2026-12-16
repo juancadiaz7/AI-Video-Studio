@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "egypt-catalog-demo-layers",
+  "title": "El secreto de las momias",
+  "topic": "El secreto de las momias",
+  "audience": "PlotRush",
+  "language": "es-ES",
+  "format": {
+    "width": 540,
+    "height": 960,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "file",
+    "file": "../../.studio/cache/catalog-audio/85d9b89ef169220d681754cc9624f262fc9238bd6fe478687796553a3af95771/narration.wav",
+    "alignment": "recording.json",
+    "analysis": {
+      "silenceDb": -38,
+      "minSilence": 0.25,
+      "tail": 0
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0
+  },
+  "scenes": [
+    {
+      "id": "museo",
+      "name": "museo",
+      "narration": {
+        "text": "Los órganos se secaban y guardaban aparte. Cubrían el cuerpo con natrón, una sal."
+      }
+    },
+    {
+      "id": "taller",
+      "name": "taller",
+      "narration": {
+        "text": "La sal absorbía humedad durante semanas. Después, envolvían la piel con lino. Añadían amuletos entre las vendas protectoras."
+      }
+    },
+    {
+      "id": "camara",
+      "name": "camara",
+      "narration": {
+        "text": "La máscara mostraba el rostro idealizado. Luego, colocaban la momia en ataúd."
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "eafff9694a59d0e892324446d863527f7c0bc804cf06f0ad183f39a3780bd793",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 36.18,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 46,
+      "marginR": 46,
+      "marginV": 230
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 0
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/egypt-catalog-demo-layers",
+    "filename": "egypt-catalog-demo-layers.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 7,
+        "label": "accion"
+      },
+      {
+        "time": 13,
+        "label": "desenlace"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "la-vida-recordada",
+  "kind": "example",
+  "quality": "rejected",
+  "version": 1,
+  "origin": {
+    "file": "projects/la-vida-recordada/guion.json",
+    "sha256": "f0bc77d2fb9c540a2f9bf503469aaa910e5e28d8758a7c3f0bd992817b226e1b"
+  },
+  "review": {
+    "authority": "user",
+    "scope": "editorial-benchmark",
+    "note": "El propietario indic? que este guion es una referencia de baja calidad. Se conserva sin modificar el original."
+  },
+  "lessons": [
+    "La promesa de haber vivido toda una vida desemboca en otra pregunta sin resolver la regla de la carta.",
+    "Se mezclan ficci?n temporal y afirmaciones sobre la memoria sin fuentes aportadas.",
+    "La fragmentaci?n elimina lenguaje natural, por ejemplo ?bajo almohada?."
+  ],
+  "document": {
+    "title": "¿Y si ya lo hubieras vivido todo?",
+    "language": "es-ES",
+    "genre": "fiction",
+    "audience": "P?blico general de relatos filos?ficos breves.",
+    "question": "?Y si ya hubieras vivido todo?",
+    "hook": "¿Y si ya hubieras vivido todo?",
+    "promise": "Explicar la relaci?n entre la vida recordada y la carta.",
+    "narration": "¿Y si ya hubieras vivido todo? Y ahora solo lo recordaras lentamente. Una noche, encuentras una carta intacta. Está escrita con tu propia letra. Dice: «Mañana olvidarás esta noche». Te ríes, pero guardas la carta. Al despertar, recuerdas exactamente su advertencia. Entonces buscas la carta bajo almohada. Allí está, con tinta todavía húmeda. La fecha parece de mañana, imposible. ¿Podría el recuerdo venir primero? La física no confirma esa idea. Pero la memoria reconstruye, no reproduce. Cada recuerdo cambia al ser evocado. Quizá el tiempo sea una película. Y tu conciencia, una linterna móvil. Ilumina fotogramas que ya existen. En la última imagen, ves tu habitación. La carta espera junto a la puerta. Ahora dice: «No la abras». Oyes un golpe desde dentro. Abres: encuentras la misma carta. Pero escrita desde el otro lado. Su reverso lleva una pregunta: «¿Quién está recordando a quién?» Y bajo ella, tu respuesta aparece. «Yo», escrita antes de pensarlo. ¿Y si tú completas la carta?",
+    "payoff": "¿Y si tú completas la carta?",
+    "arc": {
+      "setup": "Aparece una carta escrita con tu letra.",
+      "complication": "La carta parece anticipar sucesos.",
+      "causalTurn": "El relato cambia a una met?fora sobre memoria y tiempo.",
+      "resolution": "El final pregunta qui?n recuerda a qui?n sin resolver la regla inicial."
+    },
+    "claims": [
+      {
+        "id": "memoria",
+        "text": "Cada recuerdo cambia al ser evocado.",
+        "sourceIds": [],
+        "needsVerification": true
+      }
+    ]
+  }
+}

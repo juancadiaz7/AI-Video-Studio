@@ -1,0 +1,52 @@
+{
+  "id": "la-vida-recordada-v2",
+  "kind": "example",
+  "quality": "rejected",
+  "version": 1,
+  "title": "El último recuerdo",
+  "review": {
+    "authority": "user",
+    "scope": "creative-and-audiovisual-rejection",
+    "reviewedAt": "2026-12-15T20:58:17.920Z",
+    "permanent": true,
+    "note": "El usuario rechazó la producción completa por baja calidad creativa y audiovisual; la aprobación semántica previa no basta."
+  },
+  "origin": {
+    "projectId": "la-vida-recordada-v2",
+    "file": "projects/la-vida-recordada-v2/narracion.json",
+    "sha256": "0410e373ffafbf90904e011b0ed7f7bfb12c670b29470fe80a86d45abe6d8529",
+    "video": "output/la-vida-recordada-v2/la-vida-recordada-v2.mp4",
+    "videoSha256": "12388d25cd5c2f02f1b3818282a4c2302420fc668b8498c4b6483a4a71b65f2f",
+    "artifacts": {
+      "narracion.json": "0410e373ffafbf90904e011b0ed7f7bfb12c670b29470fe80a86d45abe6d8529",
+      "guion.json": "325a42ebb14dd331e2e6f08a55137e9b6f35fee85d623d28f01c696c484d44b2",
+      "direccion.json": "f8ad18a7b057ee3ee6376767275d46c3cc103ce6af50ca1fc5c8c00f07313974",
+      "evaluacion.json": "36eb11e5ee40ad087596d24bb61c6824d2204790ddfc29c42019a4d6ec33c953",
+      "project.json": "a25778f9e23bf9f2d54c9eb6f22e0da9ac4c687f5ce7e0ab9a030813c411b216"
+    }
+  },
+  "lessons": [
+    "La coherencia y una explicación circular no bastan: exigir entretenimiento, curiosidad, originalidad y una recompensa concreta.",
+    "Cartoon 2D minimalista con personajes que actúan; evitar cuadros cinematográficos con zooms.",
+    "Siete luces sin inicio ni fin se acumulaban en todas las escenas y quemaban el centro en amarillo.",
+    "Veinticuatro clips narrados con etiquetas y relleno por escena fragmentaban la voz; los cortes visuales no deben cortar la locución."
+  ],
+  "document": {
+    "title": "El último recuerdo",
+    "language": "es-ES",
+    "genre": "fiction",
+    "audience": "Público general interesado en historias filosóficas breves",
+    "question": "¿Y si toda tu vida ya hubiera ocurrido y solo la estuvieras recordando?",
+    "hook": "Tu vida ya está escrita.",
+    "promise": "Una regla misteriosa revelará quién recuerda y por qué.",
+    "narration": "Tu vida ya está escrita. Al menos, eso cree Ada cuando encuentra una sala llena de frascos, cada uno marcado con una fecha de su vida. Al abrirlos, no ve imágenes: vuelve a sentir cada momento. Su primer día de escuela. Una discusión que aún le duele. La tarde en que conoció a Leo. En la puerta, una inscripción establece la regla: ningún recuerdo puede cambiarse; solo puede ser visitado. Ada busca el frasco del día siguiente, pero no existe. En su lugar, encuentra uno sin fecha, con su nombre. Al abrirlo, se ve a sí misma en esa sala, muchos años después, colocando el mismo frasco. Entonces comprende: no está descubriendo el futuro. Está repasando su vida desde el último instante, y cada recuerdo la conduce al momento en que empezó a recordarla. Pero queda una última pregunta: ¿quién ha guardado los frascos? En el fondo del recipiente vacío, Ada encuentra una nota escrita con su letra: «Los guardé para que, al volver, supieras que esta vida fue tuya». La sala se apaga. Ada cierra los ojos. Y recuerda el principio.",
+    "payoff": "La vida ya ocurrió dentro de la ficción: Ada la recorre desde su último instante, y ella misma guardó los recuerdos para reconocerla al volver.",
+    "arc": {
+      "setup": "Ada descubre frascos que contienen experiencias de su vida.",
+      "complication": "La regla de la sala impide alterar recuerdos, y no hay un frasco para el día siguiente.",
+      "causalTurn": "El frasco sin fecha le muestra a Ada guardando los recuerdos en esa misma sala.",
+      "resolution": "La nota revela que ella preparó el archivo para reconocer su propia vida al recorrerla desde el final."
+    },
+    "claims": []
+  }
+}

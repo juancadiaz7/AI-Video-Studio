@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520">
+<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#F5E9BF"/><stop offset="1" stop-color="#D2BC7B"/></linearGradient><linearGradient id="shade" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#7A6235" stop-opacity=".16"/></linearGradient></defs>
+<rect x="4" y="4" width="392" height="512" rx="10" fill="#171C27" stroke="#0B1220" stroke-width="8"/>
+<rect x="17" y="15" width="366" height="490" rx="7" fill="url(#paper)" stroke="#59482C" stroke-width="3"/>
+<path d="M44 80h316M44 124h316M44 168h316M44 212h316M44 256h316M44 300h316M44 344h316M44 388h316M44 432h316M44 476h316" stroke="#927B49" stroke-width="2" opacity=".78"/>
+<path d="M52 18v484" stroke="#A44742" stroke-width="3"/>
+<path d="M70 48q18-14 34 0t34 0t34 0M258 50l14-10 14 12 14-12" fill="none" stroke="#342C20" stroke-width="3"/>
+<path d="M300 230q30 12 40 44M80 392q40-14 78 0" fill="none" stroke="#887345" stroke-width="3"/>
+<path d="M20 20h360v480H20z" fill="url(#shade)" pointer-events="none"/>
+<ellipse cx="318" cy="440" rx="30" ry="22" fill="#9E8755" opacity=".55"/></svg>

@@ -88,9 +88,10 @@ const elevenlabs = {
   isCached(req) { const d = elevenlabs.cacheDir(req); return fs.existsSync(path.join(d, 'audio.mp3')) && fs.existsSync(path.join(d, 'metadata.json')); },
 
   /** @returns {Promise<{audio:string, words:object[], cached:boolean, attempts:number, billedChars:number|null}>} */
-  async synthesize(req, { log = () => {} } = {}) {
+  async synthesize(req, { log = () => {}, cacheOnly = false } = {}) {
     const dir = elevenlabs.cacheDir(req), audio = path.join(dir, 'audio.mp3'), meta = path.join(dir, 'metadata.json');
     if (elevenlabs.isCached(req)) return { audio, words: readJson(meta).words, cached: true, attempts: 0, billedChars: 0 };
+    if (cacheOnly) throw Object.assign(fail('ELEVENLABS_CACHE_MISS', 'Voice cache unavailable. No request was sent.'), { billed:false });
 
     const key = process.env.ELEVENLABS_API_KEY ?? (loadConfig(), process.env.ELEVENLABS_API_KEY);
     if (!key) throw fail('ELEVENLABS_NOT_CONFIGURED', 'ELEVENLABS_API_KEY is not set.', { hint: 'Add it to .env (see .env.example).' });

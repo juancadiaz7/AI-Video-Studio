@@ -1,0 +1,1396 @@
+{
+  "version": 1,
+  "id": "egypt-catalog-demo",
+  "size": {
+    "width": 540,
+    "height": 960
+  },
+  "fps": 30,
+  "duration": 16.9,
+  "assets": {
+    "environment:museum": "studio/catalog/assets/museum.svg",
+    "object:jar": "studio/catalog/assets/jar.svg",
+    "object:salt": "studio/catalog/assets/salt.svg",
+    "environment:workshop": "studio/catalog/assets/workshop.svg",
+    "object:water": "studio/catalog/assets/water.svg",
+    "object:linen": "studio/catalog/assets/linen.svg",
+    "object:amulet": "studio/catalog/assets/amulet.svg",
+    "environment:tomb": "studio/catalog/assets/tomb.svg",
+    "object:mask": "studio/catalog/assets/mask.svg",
+    "object:coffin": "studio/catalog/assets/coffin.svg"
+  },
+  "audio": "C:\\Users\\juan.baez\\AI-Video-Studio\\.studio\\cache\\catalog-audio\\85d9b89ef169220d681754cc9624f262fc9238bd6fe478687796553a3af95771\\narration.wav",
+  "camera": {
+    "x": 270,
+    "y": 480,
+    "zoom": 1
+  },
+  "cuts": [
+    5.150625,
+    12.240625000000001
+  ],
+  "layers": [
+    {
+      "id": "museo-background",
+      "type": "image",
+      "src": "environment:museum",
+      "height": 960,
+      "x": 270,
+      "y": 480,
+      "from": 0,
+      "to": 5.150625,
+      "z": 0
+    },
+    {
+      "id": "museo-nora",
+      "type": "character",
+      "x": 108,
+      "y": 609.6,
+      "scale": 0.9057391304347826,
+      "flipX": false,
+      "shirt": "#F07472",
+      "skin": "#FFE0C4",
+      "cues": [
+        {
+          "at": 0,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        },
+        {
+          "at": 0,
+          "pose": "waving",
+          "expression": "neutral",
+          "transition": 0.6
+        },
+        {
+          "at": 3.263,
+          "pose": "thinking",
+          "expression": "neutral",
+          "transition": 0.5
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 0,
+          "expression": "neutral"
+        },
+        {
+          "at": 0.255,
+          "expression": "thinking"
+        }
+      ],
+      "walk": [],
+      "words": [],
+      "from": 0,
+      "to": 5.150625,
+      "z": 4
+    },
+    {
+      "id": "museo-sami",
+      "type": "character",
+      "x": 432,
+      "y": 609.6,
+      "scale": 0.9057391304347826,
+      "flipX": true,
+      "shirt": "#58BDB4",
+      "skin": "#C88D66",
+      "cues": [
+        {
+          "at": 0,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        },
+        {
+          "at": 0.615,
+          "pose": "pointing",
+          "expression": "neutral",
+          "transition": 0.4
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 0,
+          "expression": "neutral"
+        }
+      ],
+      "walk": [],
+      "words": [
+        {
+          "text": "Cubrían",
+          "start": 2.45,
+          "end": 2.81,
+          "scene": 0
+        },
+        {
+          "text": "el",
+          "start": 2.8560000000000003,
+          "end": 2.914,
+          "scene": 0
+        },
+        {
+          "text": "cuerpo",
+          "start": 2.9490000000000003,
+          "end": 3.228,
+          "scene": 0
+        },
+        {
+          "text": "con",
+          "start": 3.263,
+          "end": 3.39,
+          "scene": 0
+        },
+        {
+          "text": "natrón,",
+          "start": 3.414,
+          "end": 3.9480000000000004,
+          "scene": 0
+        },
+        {
+          "text": "una",
+          "start": 4.075,
+          "end": 4.273,
+          "scene": 0
+        }
+      ],
+      "from": 0,
+      "to": 5.150625,
+      "z": 4
+    },
+    {
+      "id": "museo-vasija",
+      "type": "image",
+      "src": "object:jar",
+      "x": [
+        [
+          0,
+          264.6
+        ],
+        [
+          2.45,
+          264.6,
+          "outCubic"
+        ],
+        [
+          3.0500000000000003,
+          232.2
+        ]
+      ],
+      "y": [
+        [
+          0,
+          451.2
+        ],
+        [
+          2.45,
+          451.2,
+          "outCubic"
+        ],
+        [
+          3.0500000000000003,
+          460.79999999999995
+        ]
+      ],
+      "height": 128,
+      "scale": [
+        [
+          0,
+          1
+        ],
+        [
+          1.265,
+          1,
+          "outCubic"
+        ],
+        [
+          1.4649999999999999,
+          1.12
+        ],
+        [
+          1.665,
+          1
+        ]
+      ],
+      "rotation": [
+        [
+          0,
+          0
+        ],
+        [
+          0.755,
+          0,
+          "outCubic"
+        ],
+        [
+          1.3050000000000002,
+          -12
+        ]
+      ],
+      "from": 0,
+      "to": 5.150625,
+      "z": 5,
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          "outCubic"
+        ],
+        [
+          0.3,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "museo-natron",
+      "type": "image",
+      "src": "object:salt",
+      "x": 318.59999999999997,
+      "y": 460.79999999999995,
+      "height": 90,
+      "scale": 0.75,
+      "rotation": 0,
+      "from": 0,
+      "to": 5.150625,
+      "z": 5,
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          3.414,
+          0,
+          "outCubic"
+        ],
+        [
+          3.714,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "museo-titulo",
+      "type": "label",
+      "text": "EL SECRETO DE LAS MOMIAS",
+      "x": 270,
+      "y": 172.79999999999998,
+      "fontSize": 32.4,
+      "maxWidth": 442.79999999999995,
+      "from": 0,
+      "to": 5.150625,
+      "z": 7
+    },
+    {
+      "id": "museo-subtitulo",
+      "type": "label",
+      "text": "Secar · envolver · proteger",
+      "x": 270,
+      "y": 235.2,
+      "fontSize": 19.98,
+      "maxWidth": 442.79999999999995,
+      "from": 0,
+      "to": 5.150625,
+      "z": 7
+    },
+    {
+      "id": "taller-background",
+      "type": "image",
+      "src": "environment:workshop",
+      "height": 960,
+      "x": 270,
+      "y": 480,
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 0
+    },
+    {
+      "id": "taller-nora",
+      "type": "character",
+      "x": [
+        [
+          5.150625,
+          108
+        ],
+        [
+          7.4506250000000005,
+          108,
+          "outCubic"
+        ],
+        [
+          8.200625,
+          129.6
+        ]
+      ],
+      "y": [
+        [
+          5.150625,
+          609.6
+        ],
+        [
+          7.4506250000000005,
+          609.6,
+          "outCubic"
+        ],
+        [
+          8.200625,
+          609.6
+        ]
+      ],
+      "scale": 0.9057391304347826,
+      "flipX": false,
+      "shirt": "#F07472",
+      "skin": "#FFE0C4",
+      "cues": [
+        {
+          "at": 5.150625,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        },
+        {
+          "at": 9.650625000000002,
+          "pose": "pointing",
+          "expression": "neutral",
+          "transition": 0.4
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 5.150625,
+          "expression": "neutral"
+        },
+        {
+          "at": 5.951625,
+          "expression": "surprised"
+        }
+      ],
+      "walk": [
+        {
+          "from": 7.4506250000000005,
+          "to": 8.200625
+        }
+      ],
+      "words": [],
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 4
+    },
+    {
+      "id": "taller-sami",
+      "type": "character",
+      "x": 432,
+      "y": 609.6,
+      "scale": 0.9057391304347826,
+      "flipX": true,
+      "shirt": "#58BDB4",
+      "skin": "#C88D66",
+      "cues": [
+        {
+          "at": 5.150625,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        },
+        {
+          "at": 5.498625,
+          "pose": "pointing",
+          "expression": "neutral",
+          "transition": 0.35
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 5.150625,
+          "expression": "neutral"
+        },
+        {
+          "at": 11.345625000000002,
+          "expression": "happy"
+        }
+      ],
+      "walk": [],
+      "words": [
+        {
+          "text": "envolvían",
+          "start": 7.961625000000001,
+          "end": 8.448625,
+          "scene": 1
+        },
+        {
+          "text": "la",
+          "start": 8.518625,
+          "end": 8.576625,
+          "scene": 1
+        },
+        {
+          "text": "piel",
+          "start": 8.634625,
+          "end": 8.820625,
+          "scene": 1
+        },
+        {
+          "text": "con",
+          "start": 8.890625,
+          "end": 9.041625,
+          "scene": 1
+        },
+        {
+          "text": "lino.",
+          "start": 9.122625000000001,
+          "end": 9.550625,
+          "scene": 1
+        }
+      ],
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 4
+    },
+    {
+      "id": "taller-sal",
+      "type": "image",
+      "src": "object:salt",
+      "x": 270,
+      "y": 384,
+      "height": 90,
+      "scale": [
+        [
+          5.150625,
+          0.85
+        ],
+        [
+          5.498625,
+          0.85,
+          "outCubic"
+        ],
+        [
+          5.698625,
+          0.9859999999999999
+        ],
+        [
+          5.898625,
+          0.85
+        ]
+      ],
+      "rotation": 0,
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 5
+    },
+    {
+      "id": "taller-agua",
+      "type": "image",
+      "src": "object:water",
+      "x": 307.79999999999995,
+      "y": 470.4,
+      "height": 75,
+      "scale": 0.8,
+      "rotation": 0,
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 5,
+      "opacity": [
+        [
+          5.150625,
+          1
+        ],
+        [
+          5.951625,
+          1,
+          "outCubic"
+        ],
+        [
+          6.451625,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "taller-rollo",
+      "type": "image",
+      "src": "object:linen",
+      "x": 259.2,
+      "y": 441.6,
+      "height": 90,
+      "scale": 1,
+      "rotation": [
+        [
+          5.150625,
+          0
+        ],
+        [
+          8.890625,
+          0,
+          "outCubic"
+        ],
+        [
+          9.490625,
+          32
+        ]
+      ],
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 5,
+      "opacity": [
+        [
+          5.150625,
+          0
+        ],
+        [
+          7.4506250000000005,
+          0,
+          "outCubic"
+        ],
+        [
+          7.800625,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "taller-proteccion",
+      "type": "image",
+      "src": "object:amulet",
+      "x": 275.4,
+      "y": 422.4,
+      "height": 84,
+      "scale": [
+        [
+          5.150625,
+          0.8
+        ],
+        [
+          11.032625000000001,
+          0.8,
+          "outCubic"
+        ],
+        [
+          11.282625000000001,
+          0.96
+        ],
+        [
+          11.532625000000001,
+          0.8
+        ]
+      ],
+      "rotation": 0,
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 5,
+      "opacity": [
+        [
+          5.150625,
+          0
+        ],
+        [
+          10.126625,
+          0,
+          "outCubic"
+        ],
+        [
+          10.426625000000001,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "taller-titulo",
+      "type": "label",
+      "text": "CONSERVAR, PASO A PASO",
+      "x": 270,
+      "y": 172.79999999999998,
+      "fontSize": 31.32,
+      "maxWidth": 442.79999999999995,
+      "from": 5.150625,
+      "to": 12.240625000000001,
+      "z": 7
+    },
+    {
+      "id": "camara-background",
+      "type": "image",
+      "src": "environment:tomb",
+      "height": 960,
+      "x": 270,
+      "y": 480,
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 0
+    },
+    {
+      "id": "camara-nora",
+      "type": "character",
+      "x": 108,
+      "y": [
+        [
+          12.240625000000001,
+          609.6
+        ],
+        [
+          15.763625000000001,
+          609.6,
+          "outCubic"
+        ],
+        [
+          16.063625000000002,
+          588.48,
+          "inQuad"
+        ],
+        [
+          16.363625000000003,
+          609.6
+        ]
+      ],
+      "scale": 0.9057391304347826,
+      "flipX": false,
+      "shirt": "#F07472",
+      "skin": "#FFE0C4",
+      "cues": [
+        {
+          "at": 12.240625000000001,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 12.240625000000001,
+          "expression": "neutral"
+        },
+        {
+          "at": 13.714625000000002,
+          "expression": "happy"
+        }
+      ],
+      "walk": [],
+      "words": [],
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 4
+    },
+    {
+      "id": "camara-sami",
+      "type": "character",
+      "x": 432,
+      "y": 609.6,
+      "scale": 0.9057391304347826,
+      "flipX": true,
+      "shirt": "#58BDB4",
+      "skin": "#C88D66",
+      "cues": [
+        {
+          "at": 12.240625000000001,
+          "pose": "stand",
+          "expression": "neutral",
+          "transition": 0
+        },
+        {
+          "at": 12.240625000000001,
+          "pose": "thinking",
+          "expression": "neutral",
+          "transition": 0.4
+        },
+        {
+          "at": 14.730625000000002,
+          "pose": "pointing",
+          "expression": "neutral",
+          "transition": 0.4
+        }
+      ],
+      "faceCues": [
+        {
+          "at": 12.240625000000001,
+          "expression": "neutral"
+        },
+        {
+          "at": 16.123625,
+          "expression": "happy"
+        }
+      ],
+      "walk": [],
+      "words": [],
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 4
+    },
+    {
+      "id": "camara-mascara",
+      "type": "image",
+      "src": "object:mask",
+      "x": [
+        [
+          12.240625000000001,
+          270
+        ],
+        [
+          13.320625000000001,
+          270,
+          "outCubic"
+        ],
+        [
+          14.020625,
+          270
+        ]
+      ],
+      "y": [
+        [
+          12.240625000000001,
+          432
+        ],
+        [
+          13.320625000000001,
+          432,
+          "outCubic"
+        ],
+        [
+          14.020625,
+          412.8
+        ]
+      ],
+      "height": 130,
+      "scale": 0.72,
+      "rotation": 0,
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 5,
+      "opacity": [
+        [
+          12.240625000000001,
+          0
+        ],
+        [
+          12.426625000000001,
+          0,
+          "outCubic"
+        ],
+        [
+          12.726625000000002,
+          1
+        ],
+        [
+          15.090625000000001,
+          1,
+          "outCubic"
+        ],
+        [
+          15.490625000000001,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "camara-ataud",
+      "type": "image",
+      "src": "object:coffin",
+      "x": 270,
+      "y": 451.2,
+      "height": 210,
+      "scale": [
+        [
+          12.240625000000001,
+          0.86
+        ],
+        [
+          15.763625000000001,
+          0.86,
+          "outCubic"
+        ],
+        [
+          16.063625000000002,
+          0.9116000000000001
+        ],
+        [
+          16.363625000000003,
+          0.86
+        ]
+      ],
+      "rotation": 0,
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 5,
+      "opacity": [
+        [
+          12.240625000000001,
+          0
+        ],
+        [
+          14.730625000000002,
+          0,
+          "outCubic"
+        ],
+        [
+          15.130625000000002,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "camara-titulo",
+      "type": "label",
+      "text": "UN ROSTRO PARA RECORDAR",
+      "x": 270,
+      "y": 172.79999999999998,
+      "fontSize": 30.240000000000002,
+      "maxWidth": 442.79999999999995,
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 7
+    },
+    {
+      "id": "camara-subtitulo",
+      "type": "label",
+      "text": "Un proceso, muchos cuidados",
+      "x": 270,
+      "y": 235.2,
+      "fontSize": 19.98,
+      "maxWidth": 442.79999999999995,
+      "from": 12.240625000000001,
+      "to": 16.9,
+      "z": 7
+    },
+    {
+      "id": "measured-captions",
+      "type": "captions",
+      "words": [
+        {
+          "text": "Los",
+          "start": 0,
+          "end": 0.197,
+          "scene": 0
+        },
+        {
+          "text": "órganos",
+          "start": 0.255,
+          "end": 0.592,
+          "scene": 0
+        },
+        {
+          "text": "se",
+          "start": 0.615,
+          "end": 0.697,
+          "scene": 0
+        },
+        {
+          "text": "secaban",
+          "start": 0.755,
+          "end": 1.149,
+          "scene": 0
+        },
+        {
+          "text": "y",
+          "start": 1.207,
+          "end": 1.231,
+          "scene": 0
+        },
+        {
+          "text": "guardaban",
+          "start": 1.265,
+          "end": 1.707,
+          "scene": 0
+        },
+        {
+          "text": "aparte.",
+          "start": 1.765,
+          "end": 2.35,
+          "scene": 0
+        },
+        {
+          "text": "Cubrían",
+          "start": 2.45,
+          "end": 2.81,
+          "scene": 0
+        },
+        {
+          "text": "el",
+          "start": 2.8560000000000003,
+          "end": 2.914,
+          "scene": 0
+        },
+        {
+          "text": "cuerpo",
+          "start": 2.9490000000000003,
+          "end": 3.228,
+          "scene": 0
+        },
+        {
+          "text": "con",
+          "start": 3.263,
+          "end": 3.39,
+          "scene": 0
+        },
+        {
+          "text": "natrón,",
+          "start": 3.414,
+          "end": 3.9480000000000004,
+          "scene": 0
+        },
+        {
+          "text": "una",
+          "start": 4.075,
+          "end": 4.273,
+          "scene": 0
+        },
+        {
+          "text": "sal.",
+          "start": 4.331,
+          "end": 5.050625,
+          "scene": 0
+        },
+        {
+          "text": "La",
+          "start": 5.150625,
+          "end": 5.301625,
+          "scene": 1
+        },
+        {
+          "text": "sal",
+          "start": 5.336625,
+          "end": 5.452624999999999,
+          "scene": 1
+        },
+        {
+          "text": "absorbía",
+          "start": 5.498625,
+          "end": 5.928625,
+          "scene": 1
+        },
+        {
+          "text": "humedad",
+          "start": 5.951625,
+          "end": 6.323625,
+          "scene": 1
+        },
+        {
+          "text": "durante",
+          "start": 6.3466249999999995,
+          "end": 6.706625,
+          "scene": 1
+        },
+        {
+          "text": "semanas.",
+          "start": 6.752625,
+          "end": 7.350625,
+          "scene": 1
+        },
+        {
+          "text": "Después,",
+          "start": 7.4506250000000005,
+          "end": 7.938625,
+          "scene": 1
+        },
+        {
+          "text": "envolvían",
+          "start": 7.961625000000001,
+          "end": 8.448625,
+          "scene": 1
+        },
+        {
+          "text": "la",
+          "start": 8.518625,
+          "end": 8.576625,
+          "scene": 1
+        },
+        {
+          "text": "piel",
+          "start": 8.634625,
+          "end": 8.820625,
+          "scene": 1
+        },
+        {
+          "text": "con",
+          "start": 8.890625,
+          "end": 9.041625,
+          "scene": 1
+        },
+        {
+          "text": "lino.",
+          "start": 9.122625000000001,
+          "end": 9.550625,
+          "scene": 1
+        },
+        {
+          "text": "Añadían",
+          "start": 9.650625000000002,
+          "end": 10.091625000000002,
+          "scene": 1
+        },
+        {
+          "text": "amuletos",
+          "start": 10.126625,
+          "end": 10.544625000000002,
+          "scene": 1
+        },
+        {
+          "text": "entre",
+          "start": 10.602625000000002,
+          "end": 10.834625,
+          "scene": 1
+        },
+        {
+          "text": "las",
+          "start": 10.869625000000001,
+          "end": 10.985625000000002,
+          "scene": 1
+        },
+        {
+          "text": "vendas",
+          "start": 11.032625000000001,
+          "end": 11.299625000000002,
+          "scene": 1
+        },
+        {
+          "text": "protectoras.",
+          "start": 11.345625000000002,
+          "end": 12.140625000000002,
+          "scene": 1
+        },
+        {
+          "text": "La",
+          "start": 12.240625000000001,
+          "end": 12.379625,
+          "scene": 2
+        },
+        {
+          "text": "máscara",
+          "start": 12.426625000000001,
+          "end": 12.728625000000001,
+          "scene": 2
+        },
+        {
+          "text": "mostraba",
+          "start": 12.774625000000002,
+          "end": 13.169625000000002,
+          "scene": 2
+        },
+        {
+          "text": "el",
+          "start": 13.192625000000001,
+          "end": 13.250625000000001,
+          "scene": 2
+        },
+        {
+          "text": "rostro",
+          "start": 13.320625000000001,
+          "end": 13.680625000000001,
+          "scene": 2
+        },
+        {
+          "text": "idealizado.",
+          "start": 13.714625000000002,
+          "end": 14.630625000000002,
+          "scene": 2
+        },
+        {
+          "text": "Luego,",
+          "start": 14.730625000000002,
+          "end": 15.067625000000001,
+          "scene": 2
+        },
+        {
+          "text": "colocaban",
+          "start": 15.090625000000001,
+          "end": 15.566625000000002,
+          "scene": 2
+        },
+        {
+          "text": "la",
+          "start": 15.647625000000001,
+          "end": 15.717625000000002,
+          "scene": 2
+        },
+        {
+          "text": "momia",
+          "start": 15.763625000000001,
+          "end": 16.077625,
+          "scene": 2
+        },
+        {
+          "text": "en",
+          "start": 16.123625,
+          "end": 16.216625,
+          "scene": 2
+        },
+        {
+          "text": "ataúd.",
+          "start": 16.286625,
+          "end": 16.790625000000002,
+          "scene": 2
+        }
+      ],
+      "maxWords": 3,
+      "z": 20,
+      "captionStyle": {
+        "size": 36.18,
+        "y": 729.6,
+        "accent": "#66D9CC"
+      }
+    }
+  ],
+  "catalog": {
+    "version": 1,
+    "hash": "eafff9694a59d0e892324446d863527f7c0bc804cf06f0ad183f39a3780bd793"
+  },
+  "resolvedActions": [
+    {
+      "scene": "museo",
+      "target": "nora",
+      "action": "wave",
+      "word": 0,
+      "at": 0,
+      "end": 0.6
+    },
+    {
+      "scene": "museo",
+      "target": "vasija",
+      "action": "reveal",
+      "word": 0,
+      "at": 0,
+      "end": 0.3
+    },
+    {
+      "scene": "museo",
+      "target": "nora",
+      "action": "express",
+      "word": 1,
+      "at": 0.255,
+      "end": 0.405
+    },
+    {
+      "scene": "museo",
+      "target": "sami",
+      "action": "point",
+      "word": 2,
+      "at": 0.615,
+      "end": 1.0150000000000001
+    },
+    {
+      "scene": "museo",
+      "target": "vasija",
+      "action": "rotate",
+      "word": 3,
+      "at": 0.755,
+      "end": 1.3050000000000002
+    },
+    {
+      "scene": "museo",
+      "target": "vasija",
+      "action": "pulse",
+      "word": 5,
+      "at": 1.265,
+      "end": 1.665
+    },
+    {
+      "scene": "museo",
+      "target": "vasija",
+      "action": "move",
+      "word": 7,
+      "at": 2.45,
+      "end": 3.0500000000000003
+    },
+    {
+      "scene": "museo",
+      "target": "sami",
+      "action": "talk",
+      "word": 7,
+      "at": 2.45,
+      "end": 4.25
+    },
+    {
+      "scene": "museo",
+      "target": "nora",
+      "action": "think",
+      "word": 10,
+      "at": 3.263,
+      "end": 3.763
+    },
+    {
+      "scene": "museo",
+      "target": "natron",
+      "action": "reveal",
+      "word": 11,
+      "at": 3.414,
+      "end": 3.714
+    },
+    {
+      "scene": "taller",
+      "target": "sami",
+      "action": "point",
+      "word": 16,
+      "at": 5.498625,
+      "end": 5.848624999999999
+    },
+    {
+      "scene": "taller",
+      "target": "sal",
+      "action": "pulse",
+      "word": 16,
+      "at": 5.498625,
+      "end": 5.898625
+    },
+    {
+      "scene": "taller",
+      "target": "nora",
+      "action": "express",
+      "word": 17,
+      "at": 5.951625,
+      "end": 6.101625
+    },
+    {
+      "scene": "taller",
+      "target": "agua",
+      "action": "hide",
+      "word": 17,
+      "at": 5.951625,
+      "end": 6.451625
+    },
+    {
+      "scene": "taller",
+      "target": "nora",
+      "action": "walk",
+      "word": 20,
+      "at": 7.4506250000000005,
+      "end": 8.200625
+    },
+    {
+      "scene": "taller",
+      "target": "rollo",
+      "action": "reveal",
+      "word": 20,
+      "at": 7.4506250000000005,
+      "end": 7.800625
+    },
+    {
+      "scene": "taller",
+      "target": "sami",
+      "action": "talk",
+      "word": 21,
+      "at": 7.961625000000001,
+      "end": 9.461625000000002
+    },
+    {
+      "scene": "taller",
+      "target": "rollo",
+      "action": "rotate",
+      "word": 24,
+      "at": 8.890625,
+      "end": 9.490625
+    },
+    {
+      "scene": "taller",
+      "target": "nora",
+      "action": "point",
+      "word": 26,
+      "at": 9.650625000000002,
+      "end": 10.050625000000002
+    },
+    {
+      "scene": "taller",
+      "target": "proteccion",
+      "action": "reveal",
+      "word": 27,
+      "at": 10.126625,
+      "end": 10.426625000000001
+    },
+    {
+      "scene": "taller",
+      "target": "proteccion",
+      "action": "pulse",
+      "word": 30,
+      "at": 11.032625000000001,
+      "end": 11.532625000000001
+    },
+    {
+      "scene": "taller",
+      "target": "sami",
+      "action": "express",
+      "word": 31,
+      "at": 11.345625000000002,
+      "end": 11.445625000000001
+    },
+    {
+      "scene": "camara",
+      "target": "sami",
+      "action": "think",
+      "word": 32,
+      "at": 12.240625000000001,
+      "end": 12.640625000000002
+    },
+    {
+      "scene": "camara",
+      "target": "mascara",
+      "action": "reveal",
+      "word": 33,
+      "at": 12.426625000000001,
+      "end": 12.726625000000002
+    },
+    {
+      "scene": "camara",
+      "target": "mascara",
+      "action": "move",
+      "word": 36,
+      "at": 13.320625000000001,
+      "end": 14.020625
+    },
+    {
+      "scene": "camara",
+      "target": "nora",
+      "action": "express",
+      "word": 37,
+      "at": 13.714625000000002,
+      "end": 13.864625000000002
+    },
+    {
+      "scene": "camara",
+      "target": "ataud",
+      "action": "reveal",
+      "word": 38,
+      "at": 14.730625000000002,
+      "end": 15.130625000000002
+    },
+    {
+      "scene": "camara",
+      "target": "sami",
+      "action": "point",
+      "word": 38,
+      "at": 14.730625000000002,
+      "end": 15.130625000000002
+    },
+    {
+      "scene": "camara",
+      "target": "mascara",
+      "action": "hide",
+      "word": 39,
+      "at": 15.090625000000001,
+      "end": 15.490625000000001
+    },
+    {
+      "scene": "camara",
+      "target": "nora",
+      "action": "jump",
+      "word": 41,
+      "at": 15.763625000000001,
+      "end": 16.363625000000003
+    },
+    {
+      "scene": "camara",
+      "target": "ataud",
+      "action": "pulse",
+      "word": 41,
+      "at": 15.763625000000001,
+      "end": 16.363625000000003
+    },
+    {
+      "scene": "camara",
+      "target": "sami",
+      "action": "express",
+      "word": 42,
+      "at": 16.123625,
+      "end": 16.273625
+    }
+  ]
+}

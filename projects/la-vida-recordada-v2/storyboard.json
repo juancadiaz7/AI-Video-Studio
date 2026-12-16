@@ -1,0 +1,812 @@
+{
+  "id": "la-vida-recordada-v2",
+  "title": "El último recuerdo",
+  "style": {
+    "look": "Cartoon 2D minimalista con línea oscura uniforme, sombras planas suaves, textura sutil de papel y luz cálida contenida en los recuerdos; sala de archivo de aire atemporal, composición clara y pocos detalles por plano.",
+    "palette": [
+      "#172333",
+      "#E8D9B8",
+      "#C88B54",
+      "#8FA6A1",
+      "#D9B76E"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ada",
+      "description": "Ada adulta, piel morena clara, pelo oscuro corto y ligeramente ondulado, chaqueta azul petróleo sencilla y pantalón oscuro; rasgos y ropa constantes."
+    },
+    {
+      "id": "leo",
+      "description": "Leo adulto joven, piel clara, pelo castaño rizado y camisa ocre lisa; aspecto sencillo y constante en el recuerdo de su encuentro."
+    },
+    {
+      "id": "frasco-sin-fecha",
+      "description": "Frasco de vidrio transparente, algo más alto que los demás, sin etiqueta, con una línea dorada fina en el borde y reflejos azulados."
+    }
+  ],
+  "estimatedSeconds": 80.8,
+  "seconds": 88.17,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "Tu vida ya está escrita.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "escrita"
+        ]
+      },
+      "shows": "Ada contempla estantes repletos de frascos etiquetados, mientras uno destaca iluminado ante ella.",
+      "elements": [
+        "Ada",
+        "estantes",
+        "frascos",
+        "luz dorada"
+      ],
+      "emotion": "intrigante",
+      "shotType": "wide",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-01.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 0,
+      "end": 2.83,
+      "seconds": 2.83
+    },
+    {
+      "scene": "escena-02",
+      "says": "Al menos, eso cree Ada cuando encuentra",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "Ada"
+        ]
+      },
+      "shows": "Ada, sorprendida, descubre una abertura entre estantes y mira hacia la sala oculta.",
+      "elements": [
+        "Ada",
+        "estantes",
+        "abertura",
+        "sala"
+      ],
+      "emotion": "descubrimiento cauteloso",
+      "shotType": "medium",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-02.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 2.83,
+      "end": 6,
+      "seconds": 3.17
+    },
+    {
+      "scene": "escena-03",
+      "says": "una sala llena de frascos, cada uno",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "frascos"
+        ]
+      },
+      "shows": "La sala aparece abarrotada de frascos ordenados en estantes que alcanzan la pared.",
+      "elements": [
+        "sala",
+        "frascos",
+        "estantes",
+        "pared"
+      ],
+      "emotion": "asombro silencioso",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-03.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 6,
+      "end": 9.33,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-04",
+      "says": "marcado con una fecha de su vida.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "fecha"
+        ]
+      },
+      "shows": "Primer plano de una etiqueta fechada entre muchos frascos alineados en madera oscura.",
+      "elements": [
+        "etiqueta",
+        "fecha",
+        "frasco",
+        "estante"
+      ],
+      "emotion": "inquietud",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-04.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 9.33,
+      "end": 12.07,
+      "seconds": 2.73
+    },
+    {
+      "scene": "escena-05",
+      "says": "Al abrirlos, no ve imágenes: vuelve a sentir",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "sentir"
+        ]
+      },
+      "shows": "Ada abre un frasco y una luz envolvente transforma el vidrio en recuerdos sensoriales.",
+      "elements": [
+        "Ada",
+        "frasco",
+        "luz",
+        "recuerdos"
+      ],
+      "emotion": "extrañeza íntima",
+      "shotType": "close-up",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-05.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 12.07,
+      "end": 16.37,
+      "seconds": 4.3
+    },
+    {
+      "scene": "escena-06",
+      "says": "cada momento. Su primer día de escuela.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "escuela"
+        ]
+      },
+      "shows": "La niña Ada cruza la entrada escolar con mochila pequeña mientras adultos la saludan.",
+      "elements": [
+        "Ada niña",
+        "escuela",
+        "mochila",
+        "adultos"
+      ],
+      "emotion": "ternura nostálgica",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "fade",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-06.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 16.37,
+      "end": 20.07,
+      "seconds": 3.7
+    },
+    {
+      "scene": "escena-07",
+      "says": "Una discusión que aún le duele.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "duele"
+        ]
+      },
+      "shows": "Ada adulta recuerda una discusión tensa frente a otra persona, separadas por una mesa.",
+      "elements": [
+        "Ada",
+        "interlocutor",
+        "mesa",
+        "vaso"
+      ],
+      "emotion": "dolor contenido",
+      "shotType": "over-the-shoulder",
+      "entities": [
+        "ada"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-07.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 20.07,
+      "end": 22.8,
+      "seconds": 2.73
+    },
+    {
+      "scene": "escena-08",
+      "says": "La tarde en que conoció a Leo.",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "Leo"
+        ]
+      },
+      "shows": "Ada y Leo se encuentran junto a una ventana iluminada por el sol de tarde.",
+      "elements": [
+        "Ada",
+        "Leo",
+        "ventana",
+        "luz vespertina"
+      ],
+      "emotion": "calidez nostálgica",
+      "shotType": "medium",
+      "entities": [
+        "ada",
+        "leo"
+      ],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-08.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 22.8,
+      "end": 25.4,
+      "seconds": 2.6
+    },
+    {
+      "scene": "escena-09",
+      "says": "En la puerta, una inscripción establece la regla:",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "regla"
+        ]
+      },
+      "shows": "Ada alza la vista hacia una inscripción tallada sobre la puerta de la sala.",
+      "elements": [
+        "Ada",
+        "puerta",
+        "inscripción",
+        "piedra"
+      ],
+      "emotion": "solemnidad",
+      "shotType": "low-angle",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-09.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 25.4,
+      "end": 29.27,
+      "seconds": 3.87
+    },
+    {
+      "scene": "escena-10",
+      "says": "ningún recuerdo puede cambiarse; solo puede ser visitado.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "visitado"
+        ]
+      },
+      "shows": "Un recuerdo aparece tras vidrio intacto; Ada lo observa sin poder tocar su escena.",
+      "elements": [
+        "recuerdo",
+        "vidrio",
+        "Ada",
+        "escena"
+      ],
+      "emotion": "limitación serena",
+      "shotType": "diagram",
+      "entities": [
+        "ada"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-10.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 29.27,
+      "end": 34.4,
+      "seconds": 5.13
+    },
+    {
+      "scene": "escena-11",
+      "says": "Ada busca el frasco del día siguiente, pero no existe.",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Ada recorre etiquetas consecutivas y encuentra un hueco vacío donde debería seguir la serie.",
+      "elements": [
+        "Ada",
+        "etiquetas",
+        "hueco",
+        "estante"
+      ],
+      "emotion": "desasosiego",
+      "shotType": "medium",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-11.scene.png",
+      "estimatedSeconds": 4.3,
+      "start": 34.4,
+      "end": 38.33,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-12",
+      "says": "En su lugar, encuentra uno sin fecha, con su nombre.",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "nombre"
+        ]
+      },
+      "shows": "El frasco sin etiqueta refleja a Ada mientras una pequeña placa lleva su nombre.",
+      "elements": [
+        "frasco sin fecha",
+        "reflejo",
+        "Ada",
+        "placa"
+      ],
+      "emotion": "reconocimiento inquietante",
+      "shotType": "close-up",
+      "entities": [
+        "ada",
+        "frasco-sin-fecha"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-12.scene.png",
+      "estimatedSeconds": 4.3,
+      "start": 38.33,
+      "end": 42.77,
+      "seconds": 4.43
+    },
+    {
+      "scene": "escena-13",
+      "says": "Al abrirlo, se ve a sí misma en esa sala,",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Desde detrás de Ada, el vidrio muestra otra Ada dentro de la misma sala.",
+      "elements": [
+        "Ada",
+        "frasco",
+        "reflejo",
+        "estantes"
+      ],
+      "emotion": "vértigo",
+      "shotType": "over-the-shoulder",
+      "entities": [
+        "ada",
+        "frasco-sin-fecha"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-13.scene.png",
+      "estimatedSeconds": 4.3,
+      "start": 42.77,
+      "end": 46.1,
+      "seconds": 3.33
+    },
+    {
+      "scene": "escena-14",
+      "says": "muchos años después, colocando el mismo frasco.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "La Ada reflejada, de rostro más maduro, coloca el frasco idéntico sobre el estante.",
+      "elements": [
+        "Ada mayor",
+        "frasco",
+        "estante",
+        "reflejo"
+      ],
+      "emotion": "revelación inquietante",
+      "shotType": "detail",
+      "entities": [
+        "ada",
+        "frasco-sin-fecha"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-14.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 46.1,
+      "end": 50.47,
+      "seconds": 4.37
+    },
+    {
+      "scene": "escena-15",
+      "says": "Entonces comprende: no está descubriendo el futuro.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "comprende"
+        ]
+      },
+      "shows": "Ada aparta la mirada del frasco y comprende que el reflejo pertenece a su pasado.",
+      "elements": [
+        "Ada",
+        "frasco",
+        "reflejo",
+        "estante"
+      ],
+      "emotion": "claridad súbita",
+      "shotType": "close-up",
+      "entities": [
+        "ada",
+        "frasco-sin-fecha"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-15.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 50.47,
+      "end": 54.63,
+      "seconds": 4.17
+    },
+    {
+      "scene": "escena-16",
+      "says": "Está repasando su vida desde el último instante,",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "La sala y sus filas de frascos forman un recorrido circular alrededor de Ada.",
+      "elements": [
+        "Ada",
+        "sala",
+        "frascos",
+        "recorrido"
+      ],
+      "emotion": "asombro reflexivo",
+      "shotType": "aerial",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-16.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 54.63,
+      "end": 58.67,
+      "seconds": 4.03
+    },
+    {
+      "scene": "escena-17",
+      "says": "y cada recuerdo la conduce al momento",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": [
+          "conduce"
+        ]
+      },
+      "shows": "Puntos de luz recorren los estantes y convergen en Ada junto a la entrada.",
+      "elements": [
+        "luces",
+        "estantes",
+        "Ada",
+        "entrada"
+      ],
+      "emotion": "inevitabilidad",
+      "shotType": "wide",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-17.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 58.67,
+      "end": 61.33,
+      "seconds": 2.67
+    },
+    {
+      "scene": "escena-18",
+      "says": "en que empezó a recordarla.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "empezó"
+        ]
+      },
+      "shows": "Ada sostiene el primer frasco que abrió, idéntico al del inicio de su recorrido.",
+      "elements": [
+        "Ada",
+        "frasco inicial",
+        "manos",
+        "estante"
+      ],
+      "emotion": "reconocimiento melancólico",
+      "shotType": "close-up",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-18.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 61.33,
+      "end": 63.77,
+      "seconds": 2.43
+    },
+    {
+      "scene": "escena-19",
+      "says": "Pero queda una última pregunta: ¿quién ha guardado los frascos?",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": [
+          "quién"
+        ]
+      },
+      "shows": "Ada observa los estantes completos, buscando en el silencio quién preparó aquel archivo.",
+      "elements": [
+        "Ada",
+        "estantes",
+        "frascos",
+        "sala"
+      ],
+      "emotion": "suspense",
+      "shotType": "wide",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "dust",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-19.scene.png",
+      "estimatedSeconds": 4.3,
+      "start": 63.77,
+      "end": 68.67,
+      "seconds": 4.9
+    },
+    {
+      "scene": "escena-20",
+      "says": "En el fondo del recipiente vacío, Ada encuentra",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Desde arriba, Ada inclina el recipiente vacío y descubre una nota doblada dentro.",
+      "elements": [
+        "Ada",
+        "recipiente",
+        "nota",
+        "mesa"
+      ],
+      "emotion": "expectación",
+      "shotType": "top-down",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-20.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 68.67,
+      "end": 72.3,
+      "seconds": 3.63
+    },
+    {
+      "scene": "escena-21",
+      "says": "una nota escrita con su letra: «Los guardé",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "La letra reconocible de Ada aparece sobre papel envejecido, sostenido junto al frasco vacío.",
+      "elements": [
+        "nota",
+        "letra",
+        "Ada",
+        "frasco vacío"
+      ],
+      "emotion": "revelación íntima",
+      "shotType": "detail",
+      "entities": [
+        "ada"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-21.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 72.3,
+      "end": 76.23,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-22",
+      "says": "para que, al volver, supieras que esta vida fue tuya».",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": [
+          "tuya"
+        ]
+      },
+      "shows": "Ada lee la nota y reconoce su propia escritura mientras los frascos brillan alrededor.",
+      "elements": [
+        "Ada",
+        "nota",
+        "frascos",
+        "luz"
+      ],
+      "emotion": "consuelo y asombro",
+      "shotType": "close-up",
+      "entities": [
+        "ada"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-22.scene.png",
+      "estimatedSeconds": 4.3,
+      "start": 76.23,
+      "end": 81.23,
+      "seconds": 5
+    },
+    {
+      "scene": "escena-23",
+      "says": "La sala se apaga. Ada cierra los ojos.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "apaga"
+        ]
+      },
+      "shows": "Las luces de los estantes desaparecen una a una mientras Ada cierra lentamente los ojos.",
+      "elements": [
+        "Ada",
+        "estantes",
+        "oscuridad",
+        "frascos"
+      ],
+      "emotion": "quietud",
+      "shotType": "silhouette",
+      "entities": [
+        "ada"
+      ],
+      "camera": "pull-out",
+      "transition": "fade",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-23.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 81.23,
+      "end": 85.17,
+      "seconds": 3.93
+    },
+    {
+      "scene": "escena-24",
+      "says": "Y recuerda el principio.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": [
+          "principio"
+        ]
+      },
+      "shows": "El encuadre vuelve a la sala inicial; Ada sostiene el frasco y el reflejo sugiere otro comienzo.",
+      "elements": [
+        "Ada",
+        "sala",
+        "frasco",
+        "reflejo"
+      ],
+      "emotion": "cierre circular",
+      "shotType": "wide",
+      "entities": [
+        "ada",
+        "frasco-sin-fecha"
+      ],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "glow",
+      "quality": "medium",
+      "illustration": ".studio/ai/la-vida-recordada-v2/escena-24.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 85.17,
+      "end": 88.17,
+      "seconds": 3
+    }
+  ]
+}

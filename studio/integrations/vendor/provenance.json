@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "name": "givemotion",
+      "repository": "https://github.com/givemotion/givemotion",
+      "commit": "5d7080a6b2c2481bccdf261f182a59bff424e1b9",
+      "license": "MIT",
+      "scope": "Selected source references only; runtime uses reviewed Node adaptations",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "91d0eb38aa927bff466dbb5b1280fd9ec03d9033aa71a9cfd9e883cf4358d9d8",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/LICENSE"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "0eec0f8de790806290c6700b59d3a1a62c6cd9e882d8f3005cdb56e7acf97606",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "blocks/captions.html",
+          "sha256": "39c5d055c03732b352a99fffe52890c304c15c85bb4ed3e03bc81172e16ed0d3",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/blocks/captions.html"
+        },
+        {
+          "path": "src/review.js",
+          "sha256": "aadad43fb0e4879e292e9b7ae8209322652d39ecdf31ac075d90627b825e3f50",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/src/review.js"
+        },
+        {
+          "path": "skills/givemotion/references/review.md",
+          "sha256": "bd393cd279b2c915a750c7092afa43feec3ca3dc8bceaa3b5203d53cf05b31fe",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/skills/givemotion/references/review.md"
+        },
+        {
+          "path": "skills/givemotion/references/techniques/captions-vertical.md",
+          "sha256": "e783def0281e29723ee8e4270ce9451a08647d4f764ecfbfe534402cfda26cd2",
+          "url": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/skills/givemotion/references/techniques/captions-vertical.md"
+        }
+      ]
+    },
+    {
+      "name": "schu-video-generator",
+      "repository": "https://github.com/joaopauloschuler/schu-video-generator",
+      "commit": "f975716363b7256c76882aa5b04bf3c2deb0c368",
+      "license": "MIT",
+      "scope": "Selected source references only; runtime uses reviewed Node adaptations",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "9ecbfef33511e22252745638948213cbfefa91b065b2b8ec599bcae3b5ca85b5",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/LICENSE"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "31110cc48fa755fa629940228f4aea8f7857bfd357c2a4614b8a53b036877328",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "src/vidgen/cartoon/poses.py",
+          "sha256": "6efeb0557a6504fc32b620b446e6094febe095da4e71cd4a6239af89f6fd8a51",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/src/vidgen/cartoon/poses.py"
+        },
+        {
+          "path": "src/vidgen/cartoon/limbs.py",
+          "sha256": "775e67de3635981211610f12c65b2fc5dc8efb207e044822f46a51aa152cb61e",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/src/vidgen/cartoon/limbs.py"
+        },
+        {
+          "path": "src/vidgen/cartoon/idle.py",
+          "sha256": "8affcc2aac7b9579fcdc30fd7a3796c9b2fe909614b5f0b19a2f0d34086b3f66",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/src/vidgen/cartoon/idle.py"
+        },
+        {
+          "path": "src/vidgen/cartoon/visemes.py",
+          "sha256": "0890151d347c25159973e8b7eb7442979ea6c0e4800018ff1b93dc10445c2c89",
+          "url": "https://github.com/joaopauloschuler/schu-video-generator/blob/f975716363b7256c76882aa5b04bf3c2deb0c368/src/vidgen/cartoon/visemes.py"
+        }
+      ]
+    },
+    {
+      "name": "motion-canvas",
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "license": "MIT",
+      "scope": "Selected source references only; runtime uses reviewed Node adaptations",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e",
+          "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE"
+        },
+        {
+          "path": "packages/create/template-2d-ts/package.json",
+          "sha256": "731156466103fd09fa759e71aedc05394fcb410e1e869a03571289db0acaeb1c",
+          "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/packages/create/template-2d-ts/package.json"
+        },
+        {
+          "path": "packages/create/template-2d-ts/src/project.ts",
+          "sha256": "ba66971f40f3f2a7ff781d60eefb44c2a4dd724d8f855559180f0875153ac49e",
+          "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/packages/create/template-2d-ts/src/project.ts"
+        },
+        {
+          "path": "packages/create/template-2d-ts/src/scenes/example.tsx",
+          "sha256": "6977e9ebb51dca78587e5d363a64b50a6ba494280d59562b5c22721ce3843ddc",
+          "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/packages/create/template-2d-ts/src/scenes/example.tsx"
+        }
+      ]
+    }
+  ]
+}

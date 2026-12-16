@@ -26,7 +26,7 @@ const SCHEMAS = {
   background: obj({ id: str('Slug id'), description: str('Setting and mood'), composition: str('Camera, depth layers and empty areas for characters'), palette: arr(str('Hex colour')), props: arr(str('Separable props worth rendering as their own layers')) }),
 };
 
-const STYLE = 'Flat 2D cartoon / vector illustration, clean bold outlines, solid colours, simple soft shading, no text, no watermark';
+const STYLE = 'Minimal expressive 2D cartoon / vector illustration, clearly defined bold outlines, flat solid colours, simple readable shapes, sparse backgrounds, separable articulated characters. No cinematic lighting, bloom, yellow glow, gradients, photorealism or painterly texture. No text, no watermark';
 const SYSTEM = 'You are the creative director of a short-form vertical video studio (TikTok, YouTube Shorts). Answer only with the requested JSON. Be concrete, original and concise; keep claims factual.';
 
 /** Accounted paid work: budget check -> call -> ledger entry (failures included). Cached calls cost nothing. */

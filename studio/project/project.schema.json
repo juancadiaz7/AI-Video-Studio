@@ -1167,7 +1167,7 @@
       "required": ["engine", "characters", "backgrounds", "shots"],
       "additionalProperties": false,
       "properties": {
-        "engine": { "enum": ["layers", "catalog"] },
+        "engine": { "enum": ["layers", "catalog", "three"] },
         "storyboard": { "type": "string" },
         "catalogHash": { "type": "string" },
         "backend": { "enum": ["layers", "motion-canvas"] },

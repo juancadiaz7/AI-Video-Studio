@@ -67,6 +67,10 @@ function validateProject(raw) {
 /** Every scene needs exactly one shot, and every shot may only reference declared backgrounds, characters and expressions. */
 function validateProduction(prod, scenes) {
   const problems = [], sceneIds = scenes.map(s => s.id), seen = new Set();
+  if (prod.engine === 'three') {
+    if (!prod.storyboard || !/^[a-zA-Z0-9_-]+\.json$/.test(prod.storyboard)) problems.push('/production requires a local 3D storyboard filename');
+    return problems;
+  }
   if (prod.engine === 'catalog') {
     if (!prod.storyboard || !prod.catalogHash || !prod.backend) problems.push('/production catalog needs storyboard, catalogHash and backend');
     return problems;

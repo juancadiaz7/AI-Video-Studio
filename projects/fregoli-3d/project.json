@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "fregoli-3d",
+  "title": "¿Sabías que tu cerebro puede hacerte creer que un desconocido es alguien de tu familia?",
+  "topic": "¿Sabías que tu cerebro puede hacerte creer que un desconocido es alguien de tu familia?",
+  "audience": "PlotRush",
+  "language": "es",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 0.58,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": []
+  },
+  "scenes": [
+    {
+      "id": "entrada",
+      "name": "entrada",
+      "narration": {
+        "text": "¿Y si reconocieras a tu madre en tres desconocidos?"
+      }
+    },
+    {
+      "id": "saludo",
+      "name": "saludo",
+      "narration": {
+        "text": "Imagina que la ves en la estación."
+      }
+    },
+    {
+      "id": "ajena",
+      "name": "ajena",
+      "narration": {
+        "text": "Se gira. Su cara es distinta."
+      }
+    },
+    {
+      "id": "hombre",
+      "name": "hombre",
+      "narration": {
+        "text": "Luego pasa un hombre. Después, otra mujer."
+      }
+    },
+    {
+      "id": "rostros",
+      "name": "rostros",
+      "narration": {
+        "text": "Y sigues convencido de que los tres son ella, disfrazada."
+      }
+    },
+    {
+      "id": "pregunta",
+      "name": "pregunta",
+      "narration": {
+        "text": "¿Cómo puede pasar algo así?"
+      }
+    },
+    {
+      "id": "cerebro",
+      "name": "cerebro",
+      "narration": {
+        "text": "Reconocer a alguien implica más que ver una cara."
+      }
+    },
+    {
+      "id": "memoria",
+      "name": "memoria",
+      "narration": {
+        "text": "También relacionamos lo que vemos con nuestros recuerdos"
+      }
+    },
+    {
+      "id": "identidad",
+      "name": "identidad",
+      "narration": {
+        "text": "y le atribuimos una identidad."
+      }
+    },
+    {
+      "id": "fregoli",
+      "name": "fregoli",
+      "narration": {
+        "text": "En el síndrome de Frégoli, una persona puede creer que alguien conocido"
+      }
+    },
+    {
+      "id": "disfraces",
+      "name": "disfraces",
+      "narration": {
+        "text": "se disfraza de distintas personas."
+      }
+    },
+    {
+      "id": "persistencia",
+      "name": "persistencia",
+      "narration": {
+        "text": "Es una creencia delirante poco frecuente."
+      }
+    },
+    {
+      "id": "pruebas",
+      "name": "pruebas",
+      "narration": {
+        "text": "A diferencia de una confusión pasajera, puede persistir incluso ante pruebas en contra."
+      }
+    },
+    {
+      "id": "apoyo",
+      "name": "apoyo",
+      "narration": {
+        "text": "¿Cómo apoyarías a alguien que vive esto?"
+      }
+    },
+    {
+      "id": "cierre",
+      "name": "cierre",
+      "narration": {
+        "text": "Cuéntamelo, dale a me gusta y sigue a PlotRush."
+      }
+    }
+  ],
+  "production": {
+    "engine": "three",
+    "storyboard": "escenas.json",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 65,
+      "color": "#FFFFFF",
+      "highlight": "#FFCF69",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 375
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "drums": 0.11,
+    "energyEnd": 0.53,
+    "fadeIn": 0.65,
+    "fadeOut": 1.6,
+    "seed": 271,
+    "beat": 0.78,
+    "chords": [
+      [
+        146.83,
+        220,
+        329.63
+      ],
+      [
+        130.81,
+        196,
+        293.66
+      ],
+      [
+        116.54,
+        174.61,
+        261.63
+      ],
+      [
+        138.59,
+        207.65,
+        293.66
+      ]
+    ],
+    "hits": [
+      3.36,
+      5.2,
+      10.88,
+      14.8,
+      19.76,
+      24.8,
+      30.8,
+      38.96
+    ]
+  },
+  "mix": {
+    "mode": "envelope",
+    "musicBase": 0.29,
+    "duckDepth": 0.15,
+    "attack": 0.16,
+    "release": 0.38,
+    "fadeOut": 1.3,
+    "loudnorm": false
+  },
+  "budget": {
+    "maxEur": 0.25
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/fregoli-3d",
+    "filename": "fregoli-3d.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

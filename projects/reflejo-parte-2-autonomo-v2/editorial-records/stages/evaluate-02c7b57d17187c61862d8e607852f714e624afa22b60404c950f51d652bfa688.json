@@ -1,0 +1,36 @@
+{
+  "data": {
+    "verdict": "revise",
+    "summary": "La narración tiene un gancho claro, una progresión visual eficaz y un desenlace que revela el sentido de «ya casi». Sin embargo, la secuencia de tiempos contradice la disminución del retraso que establece la historia, por lo que conviene corregirla antes del storyboard.",
+    "scores": {
+      "hook": 5,
+      "causality": 3,
+      "fluency": 4,
+      "payoff": 4,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 3,
+      "entertainment": 4,
+      "curiosity": 4,
+      "pacing": 4,
+      "clarity": 3,
+      "endingQuality": 4
+    },
+    "strengths": [
+      "La primera frase introduce de inmediato la premisa sobrenatural y la identidad como amenaza.",
+      "El reflejo que sonríe y levanta la mano antes que Alex crea acciones concretas y visualizables.",
+      "La revelación final paga el misterio de «ya casi» y transforma la imitación en una amenaza de sustitución."
+    ],
+    "issues": [
+      {
+        "criterion": "causality",
+        "severity": "blocking",
+        "quote": "Esta vez solo tardó un segundo y medio. Durante los siguientes días apunté cada retraso. Dos segundos.",
+        "reason": "La secuencia indica que el retraso disminuye, pero después de marcar un segundo y medio como la medición de hoy, el registro de los días siguientes vuelve a dos segundos. Esto contradice la progresión y puede confundir sobre qué está aprendiendo el reflejo.",
+        "suggestion": "Ajusta el orden o los valores para que todas las mediciones formen una progresión temporal coherente."
+      }
+    ]
+  },
+  "outputHash": "dd216e0ad4bcfa95bead2d5207d4c50f69e1040058a53dd22f2e20bc03de424d",
+  "promptHash": "76b9e40039d60937ba953046fd7d888c586ae4c6823d209f3238ccb8a33787de"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "La ciudad en rojo",
+  "language": "es-ES",
+  "genre": "fiction",
+  "audience": "Público general interesado en relatos urbanos de suspense breve",
+  "question": "¿Qué pasaría si alguien hackeara todos los semáforos de Madrid?",
+  "hook": "A medianoche, Madrid se queda en rojo.",
+  "promise": "Un relato ficticio sobre cómo una pequeña decisión puede cambiar el rumbo de una ciudad paralizada.",
+  "narration": "A medianoche, Madrid se queda en rojo. No es una avería: en esta historia ficticia, alguien ha hackeado todos los semáforos de la ciudad. Los coches frenan, los autobuses se detienen y, en cada cruce, los peatones esperan una señal que no cambia. En una ambulancia atrapada junto a la Gran Vía, la doctora Vega oye por radio que un niño tiene dificultades para respirar. El hospital está a pocas calles, pero las avenidas se han convertido en filas inmóviles de luces rojas. Vega podría esperar a que alguien restablezca el sistema. En cambio, baja de la ambulancia y pide a los conductores que apaguen los motores y dejen libre un carril. Al principio, nadie se mueve. Entonces un repartidor aparta su moto, y una conductora abre espacio con su coche. La fila empieza a separarse. En los cruces, la gente se organiza para dejar pasar a la ambulancia, mientras otros guían a los vehículos para que no bloqueen las esquinas. No hay una señal verde que resuelva el caos: hay personas que deciden coordinarse. La ambulancia llega al hospital. Cuando por fin vuelven los semáforos, la ciudad descubre que el ataque había paralizado las máquinas, pero no podía decidir cómo responderían quienes estaban dentro de ella. Y esa noche, Madrid avanza porque alguien dio el primer paso.",
+  "payoff": "El hackeo detiene el tráfico, pero la decisión de coordinarse permite que la ambulancia llegue al hospital. La historia es ficticia.",
+  "arc": {
+    "setup": "Un hackeo ficticio deja todos los semáforos de Madrid en rojo y bloquea el tráfico.",
+    "complication": "Una ambulancia necesita llegar al hospital mientras los cruces siguen paralizados.",
+    "causalTurn": "La doctora Vega deja de esperar una solución automática y pide a la gente que abra un carril.",
+    "resolution": "Conductores y peatones se coordinan; la ambulancia llega y la ciudad recupera el movimiento."
+  },
+  "claims": []
+}

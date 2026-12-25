@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "id": "madrid-semaforos-definitivo",
+  "inputHash": "d562dd864660101cec3f9b0ebb92f9fdd31ab7ab038eb0acfa6b81b28e618002",
+  "document": {
+    "path": "editorial/historias/madrid-semaforos-definitivo.md",
+    "hash": "0477bcd35d491e3d2ce412d7db27a0618c2852ab8c12a016fdd2df8c6b259f4a"
+  },
+  "stages": [
+    {
+      "stage": "interpret",
+      "requestHash": "a2e61ad338176c6869a3156229454032030579113b0f69b66dd0eaddae897372",
+      "promptHash": "0f4f2c0a541bad7dbe1e23dae52fb2c8782578546042d561ad5c94d75a4223dc",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 5000,
+      "estimatedInputTokens": 5185,
+      "at": "2026-12-16T23:16:52.971Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "b9c61508eaeea93928495a94629e5e507e56ae953a5bd61ec7dcd0ec341c25b9",
+      "costEur": 0.0009502,
+      "runId": "markdown-produce-2026-12-16T23-16-52-974Z-fa253a",
+      "responseDetails": {
+        "responseId": "resp_0cd9912d06939101016b231be62d5087d2819b9e171398ca50",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 5000
+      }
+    },
+    {
+      "stage": "evaluate",
+      "requestHash": "737e3b3bd7b6f3dd721bd62893cdb6595b46fb42f5911223558db3d16998ff29",
+      "promptHash": "87bf1ae22d356cf41f2de91c5e8030ae3a271254c99c16e987ba5fc39dfc4c4a",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 2500,
+      "estimatedInputTokens": 7598,
+      "at": "2026-12-16T23:17:01.072Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "0d6143869dd53af086bdd2ef045e3182f95a0bbacdcadc898664ebd8762fb076",
+      "costEur": 0.0011209000000000002,
+      "runId": "markdown-produce-2026-12-16T23-16-52-974Z-fa253a",
+      "responseDetails": {
+        "responseId": "resp_0f467f1698bfab3e016b231bed2f9887d2aeaeac2de8981a44",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 2500
+      }
+    },
+    {
+      "stage": "youtube-package",
+      "requestHash": "52bd74d8c4afe613c8d1dc27aca05a66bb388292e98a91db7ffae994054bc7c2",
+      "promptHash": "644212e1d73b6c24fd58669fce6b53eca3b6a099b032e9e66a2e68858db27594",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 2500,
+      "estimatedInputTokens": 3361,
+      "at": "2026-12-16T23:37:05.021Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "63d65c2b2532128874430dc72fd9ad161a989d3fdaeee9d745eb68c4b68a4a16",
+      "costEur": 0.0005851000000000001,
+      "runId": "markdown-produce-2026-12-16T23-37-05-025Z-f219d3",
+      "responseDetails": {
+        "responseId": "resp_0fed3febfa6f1334016b2320a2100887d28bb0b4d133a8d53e",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 2500
+      }
+    },
+    {
+      "stage": "inventory",
+      "requestHash": "5a5dcfe6027fe482c2d63678fdd5fd19ecd127292c7a12ccfdc02ed02bc45ccf",
+      "promptHash": "287c8723ba178db5a045bba9dc19e32bf6e64cbc665ad0fefd59d05ce40d6b56",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 2500,
+      "estimatedInputTokens": 6905,
+      "at": "2026-12-16T23:37:11.843Z",
+      "status": "failed",
+      "errorCode": "OPENAI_OUTPUT_TRUNCATED",
+      "message": "The response exceeded max_output_tokens before completion.",
+      "costEur": 0.0017529000000000002,
+      "runId": "markdown-produce-2026-12-16T23-37-05-025Z-f219d3",
+      "responseDetails": {
+        "responseId": "resp_0382a4dbd5a7ae70016b2320a8887087d2abb173cd2ac2c651",
+        "status": "incomplete",
+        "incompleteDetails": {
+          "reason": "max_output_tokens"
+        },
+        "maxOutputTokens": 2500
+      },
+      "errorDetails": {
+        "responseId": "resp_0382a4dbd5a7ae70016b2320a8887087d2abb173cd2ac2c651",
+        "status": "incomplete",
+        "incompleteDetails": {
+          "reason": "max_output_tokens"
+        },
+        "maxOutputTokens": 2500
+      }
+    },
+    {
+      "stage": "inventory",
+      "requestHash": "103a7d2c09709b304889369c4a168067ffe86c41d2d3eab489a9b7359a726a06",
+      "promptHash": "287c8723ba178db5a045bba9dc19e32bf6e64cbc665ad0fefd59d05ce40d6b56",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 16000,
+      "estimatedInputTokens": 6905,
+      "at": "2026-12-17T08:33:54.075Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "7d541cc369b568ef5b31a5e2947a9f1fc19f278af34d91cba275d00fbac33b62",
+      "costEur": 0.0035839,
+      "runId": "markdown-produce-2026-12-17T08-33-54-078Z-c4b154",
+      "responseDetails": {
+        "responseId": "resp_01642fad7c73c731016b239e73e47c87d2bc69f6e8324acee0",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 16000
+      }
+    },
+    {
+      "stage": "storyboard",
+      "requestHash": "21cba1dbf0df3673d5a6a106019433957a9ba5e48e3de04db5ea0ebf5ca0649d",
+      "promptHash": "ed6005d67c8c32b80eb61f0a3ac9c5c363b26cd14f7dc842f5983bd8f701ef1c",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 32000,
+      "estimatedInputTokens": 15200,
+      "at": "2026-12-17T08:34:30.843Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "24fb9dc75cad60c60ab81f33cfb1bf5c1135c53aba7267517f6dbd6f16964523",
+      "costEur": 0.004485500000000001,
+      "runId": "markdown-produce-2026-12-17T08-33-54-078Z-c4b154",
+      "responseDetails": {
+        "responseId": "resp_0d418a2da5e1dd8f016b239e96f9cc87d2bb7596f67efe7e8c",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 32000
+      }
+    },
+    {
+      "stage": "scene-repair-s1-1",
+      "requestHash": "a04a3063948911ed52646b5f9081a087191133a133dba089d014713e9e8f19d7",
+      "promptHash": "fb5936346236402e9fef4b5b7ad972a76977d55a454968e5906544498dbb2ba9",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 8000,
+      "estimatedInputTokens": 6215,
+      "at": "2026-12-17T08:51:34.038Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "88c02d1b8ff0242b3b2c7c9fc4ff78c50ee27e4f2daeffd6cf22f40586ef0175",
+      "costEur": 0.0007199000000000001,
+      "runId": "markdown-produce-2026-12-17T08-51-34-042Z-8982ca",
+      "responseDetails": {
+        "responseId": "resp_0878e2212d36ef93016b23a29735a887d2ad25a1419e829ea8",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 8000
+      }
+    },
+    {
+      "stage": "scene-repair-s1-2",
+      "requestHash": "000b10dec9460393759488ba3d1dd4bc2911834f1e34f11273b1207dea2113e0",
+      "promptHash": "db8cfba36168e9862921105d14dabac65608dbf5307d3a2a2194bbbf0b6bb244",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 8000,
+      "estimatedInputTokens": 6215,
+      "at": "2026-12-17T08:51:40.096Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "cf054c24fc25bc43bac804cf89e7cab70c23dda8867e7a2699b0450997abd92e",
+      "costEur": 0.0009224000000000001,
+      "runId": "markdown-produce-2026-12-17T08-51-34-042Z-8982ca",
+      "responseDetails": {
+        "responseId": "resp_038dd3187220bfce016b23a29c330887d2807805e3c18a906e",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 8000
+      }
+    }
+  ],
+  "status": "failed",
+  "updatedAt": "2026-12-17T08:51:47.165Z",
+  "narrationSourceHash": "d562dd864660101cec3f9b0ebb92f9fdd31ab7ab038eb0acfa6b81b28e618002",
+  "narrationArtifactHash": "b9c61508eaeea93928495a94629e5e507e56ae953a5bd61ec7dcd0ec341c25b9",
+  "narrationHash": "9c74e8a06a964f36850bc7ac095fb7bb69444eb1de640212b06b0e086df91e5d",
+  "evaluationHash": "9c2fd9f5ecf33ff7903c0490566dc6fad46d7d323addff669792583ebec11aa2",
+  "editorialAuthorization": {
+    "flag": "--editorial-override",
+    "status": "accepted",
+    "authorizedAt": "2026-12-16T23:37:05.006Z",
+    "scope": "private-review-video",
+    "narrationHash": "9c74e8a06a964f36850bc7ac095fb7bb69444eb1de640212b06b0e086df91e5d",
+    "criticVerdict": "revise",
+    "acceptedWarnings": [
+      {
+        "source": "local_error",
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+      },
+      {
+        "source": "local_error",
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+      },
+      {
+        "source": "local_error",
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+      },
+      {
+        "source": "local_error",
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+        "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación.",
+        "suggestion": "Aportar una fuente verificable para la fecha y el alcance descrito, o matizar la frase hasta que esos detalles estén confirmados."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+        "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada.",
+        "suggestion": "Verificar la cifra y precisar qué significa «centralizados» en este contexto antes de usarla como base del argumento."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas.",
+        "suggestion": "Verificar los detalles con una fuente fiable; si no se confirman, retirar o matizar el ejemplo."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El caso apoya que hubo una alteración de tráfico en otro lugar, pero no explica qué demuestra sobre los sistemas actuales ni permite inferir el alcance posible en Madrid. El salto queda especialmente abierto después de la pregunta sobre controlar todos los cruces.",
+        "suggestion": "Aclarar el alcance exacto del precedente y qué conclusión limitada permite extraer, sin equipararlo a la arquitectura o vulnerabilidad de Madrid."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La enumeración describe consecuencias graves, pero no explica cómo un ataque podría producir cada una ni qué parte es una posibilidad especulativa. El condicional ayuda, aunque no sustituye esa distinción.",
+        "suggestion": "Delimitar estas consecuencias como escenarios hipotéticos y enlazarlas con el efecto concreto que se está planteando, evitando una lista que parezca una predicción."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "warning",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada.",
+        "suggestion": "Verificar esa relación o explicitar que la continuidad del Metro es una posibilidad hipotética, no una conclusión establecida."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "originality",
+        "severity": "warning",
+        "quote": "¿Un hacker podría paralizar Madrid?",
+        "reason": "Es un gancho directo y pertinente, pero la oposición entre hacker y ciudad paralizada es familiar. La especificidad distintiva —qué puede y qué no puede concluirse de los casos citados— aparece más tarde.",
+        "suggestion": "Hacer que la tensión distintiva entre escala del sistema y límites de lo que se sabe quede más presente desde el arranque, sin prometer una vulnerabilidad no demostrada."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "entertainment",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La lista eleva la gravedad, pero ofrece impactos consecutivos sin una acción o consecuencia concreta que permita seguir cómo se desarrolla el escenario.",
+        "suggestion": "Priorizar una consecuencia ilustrativa y mostrar su relación con la interrupción hipotética, en vez de acumular cuatro efectos."
+      },
+      {
+        "source": "semantic_score",
+        "criterion": "factualCare",
+        "score": 2,
+        "threshold": 3
+      },
+      {
+        "source": "semantic_score",
+        "criterion": "originality",
+        "score": 3,
+        "threshold": 4
+      },
+      {
+        "source": "semantic_score",
+        "criterion": "entertainment",
+        "score": 3,
+        "threshold": 4
+      },
+      {
+        "source": "local_warning",
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no; tampoco hay datos públicos suficientes para calcular la probabilidad de que ocurra."
+      }
+    ],
+    "pendingFactual": [
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+      },
+      {
+        "source": "local_error",
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+        "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+        "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas."
+      },
+      {
+        "source": "semantic_issue",
+        "criterion": "factualCare",
+        "severity": "warning",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada."
+      },
+      {
+        "source": "semantic_score",
+        "criterion": "factualCare",
+        "score": 2,
+        "threshold": 3
+      }
+    ],
+    "publication": {
+      "blocked": true,
+      "reason": "pending-factual-objections",
+      "pendingFactual": 13
+    },
+    "supersededFindings": []
+  },
+  "youtubeHash": "b7a47a0532079155585a11f8a56a34f111ee899dcefbe16aa6600bbb5b5cc506",
+  "errorCode": "EDITORIAL_SCENE_UNRESOLVED",
+  "errorMessage": "s1 still has 3 issue(s)."
+}

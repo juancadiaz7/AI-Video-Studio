@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "navidad-superluna-2026",
+  "title": "Esta Navidad ocurrirá algo que no vemos desde 2018",
+  "topic": "Esta Navidad ocurrirá algo que no vemos desde 2018",
+  "audience": "PlotRush",
+  "language": "es",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 1.14,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 5,
+        "seconds": 0.94
+      },
+      {
+        "beforeWord": 30,
+        "seconds": 1.08
+      },
+      {
+        "beforeWord": 42,
+        "seconds": 0.94
+      },
+      {
+        "beforeWord": 56,
+        "seconds": 0.85
+      },
+      {
+        "beforeWord": 69,
+        "seconds": 0.96
+      },
+      {
+        "beforeWord": 83,
+        "seconds": 1.04
+      },
+      {
+        "beforeWord": 108,
+        "seconds": 1.06
+      },
+      {
+        "beforeWord": 126,
+        "seconds": 0.92
+      },
+      {
+        "beforeWord": 138,
+        "seconds": 1.04
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "deseo",
+      "name": "deseo",
+      "narration": {
+        "text": "Esta Navidad, mira al cielo."
+      }
+    },
+    {
+      "id": "noche",
+      "name": "noche",
+      "narration": {
+        "text": "Porque durante la noche del 23 al 24 de diciembre,"
+      }
+    },
+    {
+      "id": "asoma",
+      "name": "asoma",
+      "narration": {
+        "text": "la Luna estará más cerca de nosotros"
+      }
+    },
+    {
+      "id": "record",
+      "name": "record",
+      "narration": {
+        "text": "que en cualquier otra luna llena desde 2018."
+      }
+    },
+    {
+      "id": "medir",
+      "name": "medir",
+      "narration": {
+        "text": "Y lo más curioso es que la Luna no cambia de tamaño."
+      }
+    },
+    {
+      "id": "trayectoria",
+      "name": "trayectoria",
+      "narration": {
+        "text": "Su órbita alrededor de la Tierra"
+      }
+    },
+    {
+      "id": "elipse",
+      "name": "elipse",
+      "narration": {
+        "text": "no es un círculo perfecto, sino una elipse."
+      }
+    },
+    {
+      "id": "perigeo",
+      "name": "perigeo",
+      "narration": {
+        "text": "Eso hace que, en determinados momentos, esté mucho más cerca de nuestro planeta."
+      }
+    },
+    {
+      "id": "superluna",
+      "name": "superluna",
+      "narration": {
+        "text": "Cuando esa cercanía coincide con la luna llena, ocurre lo que conocemos como superluna."
+      }
+    },
+    {
+      "id": "diametro",
+      "name": "diametro",
+      "narration": {
+        "text": "Puede parecer hasta un catorce por ciento más grande"
+      }
+    },
+    {
+      "id": "brillo",
+      "name": "brillo",
+      "narration": {
+        "text": "y un treinta por ciento más brillante"
+      }
+    },
+    {
+      "id": "apogeo",
+      "name": "apogeo",
+      "narration": {
+        "text": "que una luna llena en su punto más lejano."
+      }
+    },
+    {
+      "id": "horizonte",
+      "name": "horizonte",
+      "narration": {
+        "text": "Pero hay otro detalle: cuando aparece cerca del horizonte,"
+      }
+    },
+    {
+      "id": "ilusion",
+      "name": "ilusion",
+      "narration": {
+        "text": "nuestro cerebro puede hacer que parezca todavía más enorme."
+      }
+    },
+    {
+      "id": "cita",
+      "name": "cita",
+      "narration": {
+        "text": "Así que mañana, cuando empiece a anochecer,"
+      }
+    },
+    {
+      "id": "paseo",
+      "name": "paseo",
+      "narration": {
+        "text": "sal a mirar el cielo."
+      }
+    },
+    {
+      "id": "viaje",
+      "name": "viaje",
+      "narration": {
+        "text": "Y si pudieras viajar a la Luna durante una sola noche,"
+      }
+    },
+    {
+      "id": "reto",
+      "name": "reto",
+      "narration": {
+        "text": "¿te atreverías?"
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "3f6ff5a5191c66e25759ef32108cc30828c6763d34beb9deec5e7d9f6916d06e",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 65.88,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 2
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/navidad-superluna-2026",
+    "filename": "navidad-superluna-2026.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

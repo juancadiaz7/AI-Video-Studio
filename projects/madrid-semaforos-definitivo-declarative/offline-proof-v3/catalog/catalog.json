@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "environments": {
+    "cruce-cenital": {
+      "file": "assets/cruce-cenital.svg"
+    },
+    "centro-control": {
+      "file": "assets/centro-control.svg"
+    },
+    "cruce-atascado": {
+      "file": "assets/cruce-atascado.svg"
+    },
+    "calle-y-tunel-metro": {
+      "file": "assets/calle-y-tunel-metro.svg"
+    },
+    "panoramica-madrid": {
+      "file": "assets/panoramica-madrid.svg"
+    },
+    "mapa-madrid-scene": {
+      "file": "assets/mapa-madrid-scene.svg"
+    },
+    "mapa-los-angeles-scene": {
+      "file": "assets/mapa-los-angeles-scene.svg"
+    }
+  },
+  "objects": {
+    "mapa-madrid": {
+      "file": "assets/mapa-madrid.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "mapa-los-angeles": {
+      "file": "assets/mapa-los-angeles.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "semaforos": {
+      "file": "assets/semaforos.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "coches": {
+      "file": "assets/coches.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "portatil": {
+      "file": "assets/portatil.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "enchufe": {
+      "file": "assets/enchufe.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "puntos-cruces": {
+      "file": "assets/puntos-cruces.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "escudo": {
+      "file": "assets/escudo.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "regulador": {
+      "file": "assets/regulador.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "semaforo": {
+      "file": "assets/semaforo.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "portatiles": {
+      "file": "assets/portatiles.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "ambulancia": {
+      "file": "assets/ambulancia.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "autobus": {
+      "file": "assets/autobus.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "silbato": {
+      "file": "assets/silbato.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "tren-metro": {
+      "file": "assets/tren-metro.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "interrogante": {
+      "file": "assets/interrogante.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    },
+    "calculadora": {
+      "file": "assets/calculadora.svg",
+      "height": 110,
+      "base": 0.9,
+      "set": false
+    }
+  }
+}

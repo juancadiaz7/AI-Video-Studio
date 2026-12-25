@@ -1,0 +1,183 @@
+{
+  "kind": "offline-composition-proof",
+  "source": "cached markdown.direction",
+  "apiCostEur": 0,
+  "voice": false,
+  "animation": false,
+  "scenes": [
+    {
+      "scene": "gancho-apagon",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-00.png",
+      "sha256": "902c5addb77ee436ef2b0487a883c7932be13ddac9196472bb0afbe60d4442b5"
+    },
+    {
+      "scene": "pregunta-y-escala",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-01.png",
+      "sha256": "21e36b885d6b1023721ef248f8e5a4e85d3bebe11d5b1b0a44c0ff2dd28fbaf3"
+    },
+    {
+      "scene": "defensas",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-02.png",
+      "sha256": "feebc3635ef846ee0ba5533a66cf38f9285638886a33a1a780b12c2fee66e32e"
+    },
+    {
+      "scene": "precedente",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-03.png",
+      "sha256": "0b3d4bf57744b196f39518744b0ee870b8ef256090bacc44e9ee00a51cb86e3c"
+    },
+    {
+      "scene": "consecuencias",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-04.png",
+      "sha256": "05ab044dfbe64cac6dfde069c8db8b575223279054ca2bffe3f51c9bdb0bd4b4"
+    },
+    {
+      "scene": "metro-y-probabilidad",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-05.png",
+      "sha256": "fc50513fbfc91dee5c2cbea7fc7ff085263f3de95124ec49f3338142a1815156"
+    },
+    {
+      "scene": "cierre-y-pregunta",
+      "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\shot-06.png",
+      "sha256": "e7c15c1fa3a0fef7c8a786e1b3b44b1cf56a14c652dfb99e58008cfc17af6c74"
+    }
+  ],
+  "narrationSha256": "f078a5b52a759f1e2e3fc25823e273e82f316dd3090f7065fe0fef1dc914c55d",
+  "resourceCount": 24,
+  "created": [
+    {
+      "kind": "environments",
+      "id": "cruce-cenital",
+      "description": "Cruce urbano madrileño visto desde arriba, minimalista y despejado, con tonos suaves de amanecer."
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-madrid",
+      "description": "Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante."
+    },
+    {
+      "kind": "environments",
+      "id": "centro-control",
+      "description": "Entorno urbano simplificado para representar un regulador de tráfico y semáforos, sin marcas institucionales."
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-los-angeles",
+      "description": "Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones."
+    },
+    {
+      "kind": "environments",
+      "id": "cruce-atascado",
+      "description": "Cruce urbano congestionado con espacio para ambulancia, autobús y agente de tráfico genérico."
+    },
+    {
+      "kind": "environments",
+      "id": "calle-y-tunel-metro",
+      "description": "Corte lateral simple de una calle con vehículos en superficie y túnel de Metro debajo."
+    },
+    {
+      "kind": "environments",
+      "id": "panoramica-madrid",
+      "description": "Panorámica urbana genérica inspirada en Madrid, sin logotipos ni edificios identificables."
+    },
+    {
+      "kind": "objects",
+      "id": "semaforos",
+      "description": "Pareja de semáforos urbanos genéricos, con luces representables como verdes, apagadas o ámbar intermitente."
+    },
+    {
+      "kind": "objects",
+      "id": "coches",
+      "description": "Grupo de coches urbanos genéricos para representar circulación y atasco."
+    },
+    {
+      "kind": "objects",
+      "id": "portatil",
+      "description": "Portátil genérico, sin marcas ni interfaz con instrucciones legibles."
+    },
+    {
+      "kind": "objects",
+      "id": "enchufe",
+      "description": "Enchufe desconectado usado como símbolo de corte eléctrico."
+    },
+    {
+      "kind": "objects",
+      "id": "puntos-cruces",
+      "description": "Grupo de puntos gráficos para representar cruces semaforizados en un mapa."
+    },
+    {
+      "kind": "objects",
+      "id": "escudo",
+      "description": "Escudo gráfico sencillo que simboliza mecanismos de seguridad."
+    },
+    {
+      "kind": "objects",
+      "id": "regulador",
+      "description": "Caja gris genérica de control semafórico, sin marcas ni paneles técnicos detallados."
+    },
+    {
+      "kind": "objects",
+      "id": "semaforo",
+      "description": "Semáforo urbano individual genérico con señales de color representables."
+    },
+    {
+      "kind": "objects",
+      "id": "portatiles",
+      "description": "Dos portátiles genéricos para personajes adultos no identificados."
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-madrid-scene",
+      "description": "Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante. Visual de escenario del mismo concepto."
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-los-angeles-scene",
+      "description": "Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones. Visual de escenario del mismo concepto."
+    },
+    {
+      "kind": "objects",
+      "id": "ambulancia",
+      "description": "Representación gráfica local y esquemática de ambulancia."
+    },
+    {
+      "kind": "objects",
+      "id": "autobus",
+      "description": "Representación gráfica local y esquemática de autobus."
+    },
+    {
+      "kind": "objects",
+      "id": "silbato",
+      "description": "Representación gráfica local y esquemática de silbato."
+    },
+    {
+      "kind": "objects",
+      "id": "tren-metro",
+      "description": "Representación gráfica local y esquemática de tren metro."
+    },
+    {
+      "kind": "objects",
+      "id": "interrogante",
+      "description": "Representación gráfica local y esquemática de interrogante."
+    },
+    {
+      "kind": "objects",
+      "id": "calculadora",
+      "description": "Representación gráfica local y esquemática de calculadora."
+    }
+  ],
+  "preflightErrors": 0,
+  "captionEvents": [
+    171,
+    171,
+    171
+  ],
+  "contactSheet": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\contact-sheet.png",
+  "video": {
+    "file": "C:\\Users\\juan.baez\\AI-Video-Studio\\projects\\madrid-semaforos-definitivo-declarative\\offline-proof-v3\\madrid-composition-offline.mp4",
+    "sha256": "c6a8dc89affcc9367b0bf7fb78d1d692d223ea9bd775abd4ce43627603750a04",
+    "duration": 14,
+    "width": 540,
+    "height": 960,
+    "fps": "30/1"
+  }
+}

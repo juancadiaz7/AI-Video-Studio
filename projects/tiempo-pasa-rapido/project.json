@@ -1,0 +1,635 @@
+{
+  "schemaVersion": 1,
+  "id": "tiempo-pasa-rapido",
+  "title": "¿Por qué cuando somos mayores el tiempo pasa más rápido?",
+  "topic": "¿Por qué cuando somos mayores el tiempo pasa más rápido?",
+  "audience": "Público general en TikTok y YouTube Shorts",
+  "language": "es-ES",
+  "targetDuration": 67,
+  "platforms": [
+    "tiktok",
+    "youtube-shorts"
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "cartoon-2d-vectorial",
+    "font": "Arial",
+    "palette": {
+      "ink": "#2B2D42",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "type": "gradient",
+      "stops": [
+        "#A2D2FF",
+        "#FFF1E6"
+      ]
+    }
+  },
+  "budget": {
+    "maxEur": 2
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4",
+      "rate": 1,
+      "fit": "natural",
+      "leadIn": 0.08,
+      "tail": 0.12,
+      "performance": {
+        "continuity": true
+      },
+      "mode": "continuous"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 1.5,
+    "endPadding": 0.8
+  },
+  "scenes": [
+    {
+      "id": "escena-01",
+      "name": "Escena 1",
+      "narration": {
+        "text": "De niño, un verano parecía no acabar.",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "verano"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-02",
+      "name": "Escena 2",
+      "narration": {
+        "text": "Hoy parpadeas y ya es Navidad otra vez.",
+        "delivery": {
+          "emotion": "surprised",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "Navidad"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-03",
+      "name": "Escena 3",
+      "narration": {
+        "text": "¿Qué le ha pasado al tiempo?",
+        "delivery": {
+          "emotion": "mysterious",
+          "intonation": "rising",
+          "pause": "short",
+          "emphasis": [
+            "tiempo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-04",
+      "name": "Escena 4",
+      "narration": {
+        "text": "Y lo más inquietante es que, según una teoría,",
+        "delivery": {
+          "emotion": "suspenseful",
+          "intonation": "suspended",
+          "pause": "none",
+          "emphasis": [
+            "inquietante"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-05",
+      "name": "Escena 5",
+      "narration": {
+        "text": "a los veinte podrías haber vivido ya",
+        "delivery": {
+          "emotion": "suspenseful",
+          "intonation": "suspended",
+          "pause": "none",
+          "emphasis": [
+            "veinte"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-06",
+      "name": "Escena 6",
+      "narration": {
+        "text": "la mitad de tu vida percibida.",
+        "delivery": {
+          "emotion": "thoughtful",
+          "intonation": "falling",
+          "pause": "long",
+          "emphasis": [
+            "mitad"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-07",
+      "name": "Escena 7",
+      "narration": {
+        "text": "A los diez, un año es la décima parte de todo.",
+        "delivery": {
+          "emotion": "curious",
+          "intonation": "neutral",
+          "pause": "none",
+          "emphasis": [
+            "décima"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-08",
+      "name": "Escena 8",
+      "narration": {
+        "text": "A los cincuenta, apenas una parte entre cincuenta.",
+        "delivery": {
+          "emotion": "serious",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "cincuenta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-09",
+      "name": "Escena 9",
+      "narration": {
+        "text": "Pero esa cuenta no lo explica todo.",
+        "delivery": {
+          "emotion": "intrigued",
+          "intonation": "suspended",
+          "pause": "short",
+          "emphasis": [
+            "todo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-10",
+      "name": "Escena 10",
+      "narration": {
+        "text": "De niño todo es nuevo: tu primer mar, tu primera bici.",
+        "delivery": {
+          "emotion": "amazed",
+          "intonation": "neutral",
+          "pause": "short",
+          "emphasis": [
+            "nuevo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-11",
+      "name": "Escena 11",
+      "narration": {
+        "text": "Se cree que lo nuevo deja recuerdos más ricos.",
+        "delivery": {
+          "emotion": "thoughtful",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "nuevo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-12",
+      "name": "Escena 12",
+      "narration": {
+        "text": "De adulto, los días se parecen demasiado entre sí.",
+        "delivery": {
+          "emotion": "serious",
+          "intonation": "neutral",
+          "pause": "none",
+          "emphasis": [
+            "demasiado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-13",
+      "name": "Escena 13",
+      "narration": {
+        "text": "Mismo camino, misma mesa, misma pantalla, y los meses vuelan.",
+        "delivery": {
+          "emotion": "tense",
+          "intonation": "neutral",
+          "pause": "short",
+          "emphasis": [
+            "vuelan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-14",
+      "name": "Escena 14",
+      "narration": {
+        "text": "Al recordar, un año sin novedades parece casi vacío.",
+        "delivery": {
+          "emotion": "serious",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "vacío"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-15",
+      "name": "Escena 15",
+      "narration": {
+        "text": "Por eso un viaje corto puede parecer larguísimo después.",
+        "delivery": {
+          "emotion": "curious",
+          "intonation": "neutral",
+          "pause": "short",
+          "emphasis": [
+            "larguísimo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-16",
+      "name": "Escena 16",
+      "narration": {
+        "text": "La buena noticia: puedes estirar tu próximo año.",
+        "delivery": {
+          "emotion": "excited",
+          "intonation": "falling",
+          "pause": "short",
+          "emphasis": [
+            "estirar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-17",
+      "name": "Escena 17",
+      "narration": {
+        "text": "Aprende algo, cambia de ruta, vuelve a subirte a la bici.",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "neutral",
+          "pause": "short",
+          "emphasis": [
+            "bici"
+          ]
+        }
+      }
+    },
+    {
+      "id": "escena-18",
+      "name": "Escena 18",
+      "narration": {
+        "text": "¿Cuándo fue la última vez que estrenaste algo?",
+        "delivery": {
+          "emotion": "warm",
+          "intonation": "rising",
+          "pause": "none",
+          "emphasis": [
+            "última"
+          ]
+        }
+      }
+    }
+  ],
+  "production": {
+    "engine": "layers",
+    "characters": {},
+    "visualProfile": "minimal-cartoon-v1",
+    "backgrounds": {
+      "escena-01": "../../.studio/ai/tiempo-pasa-rapido/escena-01.scene.png",
+      "escena-02": "../../.studio/ai/tiempo-pasa-rapido/escena-02.scene.png",
+      "escena-03": "../../.studio/ai/tiempo-pasa-rapido/escena-03.scene.png",
+      "escena-04": "../../.studio/ai/tiempo-pasa-rapido/escena-04.scene.png",
+      "escena-05": "../../.studio/ai/tiempo-pasa-rapido/escena-05.scene.png",
+      "escena-06": "../../.studio/ai/tiempo-pasa-rapido/escena-06.scene.png",
+      "escena-07": "../../.studio/ai/tiempo-pasa-rapido/escena-07.scene.png",
+      "escena-08": "../../.studio/ai/tiempo-pasa-rapido/escena-08.scene.png",
+      "escena-09": "../../.studio/ai/tiempo-pasa-rapido/escena-09.scene.png",
+      "escena-10": "../../.studio/ai/tiempo-pasa-rapido/escena-10.scene.png",
+      "escena-11": "../../.studio/ai/tiempo-pasa-rapido/escena-11.scene.png",
+      "escena-12": "../../.studio/ai/tiempo-pasa-rapido/escena-12.scene.png",
+      "escena-13": "../../.studio/ai/tiempo-pasa-rapido/escena-13.scene.png",
+      "escena-14": "../../.studio/ai/tiempo-pasa-rapido/escena-14.scene.png",
+      "escena-15": "../../.studio/ai/tiempo-pasa-rapido/escena-15.scene.png",
+      "escena-16": "../../.studio/ai/tiempo-pasa-rapido/escena-16.scene.png",
+      "escena-17": "../../.studio/ai/tiempo-pasa-rapido/escena-17.scene.png",
+      "escena-18": "../../.studio/ai/tiempo-pasa-rapido/escena-18.scene.png"
+    },
+    "shots": [
+      {
+        "scene": "escena-01",
+        "background": "escena-01",
+        "focus": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-02",
+        "background": "escena-02",
+        "focus": {
+          "x": 0.45,
+          "y": 0.4
+        },
+        "camera": "pull-out",
+        "transition": "flash",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-03",
+        "background": "escena-03",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-04",
+        "background": "escena-04",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-05",
+        "background": "escena-05",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-06",
+        "background": "escena-06",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-07",
+        "background": "escena-07",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-08",
+        "background": "escena-08",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-09",
+        "background": "escena-09",
+        "focus": {
+          "x": 0.55,
+          "y": 0.35
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-10",
+        "background": "escena-10",
+        "clip": "../../.studio/ai/tiempo-pasa-rapido/escena-10.clip.mp4",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "fade",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-11",
+        "background": "escena-11",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        },
+        "camera": "push-in",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-12",
+        "background": "escena-12",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pan-left",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-13",
+        "background": "escena-13",
+        "clip": "../../.studio/ai/tiempo-pasa-rapido/escena-13.clip.mp4",
+        "focus": {
+          "x": 0.45,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-14",
+        "background": "escena-14",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-15",
+        "background": "escena-15",
+        "focus": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "camera": "pan-right",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-16",
+        "background": "escena-16",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "camera": "push-in",
+        "transition": "flash",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-17",
+        "background": "escena-17",
+        "clip": "../../.studio/ai/tiempo-pasa-rapido/escena-17.clip.mp4",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "camera": "hold",
+        "transition": "cut",
+        "effect": "none"
+      },
+      {
+        "scene": "escena-18",
+        "background": "escena-18",
+        "focus": {
+          "x": 0.5,
+          "y": 0.55
+        },
+        "camera": "pull-out",
+        "transition": "cut",
+        "effect": "none"
+      }
+    ]
+  },
+  "captions": {
+    "mode": "dynamic",
+    "maxLines": 2,
+    "groupSize": 3,
+    "uppercase": false,
+    "style": {
+      "font": "Arial",
+      "size": 66,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#2B2D42",
+      "bold": true,
+      "outline": 5,
+      "shadow": 0,
+      "alignment": 2,
+      "marginL": 90,
+      "marginR": 90,
+      "marginV": 430
+    }
+  },
+  "music": {
+    "generator": "procedural",
+    "seed": 688,
+    "beat": 0.625,
+    "chords": [
+      [
+        146.832,
+        174.614,
+        220
+      ],
+      [
+        116.541,
+        146.832,
+        174.614
+      ],
+      [
+        130.813,
+        174.614,
+        220
+      ],
+      [
+        130.813,
+        164.814,
+        195.998
+      ]
+    ],
+    "energyEnd": 0.7,
+    "drums": 0.6,
+    "fadeIn": 0.5,
+    "fadeOut": 3
+  },
+  "mix": {
+    "mode": "sidechain",
+    "musicVolume": 0.4,
+    "loudnorm": true,
+    "fadeOut": 1.5
+  },
+  "export": {
+    "filename": "tiempo-pasa-rapido.mp4",
+    "crf": 20,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": [
+      {
+        "time": 1,
+        "label": "gancho"
+      },
+      {
+        "time": 34,
+        "label": "medio"
+      }
+    ]
+  },
+  "verify": {
+    "voice": true,
+    "minCorrelation": 0.5,
+    "minMeanDb": -40
+  }
+}

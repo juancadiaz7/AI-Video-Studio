@@ -1,0 +1,147 @@
+{
+  "data": {
+    "id": "s1",
+    "environment": "intersection",
+    "fromWord": 0,
+    "toWord": 5,
+    "actors": [
+      {
+        "id": "alex",
+        "resource": "alex",
+        "x": 0.5,
+        "y": 0.67,
+        "scale": 1.2,
+        "facing": "right",
+        "pose": "pointing",
+        "expression": "worried",
+        "outfit": "casual",
+        "pallor": null
+      }
+    ],
+    "objects": [
+      {
+        "id": "signal-pole",
+        "resource": "column",
+        "x": 0.5,
+        "y": 0.34,
+        "scale": 0.7,
+        "rotation": 0,
+        "layer": "back",
+        "support": "floor",
+        "metaphor": null
+      },
+      {
+        "id": "lights",
+        "resource": "traffic-light",
+        "x": 0.5,
+        "y": 0.34,
+        "scale": 1.2,
+        "rotation": 0,
+        "layer": "mid",
+        "support": "signal-pole",
+        "metaphor": null
+      },
+      {
+        "id": "car-a",
+        "resource": "car",
+        "x": 0.32,
+        "y": 0.57,
+        "scale": 0.8,
+        "rotation": 0,
+        "layer": "front",
+        "support": "floor",
+        "metaphor": null
+      },
+      {
+        "id": "car-b",
+        "resource": "car",
+        "x": 0.68,
+        "y": 0.57,
+        "scale": 0.8,
+        "rotation": 180,
+        "layer": "front",
+        "support": "floor",
+        "metaphor": null
+      }
+    ],
+    "labels": [],
+    "diagrams": [],
+    "shots": [
+      {
+        "id": "sh1",
+        "fromWord": 0,
+        "toWord": 5,
+        "type": "wide",
+        "angle": "top",
+        "move": "push",
+        "transition": "cut",
+        "focus": [
+          "lights",
+          "car-a"
+        ],
+        "purpose": "Gancho: dos sentidos incompatibles crean una pregunta visual."
+      }
+    ],
+    "actions": [
+      {
+        "id": "a1",
+        "target": "lights",
+        "action": "pulse",
+        "when": {
+          "word": 1,
+          "edge": "start",
+          "offset": 0
+        },
+        "duration": 0.7,
+        "params": {
+          "x": null,
+          "y": null,
+          "expression": null,
+          "angle": null,
+          "scale": 1.2,
+          "height": null,
+          "object": null,
+          "to": null,
+          "hand": null
+        },
+        "purpose": "metaphor",
+        "intent": "Mostrar el riesgo hipotético con dos señales enfrentadas en verde.",
+        "illustrates": {
+          "fromWord": 0,
+          "toWord": 5
+        }
+      },
+      {
+        "id": "a2",
+        "target": "alex",
+        "action": "point",
+        "when": {
+          "word": 2,
+          "edge": "start",
+          "offset": 0
+        },
+        "duration": 1,
+        "params": {
+          "x": null,
+          "y": null,
+          "expression": "worried",
+          "angle": null,
+          "scale": null,
+          "height": null,
+          "object": null,
+          "to": null,
+          "hand": "front"
+        },
+        "purpose": "react",
+        "intent": "Alex señala la contradicción antes del corte.",
+        "illustrates": {
+          "fromWord": 0,
+          "toWord": 5
+        }
+      }
+    ],
+    "staging": null
+  },
+  "outputHash": "88c02d1b8ff0242b3b2c7c9fc4ff78c50ee27e4f2daeffd6cf22f40586ef0175",
+  "promptHash": "fb5936346236402e9fef4b5b7ad972a76977d55a454968e5906544498dbb2ba9"
+}

@@ -1195,6 +1195,7 @@
             "properties": {
               "scene": { "type": "string" },
               "background": { "type": "string" },
+              "clip": { "type": "string", "description": "Video clip drawn instead of the still background during this shot (relative path)." },
               "character": { "type": "string" },
               "expression": { "type": "string" },
               "position": { "enum": ["left", "center", "right"] },

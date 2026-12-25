@@ -1,0 +1,431 @@
+{
+  "version": "studio-editorial-rubric-v2",
+  "narrationHash": "b9c61508eaeea93928495a94629e5e507e56ae953a5bd61ec7dcd0ec341c25b9",
+  "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+  "reviewedAt": "2026-12-17T08:51:33.820Z",
+  "local": {
+    "version": "studio-editorial-rubric-v2",
+    "narrationHash": "b9c61508eaeea93928495a94629e5e507e56ae953a5bd61ec7dcd0ec341c25b9",
+    "passed": false,
+    "errors": [
+      {
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+      },
+      {
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+      },
+      {
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+      },
+      {
+        "code": "claims",
+        "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+      }
+    ],
+    "warnings": [
+      {
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no; tampoco hay datos públicos suficientes para calcular la probabilidad de que ocurra."
+      }
+    ],
+    "wordCount": 171,
+    "estimatedSpeechSeconds": 68.4,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": {
+    "verdict": "revise",
+    "summary": "La narración plantea una pregunta clara y acaba distinguiendo con acierto la posibilidad técnica de la vulnerabilidad concreta de Madrid. Sin embargo, el precedente de 2006 no demuestra por sí solo la posibilidad de un ataque equivalente en la actualidad, y varias afirmaciones factuales importantes están expresamente pendientes de verificación. Además, el gancho y la progresión son claros, pero el tramo de consecuencias acumula impactos hipotéticos sin desarrollar el mecanismo que los conectaría con el precedente.",
+    "scores": {
+      "hook": 4,
+      "causality": 3,
+      "fluency": 4,
+      "payoff": 4,
+      "factualCare": 2,
+      "visualPotential": 4,
+      "originality": 3,
+      "entertainment": 3,
+      "curiosity": 4,
+      "pacing": 3,
+      "clarity": 4,
+      "endingQuality": 4
+    },
+    "strengths": [
+      "La pregunta inicial establece rápidamente el tema y la condición central: una alteración sin cortar la electricidad.",
+      "La secuencia entre escala del sistema, posibles defensas y precedente histórico hace avanzar la explicación sin afirmar que Madrid sea vulnerable.",
+      "El desenlace responde de forma prudente a la pregunta de probabilidad y separa lo demostrado de lo desconocido.",
+      "El guion ofrece imágenes concretas y comprensibles: cruces, reguladores, mapas y circulación afectada."
+    ],
+    "issues": [
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+        "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación.",
+        "suggestion": "Aportar una fuente verificable para la fecha y el alcance descrito, o matizar la frase hasta que esos detalles estén confirmados."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+        "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada.",
+        "suggestion": "Verificar la cifra y precisar qué significa «centralizados» en este contexto antes de usarla como base del argumento."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas.",
+        "suggestion": "Verificar los detalles con una fuente fiable; si no se confirman, retirar o matizar el ejemplo."
+      },
+      {
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El caso apoya que hubo una alteración de tráfico en otro lugar, pero no explica qué demuestra sobre los sistemas actuales ni permite inferir el alcance posible en Madrid. El salto queda especialmente abierto después de la pregunta sobre controlar todos los cruces.",
+        "suggestion": "Aclarar el alcance exacto del precedente y qué conclusión limitada permite extraer, sin equipararlo a la arquitectura o vulnerabilidad de Madrid."
+      },
+      {
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La enumeración describe consecuencias graves, pero no explica cómo un ataque podría producir cada una ni qué parte es una posibilidad especulativa. El condicional ayuda, aunque no sustituye esa distinción.",
+        "suggestion": "Delimitar estas consecuencias como escenarios hipotéticos y enlazarlas con el efecto concreto que se está planteando, evitando una lista que parezca una predicción."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "warning",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada.",
+        "suggestion": "Verificar esa relación o explicitar que la continuidad del Metro es una posibilidad hipotética, no una conclusión establecida."
+      },
+      {
+        "criterion": "originality",
+        "severity": "warning",
+        "quote": "¿Un hacker podría paralizar Madrid?",
+        "reason": "Es un gancho directo y pertinente, pero la oposición entre hacker y ciudad paralizada es familiar. La especificidad distintiva —qué puede y qué no puede concluirse de los casos citados— aparece más tarde.",
+        "suggestion": "Hacer que la tensión distintiva entre escala del sistema y límites de lo que se sabe quede más presente desde el arranque, sin prometer una vulnerabilidad no demostrada."
+      },
+      {
+        "criterion": "entertainment",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La lista eleva la gravedad, pero ofrece impactos consecutivos sin una acción o consecuencia concreta que permita seguir cómo se desarrolla el escenario.",
+        "suggestion": "Priorizar una consecuencia ilustrativa y mostrar su relación con la interrupción hipotética, en vez de acumular cuatro efectos."
+      }
+    ]
+  },
+  "passed": false,
+  "requiresSemanticReview": false,
+  "productionGate": {
+    "eligible": true,
+    "basis": "user-editorial-override",
+    "authorization": {
+      "flag": "--editorial-override",
+      "status": "accepted",
+      "authorizedAt": "2026-12-16T23:37:05.006Z",
+      "scope": "private-review-video",
+      "narrationHash": "9c74e8a06a964f36850bc7ac095fb7bb69444eb1de640212b06b0e086df91e5d",
+      "criticVerdict": "revise",
+      "acceptedWarnings": [
+        {
+          "source": "local_error",
+          "code": "claims",
+          "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+          "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+        },
+        {
+          "source": "local_error",
+          "code": "claims",
+          "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+        },
+        {
+          "source": "local_error",
+          "code": "claims",
+          "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+          "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+        },
+        {
+          "source": "local_error",
+          "code": "claims",
+          "message": "La afirmación debe citar literalmente un fragmento de la narración.",
+          "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+          "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación.",
+          "suggestion": "Aportar una fuente verificable para la fecha y el alcance descrito, o matizar la frase hasta que esos detalles estén confirmados."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+          "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada.",
+          "suggestion": "Verificar la cifra y precisar qué significa «centralizados» en este contexto antes de usarla como base del argumento."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+          "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas.",
+          "suggestion": "Verificar los detalles con una fuente fiable; si no se confirman, retirar o matizar el ejemplo."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "causality",
+          "severity": "warning",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+          "reason": "El caso apoya que hubo una alteración de tráfico en otro lugar, pero no explica qué demuestra sobre los sistemas actuales ni permite inferir el alcance posible en Madrid. El salto queda especialmente abierto después de la pregunta sobre controlar todos los cruces.",
+          "suggestion": "Aclarar el alcance exacto del precedente y qué conclusión limitada permite extraer, sin equipararlo a la arquitectura o vulnerabilidad de Madrid."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "causality",
+          "severity": "warning",
+          "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+          "reason": "La enumeración describe consecuencias graves, pero no explica cómo un ataque podría producir cada una ni qué parte es una posibilidad especulativa. El condicional ayuda, aunque no sustituye esa distinción.",
+          "suggestion": "Delimitar estas consecuencias como escenarios hipotéticos y enlazarlas con el efecto concreto que se está planteando, evitando una lista que parezca una predicción."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "warning",
+          "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+          "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada.",
+          "suggestion": "Verificar esa relación o explicitar que la continuidad del Metro es una posibilidad hipotética, no una conclusión establecida."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "originality",
+          "severity": "warning",
+          "quote": "¿Un hacker podría paralizar Madrid?",
+          "reason": "Es un gancho directo y pertinente, pero la oposición entre hacker y ciudad paralizada es familiar. La especificidad distintiva —qué puede y qué no puede concluirse de los casos citados— aparece más tarde.",
+          "suggestion": "Hacer que la tensión distintiva entre escala del sistema y límites de lo que se sabe quede más presente desde el arranque, sin prometer una vulnerabilidad no demostrada."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "entertainment",
+          "severity": "warning",
+          "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+          "reason": "La lista eleva la gravedad, pero ofrece impactos consecutivos sin una acción o consecuencia concreta que permita seguir cómo se desarrolla el escenario.",
+          "suggestion": "Priorizar una consecuencia ilustrativa y mostrar su relación con la interrupción hipotética, en vez de acumular cuatro efectos."
+        },
+        {
+          "source": "semantic_score",
+          "criterion": "factualCare",
+          "score": 2,
+          "threshold": 3
+        },
+        {
+          "source": "semantic_score",
+          "criterion": "originality",
+          "score": 3,
+          "threshold": 4
+        },
+        {
+          "source": "semantic_score",
+          "criterion": "entertainment",
+          "score": 3,
+          "threshold": 4
+        },
+        {
+          "source": "local_warning",
+          "code": "payoff_mismatch",
+          "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+          "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no; tampoco hay datos públicos suficientes para calcular la probabilidad de que ocurra."
+        }
+      ],
+      "pendingFactual": [
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+        },
+        {
+          "source": "local_error",
+          "code": "factualCare",
+          "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+          "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+          "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+          "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "blocking",
+          "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+          "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas."
+        },
+        {
+          "source": "semantic_issue",
+          "criterion": "factualCare",
+          "severity": "warning",
+          "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+          "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada."
+        },
+        {
+          "source": "semantic_score",
+          "criterion": "factualCare",
+          "score": 2,
+          "threshold": 3
+        }
+      ],
+      "publication": {
+        "blocked": true,
+        "reason": "pending-factual-objections",
+        "pendingFactual": 13
+      },
+      "supersededFindings": []
+    }
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "data": {
+    "kind": "plotrush-catalog",
+    "version": 2,
+    "id": "madrid-semaforos-definitivo",
+    "title": "Madrid paralizado",
+    "language": "es-ES",
+    "narration": "¿Un hacker podría paralizar Madrid? El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación. Pero ¿podría un hacker provocar algo parecido sin cortar la electricidad? Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados. ¿Significa eso que un atacante podría controlarlos todos? No necesariamente. Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles. Pero la amenaza es real. En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos. Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación. A diferencia del apagón, el Metro podría seguir funcionando. ¿Qué probabilidad existe de que ocurra? No hay datos públicos suficientes para calcularla. La posibilidad técnica está demostrada. La vulnerabilidad concreta de Madrid, no. ¿Crees que nuestras ciudades están preparadas para un ciberataque? Te leo en los comentarios.",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "environment": "intersection",
+        "fromWord": 1,
+        "toWord": 5,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.5,
+            "y": 0.67,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "worried",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "lights",
+            "resource": "traffic-light",
+            "x": 0.5,
+            "y": 0.34,
+            "scale": 1.2,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "signal-pole",
+            "metaphor": null
+          },
+          {
+            "id": "car-a",
+            "resource": "car",
+            "x": 0.32,
+            "y": 0.57,
+            "scale": 0.8,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": null
+          },
+          {
+            "id": "car-b",
+            "resource": "car",
+            "x": 0.68,
+            "y": 0.57,
+            "scale": 0.8,
+            "rotation": 180,
+            "layer": "front",
+            "support": "road",
+            "metaphor": null
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh1",
+            "fromWord": 1,
+            "toWord": 5,
+            "type": "wide",
+            "angle": "top",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "lights",
+              "car-a"
+            ],
+            "purpose": "Gancho: dos sentidos incompatibles crean una pregunta visual."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a1",
+            "target": "lights",
+            "action": "pulse",
+            "when": {
+              "word": 2,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.7,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.2,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Mostrar el riesgo hipotético con dos señales enfrentadas en verde.",
+            "illustrates": {
+              "fromWord": 1,
+              "toWord": 5
+            }
+          },
+          {
+            "id": "a2",
+            "target": "alex",
+            "action": "point",
+            "when": {
+              "word": 3,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "react",
+            "intent": "Alex señala la contradicción antes del corte.",
+            "illustrates": {
+              "fromWord": 1,
+              "toWord": 5
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s2",
+        "environment": "street",
+        "fromWord": 6,
+        "toWord": 30,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.18,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "worried",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "lights",
+            "resource": "traffic-light",
+            "x": 0.68,
+            "y": 0.36,
+            "scale": 1,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "signal-pole",
+            "metaphor": null
+          },
+          {
+            "id": "cars",
+            "resource": "car",
+            "x": 0.62,
+            "y": 0.65,
+            "scale": 0.9,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": null
+          },
+          {
+            "id": "plug",
+            "resource": "plug",
+            "x": 0.83,
+            "y": 0.52,
+            "scale": 0.7,
+            "rotation": 0,
+            "layer": "front",
+            "support": "none",
+            "metaphor": "corte eléctrico"
+          }
+        ],
+        "labels": [
+          {
+            "id": "date",
+            "text": "28·04·2025",
+            "x": 0.5,
+            "y": 0.2,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 7,
+            "toWord": 11
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh2",
+            "fromWord": 6,
+            "toWord": 18,
+            "type": "medium",
+            "angle": "level",
+            "move": "pan-right",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "lights"
+            ],
+            "purpose": "Contextualizar la fecha y el apagón."
+          },
+          {
+            "id": "sh3",
+            "fromWord": 19,
+            "toWord": 30,
+            "type": "wide",
+            "angle": "top",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "lights",
+              "cars"
+            ],
+            "purpose": "Mostrar semáforos fuera de servicio y circulación colapsada."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a3",
+            "target": "lights",
+            "action": "hide",
+            "when": {
+              "word": 20,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Los semáforos quedan apagados al mencionarse el apagón.",
+            "illustrates": {
+              "fromWord": 19,
+              "toWord": 30
+            }
+          },
+          {
+            "id": "a4",
+            "target": "cars",
+            "action": "move",
+            "when": {
+              "word": 27,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": 0.62,
+              "y": 0.65,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "Los coches se acumulan y dejan de avanzar.",
+            "illustrates": {
+              "fromWord": 21,
+              "toWord": 30
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s3",
+        "environment": "laboratory",
+        "fromWord": 31,
+        "toWord": 41,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.5,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "thinking",
+            "expression": "thinking",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "plug",
+            "resource": "plug",
+            "x": 0.25,
+            "y": 0.48,
+            "scale": 0.8,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "none",
+            "metaphor": "sin cortar la electricidad"
+          },
+          {
+            "id": "laptop",
+            "resource": "laptop",
+            "x": 0.72,
+            "y": 0.5,
+            "scale": 0.9,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "none",
+            "metaphor": "ataque hipotético"
+          }
+        ],
+        "labels": [],
+        "diagrams": [
+          {
+            "id": "contrast",
+            "kind": "compare",
+            "x": 0.5,
+            "y": 0.4,
+            "width": 0.8,
+            "height": 0.24,
+            "size": 0.06,
+            "polarity": null,
+            "nodes": [
+              {
+                "text": "corte eléctrico",
+                "word": 38,
+                "level": null,
+                "side": "left"
+              },
+              {
+                "text": "ataque hipotético",
+                "word": 41,
+                "level": null,
+                "side": "right"
+              }
+            ],
+            "toWord": 41
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh4",
+            "fromWord": 31,
+            "toWord": 41,
+            "type": "pair",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "plug",
+              "laptop"
+            ],
+            "purpose": "Contrastar fallo eléctrico y ataque sin desconectar la red."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a5",
+            "target": "alex",
+            "action": "think",
+            "when": {
+              "word": 32,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "react",
+            "intent": "Alex pondera la diferencia entre los dos escenarios.",
+            "illustrates": {
+              "fromWord": 31,
+              "toWord": 41
+            }
+          },
+          {
+            "id": "a6",
+            "target": "laptop",
+            "action": "reveal",
+            "when": {
+              "word": 35,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "El portátil representa la vía hipotética distinta del corte eléctrico.",
+            "illustrates": {
+              "fromWord": 35,
+              "toWord": 41
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s4",
+        "environment": "city-map",
+        "fromWord": 42,
+        "toWord": 52,
+        "actors": [],
+        "objects": [
+          {
+            "id": "map-points",
+            "resource": "traffic-light",
+            "x": 0.5,
+            "y": 0.48,
+            "scale": 1.4,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "map",
+            "metaphor": "cruces semaforizados"
+          }
+        ],
+        "labels": [
+          {
+            "id": "count",
+            "text": "≈3.000 cruces",
+            "x": 0.5,
+            "y": 0.2,
+            "size": 0.0825,
+            "purpose": "number",
+            "fromWord": 47,
+            "toWord": 51
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "scale",
+            "kind": "meter",
+            "x": 0.5,
+            "y": 0.54,
+            "width": 0.76,
+            "height": 0.22,
+            "size": 0.06,
+            "polarity": null,
+            "nodes": [
+              {
+                "text": "Madrid",
+                "word": 42,
+                "level": 0.2,
+                "side": null
+              },
+              {
+                "text": "casi tres mil cruces",
+                "word": 47,
+                "level": 0.9,
+                "side": null
+              }
+            ],
+            "toWord": 52
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh5",
+            "fromWord": 42,
+            "toWord": 52,
+            "type": "wide",
+            "angle": "top",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "map-points",
+              "count"
+            ],
+            "purpose": "Comunicar escala sin afirmar que todos los cruces tengan arquitectura idéntica."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a7",
+            "target": "map-points",
+            "action": "pulse",
+            "when": {
+              "word": 47,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.4,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "Los puntos aparecen en oleadas mientras se expresa la cantidad aproximada.",
+            "illustrates": {
+              "fromWord": 47,
+              "toWord": 52
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s5",
+        "environment": "city-map",
+        "fromWord": 53,
+        "toWord": 78,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.2,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "thinking",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "controller",
+            "resource": "controller",
+            "x": 0.72,
+            "y": 0.55,
+            "scale": 1,
+            "rotation": 0,
+            "layer": "front",
+            "support": "ground",
+            "metaphor": "regulación autónoma"
+          },
+          {
+            "id": "shield",
+            "resource": "shield",
+            "x": 0.49,
+            "y": 0.47,
+            "scale": 0.85,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "none",
+            "metaphor": "mecanismos de seguridad"
+          },
+          {
+            "id": "lights",
+            "resource": "traffic-light",
+            "x": 0.85,
+            "y": 0.36,
+            "scale": 0.8,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "signal-pole",
+            "metaphor": "señales incompatibles"
+          }
+        ],
+        "labels": [],
+        "diagrams": [
+          {
+            "id": "defense",
+            "kind": "barrier",
+            "x": 0.53,
+            "y": 0.43,
+            "width": 0.55,
+            "height": 0.23,
+            "size": 0.06,
+            "polarity": "good",
+            "nodes": [
+              {
+                "text": "intento de control",
+                "word": 57,
+                "level": null,
+                "side": "left"
+              },
+              {
+                "text": "defensa autónoma",
+                "word": 68,
+                "level": null,
+                "side": "right"
+              },
+              {
+                "text": "bloqueo de incompatibilidad",
+                "word": 76,
+                "level": null,
+                "side": null
+              }
+            ],
+            "toWord": 78
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh6",
+            "fromWord": 53,
+            "toWord": 62,
+            "type": "medium",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "shield"
+            ],
+            "purpose": "Plantear y matizar la inferencia de control total."
+          },
+          {
+            "id": "sh7",
+            "fromWord": 63,
+            "toWord": 78,
+            "type": "closeup",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "controller",
+              "lights"
+            ],
+            "purpose": "Mostrar regulación autónoma y bloqueo como posibles defensas."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a8",
+            "target": "alex",
+            "action": "point",
+            "when": {
+              "word": 57,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "illustrate",
+            "intent": "Señala la hipótesis de control amplio.",
+            "illustrates": {
+              "fromWord": 53,
+              "toWord": 60
+            }
+          },
+          {
+            "id": "a9",
+            "target": "shield",
+            "action": "move",
+            "when": {
+              "word": 61,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": 0.49,
+              "y": 0.47,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "El escudo interrumpe visualmente el alcance automático de la hipótesis.",
+            "illustrates": {
+              "fromWord": 61,
+              "toWord": 78
+            }
+          },
+          {
+            "id": "a10",
+            "target": "controller",
+            "action": "pulse",
+            "when": {
+              "word": 69,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "Enfatiza la función autónoma y las defensas posibles.",
+            "illustrates": {
+              "fromWord": 63,
+              "toWord": 78
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s6",
+        "environment": "intersection",
+        "fromWord": 79,
+        "toWord": 104,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.16,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "worried",
+            "outfit": "casual",
+            "pallor": null
+          },
+          {
+            "id": "sami",
+            "resource": "sami",
+            "x": 0.43,
+            "y": 0.61,
+            "scale": 0.9,
+            "facing": "right",
+            "pose": "thinking",
+            "expression": "neutral",
+            "outfit": "casual",
+            "pallor": null
+          },
+          {
+            "id": "nora",
+            "resource": "nora",
+            "x": 0.57,
+            "y": 0.61,
+            "scale": 0.9,
+            "facing": "left",
+            "pose": "thinking",
+            "expression": "neutral",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "laptop-a",
+            "resource": "laptop",
+            "x": 0.43,
+            "y": 0.72,
+            "scale": 0.6,
+            "rotation": 0,
+            "layer": "front",
+            "support": "ground",
+            "metaphor": "precedente descrito en la narración"
+          },
+          {
+            "id": "laptop-b",
+            "resource": "laptop",
+            "x": 0.57,
+            "y": 0.72,
+            "scale": 0.6,
+            "rotation": 0,
+            "layer": "front",
+            "support": "ground",
+            "metaphor": "precedente descrito en la narración"
+          },
+          {
+            "id": "crossings",
+            "resource": "traffic-light",
+            "x": 0.78,
+            "y": 0.44,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "signal-pole",
+            "metaphor": "cuatro intersecciones representadas esquemáticamente"
+          },
+          {
+            "id": "cars",
+            "resource": "car",
+            "x": 0.79,
+            "y": 0.67,
+            "scale": 0.8,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": "atasco"
+          }
+        ],
+        "labels": [
+          {
+            "id": "la-label",
+            "text": "Los Ángeles · 2006 · 4 intersecciones",
+            "x": 0.5,
+            "y": 0.2,
+            "size": 0.055,
+            "purpose": "number",
+            "fromWord": 84,
+            "toWord": 104
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh8",
+            "fromWord": 79,
+            "toWord": 96,
+            "type": "medium",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "laptop-a"
+            ],
+            "purpose": "Introducir el precedente como ejemplo limitado, no como prueba sobre Madrid."
+          },
+          {
+            "id": "sh9",
+            "fromWord": 97,
+            "toWord": 104,
+            "type": "wide",
+            "angle": "top",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "crossings",
+              "cars"
+            ],
+            "purpose": "Relacionar intersecciones afectadas y atasco descritos."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a11",
+            "target": "alex",
+            "action": "express",
+            "when": {
+              "word": 81,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.7,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "Marca que la amenaza se presenta como real sin convertirla en certeza sobre Madrid.",
+            "illustrates": {
+              "fromWord": 79,
+              "toWord": 83
+            }
+          },
+          {
+            "id": "a12",
+            "target": "crossings",
+            "action": "pulse",
+            "when": {
+              "word": 99,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "Resaltar cuatro intersecciones, manteniendo el ejemplo separado de Madrid.",
+            "illustrates": {
+              "fromWord": 97,
+              "toWord": 104
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s7",
+        "environment": "street",
+        "fromWord": 105,
+        "toWord": 124,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.16,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "worried",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "ambulance",
+            "resource": "ambulance",
+            "x": 0.48,
+            "y": 0.61,
+            "scale": 0.9,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": "consecuencia hipotética"
+          },
+          {
+            "id": "bus",
+            "resource": "bus",
+            "x": 0.78,
+            "y": 0.57,
+            "scale": 1,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "road",
+            "metaphor": "consecuencia hipotética"
+          },
+          {
+            "id": "cars",
+            "resource": "car",
+            "x": 0.65,
+            "y": 0.71,
+            "scale": 0.75,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": "circulación congestionada"
+          }
+        ],
+        "labels": [],
+        "diagrams": [
+          {
+            "id": "hypothetical",
+            "kind": "flow",
+            "x": 0.53,
+            "y": 0.39,
+            "width": 0.8,
+            "height": 0.2,
+            "size": 0.05,
+            "polarity": "bad",
+            "nodes": [
+              {
+                "text": "ataque hipotético",
+                "word": 106,
+                "level": null,
+                "side": null
+              },
+              {
+                "text": "retrasos y congestión",
+                "word": 111,
+                "level": null,
+                "side": null
+              },
+              {
+                "text": "gestión manual",
+                "word": 119,
+                "level": null,
+                "side": null
+              }
+            ],
+            "toWord": 124
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh10",
+            "fromWord": 105,
+            "toWord": 112,
+            "type": "medium",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "ambulance",
+              "cars"
+            ],
+            "purpose": "Representar una consecuencia posible y condicional."
+          },
+          {
+            "id": "sh11",
+            "fromWord": 113,
+            "toWord": 124,
+            "type": "wide",
+            "angle": "top",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "bus",
+              "cars"
+            ],
+            "purpose": "Sintetizar los efectos enumerados como escenarios, no predicciones."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a13",
+            "target": "ambulance",
+            "action": "move",
+            "when": {
+              "word": 111,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.5,
+            "params": {
+              "x": 0.48,
+              "y": 0.61,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "La ambulancia avanza lentamente entre coches hipotéticamente congestionados.",
+            "illustrates": {
+              "fromWord": 105,
+              "toWord": 112
+            }
+          },
+          {
+            "id": "a14",
+            "target": "bus",
+            "action": "move",
+            "when": {
+              "word": 113,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": 0.78,
+              "y": 0.57,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "El autobús queda detenido en el escenario hipotético.",
+            "illustrates": {
+              "fromWord": 113,
+              "toWord": 124
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s8",
+        "environment": "metro-cutaway",
+        "fromWord": 125,
+        "toWord": 133,
+        "actors": [],
+        "objects": [
+          {
+            "id": "cars",
+            "resource": "car",
+            "x": 0.31,
+            "y": 0.48,
+            "scale": 0.7,
+            "rotation": 0,
+            "layer": "front",
+            "support": "road",
+            "metaphor": "tráfico en superficie"
+          },
+          {
+            "id": "train",
+            "resource": "train",
+            "x": 0.55,
+            "y": 0.72,
+            "scale": 1,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "tunnel",
+            "metaphor": "posible continuidad, no afirmación comprobada"
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh12",
+            "fromWord": 125,
+            "toWord": 133,
+            "type": "wide",
+            "angle": "level",
+            "move": "pan-right",
+            "transition": "cut",
+            "focus": [
+              "cars",
+              "train"
+            ],
+            "purpose": "Contraponer superficie y Metro sin afirmar que su independencia esté confirmada."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a15",
+            "target": "train",
+            "action": "move",
+            "when": {
+              "word": 131,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.2,
+            "params": {
+              "x": 0.7,
+              "y": 0.72,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "El tren se desplaza bajo la calle como posibilidad condicional.",
+            "illustrates": {
+              "fromWord": 125,
+              "toWord": 133
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s9",
+        "environment": "city-map",
+        "fromWord": 134,
+        "toWord": 157,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.5,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "thinking",
+            "expression": "thinking",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "calculator",
+            "resource": "calculator",
+            "x": 0.32,
+            "y": 0.5,
+            "scale": 0.9,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "none",
+            "metaphor": "no se puede calcular con los datos públicos disponibles"
+          },
+          {
+            "id": "question",
+            "resource": "question-mark",
+            "x": 0.73,
+            "y": 0.42,
+            "scale": 1.3,
+            "rotation": 0,
+            "layer": "front",
+            "support": "none",
+            "metaphor": "incertidumbre sobre la probabilidad"
+          }
+        ],
+        "labels": [
+          {
+            "id": "limits",
+            "text": "Posibilidad técnica ≠ vulnerabilidad de",
+            "x": 0.5,
+            "y": 0.21,
+            "size": 0.055,
+            "purpose": "term",
+            "fromWord": 147,
+            "toWord": 156
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "certainty",
+            "kind": "compare",
+            "x": 0.5,
+            "y": 0.54,
+            "width": 0.8,
+            "height": 0.22,
+            "size": 0.055,
+            "polarity": null,
+            "nodes": [
+              {
+                "text": "posibilidad técnica: demostr",
+                "word": 148,
+                "level": null,
+                "side": "left"
+              },
+              {
+                "text": "vulnerabilidad concreta: no",
+                "word": 153,
+                "level": null,
+                "side": "right"
+              }
+            ],
+            "toWord": 157
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh13",
+            "fromWord": 134,
+            "toWord": 146,
+            "type": "closeup",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "calculator",
+              "question"
+            ],
+            "purpose": "Mostrar que no hay base pública suficiente para calcular la probabilidad."
+          },
+          {
+            "id": "sh14",
+            "fromWord": 147,
+            "toWord": 157,
+            "type": "pair",
+            "angle": "level",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "question",
+              "alex"
+            ],
+            "purpose": "Separar posibilidad técnica demostrada de vulnerabilidad específica no demostrada."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a16",
+            "target": "calculator",
+            "action": "pulse",
+            "when": {
+              "word": 144,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "explain",
+            "intent": "La calculadora no ofrece un resultado porque faltan datos públicos suficientes.",
+            "illustrates": {
+              "fromWord": 140,
+              "toWord": 146
+            }
+          },
+          {
+            "id": "a17",
+            "target": "alex",
+            "action": "shrug",
+            "when": {
+              "word": 152,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "Alex distingue lo demostrado de lo que no se sabe sobre Madrid.",
+            "illustrates": {
+              "fromWord": 147,
+              "toWord": 157
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s10",
+        "environment": "city-panorama",
+        "fromWord": 158,
+        "toWord": 171,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.5,
+            "y": 0.67,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "waving",
+            "expression": "happy",
+            "outfit": "casual",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "lights",
+            "resource": "traffic-light",
+            "x": 0.5,
+            "y": 0.36,
+            "scale": 1,
+            "rotation": 0,
+            "layer": "mid",
+            "support": "signal-pole",
+            "metaphor": "retoma visual del primer encuadre"
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh15",
+            "fromWord": 158,
+            "toWord": 171,
+            "type": "wide",
+            "angle": "level",
+            "move": "push",
+            "transition": "glide",
+            "focus": [
+              "alex",
+              "lights"
+            ],
+            "purpose": "Invitar a comentar y cerrar con el semáforo que responde al gancho inicial."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a18",
+            "target": "alex",
+            "action": "wave",
+            "when": {
+              "word": 167,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "happy",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "react",
+            "intent": "Alex invita a la audiencia a participar en los comentarios.",
+            "illustrates": {
+              "fromWord": 158,
+              "toWord": 171
+            }
+          },
+          {
+            "id": "a19",
+            "target": "lights",
+            "action": "pulse",
+            "when": {
+              "word": 171,
+              "edge": "end",
+              "offset": 0
+            },
+            "duration": 0.6,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Recuperar el motivo visual del gancho para un cierre en bucle.",
+            "illustrates": {
+              "fromWord": 158,
+              "toWord": 171
+            }
+          }
+        ],
+        "staging": null
+      }
+    ],
+    "score": {
+      "humHz": 58,
+      "ticks": [],
+      "silence": [
+        {
+          "beforeWord": 134,
+          "seconds": 0.25
+        }
+      ],
+      "hits": [
+        {
+          "word": 1,
+          "edge": "start",
+          "offset": 0,
+          "kind": "thud",
+          "gain": 0.7
+        },
+        {
+          "word": 61,
+          "edge": "start",
+          "offset": 0,
+          "kind": "sharp",
+          "gain": 0.45
+        },
+        {
+          "word": 147,
+          "edge": "start",
+          "offset": 0,
+          "kind": "page",
+          "gain": 0.3
+        }
+      ],
+      "swell": [
+        {
+          "fromWord": 79,
+          "toWord": 124,
+          "gain": 1
+        },
+        {
+          "fromWord": 125,
+          "toWord": 157,
+          "gain": 1
+        }
+      ]
+    },
+    "performance": {
+      "captionSize": 0.055,
+      "shade": 0.15,
+      "tail": 0.2,
+      "pauses": [],
+      "reprise": [
+        {
+          "clip": "s1",
+          "word": 171
+        }
+      ]
+    }
+  },
+  "outputHash": "24fb9dc75cad60c60ab81f33cfb1bf5c1135c53aba7267517f6dbd6f16964523",
+  "promptHash": "ed6005d67c8c32b80eb61f0a3ac9c5c363b26cd14f7dc842f5983bd8f701ef1c"
+}

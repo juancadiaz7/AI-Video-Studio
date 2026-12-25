@@ -1,0 +1,937 @@
+{
+  "data": {
+    "kind": "plotrush-catalog",
+    "version": 2,
+    "id": "reflejo-parte-2-autonomo-v3",
+    "title": "Está aprendiendo a ser yo",
+    "language": "es-ES",
+    "narration": "Mi reflejo está aprendiendo a sustituirme. Anoche, cuando le dije hola, me respondió «ya casi». Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días seguí midiendo el retraso. Un segundo. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto. Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también. Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar.",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "environment": "bathroom",
+        "fromWord": 1,
+        "toWord": 15,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "stand",
+            "expression": "worried",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "stand",
+            "expression": "neutral",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El reflejo parece separado de Alex, aunque permanece contenido en el espejo."
+          }
+        ],
+        "labels": [
+          {
+            "id": "ya-casi",
+            "text": "«ya casi»",
+            "x": 0.68,
+            "y": 0.27,
+            "size": 0.07,
+            "purpose": "quote",
+            "fromWord": 14,
+            "toWord": 15
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh1",
+            "fromWord": 1,
+            "toWord": 15,
+            "type": "pair",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "alex-reflection"
+            ],
+            "purpose": "Presentar la amenaza y la respuesta del reflejo."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a1",
+            "target": "alex",
+            "action": "talk",
+            "when": {
+              "word": 10,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex saluda al espejo con cautela.",
+            "illustrates": {
+              "fromWord": 7,
+              "toWord": 13
+            }
+          },
+          {
+            "id": "a2",
+            "target": "alex-reflection",
+            "action": "talk",
+            "when": {
+              "word": 14,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "neutral",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "El reflejo responde con una calma inquietante.",
+            "illustrates": {
+              "fromWord": 14,
+              "toWord": 15
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s2",
+        "environment": "bathroom",
+        "fromWord": 16,
+        "toWord": 31,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "raised",
+            "expression": "thinking",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "stand",
+            "expression": "neutral",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": null
+          },
+          {
+            "id": "stopwatch",
+            "resource": "stopwatch",
+            "x": 0.5,
+            "y": 0.34,
+            "scale": 0.55,
+            "rotation": 0,
+            "layer": "front",
+            "support": "none",
+            "metaphor": "Hace visible el retraso entre gesto y reflejo."
+          }
+        ],
+        "labels": [
+          {
+            "id": "tiempo",
+            "text": "1,5 s",
+            "x": 0.5,
+            "y": 0.24,
+            "size": 0.082,
+            "purpose": "number",
+            "fromWord": 28,
+            "toWord": 31
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh2",
+            "fromWord": 16,
+            "toWord": 31,
+            "type": "medium",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Mostrar la prueba y cuantificar la demora."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a3",
+            "target": "alex",
+            "action": "raise",
+            "when": {
+              "word": 21,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.7,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "illustrate",
+            "intent": "Alex levanta la mano para probar el reflejo.",
+            "illustrates": {
+              "fromWord": 16,
+              "toWord": 23
+            }
+          },
+          {
+            "id": "a4",
+            "target": "alex-reflection",
+            "action": "raise",
+            "when": {
+              "word": 27,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.5,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "neutral",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "explain",
+            "intent": "El reflejo repite el gesto con demora.",
+            "illustrates": {
+              "fromWord": 24,
+              "toWord": 31
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s3",
+        "environment": "bathroom",
+        "fromWord": 32,
+        "toWord": 45,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "thinking",
+            "expression": "worried",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "stand",
+            "expression": "neutral",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": null
+          },
+          {
+            "id": "stopwatch",
+            "resource": "stopwatch",
+            "x": 0.5,
+            "y": 0.34,
+            "scale": 0.5,
+            "rotation": 0,
+            "layer": "front",
+            "support": "none",
+            "metaphor": null
+          }
+        ],
+        "labels": [
+          {
+            "id": "un-segundo",
+            "text": "1 s",
+            "x": 0.4,
+            "y": 0.26,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 40,
+            "toWord": 41
+          },
+          {
+            "id": "medio-segundo",
+            "text": "0,5 s",
+            "x": 0.6,
+            "y": 0.26,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 42,
+            "toWord": 43
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "demora",
+            "kind": "meter",
+            "x": 0.5,
+            "y": 0.52,
+            "width": 0.44,
+            "height": 0.12,
+            "size": 0.06,
+            "polarity": "bad",
+            "nodes": [
+              {
+                "text": "1 s",
+                "word": 41,
+                "level": 1,
+                "side": "left"
+              },
+              {
+                "text": "0,5 s",
+                "word": 43,
+                "level": 0.5,
+                "side": "right"
+              }
+            ],
+            "toWord": 43
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh3",
+            "fromWord": 32,
+            "toWord": 43,
+            "type": "detail",
+            "angle": "top",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "stopwatch",
+              "demora"
+            ],
+            "purpose": "Condensar varios días de mediciones y la reducción del retraso."
+          },
+          {
+            "id": "sh4",
+            "fromWord": 44,
+            "toWord": 45,
+            "type": "closeup",
+            "angle": "tilt-left",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex"
+            ],
+            "purpose": "Subrayar que Alex decide poner a prueba al reflejo."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a5",
+            "target": "alex",
+            "action": "think",
+            "when": {
+              "word": 36,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex registra cada vez que el retraso disminuye.",
+            "illustrates": {
+              "fromWord": 32,
+              "toWord": 43
+            }
+          },
+          {
+            "id": "a6",
+            "target": "alex",
+            "action": "express",
+            "when": {
+              "word": 44,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "react",
+            "intent": "Alex se prepara para engañar al reflejo.",
+            "illustrates": {
+              "fromWord": 44,
+              "toWord": 45
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s4",
+        "environment": "bathroom",
+        "fromWord": 46,
+        "toWord": 60,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "twisted",
+            "expression": "surprised",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "stand",
+            "expression": "happy",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "La sonrisa existe únicamente en el lado del reflejo."
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh5",
+            "fromWord": 46,
+            "toWord": 56,
+            "type": "pair",
+            "angle": "tilt-right",
+            "move": "tremor",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "alex-reflection"
+            ],
+            "purpose": "Contrastar las pruebas deliberadas de Alex con la sincronía esperada."
+          },
+          {
+            "id": "sh6",
+            "fromWord": 57,
+            "toWord": 60,
+            "type": "closeup",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "alex-reflection",
+              "alex"
+            ],
+            "purpose": "Aislar la sonrisa del reflejo y la falta de respuesta de Alex."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a7",
+            "target": "alex",
+            "action": "move",
+            "when": {
+              "word": 46,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": 0.31,
+              "y": 0.68,
+              "expression": "surprised",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex prueba movimientos inesperados y cambia de expresión antes de quedarse quieto.",
+            "illustrates": {
+              "fromWord": 46,
+              "toWord": 56
+            }
+          },
+          {
+            "id": "a8",
+            "target": "alex-reflection",
+            "action": "express",
+            "when": {
+              "word": 57,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "happy",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "El reflejo sonríe mientras Alex permanece sin sonreír.",
+            "illustrates": {
+              "fromWord": 57,
+              "toWord": 60
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s5",
+        "environment": "bathroom",
+        "fromWord": 61,
+        "toWord": 78,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "raised",
+            "expression": "worried",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "raised",
+            "expression": "happy",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El gesto del reflejo precede al gesto de Alex."
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh7",
+            "fromWord": 61,
+            "toWord": 62,
+            "type": "medium",
+            "angle": "low",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "alex"
+            ],
+            "purpose": "Mostrar el retroceso asustado de Alex."
+          },
+          {
+            "id": "sh8",
+            "fromWord": 63,
+            "toWord": 78,
+            "type": "pair",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "alex-reflection",
+              "alex"
+            ],
+            "purpose": "Dejar claro que el reflejo inicia el gesto y Alex lo sigue involuntariamente."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a9",
+            "target": "alex",
+            "action": "walk",
+            "when": {
+              "word": 61,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.8,
+            "params": {
+              "x": 0.26,
+              "y": 0.68,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex retrocede por miedo.",
+            "illustrates": {
+              "fromWord": 61,
+              "toWord": 62
+            }
+          },
+          {
+            "id": "a10",
+            "target": "alex-reflection",
+            "action": "raise",
+            "when": {
+              "word": 64,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 0.6,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "happy",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "emphasize",
+            "intent": "El reflejo levanta la mano antes que Alex.",
+            "illustrates": {
+              "fromWord": 63,
+              "toWord": 69
+            }
+          },
+          {
+            "id": "a11",
+            "target": "alex",
+            "action": "raise",
+            "when": {
+              "word": 75,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "react",
+            "intent": "La mano de Alex comienza a elevarse sin que él lo quiera.",
+            "illustrates": {
+              "fromWord": 70,
+              "toWord": 78
+            }
+          }
+        ],
+        "staging": null
+      },
+      {
+        "id": "s6",
+        "environment": "bathroom",
+        "fromWord": 79,
+        "toWord": 95,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.34,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "thinking",
+            "expression": "sad",
+            "outfit": "night",
+            "pallor": null
+          },
+          {
+            "id": "alex-reflection",
+            "resource": "alex",
+            "x": 0.68,
+            "y": 0.68,
+            "scale": 1.2,
+            "facing": "left",
+            "pose": "stand",
+            "expression": "neutral",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.68,
+            "y": 0.45,
+            "scale": 1.1,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El espacio del reflejo empieza a sentirse como el lugar que Alex podría perder."
+          }
+        ],
+        "labels": [
+          {
+            "id": "ya-casi-final",
+            "text": "«ya casi»",
+            "x": 0.68,
+            "y": 0.26,
+            "size": 0.07,
+            "purpose": "quote",
+            "fromWord": 83,
+            "toWord": 84
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh9",
+            "fromWord": 79,
+            "toWord": 84,
+            "type": "closeup",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Vincular la comprensión de Alex con la frase que inició el conflicto."
+          },
+          {
+            "id": "sh10",
+            "fromWord": 85,
+            "toWord": 95,
+            "type": "wide",
+            "angle": "high",
+            "move": "pull",
+            "transition": "glide",
+            "focus": [
+              "alex",
+              "alex-reflection"
+            ],
+            "purpose": "Revelar el sentido final: el reflejo busca ocupar el lugar de Alex."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a12",
+            "target": "alex",
+            "action": "think",
+            "when": {
+              "word": 79,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex comprende la intención escondida en «ya casi».",
+            "illustrates": {
+              "fromWord": 79,
+              "toWord": 84
+            }
+          },
+          {
+            "id": "a13",
+            "target": "alex-reflection",
+            "action": "move",
+            "when": {
+              "word": 90,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1.5,
+            "params": {
+              "x": 0.57,
+              "y": 0.68,
+              "expression": "neutral",
+              "angle": null,
+              "scale": 1.05,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "La composición desplaza visualmente al reflejo hacia el espacio de Alex, sugiriendo que intenta ocupar su lugar.",
+            "illustrates": {
+              "fromWord": 85,
+              "toWord": 95
+            }
+          }
+        ],
+        "staging": null
+      }
+    ],
+    "score": null,
+    "performance": null
+  },
+  "outputHash": "4de296005d02be0b88cb42fb29000c11864afa0503f9f3b4ce5a85d7c50849d2",
+  "promptHash": "cdd1c9cfc1c2627f6677e00a2ec2de856cb21e345396b15085675e6857adf54f"
+}

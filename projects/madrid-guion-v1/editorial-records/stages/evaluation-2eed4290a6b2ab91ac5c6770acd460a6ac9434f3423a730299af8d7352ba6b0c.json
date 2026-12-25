@@ -1,0 +1,68 @@
+{
+  "prompt": {
+    "version": "narrative-review-v3",
+    "requestHash": "9af1e1b423d5ee024860fe0a032bdff7cf209ef28627e6585a7e8d7c9ff62092",
+    "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+  },
+  "data": {
+    "verdict": "revise",
+    "summary": "La narración tiene una urgencia comprensible y una acción concreta que permite llegar al hospital, pero su mecanismo de resolución es convencional y el regreso de los semáforos queda sin explicar. No alcanza el mínimo exigido en entretenimiento, originalidad, curiosidad ni calidad del desenlace.",
+    "scores": {
+      "hook": 4,
+      "causality": 3,
+      "fluency": 4,
+      "payoff": 3,
+      "factualCare": 4,
+      "visualPotential": 4,
+      "originality": 2,
+      "entertainment": 3,
+      "curiosity": 3,
+      "pacing": 4,
+      "clarity": 4,
+      "endingQuality": 3
+    },
+    "strengths": [
+      "La apertura plantea de inmediato una situación visual y fácil de entender: toda la ciudad queda en rojo.",
+      "La necesidad urgente de la ambulancia da un objetivo concreto a la escena y hace que la decisión de Vega tenga consecuencias.",
+      "La progresión de la ayuda —primero un repartidor, luego una conductora y después más personas— se entiende sin explicaciones técnicas.",
+      "La narración identifica explícitamente el escenario como ficticio, evitando presentar el hackeo como un hecho real."
+    ],
+    "issues": [
+      {
+        "criterion": "originality",
+        "severity": "warning",
+        "quote": "No hay una señal verde que resuelva el caos: hay personas que deciden coordinarse.",
+        "reason": "La resolución se apoya en una idea moral familiar —la cooperación humana supera a las máquinas— sin un mecanismo distintivo que haga memorable este caso de Madrid.",
+        "suggestion": "Añade una complicación o decisión específica que nazca del bloqueo simultáneo de los cruces y obligue a la gente a coordinarse de una manera particular."
+      },
+      {
+        "criterion": "entertainment",
+        "severity": "warning",
+        "quote": "Al principio, nadie se mueve. Entonces un repartidor aparta su moto, y una conductora abre espacio con su coche.",
+        "reason": "La acción avanza, pero la resistencia inicial se resuelve con rapidez y sin obstáculos posteriores; hay poca tensión sostenida durante el rescate.",
+        "suggestion": "Haz que la apertura del carril encuentre un impedimento concreto que complique el avance y requiera otra decisión, manteniendo el foco en la llegada de la ambulancia."
+      },
+      {
+        "criterion": "curiosity",
+        "severity": "warning",
+        "quote": "Cuando por fin vuelven los semáforos, la ciudad descubre que el ataque había paralizado las máquinas",
+        "reason": "La reaparición de las señales introduce una pregunta sobre cómo y cuándo se restableció el sistema, pero la narración no la responde ni la convierte en una revelación útil para el desenlace.",
+        "suggestion": "Aclara qué hace que vuelvan los semáforos o elimina ese giro si la historia no va a desarrollar su causa."
+      },
+      {
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "Cuando por fin vuelven los semáforos, la ciudad descubre que el ataque había paralizado las máquinas",
+        "reason": "El regreso del sistema ocurre sin que la narración establezca una acción o causa que lo produzca, así que el conflicto técnico se resuelve fuera de escena.",
+        "suggestion": "Vincula la recuperación de las señales a un acontecimiento establecido en la historia o limita el cierre a la resolución del rescate."
+      },
+      {
+        "criterion": "endingQuality",
+        "severity": "warning",
+        "quote": "Y esa noche, Madrid avanza porque alguien dio el primer paso.",
+        "reason": "El cierre repite la moraleja de la coordinación ya expresada y no añade una consecuencia o revelación nueva; por eso el desenlace resulta previsible y poco memorable.",
+        "suggestion": "Cierra con una consecuencia concreta de la decisión de Vega que complete la promesa sin repetir la moraleja."
+      }
+    ]
+  }
+}

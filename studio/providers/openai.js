@@ -18,6 +18,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const Ajv = require('ajv');
 const { StudioError } = require('../core/errors');
 const { retry } = require('../core/retry');
 const { ROOT, ensureDir, hashValue, readJson, writeJson } = require('../core/fsx');
@@ -34,6 +35,7 @@ const MAX_PROMPT_CHARS = 8000;
 const DEFAULT_MAX_OUTPUT_TOKENS = 4000, REASONING_EFFORTS = ['none', 'low', 'medium', 'high', 'xhigh', 'max'];
 const COMPLEXITIES = ['low', 'medium', 'high'];
 const isReasoningModel = m => /^(gpt-[56]|o\d)/.test(m);
+const responseAjv = new Ajv({ allErrors: true, strict: false });
 
 const fail = (code, message, extra = {}) => new StudioError(code, message, extra);
 const model = (envName, explicit) => { loadConfig(); return explicit || process.env[envName] || ''; };
@@ -87,13 +89,35 @@ const openaiText = {
   cacheNow: () => new Date(),
 
   model: explicit => model('OPENAI_TEXT_MODEL', explicit),
+  outputTokenLimit(modelId) {
+    const limit = loadConfig().providers?.['openai-text']?.modelOutputTokenLimits?.[modelId];
+    if (limit === undefined) return null;
+    if (!Number.isSafeInteger(limit) || limit < 1) throw fail('OPENAI_BAD_TOKEN_LIMIT', 'Configured model output token limits must be positive integers.');
+    return limit;
+  },
+  contextTokenLimit(modelId) {
+    const limit = loadConfig().providers?.['openai-text']?.modelContextTokenLimits?.[modelId];
+    if (limit === undefined) return null;
+    if (!Number.isSafeInteger(limit) || limit < 1) throw fail('OPENAI_BAD_TOKEN_LIMIT', 'Configured model context token limits must be positive integers.');
+    return limit;
+  },
+  validateOutputTokens(modelId, tokens = DEFAULT_MAX_OUTPUT_TOKENS) {
+    const limit = openaiText.outputTokenLimit(modelId);
+    if (!Number.isSafeInteger(tokens) || tokens < 1 || limit !== null && tokens > limit) {
+      throw Object.assign(fail('OPENAI_BAD_TOKEN_LIMIT', `Invalid output token allowance ${tokens}${limit !== null ? `; configured limit for ${modelId} is ${limit}` : ''}.`), { billed: false });
+    }
+    return tokens;
+  },
   price() { const p = loadConfig().pricing?.['openai-text']; const i = num(p?.inputPerMTokEur), o = num(p?.outputPerMTokEur); return i == null || o == null ? null : { i, o, c: num(p?.cachedInputPerMTokEur) ?? i }; },
   /** EUR for a token count (cached input tokens are a subset of tokensIn); null when no price is configured. */
   cost(tokensIn, tokensOut, cachedIn = 0) { const p = openaiText.price(); const c = Math.min(Math.max(cachedIn, 0), tokensIn); return p ? (p.i * (tokensIn - c) + p.c * c + p.o * tokensOut) / 1e6 : null; },
   costOfUsage: u => openaiText.cost(u.tokensIn, u.tokensOut, u.cachedIn),
-  /** Upper-bound estimate before calling: ~4 chars per input token plus the full output allowance. */
+  /** Estimate from UTF-8 bytes plus request framing and the full output allowance. */
   estimate(req) {
-    const inTok = Math.ceil(((req.system?.length ?? 0) + (req.prompt?.length ?? 0) + JSON.stringify(req.schema ?? {}).length) / 4), outTok = req.maxOutputTokens ?? DEFAULT_MAX_OUTPUT_TOKENS;
+    const bytesPerToken = loadConfig().providers?.['openai-text']?.modelInputBytesPerToken?.[req.model] ?? 3;
+    if (!Number.isFinite(bytesPerToken) || bytesPerToken < 1) throw fail('OPENAI_BAD_TOKEN_LIMIT', 'Configured model input bytes per token must be a finite number of at least 1.');
+    const bytes = [req.system ?? '', req.prompt ?? '', JSON.stringify(req.schema ?? {})].reduce((sum, text) => sum + Buffer.byteLength(text), 0);
+    const inTok = 64 + Math.ceil(bytes / bytesPerToken), outTok = req.maxOutputTokens ?? DEFAULT_MAX_OUTPUT_TOKENS;
     return { eur: openaiText.cost(inTok, outTok), unit: 'tokens', tokensIn: inTok, tokensOut: outTok };
   },
 
@@ -110,8 +134,9 @@ const openaiText = {
   async complete(input, { log = () => {} } = {}) {
     const req = { ...input, model: openaiText.model(input.model) };
     if (!MODEL_ID.test(req.model)) throw fail('OPENAI_BAD_MODEL', 'Missing or invalid OpenAI text model.', { hint: 'Set OPENAI_TEXT_MODEL in .env.' });
-    if (!req.prompt || req.prompt.length > MAX_PROMPT_CHARS) throw fail('OPENAI_BAD_PROMPT', `Prompt must have 1-${MAX_PROMPT_CHARS} characters.`);
+    if (typeof req.prompt !== 'string' || !req.prompt.trim()) throw fail('OPENAI_BAD_PROMPT', 'A non-empty text prompt is required.');
     if (!req.schema || typeof req.schema !== 'object') throw fail('OPENAI_BAD_SCHEMA', 'A JSON schema is required (structured output only).');
+    const maxOutputTokens = openaiText.validateOutputTokens(req.model, req.maxOutputTokens);
     const effort = openaiText.effortOf(req);
     if (effort && !REASONING_EFFORTS.includes(effort)) throw fail('OPENAI_BAD_EFFORT', `reasoningEffort must be one of ${REASONING_EFFORTS.join(', ')}.`);
     const dir = openaiText.cacheDir(req), file = path.join(dir, 'response.json');
@@ -119,29 +144,56 @@ const openaiText = {
     if (cached) return { data: cached.data, usage: cached.usage, model: cached.model, costEur: 0, cached: true, attempts: 0, ...(req.cachePolicy ? { expiresAt: cached.expiresAt } : {}) };
     if (req.cacheOnly) throw Object.assign(fail('OPENAI_CACHE_MISS', 'This text request is not cached; no network call was made.'), { billed: false });
     checkCacheExpiry(req, openaiText.cacheNow());
+    const contextLimit = openaiText.contextTokenLimit(req.model);
+    if (contextLimit !== null && openaiText.estimate(req).tokensIn + maxOutputTokens > contextLimit) {
+      throw Object.assign(fail('OPENAI_CONTEXT_LIMIT', `Estimated input and reserved output exceed the configured ${contextLimit}-token context for ${req.model}.`), { billed: false });
+    }
 
     const body = {
       model: req.model, store: false,
       ...(req.system ? { instructions: req.system } : {}),
       input: req.prompt,
-      max_output_tokens: req.maxOutputTokens ?? DEFAULT_MAX_OUTPUT_TOKENS,
+      max_output_tokens: maxOutputTokens,
       ...(effort ? { reasoning: { effort } } : {}),
       // Reasoning models do not accept sampling parameters.
       ...(req.temperature != null && !effort ? { temperature: req.temperature } : {}),
       text: { format: { type: 'json_schema', name: req.schemaName ?? 'result', schema: req.schema, strict: true } },
     };
     const { json, attempts } = await post(openaiText, '/v1/responses', body, { log });
-    const usage = { tokensIn: Number(json.usage?.input_tokens ?? 0), tokensOut: Number(json.usage?.output_tokens ?? 0), cachedIn: Number(json.usage?.input_tokens_details?.cached_tokens ?? 0), reasoningOut: Number(json.usage?.output_tokens_details?.reasoning_tokens ?? 0) };
+    const usage = json.usage ? { tokensIn: Number(json.usage.input_tokens ?? 0), tokensOut: Number(json.usage.output_tokens ?? 0), cachedIn: Number(json.usage.input_tokens_details?.cached_tokens ?? 0), reasoningOut: Number(json.usage.output_tokens_details?.reasoning_tokens ?? 0) } : null;
+    const responseDetails = {
+      responseId: json.id ?? null, status: json.status ?? null,
+      incompleteDetails: json.incomplete_details ?? null, maxOutputTokens,
+    };
+    const responseError = (code, message, hint, details = {}) => Object.assign(
+      fail(code, message, { hint, details: { ...responseDetails, ...details } }),
+      { usage, attempts, responseDetails },
+    );
     // The model answer sits in output[].content[].text (or the output_text shortcut).
-    const out = json.output_text ?? (json.output ?? []).flatMap(o => o.content ?? []).find(c => c.type === 'output_text')?.text;
+    const out = json.output_text ?? (json.output ?? []).flatMap(o => o.content ?? []).filter(c => c.type === 'output_text').map(c => c.text).join('');
     const refusal = (json.output ?? []).flatMap(o => o.content ?? []).find(c => c.type === 'refusal');
-    if (refusal) throw Object.assign(fail('OPENAI_REFUSED', 'The model refused to answer this prompt.', { hint: 'Rephrase the request.' }), { usage });
-    let data; try { data = JSON.parse(out); } catch { throw Object.assign(fail('OPENAI_BAD_RESPONSE', 'The model did not return valid JSON.', { hint: 'The call was billed; it is not cached. Raise maxOutputTokens if the output was cut.' }), { usage }); }
-    const costEur = openaiText.cost(usage.tokensIn, usage.tokensOut, usage.cachedIn);
+    if (refusal) throw responseError('OPENAI_REFUSED', 'The model refused to answer this prompt.', 'Rephrase the request.');
+    if (json.status === 'incomplete') {
+      if (json.incomplete_details?.reason === 'max_output_tokens') {
+        throw responseError('OPENAI_OUTPUT_TRUNCATED', 'The response exceeded max_output_tokens before completion.', 'The call is accounted for but is not a successful cache entry. A bounded editorial retry requires budget and authorization.');
+      }
+      throw responseError('OPENAI_INCOMPLETE', 'OpenAI returned an incomplete response.', 'Inspect incompleteDetails; this is not eligible for a token-limit retry.');
+    }
+    if (json.status && json.status !== 'completed') throw responseError('OPENAI_RESPONSE_FAILED', `OpenAI response status: ${json.status}.`, 'The response was not completed; inspect the provider status before retrying.');
+    let data;
+    try { data = JSON.parse(out); } catch {
+      throw responseError('OPENAI_INVALID_JSON', 'The completed model response is not valid JSON.', 'No automatic truncation retry: the provider did not report a token-limit interruption.', { outputCharacters: out?.length ?? 0 });
+    }
+    if (!responseAjv.validate(req.schema, data)) {
+      throw responseError('OPENAI_SCHEMA_INVALID', 'The JSON response does not satisfy the requested schema.', 'JSON parsing succeeded; inspect schemaErrors rather than increasing tokens.', {
+        schemaErrors: responseAjv.errors.map(error => ({ at: error.instancePath, rule: error.keyword, message: error.message })),
+      });
+    }
+    const costEur = usage ? openaiText.cost(usage.tokensIn, usage.tokensOut, usage.cachedIn) : openaiText.estimate(req).eur;
     // A long HTTP call must not publish metadata that expired while it ran.
     const expiresAt = req.cachePolicy?.expiresAt;
-    if (!expiresAt || Date.parse(expiresAt) > openaiText.cacheNow().getTime()) publish(dir, { ...(expiresAt ? { 'expiry.json': JSON.stringify({ expiresAt }) } : {}), 'response.json': JSON.stringify({ provider: 'openai-text', model: req.model, data, usage, costEur, ...(expiresAt ? { expiresAt } : {}) }, null, 2) });
-    return { data, usage, model: req.model, costEur, cached: false, attempts, ...(expiresAt ? { expiresAt } : {}) };
+    if (!expiresAt || Date.parse(expiresAt) > openaiText.cacheNow().getTime()) publish(dir, { ...(expiresAt ? { 'expiry.json': JSON.stringify({ expiresAt }) } : {}), 'response.json': JSON.stringify({ provider: 'openai-text', model: req.model, data, usage, costEur, responseDetails, ...(expiresAt ? { expiresAt } : {}) }, null, 2) });
+    return { data, usage, model: req.model, costEur, cached: false, attempts, responseDetails, ...(expiresAt ? { expiresAt } : {}) };
   },
 };
 

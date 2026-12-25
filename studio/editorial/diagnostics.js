@@ -21,6 +21,7 @@ async function diagnoseProduction(id, { output } = {}) {
     pictures.push(original, old, fixed);labels.push(`PNG · escena ${i + 1}`, `MP4 anterior · ${time.toFixed(1)}s`, 'Render corregido');
     samples.push({ scene: sc.id, time, effect: shot.effect, currentActiveLights: spec.layers.filter(l => l.type === 'light' && time >= l.from && time < l.to).length });
   }
+  animator.close();
   const comparison = await sheet(pictures, path.join(target, 'png-original-render-fixed.png'), labels, { cellWidth: 360, cellHeight: 640 });
   const sourceResults = readJson(path.join(ROOT, '.studio', 'cache', 'steps', id, 'tts.synthesize.json')).result;
   const gaps = timeline.scenes.slice(1).map((scene, i) => { const before = timeline.words.filter(w => w.scene === i).at(-1), after = timeline.words.find(w => w.scene === i + 1);return { at: scene.start, seconds: before && after ? after.start - before.end : null }; });

@@ -1,0 +1,198 @@
+{
+  "sourceHash": "126b77a73b26dba4118c19a9e3275aab88343bda2e2233f3a51951726b1b2107",
+  "decisions": [
+    {
+      "code": "RESOURCE_KIND_ADAPTED",
+      "from": "mapa-madrid",
+      "to": "mapa-madrid-scene",
+      "kind": "environments",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_KIND_ADAPTED",
+      "from": "mapa-los-angeles",
+      "to": "mapa-los-angeles-scene",
+      "kind": "environments",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "ambulancia",
+      "to": "ambulancia",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "autobus",
+      "to": "autobus",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "silbato",
+      "to": "silbato",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "OBJECT_ACTION_FALLBACK",
+      "scene": "consecuencias",
+      "target": "autobus",
+      "from": "stand",
+      "to": "pulse"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "tren-metro",
+      "to": "tren-metro",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "interrogante",
+      "to": "interrogante",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "calculadora",
+      "to": "calculadora",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "OBJECT_ACTION_FALLBACK",
+      "scene": "cierre-y-pregunta",
+      "target": "mapa-madrid",
+      "from": "think",
+      "to": "pulse"
+    }
+  ],
+  "planned": [
+    {
+      "kind": "environments",
+      "id": "cruce-cenital",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-madrid",
+      "format": "png"
+    },
+    {
+      "kind": "environments",
+      "id": "centro-control",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-los-angeles",
+      "format": "png"
+    },
+    {
+      "kind": "environments",
+      "id": "cruce-atascado",
+      "format": "png"
+    },
+    {
+      "kind": "environments",
+      "id": "calle-y-tunel-metro",
+      "format": "png"
+    },
+    {
+      "kind": "environments",
+      "id": "panoramica-madrid",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "semaforos",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "coches",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "portatil",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "enchufe",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "puntos-cruces",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "escudo",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "regulador",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "semaforo",
+      "format": "png"
+    },
+    {
+      "kind": "objects",
+      "id": "portatiles",
+      "format": "png"
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-madrid-scene",
+      "format": "svg"
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-los-angeles-scene",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "ambulancia",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "autobus",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "silbato",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "tren-metro",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "interrogante",
+      "format": "svg"
+    },
+    {
+      "kind": "objects",
+      "id": "calculadora",
+      "format": "svg"
+    }
+  ],
+  "created": []
+}

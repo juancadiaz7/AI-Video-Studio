@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "reflejo-parte-2-autonomo-v3",
+  "title": "Está aprendiendo a ser yo",
+  "topic": "Está aprendiendo a ser yo",
+  "audience": "PlotRush",
+  "language": "es-ES",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 1.2,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 58,
+        "seconds": 0.5
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "name": "s1",
+      "narration": {
+        "text": "Mi reflejo está aprendiendo a sustituirme. Anoche, cuando le dije hola, me respondió «ya casi»."
+      }
+    },
+    {
+      "id": "s2",
+      "name": "s2",
+      "narration": {
+        "text": "Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días seguí midiendo"
+      }
+    },
+    {
+      "id": "s3",
+      "name": "s3",
+      "narration": {
+        "text": "el retraso. Un segundo. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto."
+      }
+    },
+    {
+      "id": "s4",
+      "name": "s4",
+      "narration": {
+        "text": "Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también."
+      }
+    },
+    {
+      "id": "s5",
+      "name": "s5",
+      "narration": {
+        "text": "Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar."
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "e1e2aef55eadb406be2549ca2af9813f4ac809473a05df673c22bd6d39e75011",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 59.4,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": true,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 1
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/reflejo-parte-2-autonomo-v3",
+    "filename": "reflejo-parte-2-autonomo-v3.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

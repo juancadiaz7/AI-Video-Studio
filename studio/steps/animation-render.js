@@ -23,12 +23,14 @@ function resolveProduction(project) {
   const p = project.production, fix = f => rel(path.resolve(project.meta.dir, f));
   return {
     ...p,
+    shots: p.shots.map(s => (s.clip ? { ...s, clip: fix(s.clip) } : s)),
     backgrounds: Object.fromEntries(Object.entries(p.backgrounds).map(([k, f]) => [k, fix(f)])),
     characters: Object.fromEntries(Object.entries(p.characters).map(([k, c]) => [k, { ...c, expressions: Object.fromEntries(Object.entries(c.expressions).map(([n, f]) => [n, fix(f)])) }])),
   };
 }
 function imageHashes(prod) {
-  const files = new Set([...Object.values(prod.backgrounds), ...Object.values(prod.characters).flatMap(c => Object.values(c.expressions))]);
+  const stills = prod.shots.filter(s => !s.clip).map(s => prod.backgrounds[s.background]);
+  const files = new Set([...stills, ...prod.shots.filter(s => s.clip).map(s => s.clip), ...Object.values(prod.characters).flatMap(c => Object.values(c.expressions))]);
   return [...files].sort().map(f => [f, fs.existsSync(path.join(ROOT, f)) ? sha256File(path.join(ROOT, f)) : 'missing']);
 }
 

@@ -5,7 +5,17 @@ const VALUE_OPTIONS = { provider: 'provider', days: 'days', 'min-views': 'minVie
 
 async function runTrendsCommand({ positional, flags, table = rows => console.table(rows), service, log = console.log }) {
   const sub = positional[1];
-  if (!['research', 'top', 'status', 'analyze'].includes(sub) || positional.length !== 2) throw new StudioError('CLI_USAGE', 'Usage: trends research | top | status | analyze [--json]');
+  if (sub === 'discover' && positional.length === 2) {
+    for (const [key, value] of Object.entries(flags)) {
+      if (!['days', 'limit', 'json', 'refresh'].includes(key) || ['json', 'refresh'].includes(key) && value !== true) throw new StudioError('CLI_USAGE', `Invalid option --${key} for trends discover.`);
+    }
+    const { discoverTrends, formatDiscovery } = require('./discover');
+    const result = await (service?.discover ?? discoverTrends)({ days: flags.days, limit: flags.limit, refresh: Boolean(flags.refresh) });
+    log(flags.json ? JSON.stringify(result, null, 2) : formatDiscovery(result));
+    if (result.error) process.exitCode = 1;
+    return result;
+  }
+  if (!['research', 'top', 'status', 'analyze'].includes(sub) || positional.length !== 2) throw new StudioError('CLI_USAGE', 'Usage: trends discover [--days=2] [--limit=20] [--json] [--refresh] | research | top | status | analyze');
   const allowed = new Set(sub === 'analyze' ? ['json', 'offline', 'dry-run', 'allow-spend', 'budget', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars'] : ['provider', 'json', 'offline', ...(sub === 'research' ? ['days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages'] : sub === 'top' ? ['days', 'min-views', 'topics', 'languages', 'limit'] : [])]);
   const input = {};
   for (const [key, value] of Object.entries(flags)) {

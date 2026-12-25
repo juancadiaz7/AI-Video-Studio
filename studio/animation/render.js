@@ -16,15 +16,17 @@
  * camera cut, so the change is hidden. See ARCHITECTURE.md ("Animación 2D por capas").
  */
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
-const { createCanvas, loadImage } = require('@napi-rs/canvas');
+const { createCanvas, loadImage, ImageData } = require('@napi-rs/canvas');
 const { ROOT, replaceFile } = require('../core/fsx');
+const { ffmpeg, probe } = require('../core/ffmpeg');
 const { evalTrack, normalizeTrack, fail } = require('./timeline');
 const { buildParticles, particleAt } = require('./particles');
 const { drawCharacter, actingAt } = require('../integrations/schu/acting');
 const { captionPages, drawCaptions } = require('../integrations/givemotion/captions');
 
-const LAYER_TYPES = new Set(['null', 'image', 'fill', 'vignette', 'light', 'cone', 'shadow', 'particles', 'character', 'captions', 'label', 'diagram']);
+const LAYER_TYPES = new Set(['null', 'image', 'video', 'fill', 'vignette', 'light', 'cone', 'shadow', 'particles', 'character', 'captions', 'label', 'diagram']);
 const TRACK_KEYS = ['x', 'y', 'scale', 'scaleX', 'scaleY', 'rotation', 'opacity', 'r', 'length', 'widthStart', 'widthEnd', 'angle', 'rx', 'ry', 'strength', 'lit', 'rate'];
 const BLENDS = new Set(['source-over', 'lighter', 'multiply', 'screen', 'overlay']);
 const MAX_DURATION = 120, EPS = 1e-6;
@@ -33,7 +35,7 @@ const rgb = hex => { const m = /^#?([0-9a-f]{6})$/i.exec(hex ?? ''); if (!m) thr
 const rgba = (hex, a) => { const [r, g, b] = rgb(hex); return `rgba(${r},${g},${b},${Math.max(0, Math.min(1, a))})`; };
 
 /** Validates a scene and returns a normalised copy with compiled tracks. Throws ANIM_* errors, never guesses. */
-function compileScene(spec) {
+function compileScene(spec, {pending} = {}) {
   if (spec?.version !== 1) throw fail('ANIM_BAD_SCENE', 'Scene "version" must be 1.');
   const W = spec.size?.width, H = spec.size?.height, fps = spec.fps ?? 30, duration = spec.duration;
   if (!Number.isInteger(W) || !Number.isInteger(H) || W < 16 || H < 16 || W % 2 || H % 2) throw fail('ANIM_BAD_SCENE', 'size.width/height must be even integers.');
@@ -46,8 +48,15 @@ function compileScene(spec) {
   for (const [name, p] of Object.entries(spec.assets ?? {})) {
     const file = path.resolve(ROOT, p);
     if (!file.startsWith(ROOT + path.sep)) throw fail('ANIM_BAD_ASSET', `Asset "${name}" must live inside the repository.`);
-    if (!fs.existsSync(file)) throw fail('ANIM_BAD_ASSET', `Asset "${name}" not found: ${p}`, 'Generate it first or fix the path.');
+    if (!fs.existsSync(file) && !pending?.has(p)) throw fail('ANIM_BAD_ASSET', `Asset "${name}" not found: ${p}`, 'Generate it first or fix the path.');
     assets[name] = file;
+  }
+  const videos = {};
+  for (const [name, p] of Object.entries(spec.videos ?? {})) {
+    const file = path.resolve(ROOT, p);
+    if (!file.startsWith(ROOT + path.sep)) throw fail('ANIM_BAD_ASSET', `Video "${name}" must live inside the repository.`);
+    if (!fs.existsSync(file) && !pending?.has(p)) throw fail('ANIM_BAD_ASSET', `Video "${name}" not found: ${p}`, 'Generate it first or fix the path.');
+    videos[name] = file;
   }
   const camera = {};
   for (const k of ['x', 'y', 'zoom', 'rotation', 'shake']) camera[k] = normalizeTrack(spec.camera?.[k], `camera.${k}`);
@@ -58,6 +67,7 @@ function compileScene(spec) {
     ids.add(L.id);
     if (!LAYER_TYPES.has(L.type)) throw fail('ANIM_BAD_LAYER', `${where}: unknown type "${L.type}".`, `Available: ${[...LAYER_TYPES].join(', ')}`);
     if (L.type === 'image' && !assets[L.src]) throw fail('ANIM_BAD_LAYER', `${where}: image "src" must name an entry of "assets".`);
+    if (L.type === 'video' && !videos[L.src]) throw fail('ANIM_BAD_LAYER', `${where}: video "src" must name an entry of "videos".`);
     if (L.blend && !BLENDS.has(L.blend)) throw fail('ANIM_BAD_LAYER', `${where}: unknown blend "${L.blend}".`);
     for (const k of TRACK_KEYS) if (L[k] != null && !(L.type === 'particles' && k === 'angle')) L[k] = normalizeTrack(L[k], `${where}.${k}`);
     L.from = L.from ?? 0; L.to = L.to ?? duration;
@@ -101,7 +111,7 @@ function compileScene(spec) {
   }
   for (const L of layers) if (L.type === 'particles') L.birthList = buildParticles(L, { duration });
   layers.sort((a, b) => (a.z ?? a.index) - (b.z ?? b.index) || a.index - b.index);
-  return { id: spec.id ?? 'scene', W, H, fps, duration, frames: Math.round(duration * fps), assets, camera, layers, byId, output: spec.output };
+  return { id: spec.id ?? 'scene', W, H, fps, duration, frames: Math.round(duration * fps), assets, videos, camera, layers, byId, output: spec.output };
 }
 
 /* ------------------------------------------------------------- drawing */
@@ -148,7 +158,7 @@ const DRAW = {
     if (L.mask) { ctx.beginPath();ctx.roundRect(...L.mask);ctx.clip(); }
     ctx.translate(st.x, st.y);ctx.rotate(evalTrack(L.rotation, t, 0) * Math.PI / 180);
     const scale = evalTrack(L.scale, t, 1);ctx.scale(scale * (L.flipX ? -1 : 1), scale);
-    drawCharacter(ctx, { time: t, gaze:L.gaze, staged: L.staged, rear: L.rear, cues: L.cues, faceCues: L.faceCues, walk: L.walk, words: L.words, shirt: L.shirt, skin: L.skin, pants: L.pants, accessories: L.accessories, trim: L.trim });
+    drawCharacter(ctx, { time: t, gaze:L.gaze, staged: L.staged, rear: L.rear, cues: L.cues, faceCues: L.faceCues, walk: L.walk, words: L.words, shirt: L.shirt, skin: L.skin, pants: L.pants, accessories: L.accessories, trim: L.trim, hair: L.hair });
   },
   /** Explanatory diagram revealed node by node at measured times (nodes[].at, seconds). */
   diagram(ctx, scene, L, t, st) {
@@ -236,6 +246,10 @@ const DRAW = {
     }
     ctx.drawImage(source, -ax, -ay, w, h);
   },
+  /** A video clip on its own clock (starts with the layer, holds its last frame), placed like an image. */
+  video(ctx, scene, L, t, st, assets) {
+    DRAW.image(ctx, scene, L, t, st, { [L.src]: assets[L.src].frameAt(t - L.from) });
+  },
   fill(ctx, scene, L) { ctx.fillStyle = L.color ?? '#000000'; ctx.fillRect(0, 0, scene.W, scene.H); },
   vignette(ctx, scene, L, t) {
     const k = evalTrack(L.strength, t, 0.5), r = Math.hypot(scene.W, scene.H) / 2;
@@ -275,10 +289,41 @@ const DRAW = {
 const SCREEN_SPACE = new Set(['fill', 'vignette', 'captions']);
 const DEFAULT_BLEND = { light: 'lighter', cone: 'lighter', particles: 'lighter' };
 
-/** Opens a scene for drawing: frame(t) paints into `ctx`. Assets are decoded once. */
+/** Decodes a video once to raw frames on disk, so any frame can be read synchronously while drawing. */
+async function openVideo(file, dir, index) {
+  const stream = probe(file).streams.find(s => s.codec_type === 'video');
+  if (!stream) throw fail('ANIM_BAD_ASSET', `No video stream in ${file}`);
+  const width = stream.width - (stream.width % 2), height = stream.height - (stream.height % 2);
+  const [num, den] = String(stream.avg_frame_rate).split('/').map(Number), fps = num / (den || 1) || 30;
+  const raw = path.join(dir, `video-${index}.rgba`), size = width * height * 4;
+  await ffmpeg(['-i', file, '-map', '0:v:0', '-vf', `crop=${width}:${height}:0:0`, '-pix_fmt', 'rgba', '-f', 'rawvideo', raw]);
+  const count = Math.floor(fs.statSync(raw).size / size);
+  if (!count) throw fail('ANIM_BAD_ASSET', `No frames decoded from ${file}`);
+  const fd = fs.openSync(raw, 'r'), buffer = Buffer.alloc(size), canvas = createCanvas(width, height), context = canvas.getContext('2d');
+  let current = -1;
+  return {
+    fd,
+    frameAt(seconds) {
+      const frame = Math.min(count - 1, Math.max(0, Math.floor(seconds * fps + 1e-6)));
+      if (frame !== current) {
+        fs.readSync(fd, buffer, 0, size, frame * size);
+        context.putImageData(new ImageData(new Uint8ClampedArray(buffer.buffer, buffer.byteOffset, size), width, height), 0, 0);
+        current = frame;
+      }
+      return canvas;
+    },
+  };
+}
+
+/** Opens a scene for drawing: frame(t) paints into `ctx`. Assets are decoded once; close() frees decoded videos. */
 async function createAnimator(spec) {
   const scene = compileScene(spec), assets = {};
   for (const [name, file] of Object.entries(scene.assets)) assets[name] = await loadImage(file);
+  const videos = Object.entries(scene.videos), temp = videos.length ? fs.mkdtempSync(path.join(os.tmpdir(), 'studio-anim-')) : null, opened = [];
+  const close = () => { for (const video of opened.splice(0)) fs.closeSync(video.fd); if (temp) fs.rmSync(temp, { recursive: true, force: true }); };
+  try {
+    for (const [index, [name, file]] of videos.entries()) { assets[name] = await openVideo(file, temp, index); opened.push(assets[name]); }
+  } catch (e) { close(); throw e; }
   const canvas = createCanvas(scene.W, scene.H), ctx = canvas.getContext('2d');
   function frame(t) {
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
@@ -295,7 +340,7 @@ async function createAnimator(spec) {
       ctx.restore();
     }
   }
-  return { scene, canvas, ctx, frame, pixels: () => Buffer.from(ctx.getImageData(0, 0, scene.W, scene.H).data.buffer) };
+  return { scene, canvas, ctx, frame, close, pixels: () => Buffer.from(ctx.getImageData(0, 0, scene.W, scene.H).data.buffer) };
 }
 
 /** Renders the whole scene to a video-only H.264 MP4 (atomic: the output appears only when complete). */
@@ -307,7 +352,9 @@ async function renderAnimation(spec, { output, log = () => {}, crf = 18, preset 
   const args = ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pixel_format', 'rgba', '-video_size', `${scene.W}x${scene.H}`, '-framerate', String(scene.fps), '-i', 'pipe:0',
       ...(filters.length ? ['-vf', filters.join(',')] : []),
     '-frames:v', String(scene.frames), '-c:v', 'libx264', '-preset', preset, '-crf', String(crf), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', tmp];
-    await encodeFrames({ args, frames: scene.frames, output: tmp, log, logEvery: scene.fps * 2, ...(stallMs ? { stallMs } : {}), drawFrame: n => { an.frame(n / scene.fps); return an.pixels(); } });
+    try {
+      await encodeFrames({ args, frames: scene.frames, output: tmp, log, logEvery: scene.fps * 2, ...(stallMs ? { stallMs } : {}), drawFrame: n => { an.frame(n / scene.fps); return an.pixels(); } });
+    } finally { an.close(); }
   await replaceFile(tmp, out);
   return { output: out, frames: scene.frames, duration: scene.duration, width: scene.W, height: scene.H, fps: scene.fps };
 }
@@ -318,6 +365,7 @@ async function renderStill(spec, t, file) {
   an.frame(t);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, an.canvas.toBuffer('image/png'));
+  an.close();
   return file;
 }
 

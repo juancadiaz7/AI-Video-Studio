@@ -1,0 +1,41 @@
+{
+  "data": {
+    "hookAlternatives": [
+      "Al principio, mi reflejo solo tardaba dos segundos. Luego empezó a adelantarse.",
+      "Mi reflejo me dijo «ya casi». Al día siguiente, tardó menos en moverse.",
+      "Creí que el espejo estaba copiando mis movimientos. Hasta que levantó la mano antes que yo."
+    ],
+    "titles": [
+      "Mi reflejo tardaba cada vez menos… hasta que se adelantó",
+      "Mi reflejo dijo «ya casi». Entonces empezó a moverse antes que yo",
+      "El reflejo no quería copiarme: quería ocupar mi lugar"
+    ],
+    "thumbnailText": "SE ADELANTÓ",
+    "thumbnailConcept": "Primer plano de Alex frente al espejo: Alex mantiene la mano abajo mientras su reflejo ya la tiene levantada. Contraste claro entre ambos gestos y texto grande «SE ADELANTÓ». La imagen revela la amenaza sin repetir el título ni mostrar el,",
+    "description": "Alex nota que su reflejo tarda cada vez menos en imitarlo. Cuando intenta ponerlo a prueba, el reflejo deja de seguir sus movimientos. Un episodio de suspense animado de la serie «¿Y si tu reflejo se retrasara 2 segundos?».",
+    "tags": [
+      "suspense animado",
+      "cortometraje de suspense",
+      "reflejo en el espejo",
+      "reflejo que cobra vida",
+      "historia de terror animada",
+      "animación de terror",
+      "microficción de suspense",
+      "¿Y si tu reflejo se retrasara 2 segundos"
+    ],
+    "searchQueries": [
+      "cortometraje animado de suspense sobre un reflejo",
+      "historia de terror de un reflejo en el espejo",
+      "animación de suspense reflejo que se mueve solo"
+    ],
+    "audienceHypothesis": "Hipótesis narrativa: puede interesar a quienes siguen la serie y disfrutan de historias breves de suspense con una anomalía sencilla que va escalando hasta una revelación. No hay datos de audiencia del canal para comprobarlo.",
+    "retentionHypothesis": "No disponible como análisis de retención: no se aportaron gráficas ni métricas. Como observación editorial, la reducción progresiva del retraso y el intento de engañar al reflejo ofrecen cambios de situación antes del desenlace; su efecto real en la audiencia no puede determinarse sin datos.",
+    "nextShortIdeas": [
+      "Un espejo cubierto refleja una habitación que Alex todavía no ha visitado.",
+      "Alex prueba el reflejo con movimientos cada vez más difíciles de anticipar, hasta que descubre una nueva señal de iniciativa.",
+      "Una escena breve centrada en el instante en que el reflejo levanta la mano antes que Alex."
+    ]
+  },
+  "outputHash": "fc4d04a402903271b2a07abbec765d002c29773a3c3a7716ab5ac473d0bc9e43",
+  "promptHash": "733f3815bb250cb95a861f86b7d5293a3275f81f66612bedd3d2dd38acbdfeb5"
+}

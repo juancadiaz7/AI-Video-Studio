@@ -11,9 +11,10 @@ const clips = {
     text:'"ya casi".', spans:[[.04,.2],[.28,.52]]
   }
 };
+const quoteKey = text => String(text).normalize('NFC').toLowerCase().trim().replace(/^["«“¿¡]+|["»”.,!?…:;]+$/gu,'');
 function clipFor(cue,text) {
   const clip=clips[cue.clip];
-  if (!clip || text.split(/\s+/).slice(cue.word,cue.word+clip.spans.length).join(' ')!==clip.text ||
+  if (!Object.hasOwn(clips,cue.clip) || quoteKey(text.split(/\s+/).slice(cue.word,cue.word+clip.spans.length).join(' '))!==quoteKey(clip.text) ||
       !fs.existsSync(clip.file) || sha256File(clip.file)!==clip.sha256)
     throw new StudioError('REPRISE_INVALID','The archived clip or its target text does not match.');
   return clip;
@@ -43,4 +44,4 @@ function replaceQuote(cue,text,take,pcm) {
   return {pcm:Buffer.concat([pcm.subarray(0,a*4),echo,pcm.subarray(b*4)]),
     take:{...take,words,duration:take.duration+shift}};
 }
-module.exports={clipFor,replaceQuote};
+module.exports={clipFor,replaceQuote,quoteKey,clipTexts:Object.fromEntries(Object.entries(clips).map(([id,c])=>[id,c.text]))};

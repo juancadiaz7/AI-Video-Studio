@@ -1,0 +1,697 @@
+{
+  "inputHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd",
+  "catalogHash": "e1e2aef55eadb406be2549ca2af9813f4ac809473a05df673c22bd6d39e75011",
+  "initialIssues": [
+    {
+      "code": "CATALOG_PAUSE",
+      "message": "Dramatic pauses must be ordered and follow punctuation inside the narration."
+    },
+    {
+      "code": "CATALOG_PAUSE",
+      "message": "Dramatic pauses must be ordered and follow punctuation inside the narration."
+    },
+    {
+      "code": "CATALOG_SCORE",
+      "message": "score.ticks[5].word=95 (ticks) outside 95 narrated words."
+    },
+    {
+      "code": "CATALOG_SCORE",
+      "message": "score.hits[4].word=95 (door) outside 95 narrated words."
+    },
+    {
+      "code": "REPRISE_INVALID",
+      "message": "Clip s1 at word 82: The archived clip or its target text does not match."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s1 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_STAGE",
+      "message": "s1: invalid staging reference or word range."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s2 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_STAGE",
+      "message": "s2: invalid staging reference or word range."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s3 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_STAGE",
+      "message": "s3: invalid staging reference or word range."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s4 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_STAGE",
+      "message": "s4: invalid staging reference or word range."
+    },
+    {
+      "code": "CATALOG_ACTION_PARAMS",
+      "message": "a12 requires destination x/y."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s5 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_STAGE",
+      "message": "s5: invalid staging reference or word range."
+    },
+    {
+      "code": "CATALOG_ACTION_PARAMS",
+      "message": "a16 requires destination x/y."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s1: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s1: sh2: focus must name actors, objects or diagrams of the scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s2: stopwatch: support \"hand\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s2: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s2: sh4: focus must name actors, objects or diagrams of the scene."
+    },
+    {
+      "code": "CATALOG_DIAGRAM",
+      "message": "Scene s2: delay: node words must be ordered and inside the diagram's visible range."
+    },
+    {
+      "code": "CATALOG_DIAGRAM",
+      "message": "Scene s2: delay: invalid visible range."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s2: time: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s3: stopwatch: support \"hand\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s3: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s3: sh5: focus must name actors, objects or diagrams of the scene."
+    },
+    {
+      "code": "CATALOG_DIAGRAM",
+      "message": "Scene s3: shrinking-delay: node words must be ordered and inside the diagram's visible range."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s3: shrinking-delay: while a diagram is on screen use wide or medium shots (a zoom would cover it)."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s3: one: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s3: half: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s4: mirror: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s4: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s5: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s5: sh9: focus must name actors, objects or diagrams of the scene."
+    },
+    {
+      "code": "CATALOG_DIAGRAM",
+      "message": "Scene s5: copy-to-place: node words must be ordered and inside the diagram's visible range."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Too much on-screen text (5 labels for 95 words); keep only what the viewer needs to read."
+    }
+  ],
+  "timingIssuesBeforeFit": [
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s3/a10 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s3",
+      "action": "a10",
+      "pace": 0.4
+    },
+    {
+      "code": "CATALOG_ACTION_CONFLICT",
+      "message": "a8 conflicts with a10 on alex.",
+      "scene": "s3",
+      "action": "a8",
+      "pace": 0.4
+    },
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s1/a3 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s1",
+      "action": "a3",
+      "pace": 0.25
+    },
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s3/a8 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s3",
+      "action": "a8",
+      "pace": 0.25
+    },
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s3/a10 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s3",
+      "action": "a10",
+      "pace": 0.25
+    },
+    {
+      "code": "CATALOG_ACTION_CONFLICT",
+      "message": "a8 conflicts with a10 on alex.",
+      "scene": "s3",
+      "action": "a8",
+      "pace": 0.25
+    },
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s5/a16 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s5",
+      "action": "a16",
+      "pace": 0.25
+    },
+    {
+      "code": "CATALOG_ACTION_WINDOW",
+      "message": "s3/a10 crosses a scene boundary; choose a measured word or shorter action.",
+      "scene": "s3",
+      "action": "a10",
+      "pace": 0.55
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "code": "CATALOG_EMPTY_FRAME",
+      "path": "s1, s2, s3, s4, s5",
+      "reason": "Window resources have no masked character. Technical validity does not establish a reflected performance."
+    }
+  ],
+  "changes": [
+    {
+      "path": "wordConvention",
+      "from": "1..N inclusive",
+      "to": "[0,N)",
+      "reason": "complete scene and shot partitions"
+    },
+    {
+      "path": "score.ticks[0].word",
+      "from": 15,
+      "to": 14,
+      "reason": "casi»."
+    },
+    {
+      "path": "score.ticks[1].word",
+      "from": 31,
+      "to": 30,
+      "reason": "medio."
+    },
+    {
+      "path": "score.ticks[2].word",
+      "from": 43,
+      "to": 42,
+      "reason": "segundo."
+    },
+    {
+      "path": "score.ticks[3].word",
+      "from": 60,
+      "to": 59,
+      "reason": "no."
+    },
+    {
+      "path": "score.ticks[4].word",
+      "from": 69,
+      "to": 68,
+      "reason": "yo."
+    },
+    {
+      "path": "score.ticks[5].word",
+      "from": 95,
+      "to": 94,
+      "reason": "lugar."
+    },
+    {
+      "path": "score.hits[0].word",
+      "from": 15,
+      "to": 14,
+      "reason": "casi»."
+    },
+    {
+      "path": "score.hits[1].word",
+      "from": 43,
+      "to": 42,
+      "reason": "segundo."
+    },
+    {
+      "path": "score.hits[2].word",
+      "from": 57,
+      "to": 56,
+      "reason": "Entonces"
+    },
+    {
+      "path": "score.hits[3].word",
+      "from": 69,
+      "to": 68,
+      "reason": "yo."
+    },
+    {
+      "path": "score.hits[4].word",
+      "from": 95,
+      "to": 94,
+      "reason": "lugar."
+    },
+    {
+      "path": "score.swell[0].fromWord",
+      "from": 1,
+      "to": 0,
+      "reason": "Mi"
+    },
+    {
+      "path": "score.swell[1].fromWord",
+      "from": 57,
+      "to": 56,
+      "reason": "Entonces"
+    },
+    {
+      "path": "score.silence[0].beforeWord",
+      "from": 57,
+      "to": 56,
+      "reason": "Entonces"
+    },
+    {
+      "path": "score.silence[1].beforeWord",
+      "from": 79,
+      "to": 78,
+      "reason": "Entendí"
+    },
+    {
+      "path": "performance.pauses",
+      "from": [
+        {
+          "beforeWord": 57,
+          "seconds": 0.8
+        },
+        {
+          "beforeWord": 79,
+          "seconds": 0.5
+        }
+      ],
+      "to": [
+        {
+          "beforeWord": 58,
+          "seconds": 0.5
+        }
+      ],
+      "reason": "authoritative Markdown offsets are already zero-based"
+    },
+    {
+      "path": "scenes.s1.gaze[0].word",
+      "from": 10,
+      "to": 9,
+      "reason": "dije"
+    },
+    {
+      "path": "scenes.s1.a1.when.word",
+      "from": 1,
+      "to": 0,
+      "reason": "Mi"
+    },
+    {
+      "path": "scenes.s1.a2.when.word",
+      "from": 10,
+      "to": 9,
+      "reason": "dije"
+    },
+    {
+      "path": "scenes.s1.a3.when.word",
+      "from": 13,
+      "to": 12,
+      "reason": "respondió"
+    },
+    {
+      "path": "scenes.s1.rear",
+      "from": "mirror",
+      "to": "layer:back",
+      "reason": "object already in back layer; rear is actor-only"
+    },
+    {
+      "path": "scenes.s1.sh2.focus",
+      "from": [
+        "mirror",
+        "quote"
+      ],
+      "to": [
+        "mirror"
+      ],
+      "reason": "screen captions cannot be camera targets"
+    },
+    {
+      "path": "scenes.s2.delay.nodes[0].word",
+      "from": 39,
+      "to": 38,
+      "reason": "retraso."
+    },
+    {
+      "path": "scenes.s2.gaze[0].word",
+      "from": 21,
+      "to": 20,
+      "reason": "levanté"
+    },
+    {
+      "path": "scenes.s2.a4.when.word",
+      "from": 21,
+      "to": 20,
+      "reason": "levanté"
+    },
+    {
+      "path": "scenes.s2.a5.when.word",
+      "from": 27,
+      "to": 26,
+      "reason": "tardó"
+    },
+    {
+      "path": "scenes.s2.a6.when.word",
+      "from": 32,
+      "to": 31,
+      "reason": "Durante"
+    },
+    {
+      "path": "scenes.s2.rear",
+      "from": "mirror",
+      "to": "layer:back",
+      "reason": "object already in back layer; rear is actor-only"
+    },
+    {
+      "path": "scenes.s2.stopwatch.support",
+      "from": "hand",
+      "to": {
+        "layer": "mid",
+        "take": "hold-stopwatch",
+        "actor": "alex"
+      },
+      "reason": "sole holder, standard front grip"
+    },
+    {
+      "path": "scenes.s2.sh4.focus",
+      "from": [
+        "stopwatch",
+        "time"
+      ],
+      "to": [
+        "stopwatch",
+        "delay"
+      ],
+      "reason": "screen captions cannot be camera targets"
+    },
+    {
+      "path": "scenes.s2.time",
+      "from": "1,5 s",
+      "to": "staging.titles",
+      "reason": "segundo y medio"
+    },
+    {
+      "path": "scenes.s3.shrinking-delay.nodes[0].word",
+      "from": 41,
+      "to": 40,
+      "reason": "segundo."
+    },
+    {
+      "path": "scenes.s3.shrinking-delay.nodes[1].word",
+      "from": 43,
+      "to": 42,
+      "reason": "segundo."
+    },
+    {
+      "path": "scenes.s3.gaze[0].word",
+      "from": 52,
+      "to": 51,
+      "reason": "y"
+    },
+    {
+      "path": "scenes.s3.a7.when.word",
+      "from": 40,
+      "to": 39,
+      "reason": "Un"
+    },
+    {
+      "path": "scenes.s3.a8.when.word",
+      "from": 46,
+      "to": 45,
+      "reason": "Hice"
+    },
+    {
+      "path": "scenes.s3.a9.when.word",
+      "from": 49,
+      "to": 48,
+      "reason": "cambié"
+    },
+    {
+      "path": "scenes.s3.a10.when.word",
+      "from": 52,
+      "to": 51,
+      "reason": "y"
+    },
+    {
+      "path": "scenes.s3.rear",
+      "from": "mirror",
+      "to": "layer:back",
+      "reason": "object already in back layer; rear is actor-only"
+    },
+    {
+      "path": "scenes.s3.stopwatch.support",
+      "from": "hand",
+      "to": {
+        "layer": "mid",
+        "take": "hold-stopwatch",
+        "actor": "alex"
+      },
+      "reason": "sole holder, standard front grip"
+    },
+    {
+      "path": "scenes.s3.sh5.focus",
+      "from": [
+        "one",
+        "half"
+      ],
+      "to": [
+        "shrinking-delay"
+      ],
+      "reason": "screen captions cannot be camera targets"
+    },
+    {
+      "path": "scenes.s3.one",
+      "from": "1 s",
+      "to": "staging.titles",
+      "reason": "un segundo"
+    },
+    {
+      "path": "scenes.s3.half",
+      "from": "0,5 s",
+      "to": "staging.titles",
+      "reason": "medio segundo"
+    },
+    {
+      "path": "scenes.s4.gaze[0].word",
+      "from": 57,
+      "to": 56,
+      "reason": "Entonces"
+    },
+    {
+      "path": "scenes.s4.a11.when.word",
+      "from": 57,
+      "to": 56,
+      "reason": "Entonces"
+    },
+    {
+      "path": "scenes.s4.a12.when.word",
+      "from": 61,
+      "to": 60,
+      "reason": "Retrocedí"
+    },
+    {
+      "path": "scenes.s4.a12.params.y",
+      "from": null,
+      "to": 0.58,
+      "reason": "unchanged axis"
+    },
+    {
+      "path": "scenes.s4.a13.when.word",
+      "from": 63,
+      "to": 62,
+      "reason": "Él"
+    },
+    {
+      "path": "scenes.s4.a14.when.word",
+      "from": 70,
+      "to": 69,
+      "reason": "Y,"
+    },
+    {
+      "path": "scenes.s4.rear",
+      "from": "mirror",
+      "to": "layer:back",
+      "reason": "object already in back layer; rear is actor-only"
+    },
+    {
+      "path": "scenes.s4.mirror.support",
+      "from": "none",
+      "to": "wall",
+      "reason": "consistent set piece throughout story"
+    },
+    {
+      "path": "scenes.s5.copy-to-place.nodes[0].word",
+      "from": 89,
+      "to": 88,
+      "reason": "copiarme."
+    },
+    {
+      "path": "scenes.s5.copy-to-place.nodes[1].word",
+      "from": 95,
+      "to": 94,
+      "reason": "lugar."
+    },
+    {
+      "path": "scenes.s5.gaze[0].word",
+      "from": 79,
+      "to": 78,
+      "reason": "Entendí"
+    },
+    {
+      "path": "scenes.s5.a15.when.word",
+      "from": 79,
+      "to": 78,
+      "reason": "Entendí"
+    },
+    {
+      "path": "scenes.s5.a16.when.word",
+      "from": 90,
+      "to": 89,
+      "reason": "Estaba"
+    },
+    {
+      "path": "scenes.s5.a16.params.y",
+      "from": null,
+      "to": 0.45,
+      "reason": "unchanged axis"
+    },
+    {
+      "path": "scenes.s5.rear",
+      "from": "mirror",
+      "to": "layer:back",
+      "reason": "object already in back layer; rear is actor-only"
+    },
+    {
+      "path": "scenes.s5.sh9.focus",
+      "from": [
+        "alex",
+        "quote2"
+      ],
+      "to": [
+        "alex"
+      ],
+      "reason": "screen captions cannot be camera targets"
+    },
+    {
+      "path": "performance.reprise[0]",
+      "from": {
+        "clip": "s1",
+        "word": 82
+      },
+      "to": {
+        "clip": "ya-casi",
+        "word": 82
+      },
+      "reason": "unique archived quote in both ranges"
+    },
+    {
+      "path": "s1.a3.duration",
+      "from": 1,
+      "to": 0.6,
+      "reason": "scene or channel boundary at 0.20 s/word"
+    },
+    {
+      "path": "s3.a8.duration",
+      "from": 3,
+      "to": 1.2,
+      "reason": "scene or channel boundary at 0.20 s/word"
+    },
+    {
+      "path": "s3.a10.duration",
+      "from": 3,
+      "to": 1,
+      "reason": "scene or channel boundary at 0.20 s/word"
+    },
+    {
+      "path": "s5.a16.duration",
+      "from": 3,
+      "to": 1.2,
+      "reason": "scene or channel boundary at 0.20 s/word"
+    }
+  ],
+  "simulations": [
+    {
+      "pace": 0.4,
+      "seconds": 39.766666666666666,
+      "actions": 18,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    },
+    {
+      "pace": 0.25,
+      "seconds": 25.533333333333335,
+      "actions": 18,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    },
+    {
+      "pace": 0.55,
+      "seconds": 54,
+      "actions": 18,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    }
+  ],
+  "valid": true,
+  "storyboardHash": "05e8870603c2a55297689119dcb11721885dd9e172d0e5f02a106d8f6a8cab48",
+  "stageHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd"
+}

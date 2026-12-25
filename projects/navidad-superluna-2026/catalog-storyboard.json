@@ -1,0 +1,3196 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "navidad-superluna-2026",
+  "title": "Esta Navidad ocurrirá algo que no vemos desde 2018",
+  "language": "es",
+  "narration": "Esta Navidad, mira al cielo. Porque durante la noche del 23 al 24 de diciembre, la Luna estará más cerca de nosotros que en cualquier otra luna llena desde 2018. Y lo más curioso es que la Luna no cambia de tamaño. Su órbita alrededor de la Tierra no es un círculo perfecto, sino una elipse. Eso hace que, en determinados momentos, esté mucho más cerca de nuestro planeta. Cuando esa cercanía coincide con la luna llena, ocurre lo que conocemos como superluna. Puede parecer hasta un catorce por ciento más grande y un treinta por ciento más brillante que una luna llena en su punto más lejano. Pero hay otro detalle: cuando aparece cerca del horizonte, nuestro cerebro puede hacer que parezca todavía más enorme. Así que mañana, cuando empiece a anochecer, sal a mirar el cielo. Y si pudieras viajar a la Luna durante una sola noche, ¿te atreverías?",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "deseo",
+      "environment": "winter-home-painted",
+      "fromWord": 0,
+      "toWord": 5,
+      "actors": [
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.49,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "casual",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "luces",
+          "resource": "winter-lights",
+          "x": 0.5,
+          "y": 0.21,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "pino",
+          "resource": "winter-fir",
+          "x": 0.19,
+          "y": 0.46,
+          "scale": 0.98,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "estrella",
+          "resource": "lunar-scarf-star",
+          "x": 0.78,
+          "y": 0.369,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-0-luces",
+          "target": "luces",
+          "action": "reveal",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se enciende la guirnalda.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 5
+          }
+        },
+        {
+          "id": "point-2-luz",
+          "target": "luz",
+          "action": "point",
+          "when": {
+            "word": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Señala la ventana.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 5
+          }
+        },
+        {
+          "id": "express-3-luz",
+          "target": "luz",
+          "action": "express",
+          "when": {
+            "word": 3,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "illustrate",
+          "intent": "Luz reacciona al descubrimiento.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 5
+          }
+        },
+        {
+          "id": "pulse-2-estrella",
+          "target": "estrella",
+          "action": "pulse",
+          "when": {
+            "word": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "scale": 1.55
+          },
+          "purpose": "illustrate",
+          "intent": "Destello sobre el cielo.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 5
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 0,
+          "toWord": 5,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Su dedo dirige la mirada a la ventana."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "luz",
+            "word": 1,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "noche",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 5,
+      "toWord": 15,
+      "actors": [
+        {
+          "id": "ines",
+          "resource": "ines-reyes",
+          "x": 0.25,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.55,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "leo",
+          "resource": "leo-reyes",
+          "x": 0.755,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "left",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "luces",
+          "resource": "winter-lights",
+          "x": 0.5,
+          "y": 0.21,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-5-luces",
+          "target": "luces",
+          "action": "reveal",
+          "when": {
+            "word": 5,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se enciende la guirnalda.",
+          "illustrates": {
+            "fromWord": 5,
+            "toWord": 12
+          }
+        },
+        {
+          "id": "walk-5-ines",
+          "target": "ines",
+          "action": "walk",
+          "when": {
+            "word": 5,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.75,
+          "params": {
+            "x": 0.32,
+            "y": 0.656
+          },
+          "purpose": "illustrate",
+          "intent": "Alcanza a su hija.",
+          "illustrates": {
+            "fromWord": 5,
+            "toWord": 12
+          }
+        },
+        {
+          "id": "twist-7-leo",
+          "target": "leo",
+          "action": "twist",
+          "when": {
+            "word": 7,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.39,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Busca la Luna.",
+          "illustrates": {
+            "fromWord": 5,
+            "toWord": 14
+          }
+        },
+        {
+          "id": "raise-9-luz",
+          "target": "luz",
+          "action": "raise",
+          "when": {
+            "word": 9,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Indica la hora de salir.",
+          "illustrates": {
+            "fromWord": 5,
+            "toWord": 15
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-1",
+          "fromWord": 5,
+          "toWord": 9,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La familia sale entre luces de Navidad."
+        },
+        {
+          "id": "cut-2",
+          "fromWord": 9,
+          "toWord": 15,
+          "type": "pair",
+          "focus": [
+            "luz"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Madre e hija siguen la misma estrella."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "23 → 24 DIC 2026",
+            "fromWord": 9,
+            "toWord": 15,
+            "x": 0.5,
+            "y": 0.108,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "ines",
+            "word": 6,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          },
+          {
+            "target": "luz",
+            "word": 6,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          },
+          {
+            "target": "leo",
+            "word": 6,
+            "x": -0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "asoma",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 15,
+      "toWord": 22,
+      "actors": [],
+      "objects": [
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.56,
+          "y": 0.39,
+          "scale": 0.61,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "move-15-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 15,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.52,
+          "params": {
+            "x": 0.62,
+            "y": 0.284
+          },
+          "purpose": "illustrate",
+          "intent": "Ascenso aparente acelerado.",
+          "illustrates": {
+            "fromWord": 15,
+            "toWord": 22
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-3",
+          "fromWord": 15,
+          "toWord": 18,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La Luna se eleva sobre los tejados."
+        },
+        {
+          "id": "cut-4",
+          "fromWord": 18,
+          "toWord": 22,
+          "type": "detail",
+          "focus": [
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Recorte de la superficie lunar."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "02:28 · España peninsular",
+            "fromWord": 16,
+            "toWord": 22,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.05,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "record",
+      "environment": "solstice-space",
+      "fromWord": 22,
+      "toWord": 30,
+      "actors": [],
+      "objects": [
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.5,
+          "y": 0.41,
+          "scale": 1.05,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "halo",
+          "resource": "lunar-halo",
+          "x": 0.5,
+          "y": 0.41,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "guia",
+          "resource": "moon-ruler",
+          "x": 0.5,
+          "y": 0.41,
+          "scale": 1.05,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-23-halo",
+          "target": "halo",
+          "action": "reveal",
+          "when": {
+            "word": 23,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.64,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La luz se extiende alrededor del disco.",
+          "illustrates": {
+            "fromWord": 22,
+            "toWord": 30
+          }
+        },
+        {
+          "id": "reveal-25-guia",
+          "target": "guia",
+          "action": "reveal",
+          "when": {
+            "word": 25,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La guía fija el diámetro aparente.",
+          "illustrates": {
+            "fromWord": 22,
+            "toWord": 30
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-5",
+          "fromWord": 22,
+          "toWord": 30,
+          "type": "medium",
+          "focus": [
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Comparamos distancias en fase llena."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "24 DIC 2026  ·  356 738 km",
+            "fromWord": 22,
+            "toWord": 30,
+            "x": 0.5,
+            "y": 0.21,
+            "size": 0.048,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "La más cercana desde enero de 2018",
+            "fromWord": 26,
+            "toWord": 30,
+            "x": 0.5,
+            "y": 0.665,
+            "size": 0.038,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "medir",
+      "environment": "winter-home-painted",
+      "fromWord": 30,
+      "toWord": 42,
+      "actors": [
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.44,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "casual",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "thinking"
+        }
+      ],
+      "objects": [
+        {
+          "id": "luces",
+          "resource": "winter-lights",
+          "x": 0.5,
+          "y": 0.21,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "pino",
+          "resource": "winter-fir",
+          "x": 0.19,
+          "y": 0.46,
+          "scale": 0.98,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.77,
+          "y": 0.369,
+          "scale": 0.41,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "guia",
+          "resource": "moon-ruler",
+          "x": 0.77,
+          "y": 0.369,
+          "scale": 0.41,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-30-luces",
+          "target": "luces",
+          "action": "reveal",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se enciende la guirnalda.",
+          "illustrates": {
+            "fromWord": 30,
+            "toWord": 37
+          }
+        },
+        {
+          "id": "think-31-luz",
+          "target": "luz",
+          "action": "think",
+          "when": {
+            "word": 31,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Calcula a ojo.",
+          "illustrates": {
+            "fromWord": 30,
+            "toWord": 38
+          }
+        },
+        {
+          "id": "raise-36-luz",
+          "target": "luz",
+          "action": "raise",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.44,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Levanta la mano frente a la ventana.",
+          "illustrates": {
+            "fromWord": 31,
+            "toWord": 42
+          }
+        },
+        {
+          "id": "reveal-38-guia",
+          "target": "guia",
+          "action": "reveal",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La guía fija el diámetro aparente.",
+          "illustrates": {
+            "fromWord": 33,
+            "toWord": 42
+          }
+        },
+        {
+          "id": "express-39-luz",
+          "target": "luz",
+          "action": "express",
+          "when": {
+            "word": 39,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "happy"
+          },
+          "purpose": "illustrate",
+          "intent": "Luz reacciona al descubrimiento.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 42
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-6",
+          "fromWord": 30,
+          "toWord": 36,
+          "type": "closeup",
+          "focus": [
+            "luz"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Luz intenta medir con una mano."
+        },
+        {
+          "id": "cut-7",
+          "fromWord": 36,
+          "toWord": 42,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El disco conserva el diámetro."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "luz",
+            "word": 31,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "trayectoria",
+      "environment": "solstice-space",
+      "fromWord": 42,
+      "toWord": 48,
+      "actors": [],
+      "objects": [
+        {
+          "id": "orbita",
+          "resource": "lunar-path",
+          "x": 0.5,
+          "y": 0.435,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "tierra",
+          "resource": "earth",
+          "x": 0.244,
+          "y": 0.435,
+          "scale": 0.346,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.9,
+          "y": 0.435,
+          "scale": 0.3,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-42-tierra",
+          "target": "tierra",
+          "action": "rotate",
+          "when": {
+            "word": 42,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1,
+          "params": {
+            "angle": -32
+          },
+          "purpose": "illustrate",
+          "intent": "Giro terrestre visto desde el norte.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "move-42-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 42,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.105,
+          "params": {
+            "x": 0.8965779445495241,
+            "y": 0.4124298459286161
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "move-43-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 43,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.8863703305156274,
+            "y": 0.39024587345102246
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "move-44-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 44,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.8695518130045148,
+            "y": 0.3688276564868699
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "move-45-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 45,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.105,
+          "params": {
+            "x": 0.8464101615137756,
+            "y": 0.3485416666666667
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "move-46-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 46,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.065,
+          "params": {
+            "x": 0.8173413361164941,
+            "y": 0.3297350029005754
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        },
+        {
+          "id": "reveal-42-orbita",
+          "target": "orbita",
+          "action": "reveal",
+          "when": {
+            "word": 42,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.87,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se traza la trayectoria.",
+          "illustrates": {
+            "fromWord": 42,
+            "toWord": 48
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-8",
+          "fromWord": 42,
+          "toWord": 48,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La Tierra ocupa un foco de la elipse."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "ESQUEMA SIN ESCALA",
+            "fromWord": 42,
+            "toWord": 48,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Elipse exagerada",
+            "fromWord": 42,
+            "toWord": 48,
+            "x": 0.5,
+            "y": 0.201,
+            "size": 0.039,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Tierra",
+            "fromWord": 44,
+            "toWord": 48,
+            "x": 0.244,
+            "y": 0.52,
+            "size": 0.038,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "elipse",
+      "environment": "solstice-space",
+      "fromWord": 48,
+      "toWord": 56,
+      "actors": [],
+      "objects": [
+        {
+          "id": "orbita",
+          "resource": "lunar-path",
+          "x": 0.5,
+          "y": 0.435,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "tierra",
+          "resource": "earth",
+          "x": 0.244,
+          "y": 0.435,
+          "scale": 0.346,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.8173413361164941,
+          "y": 0.3297350029005754,
+          "scale": 0.3,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-48-tierra",
+          "target": "tierra",
+          "action": "rotate",
+          "when": {
+            "word": 48,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.3,
+          "params": {
+            "angle": -32
+          },
+          "purpose": "illustrate",
+          "intent": "Giro terrestre visto desde el norte.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 55
+          }
+        },
+        {
+          "id": "move-48-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 48,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.225,
+          "params": {
+            "x": 0.7828427124746191,
+            "y": 0.3127294524198262
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 55
+          }
+        },
+        {
+          "id": "move-49-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 49,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.145,
+          "params": {
+            "x": 0.7435045716034883,
+            "y": 0.2978159849079739
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 56
+          }
+        },
+        {
+          "id": "move-50-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 50,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.105,
+          "params": {
+            "x": 0.7000000000000001,
+            "y": 0.2852497739289408
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 56
+          }
+        },
+        {
+          "id": "move-51-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 51,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.653073372946036,
+            "y": 0.27524583083659004
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 56
+          }
+        },
+        {
+          "id": "move-52-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 52,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.6035276180410083,
+            "y": 0.2679753258708486
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 56
+          }
+        },
+        {
+          "id": "move-53-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 53,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.5522104768880207,
+            "y": 0.2635626593874453
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 48,
+            "toWord": 56
+          }
+        },
+        {
+          "id": "move-54-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 54,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.145,
+          "params": {
+            "x": 0.5,
+            "y": 0.26208333333333333
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 49,
+            "toWord": 56
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-9",
+          "fromWord": 48,
+          "toWord": 52,
+          "type": "medium",
+          "focus": [
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Seguimos el arco de la órbita."
+        },
+        {
+          "id": "cut-10",
+          "fromWord": 52,
+          "toWord": 56,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La trayectoria completa revela la elipse."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "ESQUEMA SIN ESCALA",
+            "fromWord": 48,
+            "toWord": 56,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Elipse exagerada",
+            "fromWord": 48,
+            "toWord": 56,
+            "x": 0.5,
+            "y": 0.201,
+            "size": 0.039,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "perigeo",
+      "environment": "solstice-space",
+      "fromWord": 56,
+      "toWord": 69,
+      "actors": [],
+      "objects": [
+        {
+          "id": "orbita",
+          "resource": "lunar-path",
+          "x": 0.5,
+          "y": 0.435,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "tierra",
+          "resource": "earth",
+          "x": 0.244,
+          "y": 0.435,
+          "scale": 0.346,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.5,
+          "y": 0.26208333333333333,
+          "scale": 0.3,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-56-tierra",
+          "target": "tierra",
+          "action": "rotate",
+          "when": {
+            "word": 56,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.3,
+          "params": {
+            "angle": -32
+          },
+          "purpose": "illustrate",
+          "intent": "Giro terrestre visto desde el norte.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 63
+          }
+        },
+        {
+          "id": "move-56-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 56,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.225,
+          "params": {
+            "x": 0.44778952311197934,
+            "y": 0.2635626593874453
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 63
+          }
+        },
+        {
+          "id": "move-57-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 57,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.39647238195899176,
+            "y": 0.2679753258708486
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 64
+          }
+        },
+        {
+          "id": "move-58-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 58,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.34692662705396415,
+            "y": 0.27524583083659
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 65
+          }
+        },
+        {
+          "id": "move-59-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 59,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.198,
+          "params": {
+            "x": 0.30000000000000004,
+            "y": 0.2852497739289408
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "move-60-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 60,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.25649542839651174,
+            "y": 0.2978159849079739
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 67
+          }
+        },
+        {
+          "id": "move-61-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 61,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.217157287525381,
+            "y": 0.31272945241982614
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 56,
+            "toWord": 68
+          }
+        },
+        {
+          "id": "move-62-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 62,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.18265866388350593,
+            "y": 0.32973500290057534
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 57,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "move-63-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 63,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.15358983848622448,
+            "y": 0.3485416666666667
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 58,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "move-64-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 64,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.225,
+          "params": {
+            "x": 0.13044818699548527,
+            "y": 0.3688276564868699
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 59,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "move-65-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 65,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.225,
+          "params": {
+            "x": 0.1136296694843727,
+            "y": 0.3902458734510224
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "move-66-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 66,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.118,
+          "params": {
+            "x": 0.10342205545047584,
+            "y": 0.412429845928616
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 61,
+            "toWord": 69
+          }
+        },
+        {
+          "id": "move-67-luna",
+          "target": "luna",
+          "action": "move",
+          "when": {
+            "word": 67,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.235,
+          "params": {
+            "x": 0.09999999999999998,
+            "y": 0.435
+          },
+          "purpose": "illustrate",
+          "intent": "Avanza por el arco orbital hacia el perigeo.",
+          "illustrates": {
+            "fromWord": 62,
+            "toWord": 69
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-11",
+          "fromWord": 56,
+          "toWord": 69,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La distancia entre centros disminuye."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "ESQUEMA SIN ESCALA",
+            "fromWord": 56,
+            "toWord": 69,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Elipse exagerada",
+            "fromWord": 56,
+            "toWord": 69,
+            "x": 0.5,
+            "y": 0.201,
+            "size": 0.039,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Perigeo",
+            "fromWord": 65,
+            "toWord": 69,
+            "x": 0.22,
+            "y": 0.32,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "superluna",
+      "environment": "solstice-space",
+      "fromWord": 69,
+      "toWord": 83,
+      "actors": [],
+      "objects": [
+        {
+          "id": "tierra",
+          "resource": "earth",
+          "x": 0.25,
+          "y": 0.44,
+          "scale": 0.6,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.7,
+          "y": 0.44,
+          "scale": 0.63,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "halo",
+          "resource": "lunar-halo",
+          "x": 0.7,
+          "y": 0.44,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-69-tierra",
+          "target": "tierra",
+          "action": "rotate",
+          "when": {
+            "word": 69,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.7,
+          "params": {
+            "angle": -46
+          },
+          "purpose": "illustrate",
+          "intent": "Rotación de la Tierra.",
+          "illustrates": {
+            "fromWord": 69,
+            "toWord": 76
+          }
+        },
+        {
+          "id": "reveal-74-halo",
+          "target": "halo",
+          "action": "reveal",
+          "when": {
+            "word": 74,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.64,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La luz se extiende alrededor del disco.",
+          "illustrates": {
+            "fromWord": 69,
+            "toWord": 81
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-12",
+          "fromWord": 69,
+          "toWord": 77,
+          "type": "pair",
+          "focus": [
+            "tierra",
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La Luna llena vista desde la Tierra."
+        },
+        {
+          "id": "cut-13",
+          "fromWord": 77,
+          "toWord": 83,
+          "type": "detail",
+          "focus": [
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El disco llena el encuadre."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Vistas combinadas · Sin escala",
+            "fromWord": 69,
+            "toWord": 83,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.041,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "SUPERLUNA",
+            "fromWord": 78,
+            "toWord": 83,
+            "x": 0.5,
+            "y": 0.26,
+            "size": 0.071,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "diametro",
+      "environment": "solstice-space",
+      "fromWord": 83,
+      "toWord": 92,
+      "actors": [],
+      "objects": [
+        {
+          "id": "lejos",
+          "resource": "lunar-disc",
+          "x": 0.3,
+          "y": 0.42,
+          "scale": 0.814,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.7,
+          "y": 0.42,
+          "scale": 0.92796,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "guia",
+          "resource": "moon-ruler",
+          "x": 0.7,
+          "y": 0.42,
+          "scale": 0.92796,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-84-luna",
+          "target": "luna",
+          "action": "reveal",
+          "when": {
+            "word": 84,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.65,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Aparece el disco cercano.",
+          "illustrates": {
+            "fromWord": 83,
+            "toWord": 91
+          }
+        },
+        {
+          "id": "reveal-87-guia",
+          "target": "guia",
+          "action": "reveal",
+          "when": {
+            "word": 87,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La guía fija el diámetro aparente.",
+          "illustrates": {
+            "fromWord": 83,
+            "toWord": 92
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-14",
+          "fromWord": 83,
+          "toWord": 92,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Dos diámetros aparentes en proporción 1 a 1,14."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Apogeo",
+            "fromWord": 83,
+            "toWord": 92,
+            "x": 0.3,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Perigeo",
+            "fromWord": 83,
+            "toWord": 92,
+            "x": 0.7,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Comparación de extremos",
+            "fromWord": 83,
+            "toWord": 92,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Hasta +14 % de diámetro",
+            "fromWord": 87,
+            "toWord": 92,
+            "x": 0.5,
+            "y": 0.23,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "brillo",
+      "environment": "solstice-space",
+      "fromWord": 92,
+      "toWord": 99,
+      "actors": [],
+      "objects": [
+        {
+          "id": "lejos",
+          "resource": "lunar-disc",
+          "x": 0.3,
+          "y": 0.42,
+          "scale": 0.814,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.7,
+          "y": 0.42,
+          "scale": 0.92796,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "halo",
+          "resource": "lunar-halo",
+          "x": 0.7,
+          "y": 0.42,
+          "scale": 0.94,
+          "rotation": 0,
+          "layer": "back",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-94-halo",
+          "target": "halo",
+          "action": "reveal",
+          "when": {
+            "word": 94,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.64,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La luz se extiende alrededor del disco.",
+          "illustrates": {
+            "fromWord": 92,
+            "toWord": 99
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-15",
+          "fromWord": 92,
+          "toWord": 99,
+          "type": "pair",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El halo destaca el cambio de brillo."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Apogeo",
+            "fromWord": 92,
+            "toWord": 99,
+            "x": 0.3,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Perigeo",
+            "fromWord": 92,
+            "toWord": 99,
+            "x": 0.7,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Comparación de extremos",
+            "fromWord": 92,
+            "toWord": 99,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Hasta +30 % de brillo",
+            "fromWord": 94,
+            "toWord": 99,
+            "x": 0.5,
+            "y": 0.23,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "apogeo",
+      "environment": "solstice-space",
+      "fromWord": 99,
+      "toWord": 108,
+      "actors": [],
+      "objects": [
+        {
+          "id": "lejos",
+          "resource": "lunar-disc",
+          "x": 0.3,
+          "y": 0.42,
+          "scale": 0.814,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.7,
+          "y": 0.42,
+          "scale": 0.92796,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "guia",
+          "resource": "moon-ruler",
+          "x": 0.3,
+          "y": 0.42,
+          "scale": 0.814,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-101-guia",
+          "target": "guia",
+          "action": "reveal",
+          "when": {
+            "word": 101,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La guía fija el diámetro aparente.",
+          "illustrates": {
+            "fromWord": 99,
+            "toWord": 108
+          }
+        },
+        {
+          "id": "hide-104-luna",
+          "target": "luna",
+          "action": "hide",
+          "when": {
+            "word": 104,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.7,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Aísla la referencia lejana.",
+          "illustrates": {
+            "fromWord": 99,
+            "toWord": 108
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-16",
+          "fromWord": 99,
+          "toWord": 108,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La referencia es la llena más lejana."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Apogeo",
+            "fromWord": 99,
+            "toWord": 108,
+            "x": 0.3,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Perigeo",
+            "fromWord": 99,
+            "toWord": 104,
+            "x": 0.7,
+            "y": 0.56,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Comparación de extremos",
+            "fromWord": 99,
+            "toWord": 108,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Luna llena más lejana",
+            "fromWord": 103,
+            "toWord": 108,
+            "x": 0.5,
+            "y": 0.23,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "horizonte",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 108,
+      "toWord": 117,
+      "actors": [
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.33,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.66,
+          "y": 0.38,
+          "scale": 0.56,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "twist-108-luz",
+          "target": "luz",
+          "action": "twist",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Gira hacia los edificios.",
+          "illustrates": {
+            "fromWord": 108,
+            "toWord": 115
+          }
+        },
+        {
+          "id": "point-112-luz",
+          "target": "luz",
+          "action": "point",
+          "when": {
+            "word": 112,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Encuentra el disco sobre las casas.",
+          "illustrates": {
+            "fromWord": 108,
+            "toWord": 117
+          }
+        },
+        {
+          "id": "express-114-luz",
+          "target": "luz",
+          "action": "express",
+          "when": {
+            "word": 114,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "illustrate",
+          "intent": "Luz reacciona al descubrimiento.",
+          "illustrates": {
+            "fromWord": 109,
+            "toWord": 117
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-17",
+          "fromWord": 108,
+          "toWord": 112,
+          "type": "closeup",
+          "focus": [
+            "luz"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La niña descubre otra pista."
+        },
+        {
+          "id": "cut-18",
+          "fromWord": 112,
+          "toWord": 117,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Los edificios encuadran el horizonte."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "luz",
+            "word": 109,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ilusion",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 117,
+      "toWord": 126,
+      "actors": [],
+      "objects": [
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.66,
+          "y": 0.38,
+          "scale": 0.56,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "guia",
+          "resource": "moon-ruler",
+          "x": 0.66,
+          "y": 0.38,
+          "scale": 0.56,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-118-guia",
+          "target": "guia",
+          "action": "reveal",
+          "when": {
+            "word": 118,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La guía fija el diámetro aparente.",
+          "illustrates": {
+            "fromWord": 117,
+            "toWord": 125
+          }
+        },
+        {
+          "id": "move-120-casas",
+          "target": "casas",
+          "action": "move",
+          "when": {
+            "word": 120,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1,
+          "params": {
+            "x": 0.5,
+            "y": 0.72
+          },
+          "purpose": "illustrate",
+          "intent": "Quita las referencias sin agrandar la Luna.",
+          "illustrates": {
+            "fromWord": 117,
+            "toWord": 126
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-19",
+          "fromWord": 117,
+          "toWord": 126,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Mismo diámetro antes y después de retirar los edificios."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Ilusión lunar",
+            "fromWord": 118,
+            "toWord": 126,
+            "x": 0.5,
+            "y": 0.16,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Mismo diámetro aparente",
+            "fromWord": 122,
+            "toWord": 126,
+            "x": 0.5,
+            "y": 0.23,
+            "size": 0.042,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "cita",
+      "environment": "winter-home-painted",
+      "fromWord": 126,
+      "toWord": 133,
+      "actors": [
+        {
+          "id": "leo",
+          "resource": "leo-reyes",
+          "x": 0.76,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "casual",
+          "facing": "left",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.44,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "casual",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "luces",
+          "resource": "winter-lights",
+          "x": 0.5,
+          "y": 0.21,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        },
+        {
+          "id": "pino",
+          "resource": "winter-fir",
+          "x": 0.19,
+          "y": 0.46,
+          "scale": 0.98,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-126-luces",
+          "target": "luces",
+          "action": "reveal",
+          "when": {
+            "word": 126,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se enciende la guirnalda.",
+          "illustrates": {
+            "fromWord": 126,
+            "toWord": 133
+          }
+        },
+        {
+          "id": "wave-126-leo",
+          "target": "leo",
+          "action": "wave",
+          "when": {
+            "word": 126,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Invita a salir.",
+          "illustrates": {
+            "fromWord": 126,
+            "toWord": 133
+          }
+        },
+        {
+          "id": "jump-129-luz",
+          "target": "luz",
+          "action": "jump",
+          "when": {
+            "word": 129,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.44,
+          "params": {
+            "height": 0.044
+          },
+          "purpose": "illustrate",
+          "intent": "Salta de alegría.",
+          "illustrates": {
+            "fromWord": 126,
+            "toWord": 133
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-20",
+          "fromWord": 126,
+          "toWord": 133,
+          "type": "pair",
+          "focus": [
+            "leo",
+            "luz"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Su padre avisa a Luz para salir."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "23 DIC · Al anochecer",
+            "fromWord": 128,
+            "toWord": 133,
+            "x": 0.5,
+            "y": 0.19,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "leo",
+            "word": 127,
+            "x": -0.8,
+            "y": -1,
+            "blink": true
+          },
+          {
+            "target": "luz",
+            "word": 127,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "paseo",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 133,
+      "toWord": 138,
+      "actors": [
+        {
+          "id": "ines",
+          "resource": "ines-reyes",
+          "x": 0.16,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.4,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        },
+        {
+          "id": "leo",
+          "resource": "leo-reyes",
+          "x": 0.64,
+          "y": 0.656,
+          "scale": 1,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.7,
+          "y": 0.335,
+          "scale": 0.47,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "luces",
+          "resource": "winter-lights",
+          "x": 0.5,
+          "y": 0.21,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "reveal-133-luces",
+          "target": "luces",
+          "action": "reveal",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Se enciende la guirnalda.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 138
+          }
+        },
+        {
+          "id": "walk-133-ines",
+          "target": "ines",
+          "action": "walk",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.83,
+          "params": {
+            "x": 0.29,
+            "y": 0.656
+          },
+          "purpose": "illustrate",
+          "intent": "Camina hacia el mirador.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 138
+          }
+        },
+        {
+          "id": "walk-133-luz",
+          "target": "luz",
+          "action": "walk",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.83,
+          "params": {
+            "x": 0.53,
+            "y": 0.656
+          },
+          "purpose": "illustrate",
+          "intent": "Camina hacia el mirador.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 138
+          }
+        },
+        {
+          "id": "walk-133-leo",
+          "target": "leo",
+          "action": "walk",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.83,
+          "params": {
+            "x": 0.77,
+            "y": 0.656
+          },
+          "purpose": "illustrate",
+          "intent": "Camina hacia el mirador.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 138
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-21",
+          "fromWord": 133,
+          "toWord": 138,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La familia sale a observar el cielo."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "ines",
+            "word": 134,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          },
+          {
+            "target": "luz",
+            "word": 134,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          },
+          {
+            "target": "leo",
+            "word": 134,
+            "x": 0.8,
+            "y": -1,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "viaje",
+      "environment": "solstice-space",
+      "fromWord": 138,
+      "toWord": 149,
+      "actors": [],
+      "objects": [
+        {
+          "id": "tierra",
+          "resource": "earth",
+          "x": 0.24,
+          "y": 0.57,
+          "scale": 0.88,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "luna",
+          "resource": "lunar-disc",
+          "x": 0.72,
+          "y": 0.31,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        },
+        {
+          "id": "estrella",
+          "resource": "lunar-scarf-star",
+          "x": 0.387,
+          "y": 0.5,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Cuerpo celeste o guía visual sobre el cielo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "pulse-138-estrella",
+          "target": "estrella",
+          "action": "pulse",
+          "when": {
+            "word": 138,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "scale": 1.55
+          },
+          "purpose": "illustrate",
+          "intent": "Destello sobre el cielo.",
+          "illustrates": {
+            "fromWord": 138,
+            "toWord": 145
+          }
+        },
+        {
+          "id": "move-139-estrella",
+          "target": "estrella",
+          "action": "move",
+          "when": {
+            "word": 139,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.22,
+          "params": {
+            "x": 0.69,
+            "y": 0.335
+          },
+          "purpose": "illustrate",
+          "intent": "Una estrella representa el viaje imaginado.",
+          "illustrates": {
+            "fromWord": 138,
+            "toWord": 146
+          }
+        },
+        {
+          "id": "hide-145-estrella",
+          "target": "estrella",
+          "action": "hide",
+          "when": {
+            "word": 145,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.43,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "El destello se funde con el suelo lunar.",
+          "illustrates": {
+            "fromWord": 140,
+            "toWord": 149
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-22",
+          "fromWord": 138,
+          "toWord": 144,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Imaginamos el viaje entre los dos mundos."
+        },
+        {
+          "id": "cut-23",
+          "fromWord": 144,
+          "toWord": 149,
+          "type": "detail",
+          "focus": [
+            "luna"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Llegada imaginaria a la Luna."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Viaje imaginario · Sin escala",
+            "fromWord": 138,
+            "toWord": 149,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.044,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "reto",
+      "environment": "solstice-dusk-painted",
+      "fromWord": 149,
+      "toWord": 151,
+      "actors": [
+        {
+          "id": "luz",
+          "resource": "luz-reyes",
+          "x": 0.52,
+          "y": 0.656,
+          "scale": 1.18,
+          "outfit": "winter",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "casas",
+          "resource": "winter-roofs",
+          "x": 0.5,
+          "y": 0.536,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "wave-149-luz",
+          "target": "luz",
+          "action": "wave",
+          "when": {
+            "word": 149,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.35,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Invita al público.",
+          "illustrates": {
+            "fromWord": 149,
+            "toWord": 151
+          }
+        },
+        {
+          "id": "express-150-luz",
+          "target": "luz",
+          "action": "express",
+          "when": {
+            "word": 150,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "laughing"
+          },
+          "purpose": "illustrate",
+          "intent": "Luz reacciona al descubrimiento.",
+          "illustrates": {
+            "fromWord": 149,
+            "toWord": 151
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-24",
+          "fromWord": 149,
+          "toWord": 151,
+          "type": "closeup",
+          "focus": [
+            "luz"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Luz invita al espectador."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": []
+      }
+    }
+  ],
+  "score": {
+    "humHz": 52,
+    "ticks": [],
+    "hits": [
+      {
+        "word": 9,
+        "kind": "page",
+        "edge": "start",
+        "gain": 0.35
+      },
+      {
+        "word": 28,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.35
+      },
+      {
+        "word": 55,
+        "kind": "page",
+        "edge": "start",
+        "gain": 0.35
+      },
+      {
+        "word": 82,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.35
+      },
+      {
+        "word": 133,
+        "kind": "door",
+        "edge": "start",
+        "gain": 0.35
+      }
+    ],
+    "silence": [
+      {
+        "beforeWord": 149,
+        "seconds": 0.65
+      }
+    ]
+  },
+  "performance": {
+    "captionSize": 0.061,
+    "shade": 0,
+    "tail": 1.14,
+    "pauses": [
+      {
+        "beforeWord": 5,
+        "seconds": 0.94
+      },
+      {
+        "beforeWord": 30,
+        "seconds": 1.08
+      },
+      {
+        "beforeWord": 42,
+        "seconds": 0.94
+      },
+      {
+        "beforeWord": 56,
+        "seconds": 0.85
+      },
+      {
+        "beforeWord": 69,
+        "seconds": 0.96
+      },
+      {
+        "beforeWord": 83,
+        "seconds": 1.04
+      },
+      {
+        "beforeWord": 108,
+        "seconds": 1.06
+      },
+      {
+        "beforeWord": 126,
+        "seconds": 0.92
+      },
+      {
+        "beforeWord": 138,
+        "seconds": 1.04
+      }
+    ]
+  }
+}

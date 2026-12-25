@@ -1,0 +1,42 @@
+{
+  "version": "studio-editorial-rubric-v2",
+  "narrationHash": "3c9137a4eda613e79fc3e5714b1a74c46b0af7862b3adba1d8668a5e5b829df8",
+  "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+  "reviewedAt": "2026-12-16T23:26:58.823Z",
+  "local": {
+    "version": "studio-editorial-rubric-v2",
+    "narrationHash": "3c9137a4eda613e79fc3e5714b1a74c46b0af7862b3adba1d8668a5e5b829df8",
+    "passed": false,
+    "errors": [
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "Eso podría causar confusión y aumentar el riesgo de choques, aunque el resultado dependería de cuánto durara el fallo y de cómo respondieran las personas y los servicios de emergencia."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "si ciertos cruces se atascan, los desvíos y las demoras afectarían también a calles cercanas."
+      },
+      {
+        "code": "factualCare",
+        "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+        "quote": "La magnitud dependería de los sistemas afectados y de las medidas disponibles para responder."
+      }
+    ],
+    "warnings": [
+      {
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "La hipótesis apunta a riesgo de confusión, incidentes y demoras, pero no permite asegurar un colapso total de Madrid. El impacto dependería de los sistemas afectados y de la respuesta."
+      }
+    ],
+    "wordCount": 214,
+    "estimatedSpeechSeconds": 85.6,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": null,
+  "passed": false,
+  "requiresSemanticReview": true,
+  "promptHash": "6b2ce75a44816073aa43b44331bb2394235b4ea373169ef0426dd1f0b204afce"
+}

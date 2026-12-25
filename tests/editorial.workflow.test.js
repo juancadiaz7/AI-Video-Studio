@@ -88,7 +88,7 @@ const opts = extra => ({ id: 'editorial-test', idea: 'Una viajera descubre por q
 
 test('pinned documents and active skills load with notices; labeled examples remain distinct from factual sources', () => {
   const lib = loadLibrary();
-  assert.equal(lib.provenance.packages.length, 2);
+  assert.equal(lib.provenance.packages.length, 3);
   assert.ok(lib.entries.some(e => e.id === 'la-vida-recordada' && e.quality === 'rejected' && e.review.authority === 'user'));
   assert.ok(lib.entries.some(e => e.quality === 'approved' && e.review.scope === 'synthetic-editorial-example'));
   for (const e of lib.entries) if (e.document && e.id !== 'la-vida-recordada-v2') assert.equal(reviewLocal(e.document, { library: lib, blind: true }).passed, e.quality === 'approved');

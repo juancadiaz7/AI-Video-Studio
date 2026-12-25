@@ -1,0 +1,709 @@
+{
+  "inputHash": "24fb9dc75cad60c60ab81f33cfb1bf5c1135c53aba7267517f6dbd6f16964523",
+  "catalogHash": "6a4deb70d9866264161484b26b1da5918eb2e3c429eb0422ca09dfccf7556503",
+  "initialIssues": [
+    {
+      "code": "REPRISE_INVALID",
+      "message": "Clip s1 at word 171: The archived clip or its target text does not match."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s1 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s2 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s3 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s4 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s5 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s6 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s7 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s8 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s9 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_WORD_RANGE",
+      "message": "Scene s10 must partition narration without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_ACTION_ANCHOR",
+      "message": "a19: word anchor is outside its scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s1: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s1: car-a: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s1: car-b: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s2: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s2: cars: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s2: plug: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s2: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s2: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s2: date: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s3: plug: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s3: laptop: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_DIAGRAM",
+      "message": "Scene s3: contrast: node words must be ordered and inside the diagram's visible range."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s4: map-points: support \"map\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s4: sh5: focus must name actors, objects or diagrams of the scene."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s4: count: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: controller: support \"ground\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: shield: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Scene s5: a9: \"illustrates\" must be a range of at most 14 words inside the scene that contains the action's word anchor."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Scene s5: a10: \"illustrates\" must be a range of at most 14 words inside the scene that contains the action's word anchor."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s5: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: defense: while a diagram is on screen use wide or medium shots (a zoom would cover it)."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s6: laptop-a: support \"ground\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s6: laptop-b: support \"ground\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s6: crossings: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s6: cars: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: sami never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: nora never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s6: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_LABEL",
+      "message": "Scene s6: la-label: on-screen text is only for a term, number or quote the narration actually says (at most 4 words, all of them narrated here). Titles and decoration are not allowed."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s7: ambulance: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s7: bus: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s7: cars: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s7: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s7: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s8: cars: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s8: train: support \"tunnel\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s9: calculator: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s9: question: support \"none\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s9: shots must partition the scene words without gaps or overlaps."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s10: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Scene s10: a19: \"illustrates\" must be a range of at most 14 words inside the scene that contains the action's word anchor."
+    },
+    {
+      "code": "CATALOG_SHOTS",
+      "message": "Scene s10: sh15: the first shot of a scene is always a cut."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Words 5-18 (El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un) have no action or diagram depicting them; direct what the narration says."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Words 83-96 (En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando) have no action or diagram depicting them; direct what the narration says."
+    }
+  ],
+  "timingIssuesBeforeFit": [],
+  "errors": [
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s1: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s2: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s2: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s4: map-points: support \"map\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s5: defense: while a diagram is on screen use wide or medium shots (a zoom would cover it)."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s6: crossings: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: sami never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s6: nora never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_STATIC",
+      "message": "Scene s7: alex never acts (only talking or standing). Give it a purposeful action tied to the narration, or remove it from the scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s8: cars: support \"road\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s8: train: support \"tunnel\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_COMPOSITION",
+      "message": "Scene s10: lights: support \"signal-pole\" is not an object of this scene."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Words 5-17 (El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable:) have no action or diagram depicting them; direct what the narration says."
+    },
+    {
+      "code": "CATALOG_MEANING",
+      "message": "Words 83-95 (En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal,) have no action or diagram depicting them; direct what the narration says."
+    }
+  ],
+  "warnings": [
+    {
+      "code": "REPRISE_UNAUTHORIZED",
+      "path": "performance.reprise",
+      "omitted": {
+        "clip": "s1",
+        "word": 171
+      },
+      "reason": "The source document has no authorized archival audio for this independent production."
+    }
+  ],
+  "changes": [
+    {
+      "path": "wordConvention",
+      "from": "1..N inclusive",
+      "to": "[0,N)",
+      "reason": "complete scene and shot partitions"
+    },
+    {
+      "path": "score.hits[0].word",
+      "from": 1,
+      "to": 0,
+      "reason": "¿Un"
+    },
+    {
+      "path": "score.hits[1].word",
+      "from": 61,
+      "to": 60,
+      "reason": "No"
+    },
+    {
+      "path": "score.hits[2].word",
+      "from": 147,
+      "to": 146,
+      "reason": "La"
+    },
+    {
+      "path": "score.swell[0].fromWord",
+      "from": 79,
+      "to": 78,
+      "reason": "Pero"
+    },
+    {
+      "path": "score.swell[1].fromWord",
+      "from": 125,
+      "to": 124,
+      "reason": "A"
+    },
+    {
+      "path": "score.silence[0].beforeWord",
+      "from": 134,
+      "to": 133,
+      "reason": "¿Qué"
+    },
+    {
+      "path": "performance.pauses",
+      "from": [],
+      "to": [
+        {
+          "beforeWord": 5,
+          "seconds": 0.5
+        },
+        {
+          "beforeWord": 146,
+          "seconds": 0.5
+        }
+      ],
+      "reason": "authoritative Markdown offsets are already zero-based"
+    },
+    {
+      "path": "scenes.s1.a1.when.word",
+      "from": 2,
+      "to": 1,
+      "reason": "hacker"
+    },
+    {
+      "path": "scenes.s1.a2.when.word",
+      "from": 3,
+      "to": 2,
+      "reason": "podría"
+    },
+    {
+      "path": "scenes.s1.car-a.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s1.car-b.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s2.a3.when.word",
+      "from": 20,
+      "to": 19,
+      "reason": "apagón"
+    },
+    {
+      "path": "scenes.s2.a4.when.word",
+      "from": 27,
+      "to": 26,
+      "reason": "y"
+    },
+    {
+      "path": "scenes.s2.cars.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s2.plug.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s2.date",
+      "from": "28·04·2025",
+      "to": "staging.titles",
+      "reason": "exact date or approximate count spoken in this scene"
+    },
+    {
+      "path": "scenes.s3.contrast.nodes[0].word",
+      "from": 38,
+      "to": 37,
+      "reason": "sin"
+    },
+    {
+      "path": "scenes.s3.contrast.nodes[1].word",
+      "from": 41,
+      "to": 40,
+      "reason": "electricidad?"
+    },
+    {
+      "path": "scenes.s3.a5.when.word",
+      "from": 32,
+      "to": 31,
+      "reason": "¿podría"
+    },
+    {
+      "path": "scenes.s3.a6.when.word",
+      "from": 35,
+      "to": 34,
+      "reason": "provocar"
+    },
+    {
+      "path": "scenes.s3.plug.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s3.laptop.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s4.scale.nodes[0].word",
+      "from": 42,
+      "to": 41,
+      "reason": "Madrid"
+    },
+    {
+      "path": "scenes.s4.scale.nodes[1].word",
+      "from": 47,
+      "to": 46,
+      "reason": "casi"
+    },
+    {
+      "path": "scenes.s4.a7.when.word",
+      "from": 47,
+      "to": 46,
+      "reason": "casi"
+    },
+    {
+      "path": "scenes.s4.sh5.focus",
+      "from": [
+        "map-points",
+        "count"
+      ],
+      "to": [
+        "map-points",
+        "scale"
+      ],
+      "reason": "screen captions cannot be camera targets"
+    },
+    {
+      "path": "scenes.s4.count",
+      "from": "≈3.000 cruces",
+      "to": "staging.titles",
+      "reason": "exact date or approximate count spoken in this scene"
+    },
+    {
+      "path": "scenes.s5.defense.nodes[0].word",
+      "from": 57,
+      "to": 56,
+      "reason": "atacante"
+    },
+    {
+      "path": "scenes.s5.defense.nodes[1].word",
+      "from": 68,
+      "to": 67,
+      "reason": "manera"
+    },
+    {
+      "path": "scenes.s5.defense.nodes[2].word",
+      "from": 76,
+      "to": 75,
+      "reason": "impiden"
+    },
+    {
+      "path": "scenes.s5.a8.when.word",
+      "from": 57,
+      "to": 56,
+      "reason": "atacante"
+    },
+    {
+      "path": "scenes.s5.a9.when.word",
+      "from": 61,
+      "to": 60,
+      "reason": "No"
+    },
+    {
+      "path": "scenes.s5.a9.illustrates.toWord",
+      "from": 78,
+      "to": 74,
+      "reason": "the anchored action depicts the first valid span"
+    },
+    {
+      "path": "scenes.s5.a10.when.word",
+      "from": 69,
+      "to": 68,
+      "reason": "autónoma"
+    },
+    {
+      "path": "scenes.s5.a10.illustrates.toWord",
+      "from": 78,
+      "to": 76,
+      "reason": "the anchored action depicts the first valid span"
+    },
+    {
+      "path": "scenes.s5.controller.support",
+      "from": "ground",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s5.shield.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s6.a11.when.word",
+      "from": 81,
+      "to": 80,
+      "reason": "amenaza"
+    },
+    {
+      "path": "scenes.s6.a12.when.word",
+      "from": 99,
+      "to": 98,
+      "reason": "cuatro"
+    },
+    {
+      "path": "scenes.s6.laptop-a.support",
+      "from": "ground",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s6.laptop-b.support",
+      "from": "ground",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s6.cars.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s6.la-label",
+      "from": "Los Ángeles · 2006 · 4 intersecciones",
+      "to": "staging.titles",
+      "reason": "each component occurs uniquely in this scene"
+    },
+    {
+      "path": "scenes.s7.hypothetical.nodes[0].word",
+      "from": 106,
+      "to": 105,
+      "reason": "ataque"
+    },
+    {
+      "path": "scenes.s7.hypothetical.nodes[1].word",
+      "from": 111,
+      "to": 110,
+      "reason": "retrasar"
+    },
+    {
+      "path": "scenes.s7.hypothetical.nodes[2].word",
+      "from": 119,
+      "to": 118,
+      "reason": "obligar"
+    },
+    {
+      "path": "scenes.s7.a13.when.word",
+      "from": 111,
+      "to": 110,
+      "reason": "retrasar"
+    },
+    {
+      "path": "scenes.s7.a14.when.word",
+      "from": 113,
+      "to": 112,
+      "reason": "paralizar"
+    },
+    {
+      "path": "scenes.s7.ambulance.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s7.bus.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s7.cars.support",
+      "from": "road",
+      "to": "floor",
+      "reason": "measured foot falls within the floor interval"
+    },
+    {
+      "path": "scenes.s8.a15.when.word",
+      "from": 131,
+      "to": 130,
+      "reason": "podría"
+    },
+    {
+      "path": "scenes.s9.certainty.nodes[0].word",
+      "from": 148,
+      "to": 147,
+      "reason": "posibilidad"
+    },
+    {
+      "path": "scenes.s9.certainty.nodes[1].word",
+      "from": 153,
+      "to": 152,
+      "reason": "vulnerabilidad"
+    },
+    {
+      "path": "scenes.s9.a16.when.word",
+      "from": 144,
+      "to": 143,
+      "reason": "suficientes"
+    },
+    {
+      "path": "scenes.s9.a17.when.word",
+      "from": 152,
+      "to": 151,
+      "reason": "La"
+    },
+    {
+      "path": "scenes.s9.calculator.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s9.question.support",
+      "from": "none",
+      "to": "air",
+      "reason": "the supplied metaphor explicitly depicts an unsupported visual symbol"
+    },
+    {
+      "path": "scenes.s10.sh15.transition",
+      "from": "glide",
+      "to": "cut",
+      "reason": "a scene has no preceding shot to glide from"
+    },
+    {
+      "path": "scenes.s10.a18.when.word",
+      "from": 167,
+      "to": 166,
+      "reason": "Te"
+    },
+    {
+      "path": "scenes.s10.a19.when.word",
+      "from": 171,
+      "to": 170,
+      "reason": "comentarios."
+    }
+  ],
+  "simulations": [],
+  "valid": false,
+  "storyboardHash": "3d3f04e2154984f789a634e4181a1c07bb8c34075ee152754b131f8b54d77108",
+  "stageHash": "24fb9dc75cad60c60ab81f33cfb1bf5c1135c53aba7267517f6dbd6f16964523"
+}

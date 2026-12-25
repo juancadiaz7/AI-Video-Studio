@@ -1,0 +1,44 @@
+{
+  "prompt": {
+    "version": "narration-first-v2",
+    "requestHash": "0986a9788c6f29a31c53130261338d92b37a5a4d63d6d5585dfa26bf9c5025a1",
+    "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+  },
+  "data": {
+    "title": "Madrid sin semáforos",
+    "language": "es-ES",
+    "genre": "explainer",
+    "audience": "Público general interesado en tecnología y vida urbana",
+    "question": "¿Qué podría pasar si alguien hackeara todos los semáforos de Madrid?",
+    "hook": "La ciudad se queda sin instrucciones.",
+    "promise": "Seguir las consecuencias posibles desde el primer cruce hasta la respuesta que más ayudaría a recuperar el control.",
+    "narration": "La ciudad se queda sin instrucciones. Imagina que, de pronto, todos los semáforos de Madrid muestran señales erróneas o dejan de funcionar. ¿Qué podría pasar, y qué ayudaría a evitar que el problema se extendiera? Primero, algunos cruces podrían volverse imprevisibles: conductores, peatones y ciclistas tendrían que decidir quién pasa sin una señal clara. Eso podría causar confusión y aumentar el riesgo de choques, aunque el resultado dependería de cuánto durara el fallo y de cómo respondieran las personas y los servicios de emergencia. Después, el problema podría propagarse por la ciudad: si ciertos cruces se atascan, los desvíos y las demoras afectarían también a calles cercanas. Pero hay un matiz importante: hackear semáforos no significa necesariamente controlar todos los vehículos ni paralizar Madrid por completo. La magnitud dependería de los sistemas afectados y de las medidas disponibles para responder. La salida no sería confiar en que todo vuelva a la normalidad por sí solo, sino detectar el incidente, coordinar la respuesta y hacer que cada cruce vuelva a ser seguro. Así que la respuesta es: habría un riesgo serio de caos local y demoras, pero no se puede afirmar que toda la ciudad colapsaría. Sin datos sobre una infraestructura concreta, el escenario solo permite hablar de posibilidades, no de una predicción para Madrid.",
+    "payoff": "La hipótesis apunta a riesgo de confusión, incidentes y demoras, pero no permite asegurar un colapso total de Madrid. El impacto dependería de los sistemas afectados y de la respuesta.",
+    "arc": {
+      "setup": "Presentar la hipótesis de señales erróneas o semáforos inoperativos en toda la ciudad.",
+      "complication": "La incertidumbre en los cruces podría crear riesgos y demoras que alcancen calles cercanas.",
+      "causalTurn": "El fallo de semáforos no implica por sí mismo controlar todos los vehículos ni paralizar toda la ciudad.",
+      "resolution": "Concluir que el riesgo sería serio, pero su magnitud no puede predecirse sin información sobre la infraestructura y la respuesta."
+    },
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Eso podría causar confusión y aumentar el riesgo de choques, aunque el resultado dependería de cuánto durara el fallo y de cómo respondieran las personas y los servicios de emergencia.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "c2",
+        "text": "si ciertos cruces se atascan, los desvíos y las demoras afectarían también a calles cercanas.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "c3",
+        "text": "La magnitud dependería de los sistemas afectados y de las medidas disponibles para responder.",
+        "sourceIds": [],
+        "needsVerification": true
+      }
+    ]
+  }
+}

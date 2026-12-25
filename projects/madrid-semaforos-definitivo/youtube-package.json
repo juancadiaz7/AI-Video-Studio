@@ -1,0 +1,111 @@
+{
+  "hookAlternatives": [
+    "¿Podría un ciberataque dejar los semáforos de Madrid fuera de control?",
+    "Madrid tiene miles de cruces semaforizados centralizados. ¿Eso significa que un hacker podría controlarlos?",
+    "Un ataque a los semáforos ya provocó atascos en otra ciudad. ¿Qué podría pasar en Madrid?"
+  ],
+  "titles": [
+    "¿Podría un hacker paralizar los semáforos de Madrid?",
+    "Semáforos de Madrid: ¿qué podría hacer un ciberataque?",
+    "El ciberataque a semáforos que provocó atascos en Los Ángeles"
+  ],
+  "thumbnailText": "¿CONTROL TOTAL?",
+  "thumbnailConcept": "Vista de un cruce urbano congestionado, con un semáforo en primer plano y señales contradictorias solo como recurso visual, no como afirmación sobre Madrid. Añadir una silueta de Madrid al fondo. Contraste alto y pocos elementos; el texto «",
+  "description": "Un ciberataque podría afectar los semáforos de una ciudad, pero eso no demuestra que un atacante pueda controlar todos los cruces de Madrid. Este vídeo explica las defensas posibles, el precedente de Los Ángeles y lo que se sabe —y no se sabe— sobre la vulnerabilidad concreta de Madrid.\n\nTambién se aborda por qué no hay datos públicos suficientes para calcular la probabilidad de un ataque de este tipo y qué consecuencias podría tener para el tráfico y los servicios urbanos.",
+  "tags": [
+    "ciberseguridad",
+    "ciberataque",
+    "semáforos",
+    "tráfico urbano",
+    "Madrid",
+    "seguridad informática",
+    "infraestructura crítica",
+    "Los Ángeles"
+  ],
+  "searchQueries": [
+    "¿Puede un ciberataque controlar los semáforos de Madrid?",
+    "ciberataque a semáforos de tráfico",
+    "hackeo del sistema de tráfico de Los Ángeles"
+  ],
+  "audienceHypothesis": "La audiencia prevista es público general interesado en tecnología, ciberseguridad y servicios urbanos, según la descripción facilitada. No hay datos de canal o audiencia observada para validar esta hipótesis.",
+  "retentionHypothesis": "No disponible: no se aportaron datos de retención. Como hipótesis editorial, el precedente de Los Ángeles y la distinción entre posibilidad técnica y vulnerabilidad concreta de Madrid pueden ayudar a sostener el hilo explicativo; esto no es una predicción de rendimiento.",
+  "nextShortIdeas": [
+    "¿Qué significa que un sistema de semáforos esté centralizado?",
+    "El precedente de Los Ángeles: un ciberataque que afectó a cuatro intersecciones",
+    "Posibilidad técnica no es lo mismo que vulnerabilidad demostrada"
+  ],
+  "hookScore": {
+    "text": "un hacker podria paralizar madrid el 28 de abril de 2025 madrid sufrio algo que muchos consideraban impensable un apagon dejo sus semaforos fuera",
+    "properties": {
+      "SPECIFICITY": 78,
+      "ADDRESS": 26,
+      "STAKES": 36,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "score": 41,
+    "band": "weak",
+    "formula": "Unclassified",
+    "caveat": "Adaptación heurística del paquete MIT; no predice resultados, visualizaciones ni retención."
+  },
+  "titleChecks": [
+    {
+      "title": "¿Podría un hacker paralizar los semáforos de Madrid?",
+      "thumbnailText": "¿CONTROL TOTAL?",
+      "score": 84,
+      "issues": [
+        "en móvil puede mostrarse solo «¿Podría un hacker paralizar los…»",
+        "no incluye cifra, fecha o nombre propio (sugerencia, no requisito)"
+      ],
+      "good": [
+        "cabe en el límite orientativo de 60 caracteres",
+        "plantea una pregunta",
+        "título y miniatura aportan palabras distintas"
+      ],
+      "caveat": "Heurística de legibilidad y complementariedad; no predice CTR."
+    },
+    {
+      "title": "Semáforos de Madrid: ¿qué podría hacer un ciberataque?",
+      "thumbnailText": "¿CONTROL TOTAL?",
+      "score": 84,
+      "issues": [
+        "en móvil puede mostrarse solo «Semáforos de Madrid: ¿qué podría hacer…»",
+        "no incluye cifra, fecha o nombre propio (sugerencia, no requisito)"
+      ],
+      "good": [
+        "cabe en el límite orientativo de 60 caracteres",
+        "plantea una pregunta",
+        "título y miniatura aportan palabras distintas"
+      ],
+      "caveat": "Heurística de legibilidad y complementariedad; no predice CTR."
+    },
+    {
+      "title": "El ciberataque a semáforos que provocó atascos en Los Ángeles",
+      "thumbnailText": "¿CONTROL TOTAL?",
+      "score": 62,
+      "issues": [
+        "puede truncarse en búsqueda de escritorio",
+        "en móvil puede mostrarse solo «El ciberataque a semáforos que provocó…»",
+        "no incluye cifra, fecha o nombre propio (sugerencia, no requisito)"
+      ],
+      "good": [
+        "título y miniatura aportan palabras distintas"
+      ],
+      "caveat": "Heurística de legibilidad y complementariedad; no predice CTR."
+    }
+  ],
+  "evidence": {
+    "hook": "heuristic-not-predictive",
+    "titleAndThumbnail": "readability-check-not-ctr-prediction",
+    "audienceAnalysis": "narrative-hypothesis-only",
+    "retention": {
+      "status": "not-provided",
+      "reason": "No se aportó una exportación real de retención."
+    },
+    "channelAudit": {
+      "status": "not-performed",
+      "reason": "No se aportaron datos ni historial del canal."
+    },
+    "observedMetrics": []
+  }
+}

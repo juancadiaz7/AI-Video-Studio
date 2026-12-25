@@ -1,0 +1,134 @@
+{
+  "inputHash": "959393f5fadb00751bcc1b1525deaad2c0422db0ef07273e8cb69294796367a1",
+  "catalogHash": "e1e2aef55eadb406be2549ca2af9813f4ac809473a05df673c22bd6d39e75011",
+  "initialIssues": [],
+  "timingIssuesBeforeFit": [],
+  "errors": [],
+  "warnings": [],
+  "changes": [],
+  "simulations": [
+    {
+      "pace": 0.4,
+      "seconds": 39.766666666666666,
+      "actions": 36,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    },
+    {
+      "pace": 0.25,
+      "seconds": 25.533333333333335,
+      "actions": 36,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    },
+    {
+      "pace": 0.55,
+      "seconds": 54,
+      "actions": 36,
+      "shots": 10,
+      "layers": 31,
+      "captionEvents": 95,
+      "files": "verified"
+    }
+  ],
+  "reflections": [
+    {
+      "scene": "s1",
+      "frame": "mirror",
+      "source": "alex",
+      "copy": "echo",
+      "replay": [],
+      "independent": [
+        "a3",
+        "reply-face"
+      ]
+    },
+    {
+      "scene": "s2",
+      "frame": "mirror",
+      "source": "alex",
+      "copy": "echo",
+      "replay": [
+        {
+          "action": "a4",
+          "delay": 1.5
+        },
+        {
+          "action": "a6",
+          "delay": 1
+        }
+      ],
+      "independent": []
+    },
+    {
+      "scene": "s3",
+      "frame": "mirror",
+      "source": "alex",
+      "copy": "echo",
+      "replay": [
+        {
+          "action": "measure",
+          "delay": 1
+        },
+        {
+          "action": "react",
+          "delay": 0.5
+        },
+        {
+          "action": "reset",
+          "delay": 0.5
+        },
+        {
+          "action": "a8",
+          "delay": 0.4
+        },
+        {
+          "action": "a9",
+          "delay": 0.3
+        },
+        {
+          "action": "a10",
+          "delay": 0.2
+        },
+        {
+          "action": "freeze",
+          "delay": 0.2
+        }
+      ],
+      "independent": []
+    },
+    {
+      "scene": "s4",
+      "frame": "mirror",
+      "source": "alex",
+      "copy": "echo",
+      "replay": [
+        {
+          "action": "a14",
+          "leadWord": 63
+        }
+      ],
+      "independent": [
+        "a11"
+      ]
+    },
+    {
+      "scene": "s5",
+      "frame": "mirror",
+      "source": "alex",
+      "copy": "echo",
+      "replay": [],
+      "independent": [
+        "a16",
+        "last-smile"
+      ]
+    }
+  ],
+  "valid": true,
+  "storyboardHash": "959393f5fadb00751bcc1b1525deaad2c0422db0ef07273e8cb69294796367a1",
+  "stageHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd"
+}

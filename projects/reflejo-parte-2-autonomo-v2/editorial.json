@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "reflejo-parte-2-autonomo-v2",
+  "inputHash": "fd777c5a46d9194f58471bf7906657869bf51403587731aa3d79c71d5c99d97b",
+  "document": {
+    "path": "editorial/series/reflejo/historia-v2.md",
+    "hash": "f69cb4cbe0ba6beb85c38c8fd24ef8e31c4f54ff11bd853de7778a8770f9cf35"
+  },
+  "stages": [
+    {
+      "stage": "interpret",
+      "requestHash": "6e1a442c202dad067c103716db458c4788d3fc8375b36df68591ffb267fbc815",
+      "promptHash": "86304c54d87d4fcc5d48b623372fc6c9cf3dc4fdee523d0a34de12b49597a158",
+      "at": "2026-12-16T16:50:31.481Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "86e7a3429eadb283b3c119401a06b1b533a2b19ba782749c2b5642188fe9464b",
+      "model": "gpt-6-luna",
+      "costEur": 0.00042320000000000004,
+      "runId": "markdown-produce-2026-12-16T16-50-31-484Z-0997b2"
+    },
+    {
+      "stage": "evaluate",
+      "requestHash": "02c7b57d17187c61862d8e607852f714e624afa22b60404c950f51d652bfa688",
+      "promptHash": "76b9e40039d60937ba953046fd7d888c586ae4c6823d209f3238ccb8a33787de",
+      "at": "2026-12-16T16:50:36.946Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "dd216e0ad4bcfa95bead2d5207d4c50f69e1040058a53dd22f2e20bc03de424d",
+      "model": "gpt-6-luna",
+      "costEur": 0.0005223999999999999,
+      "runId": "markdown-produce-2026-12-16T16-50-31-484Z-0997b2"
+    }
+  ],
+  "status": "needs_revision",
+  "updatedAt": "2026-12-16T16:50:28.742Z",
+  "narrationSourceHash": "fd777c5a46d9194f58471bf7906657869bf51403587731aa3d79c71d5c99d97b",
+  "narrationArtifactHash": "86e7a3429eadb283b3c119401a06b1b533a2b19ba782749c2b5642188fe9464b",
+  "narrationHash": "909cc509d015f41706fc008656cf313bd9b6aee7ffb1eea0aa1d999169c30175",
+  "evaluationHash": "6b7d6c12809981f3f0f6be52332c25d7691b9c6c54d11b8129b2f221a9aeebed",
+  "editorialAuthorization": {
+    "flag": "--accept-editorial-warnings",
+    "status": "denied",
+    "authorizedAt": "2026-12-16T16:50:42.450Z",
+    "reason": "Only narrative or creative warnings are eligible.",
+    "blockers": [
+      {
+        "code": "local_validation_failed",
+        "errors": [
+          {
+            "code": "hook",
+            "message": "El gancho debe abrir la narración y tener como máximo ocho palabras.",
+            "quote": "Mi reflejo no está fallando. Está aprendiendo a ser yo."
+          }
+        ]
+      }
+    ]
+  }
+}

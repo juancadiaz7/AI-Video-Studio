@@ -1,0 +1,596 @@
+{
+  "id": "sin-dormir-7-dias",
+  "title": "Siete días sin dormir: ¿qué le pasa al cerebro?",
+  "style": {
+    "look": "Ilustración cartoon 2D profesional, contornos limpios y expresivos, sombras suaves, movimiento sugerido con líneas de acción; escenarios cotidianos detallados, luz que pasa de cálida a fría y más inquietante sin recurrir al horror.",
+    "palette": [
+      "#17233B",
+      "#F2C078",
+      "#E7E1D5",
+      "#5CA6A0",
+      "#D86F5B"
+    ]
+  },
+  "entities": [
+    {
+      "id": "leo",
+      "description": "Leo, adulto joven de piel morena clara, pelo negro corto y rizado, sudadera verde azulado y ojeras que se acentúan; proporciones y ropa idénticas cada vez que aparece."
+    }
+  ],
+  "estimatedSeconds": 51.7,
+  "seconds": 53.8,
+  "beats": [
+    {
+      "scene": "escena-01",
+      "says": "¿Qué ocurre tras siete noches sin dormir?",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Reloj digital marca una hora avanzada mientras Leo, con los ojos muy abiertos, mira la noche desde su dormitorio.",
+      "elements": [
+        "Leo",
+        "reloj digital",
+        "ventana nocturna"
+      ],
+      "emotion": "inquietud",
+      "shotType": "close-up",
+      "entities": [
+        "leo"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-01.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 0,
+      "end": 2.8,
+      "seconds": 2.8
+    },
+    {
+      "scene": "escena-02",
+      "says": "Al principio, bostezas y cuesta concentrarse.",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "concentrarse"
+        ]
+      },
+      "shows": "En una cocina matinal, Leo bosteza frente a una lista de tareas que no consigue leer con atención.",
+      "elements": [
+        "Leo",
+        "taza",
+        "lista de tareas"
+      ],
+      "emotion": "cansancio",
+      "shotType": "medium",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-02.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 2.8,
+      "end": 6.08,
+      "seconds": 3.28
+    },
+    {
+      "scene": "escena-03",
+      "says": "La atención falla; reaccionas más despacio.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "despacio"
+        ]
+      },
+      "shows": "Una mano tarda en atrapar una pelota que cae de una mesa; un cronómetro al lado sigue avanzando.",
+      "elements": [
+        "pelota cayendo",
+        "mano que reacciona tarde",
+        "cronómetro"
+      ],
+      "emotion": "alarma contenida",
+      "shotType": "detail",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-03.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 6.08,
+      "end": 9.36,
+      "seconds": 3.28
+    },
+    {
+      "scene": "escena-04",
+      "says": "También empeoran memoria y decisiones cotidianas.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "memoria"
+        ]
+      },
+      "shows": "Leo confunde dos llaves parecidas y deja una nota importante sin leer sobre una mesa desordenada.",
+      "elements": [
+        "Leo",
+        "llaves",
+        "nota sin leer",
+        "mesa"
+      ],
+      "emotion": "frustración",
+      "shotType": "top-down",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-04.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 9.36,
+      "end": 12.56,
+      "seconds": 3.2
+    },
+    {
+      "scene": "escena-05",
+      "says": "Tras muchas horas, pueden aparecer microsueños.",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "microsueños"
+        ]
+      },
+      "shows": "En un autobús detenido, un pasajero sentado cabecea brevemente mientras los demás permanecen despiertos.",
+      "elements": [
+        "pasajero somnoliento",
+        "asientos de autobús",
+        "ventana"
+      ],
+      "emotion": "alerta",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-05.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 12.56,
+      "end": 15.6,
+      "seconds": 3.04
+    },
+    {
+      "scene": "escena-06",
+      "says": "Son segundos de sueño involuntario.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "involuntario"
+        ]
+      },
+      "shows": "Secuencia visual muestra unos ojos cerrándose por un instante y reabriéndose, con un reloj marcando el breve intervalo.",
+      "elements": [
+        "ojos que se cierran",
+        "reloj",
+        "secuencia de parpadeo"
+      ],
+      "emotion": "inquietud",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-06.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 15.6,
+      "end": 17.84,
+      "seconds": 2.24
+    },
+    {
+      "scene": "escena-07",
+      "says": "Aunque mantengas los ojos abiertos.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "ojos"
+        ]
+      },
+      "shows": "Ojos abiertos reflejan una carretera borrosa desde el asiento de un coche estacionado; las manos descansan lejos del volante.",
+      "elements": [
+        "ojos abiertos",
+        "coche estacionado",
+        "carretera borrosa"
+      ],
+      "emotion": "tensión",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-07.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 17.84,
+      "end": 20.08,
+      "seconds": 2.24
+    },
+    {
+      "scene": "escena-08",
+      "says": "El cerebro también puede interpretar mal.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": [
+          "mal"
+        ]
+      },
+      "shows": "Desde detrás de una persona cansada, una chaqueta colgada en un perchero parece una figura en la penumbra.",
+      "elements": [
+        "chaqueta en perchero",
+        "persona cansada",
+        "habitación en penumbra"
+      ],
+      "emotion": "misterio",
+      "shotType": "over-the-shoulder",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-08.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 20.08,
+      "end": 22.56,
+      "seconds": 2.48
+    },
+    {
+      "scene": "escena-09",
+      "says": "Sombras parecen moverse; no siempre ocurre.",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Una sombra deformada sobre una pared cambia al oscilar una lámpara; la habitación real muestra objetos inmóviles.",
+      "elements": [
+        "sombra en pared",
+        "lámpara oscilante",
+        "muebles inmóviles"
+      ],
+      "emotion": "desasosiego",
+      "shotType": "silhouette",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-09.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 22.56,
+      "end": 25.68,
+      "seconds": 3.12
+    },
+    {
+      "scene": "escena-10",
+      "says": "Irritabilidad y confusión pueden intensificarse.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "confusión"
+        ]
+      },
+      "shows": "En una oficina, una persona agotada frunce el ceño ante una pantalla con varias ventanas y pierde el hilo de una conversación.",
+      "elements": [
+        "persona agotada",
+        "pantalla con ventanas",
+        "compañero conversando"
+      ],
+      "emotion": "sobrecarga",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-10.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 25.68,
+      "end": 28.88,
+      "seconds": 3.2
+    },
+    {
+      "scene": "escena-11",
+      "says": "El equilibrio y la coordinación empeoran.",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "coordinación"
+        ]
+      },
+      "shows": "Unos pies cansados tropiezan con un escalón bajo mientras una mano busca el pasamanos.",
+      "elements": [
+        "pies tropezando",
+        "escalón",
+        "pasamanos"
+      ],
+      "emotion": "peligro",
+      "shotType": "low-angle",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-11.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 28.88,
+      "end": 31.68,
+      "seconds": 2.8
+    },
+    {
+      "scene": "escena-12",
+      "says": "Una taza puede acabar en suelo.",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": [
+          "suelo"
+        ]
+      },
+      "shows": "Leo deja escapar una taza; se rompe contra el suelo de la cocina y el líquido se derrama.",
+      "elements": [
+        "Leo",
+        "taza cayendo",
+        "suelo de cocina"
+      ],
+      "emotion": "sobresalto",
+      "shotType": "detail",
+      "entities": [
+        "leo"
+      ],
+      "camera": "pull-out",
+      "transition": "flash",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-12.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 31.68,
+      "end": 33.84,
+      "seconds": 2.16
+    },
+    {
+      "scene": "escena-13",
+      "says": "No existe un calendario idéntico para todos.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "todos"
+        ]
+      },
+      "shows": "Tres siluetas junto a relojes con ritmos distintos representan respuestas variables, sin asignarles cifras ni días exactos.",
+      "elements": [
+        "tres siluetas",
+        "relojes distintos",
+        "línea temporal sin cifras"
+      ],
+      "emotion": "claridad",
+      "shotType": "diagram",
+      "entities": [],
+      "camera": "pan-left",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-13.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 33.84,
+      "end": 36.24,
+      "seconds": 2.4
+    },
+    {
+      "scene": "escena-14",
+      "says": "Influyen salud, entorno y sueño previo.",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      },
+      "shows": "Vista superior de una cama, una ventana iluminada por ruido urbano y un calendario de descanso con casillas marcadas.",
+      "elements": [
+        "cama",
+        "ventana urbana",
+        "calendario de descanso"
+      ],
+      "emotion": "reflexión",
+      "shotType": "aerial",
+      "entities": [],
+      "camera": "pull-out",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-14.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 36.24,
+      "end": 39.52,
+      "seconds": 3.28
+    },
+    {
+      "scene": "escena-15",
+      "says": "En estudios, privación prolongada altera rendimiento.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "rendimiento"
+        ]
+      },
+      "shows": "En un laboratorio del sueño, una persona realiza una tarea de atención mientras un investigador registra sus respuestas en un portátil.",
+      "elements": [
+        "participante",
+        "investigador",
+        "portátil",
+        "tarea de atención"
+      ],
+      "emotion": "seriedad científica",
+      "shotType": "wide",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-15.scene.png",
+      "estimatedSeconds": 2.7,
+      "start": 39.52,
+      "end": 42.88,
+      "seconds": 3.36
+    },
+    {
+      "scene": "escena-16",
+      "says": "Pero siete días despierto no es seguro.",
+      "delivery": {
+        "emotion": "urgent",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Un calendario muestra siete noches tachadas junto a un símbolo de advertencia y una cama vacía.",
+      "elements": [
+        "calendario de siete noches",
+        "símbolo de advertencia",
+        "cama vacía"
+      ],
+      "emotion": "urgencia",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-16.scene.png",
+      "estimatedSeconds": 3.1,
+      "start": 42.88,
+      "end": 45.4,
+      "seconds": 2.52
+    },
+    {
+      "scene": "escena-17",
+      "says": "No intentes comprobarlo: es peligroso.",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": [
+          "peligroso"
+        ]
+      },
+      "shows": "Una mano aparta un despertador; al fondo, una cama y un teléfono muestran una llamada de ayuda.",
+      "elements": [
+        "mano apartando despertador",
+        "cama",
+        "teléfono"
+      ],
+      "emotion": "protección",
+      "shotType": "medium",
+      "entities": [],
+      "camera": "pan-right",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-17.scene.png",
+      "estimatedSeconds": 2.3,
+      "start": 45.4,
+      "end": 47.92,
+      "seconds": 2.52
+    },
+    {
+      "scene": "escena-18",
+      "says": "Lo inquietante: podrías no notar tus propios fallos.",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      },
+      "shows": "Leo mira una lista de errores en una pantalla sin advertirlos; en el reflejo de la pantalla se ve su expresión agotada.",
+      "elements": [
+        "Leo",
+        "pantalla con errores",
+        "reflejo agotado"
+      ],
+      "emotion": "revelación inquietante",
+      "shotType": "over-the-shoulder",
+      "entities": [
+        "leo"
+      ],
+      "camera": "push-in",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "low",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-18.scene.png",
+      "estimatedSeconds": 3.5,
+      "start": 47.92,
+      "end": 51.6,
+      "seconds": 3.68
+    },
+    {
+      "scene": "escena-19",
+      "says": "¿Te habrías dado cuenta?",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "long",
+        "emphasis": [
+          "cuenta"
+        ]
+      },
+      "shows": "La pantalla refleja unos ojos cansados frente a la lista de errores, dejando la pregunta abierta al espectador.",
+      "elements": [
+        "ojos cansados",
+        "pantalla",
+        "lista de errores"
+      ],
+      "emotion": "intriga",
+      "shotType": "close-up",
+      "entities": [],
+      "camera": "hold",
+      "transition": "cut",
+      "effect": "none",
+      "quality": "medium",
+      "illustration": ".studio/ai/sin-dormir-7-dias/escena-19.scene.png",
+      "estimatedSeconds": 1.9,
+      "start": 51.6,
+      "end": 53.8,
+      "seconds": 2.2
+    }
+  ]
+}

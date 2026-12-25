@@ -14,6 +14,8 @@
  *   node studio/cli.js catalog context | schema | validate <storyboard.json>   (contract v2 for the director)
  *   node studio/cli.js editorial demo | backends | diagnose <project> | review <video.mp4> | export-motion-canvas <scene.json>
  *   node studio/cli.js ai models      (free GET /v1/models/{id} access check)
+ *   node studio/cli.js higgsfield test --image=<file> --prompt="..." --dry-run | --allow-spend   (one 5 s Image-to-Video clip)
+ *   node studio/cli.js trends discover [--days=2] [--limit=20] [--json] [--refresh]   (what is working now)
  *   node studio/cli.js trends research | top | status | analyze [--json] [--offline]
  *   node studio/cli.js youtube auth | status | channel | videos [--limit] | publish <project|file.mp4> [--apply]
  */
@@ -27,7 +29,7 @@ const { readJson } = require('./core/fsx');
 const { toStudioError } = require('./core/errors');
 
 // Options that always take a value: accepted as "--id=x" and as "--id x". A missing value is an error, never silently `true`.
-const VALUE_FLAGS = new Set(['only', 'storyboard', 'document', 'episode', 'series', 'recording', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre']);
+const VALUE_FLAGS = new Set(['only', 'storyboard', 'storyboard-max-output-tokens', 'document', 'episode', 'series', 'recording', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre', 'retention', 'channel-data', 'image', 'prompt', 'resolution']);
 function parseArgs(argv) {
   const args = { _: [], flags: {} };
   for (let i = 0; i < argv.length; i++) {
@@ -45,7 +47,7 @@ function parseArgs(argv) {
 const list = v => (typeof v === 'string' ? v.split(',').map(s => s.trim()).filter(Boolean) : undefined);
 const table = rows => console.table(rows);
 
-const KNOWN_FLAGS = new Set(['only', 'storyboard', 'document', 'episode', 'series', 'recording', 'preview', 'force', 'asr', 'allow-spend', 'offline', 'dry-run', 'apply', 'json', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'loudnorm', 'plan-only', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre']);
+const KNOWN_FLAGS = new Set(['declarative', 'only', 'storyboard', 'storyboard-max-output-tokens', 'document', 'episode', 'series', 'recording', 'preview', 'force', 'asr', 'allow-spend', 'offline', 'dry-run', 'apply', 'json', 'brief', 'expressions', 'language', 'seconds', 'frame', 'id', 'budget', 'tts', 'voice', 'voice-model', 'loudnorm', 'plan-only', 'accept-editorial-warnings', 'editorial-override', 'provider', 'days', 'min-views', 'max-pages', 'max-requests', 'topics', 'languages', 'limit', 'model', 'batch-size', 'max-candidates', 'max-calls', 'description-chars', 'title', 'description', 'tags', 'category', 'privacy', 'made-for-kids', 'synthetic', 'references', 'genre', 'retention', 'channel-data', 'refresh', 'image', 'prompt', 'resolution', 'resubmit-uncertain', 'retry-failed']);
 
 async function main(argv = process.argv.slice(2)) {
   const { _: positional, flags } = parseArgs(argv);
@@ -55,6 +57,11 @@ async function main(argv = process.argv.slice(2)) {
     case 'trends': {
       const { runTrendsCommand } = require('./trends/cli');
       return runTrendsCommand({ positional, flags, table });
+    }
+    case 'higgsfield': {
+      const { runHiggsfieldCommand } = require('./ai/higgsfield-test');
+      await runHiggsfieldCommand({ positional, flags });
+      return;
     }
     case 'youtube': {
       const { runYoutubeCommand } = require('./youtube/cli');
@@ -164,21 +171,23 @@ async function main(argv = process.argv.slice(2)) {
     case 'produce': {
       const storyboard = typeof flags.storyboard === 'string' ? flags.storyboard : undefined;
       const document = typeof flags.document === 'string' ? flags.document : undefined;
-      if ((!ref && !storyboard && !document) || positional.length > 2 || (flags.storyboard !== undefined && !storyboard) || (flags.document !== undefined && !document) || (document && (ref || storyboard)) || (!document && (flags.episode !== undefined || flags.series !== undefined || flags.recording !== undefined))) throw Object.assign(new Error('Usage: produce --document=<ruta.md> [--episode=2] [--series=reflejo] [--references=id,id] [--recording=id] [--id=<slug>] [--budget=<EUR>] [--allow-spend|--offline|--dry-run] [--loudnorm] | produce "<topic>" | --storyboard=<file.json>'), { code: 'CLI_USAGE' });
+      if (flags['storyboard-max-output-tokens'] !== undefined && !document) throw Object.assign(new Error('--storyboard-max-output-tokens requires --document.'), { code: 'CLI_USAGE' });
+      if ((!ref && !storyboard && !document) || positional.length > 2 || (flags.storyboard !== undefined && !storyboard) || (flags.document !== undefined && !document) || (document && (ref || storyboard)) || (flags['accept-editorial-warnings'] !== undefined && flags['accept-editorial-warnings'] !== true) || (flags['editorial-override'] !== undefined && flags['editorial-override'] !== true) || (!document && (flags.episode !== undefined || flags.series !== undefined || flags.recording !== undefined || flags.retention !== undefined || flags['channel-data'] !== undefined || flags['accept-editorial-warnings'] !== undefined || flags['editorial-override'] !== undefined))) throw Object.assign(new Error('Usage: produce --document=<ruta.md> [--episode=2] [--series=reflejo] [--references=id,id] [--recording=id] [--retention=<csv>] [--channel-data=<json>] [--id=<slug>] [--budget=<EUR>] [--allow-spend|--offline|--dry-run] [--loudnorm] [--accept-editorial-warnings] [--editorial-override] | produce "<topic>" | --storyboard=<file.json>'), { code: 'CLI_USAGE' });
       const num = v => (v === undefined ? undefined : Number(v));
       const strFlag = v => (typeof v === 'string' ? v : undefined);
       const only = flags.only === undefined ? undefined : String(flags.only).split(',').map(s => s.trim()).filter(Boolean).map(Number);
       const res = await require('./ai/produce').produce({
-        topic: ref, storyboard, document, episode: num(flags.episode), series: strFlag(flags.series), recording: strFlag(flags.recording), referenceIds: list(flags.references), only, id: strFlag(flags.id), budget: num(flags.budget), seconds: num(flags.seconds), language: strFlag(flags.language), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']), model: strFlag(flags.model),
-        allowSpend: Boolean(flags['allow-spend']), dryRun: Boolean(flags['dry-run']), planOnly: Boolean(flags['plan-only']), offline: Boolean(flags.offline), loudnorm: Boolean(flags.loudnorm), log: m => console.log(m),
+        topic: ref, storyboard, document, episode: num(flags.episode), series: strFlag(flags.series), recording: strFlag(flags.recording), retention: strFlag(flags.retention), channelData: strFlag(flags['channel-data']), referenceIds: list(flags.references), only, id: strFlag(flags.id), budget: num(flags.budget), seconds: num(flags.seconds), language: strFlag(flags.language), tts: strFlag(flags.tts), voice: strFlag(flags.voice), voiceModel: strFlag(flags['voice-model']), model: strFlag(flags.model),
+        storyboardMaxOutputTokens: num(flags['storyboard-max-output-tokens']),
+        allowSpend: Boolean(flags['allow-spend']), acceptEditorialWarnings: Boolean(flags['accept-editorial-warnings']), editorialOverride: Boolean(flags['editorial-override']), declarative: flags.declarative === undefined ? undefined : Boolean(flags.declarative), dryRun: Boolean(flags['dry-run']), planOnly: Boolean(flags['plan-only']), offline: Boolean(flags.offline), loudnorm: Boolean(flags.loudnorm), log: m => console.log(m),
       });
       if (res.status === 'planned') console.log(`\nEditorial plan [${res.id}]: ${res.approvedNarration ? 'approved narration preserved' : 'narration to be drafted'} · ${res.words ?? 'estimated'} words · up to ${res.maximumTextCalls} text calls · estimated €${res.estimateEur?.toFixed(4) ?? 'unknown'}. No provider calls or rendering performed.`);
       else if (res.status === 'needs_revision') console.log(`\nEditorial review needs revision [${res.id}]. Narration: ${res.narration} · Evaluation: ${res.evaluation}. Video was not produced.`);
-      else if (res.status === 'ready') console.log(`\nEditorial planning complete [${res.id}] · ${res.words} words · €${res.costEur?.toFixed(4) ?? '0.0000'} editorial cost.\nEditable storyboard: ${res.storyboard}\nProduce later with: node studio/cli.js produce --storyboard="${res.storyboard}" --id=${res.id} --budget=${num(flags.budget) ?? 1} --allow-spend --loudnorm`);
-      else if (res.dryRun) console.log(`\nDry run: estimated €${res.estimateEur.toFixed(4)} of €${res.budget}. Nothing was billed.`);
+      else if (res.status === 'ready') console.log(`\nEditorial planning complete [${res.id}] · ${res.words} words · €${res.costEur?.toFixed(4) ?? '0.0000'} editorial cost.\nEditable storyboard: ${res.storyboard}\nYouTube package: ${res.youtubePackage}\nProduce later with: node studio/cli.js produce --storyboard="${res.storyboard}" --id=${res.id} --budget=${num(flags.budget) ?? 1} --allow-spend --loudnorm`);
+      else if (res.dryRun) console.log(`\nDry run: estimated €${res.estimateEur?.toFixed(4) ?? 'unknown'} of €${res.budget}. Nothing was billed.`);
       else if (res.catalogHash) console.log(`\nVideo: ${res.output}\n${res.backend} · €${res.costEur.toFixed(4)} · ${res.sceneFile}`);
       else if (res.only) console.log(`\nTest illustrations for beats ${res.only.join(', ')} ready in .studio/ai/${res.id}/ (€${res.costEur.toFixed(4)} spent). Review them, then run again without --only.`);
-      else if (res.planOnly) console.log(`\nPlan and illustrations ready (€${res.costEur.toFixed(4)} spent): ${res.projectFile}\nContinue with: node studio/cli.js run ${res.id} --allow-spend`);
+      else if (res.planOnly) console.log(`\nPlan and illustrations ready (€${res.costEur.toFixed(4)} spent): ${res.projectFile}\n${res.animated ? `Continue with the same produce command without --plan-only (it also generates the ${res.animated} animated clip(s)).` : `Continue with: node studio/cli.js run ${res.id} --allow-spend`}`);
       else console.log(`\nVideo: ${res.output}\n${res.verification.duration.toFixed(1)} s · ${res.verification.width}x${res.verification.height} · total cost €${res.costEur.toFixed(4)} · report: output/${res.id}/produccion.json`);
       return;
     }

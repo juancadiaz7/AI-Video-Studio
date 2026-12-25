@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "workflowVersion": "narration-review-storyboard-v1",
+  "createdAt": "2026-12-16T23:26:50.890Z",
+  "updatedAt": "2026-12-16T23:26:58.832Z",
+  "input": {
+    "idea": "¿Qué pasaría si hackearan todos los semáforos de Madrid?",
+    "seconds": 75,
+    "language": "es-ES",
+    "genre": "explainer",
+    "model": "gpt-6-luna",
+    "referenceIds": [
+      "el-puente-de-papel",
+      "plotrush-approved-v1",
+      "la-vida-recordada-v2",
+      "la-vida-recordada"
+    ]
+  },
+  "inputHash": "1d3f9c28c52c62e3ecb439fc2ea888796b564dd3ad5dda9f7c42e3d2f2a8a08b",
+  "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+  "references": [
+    {
+      "id": "el-puente-de-papel",
+      "version": 1,
+      "quality": "approved",
+      "kind": "example",
+      "hash": "5d08638580859fb0a9eb81a9eb2923a3239a2e897ec7c852c7e86d0aa2454427",
+      "review": {
+        "authority": "implementation-fixture",
+        "scope": "synthetic-editorial-example",
+        "note": "Ejemplo original de calibración, revisado para los criterios de esta iteración. No es aprobación del usuario para producir ni una fuente factual."
+      }
+    },
+    {
+      "id": "plotrush-approved-v1",
+      "version": 1,
+      "quality": "approved",
+      "kind": "audiovisual",
+      "hash": "790c67b4538359fac33c4366fbbdcb66fa98d94048d61de5c06bc8987fecf210",
+      "review": {
+        "authority": "user",
+        "scope": "visual-style-only",
+        "permanent": true,
+        "note": "Aprobación visual explícita de editorial-demo-local-1797368905051; no implica aprobación factual de cualquier guion."
+      }
+    },
+    {
+      "id": "la-vida-recordada-v2",
+      "version": 1,
+      "quality": "rejected",
+      "kind": "example",
+      "hash": "9ca3e090d580e6beef9b61126da982c96d6743c48700797237c884c5b03c7e86",
+      "review": {
+        "authority": "user",
+        "scope": "creative-and-audiovisual-rejection",
+        "reviewedAt": "2026-12-15T20:58:17.920Z",
+        "permanent": true,
+        "note": "El usuario rechazó la producción completa por baja calidad creativa y audiovisual; la aprobación semántica previa no basta."
+      }
+    },
+    {
+      "id": "la-vida-recordada",
+      "version": 1,
+      "quality": "rejected",
+      "kind": "example",
+      "hash": "e272e379b565fa2528fbb42996b2f33fe025c06c7f33189c96610f1ed8e45dad",
+      "review": {
+        "authority": "user",
+        "scope": "editorial-benchmark",
+        "note": "El propietario indic? que este guion es una referencia de baja calidad. Se conserva sin modificar el original."
+      }
+    }
+  ],
+  "knowledgeHash": "a02592d77a4e563d3eff28195cbc8899fa10f9d516fc9a194fded2aa79e9d46c",
+  "upstream": {
+    "version": 1,
+    "packages": [
+      {
+        "name": "manimvox",
+        "repository": "https://github.com/LaplacianAI/manimvox",
+        "commit": "7effb3c16bc924d8736538c435597c3dfd165612",
+        "license": "MIT",
+        "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "56fd265bbaeae15e52012a04a24adb05b222d5f88aac7314fc026992ab69e03b",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/LICENSE"
+          },
+          {
+            "path": "skills/manimvox-creative/references/brief.md",
+            "sha256": "6dce2e832041c950ae6095464ff46cb5a7a429975f4076ceb759e61fbe6ff73e",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/brief.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/direction.md",
+            "sha256": "908d3abbc34356c60990dd794b9604620aa75c30dbfed42f21d4232d2ba9f2f3",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/direction.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/facts.md",
+            "sha256": "61b4aec205a809f4d924294de530932c5a55a5caf4a3efe1c387e2a108022a25",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/facts.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/narration.md",
+            "sha256": "43726ec3854c719150556b33cfd3c6d9d49356ce36e15d523b65105b074125f7",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/narration.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/script.md",
+            "sha256": "a26ebbae01c68023df18b7d243e415b8d9293d0486f0878ccca1bfc6122f6cac",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/script.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/story.md",
+            "sha256": "657323437362af6fbac51fa23082bbb65aeeca9602aa7e92f5b3717fa84c6cff",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/story.md"
+          },
+          {
+            "path": "skills/manimvox-creative/references/theming.md",
+            "sha256": "a9639f99fd4a4133634518af3d897ad8247145505ff531fff4d9fe758803df10",
+            "url": "https://github.com/LaplacianAI/manimvox/blob/7effb3c16bc924d8736538c435597c3dfd165612/skills/manimvox-creative/references/theming.md"
+          }
+        ]
+      },
+      {
+        "name": "animation-skills",
+        "repository": "https://github.com/Hmzbo/animation-skills",
+        "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
+        "license": "MIT",
+        "scope": "Documents only; no renderer, installer, Python code or GPL Blender bridge",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/LICENSE"
+          },
+          {
+            "path": "skills/oss/manim/LICENSE",
+            "sha256": "2c9fa172868a0d63eb5c03352a4b8a159515fdf7c8bce8644c8a79d711c56d3a",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/LICENSE"
+          },
+          {
+            "path": "skills/oss/manim/SKILL.md",
+            "sha256": "7c44eb2491156426678551e562d0f275191a7129a70f7621cc5e504009c45410",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/SKILL.md"
+          },
+          {
+            "path": "skills/oss/manim/references/creative-direction.md",
+            "sha256": "ecf58774fd1c40b98601707b66e4c39f4d56b9ef45780db2bbc357d4a28b66ee",
+            "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/references/creative-direction.md"
+          }
+        ]
+      },
+      {
+        "name": "youtube-agent-skill",
+        "repository": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "license": "MIT",
+        "scope": "Exact upstream skills, local Python tools, README and license; tools are not invoked by the production pipeline.",
+        "files": [
+          {
+            "path": "LICENSE",
+            "sha256": "9f65c2af3935669d28c1afb82da45e5da609c590a636c233866a4888e84f91f4",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/LICENSE"
+          },
+          {
+            "path": "README.md",
+            "sha256": "de885791e264139af356cffefa0bea9c92adadda22672ba3c4990e0fc5beeeab",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/README.md"
+          },
+          {
+            "path": "skills/yt-audit/SKILL.md",
+            "sha256": "bc42894a1f5dd65382da74a3733b42ed5a19d6d9cd25ae990a0e84f90e3001e0",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-audit/SKILL.md"
+          },
+          {
+            "path": "skills/yt-chapters/chapters.py",
+            "sha256": "130828a149e48be48f2911f4f9871111a82a7d5331ac69b768a586f4212f739e",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-chapters/chapters.py"
+          },
+          {
+            "path": "skills/yt-chapters/SKILL.md",
+            "sha256": "8ab2b77259229fbc0d1f3b6c8f428972b68457c45d8bdddc37dd317c688b1050",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-chapters/SKILL.md"
+          },
+          {
+            "path": "skills/yt-comment/SKILL.md",
+            "sha256": "9190aac74984eeff800f2bc192c1b0659c98bc7bbae9bb75b08ae91035962b25",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-comment/SKILL.md"
+          },
+          {
+            "path": "skills/yt-edit/deadair.py",
+            "sha256": "e307742fce24c3885e88b2e01cb40138e153660b6039e95062c4f6094c73be24",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-edit/deadair.py"
+          },
+          {
+            "path": "skills/yt-edit/SKILL.md",
+            "sha256": "75b886010faf59b9dcc9efe42e123455c995083dfc2af0d2e0a7c51b0589a383",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-edit/SKILL.md"
+          },
+          {
+            "path": "skills/yt-package/SKILL.md",
+            "sha256": "cdef76c694f3488c1fcd072549570a4f54c4074b8dcecbe23cd316e5b839dea7",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-package/SKILL.md"
+          },
+          {
+            "path": "skills/yt-package/title.py",
+            "sha256": "4e13b5a77c9f9eaa552708de6c5177cf0a09e4af8762bdd06005cc3ba948ff28",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-package/title.py"
+          },
+          {
+            "path": "skills/yt-plan/SKILL.md",
+            "sha256": "93bf601821df40ac799be6cd384d3f41733466c06199841dd6f9708c5cefc0ca",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-plan/SKILL.md"
+          },
+          {
+            "path": "skills/yt-retention/retention.py",
+            "sha256": "2f9ed3744a8e4ad59c7b9043b47967824ba00550a4d96d37cf37bdc586dbd56e",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-retention/retention.py"
+          },
+          {
+            "path": "skills/yt-retention/SKILL.md",
+            "sha256": "92aeaf59e37311b14c5d5b876809c382cd21abb65f3293bc5a772c6eae33d222",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-retention/SKILL.md"
+          },
+          {
+            "path": "skills/yt-script/hooks.json",
+            "sha256": "aaca94a00ab265be1ae922bd5ff4c1fce181336f61a70c3c4c24bdf1ff1df204",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/hooks.json"
+          },
+          {
+            "path": "skills/yt-script/hookscore.py",
+            "sha256": "70e53442f72bf52a1ee5da3dc8d6af8e4618766bbaac40e72e9d0035e9502d93",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/hookscore.py"
+          },
+          {
+            "path": "skills/yt-script/SKILL.md",
+            "sha256": "be590f3e0645708309f8a87782da47cf79d1ff21d02b31275b35ad095eab660f",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/SKILL.md"
+          },
+          {
+            "path": "skills/yt-seo/SKILL.md",
+            "sha256": "8de4b99440accb5f4f514b671dea05d81ce48c377c6b487fa6ffb46a655adfe3",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-seo/SKILL.md"
+          },
+          {
+            "path": "skills/yt-shorts/SKILL.md",
+            "sha256": "9a3fbaff4a86d07921a23f1f96148e0745def4261fdfb49fec2a8fb3424990ec",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-shorts/SKILL.md"
+          },
+          {
+            "path": "skills/yt-viral/SKILL.md",
+            "sha256": "997b048a6a1df2db767139dbc2a6f00e33ddac40f0fc069159f269154d707594",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-viral/SKILL.md"
+          },
+          {
+            "path": "skills/yt-viral/swipe.py",
+            "sha256": "30d14e8eae258c75b4cbae4a02bf1e43fe681f07de666f4ddeba8c22decd5221",
+            "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-viral/swipe.py"
+          }
+        ]
+      }
+    ]
+  },
+  "promptVersions": {
+    "narration": "narration-first-v2",
+    "evaluation": "narrative-review-v3",
+    "storyboard": "minimal-cartoon-storyboard-v2"
+  },
+  "promptHash": "6b2ce75a44816073aa43b44331bb2394235b4ea373169ef0426dd1f0b204afce",
+  "stages": [
+    {
+      "stage": "narration",
+      "prompt": {
+        "version": "narration-first-v2",
+        "requestHash": "0986a9788c6f29a31c53130261338d92b37a5a4d63d6d5585dfa26bf9c5025a1",
+        "systemHash": "c43842066b75e82b799f338b880250b9c5bda6c9622e3e2bc7827486ff8e0dde"
+      },
+      "inputHash": "83f32a28c3d97e0e9ee4a09c081fc6f8690e953d9b4d3b62e1540d2a1b388134",
+      "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+      "at": "2026-12-16T23:26:50.895Z",
+      "status": "succeeded",
+      "outputHash": "3c9137a4eda613e79fc3e5714b1a74c46b0af7862b3adba1d8668a5e5b829df8",
+      "model": "gpt-6-luna",
+      "cached": false,
+      "tokens": {
+        "tokensIn": 1650,
+        "tokensOut": 909,
+        "cachedIn": 0,
+        "reasoningOut": 237
+      },
+      "costEur": 0.0006195,
+      "runId": "script-2026-12-16T23-26-50-901Z-274762"
+    }
+  ],
+  "status": "needs_revision",
+  "evaluationHash": "bd456b96a654d93395330badd890c58064e8a0ee4784e9197372cee79f2d2ab3"
+}

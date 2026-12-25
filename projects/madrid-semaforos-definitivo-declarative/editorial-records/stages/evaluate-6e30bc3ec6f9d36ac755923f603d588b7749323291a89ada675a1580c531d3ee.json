@@ -1,0 +1,86 @@
+{
+  "data": {
+    "verdict": "revise",
+    "summary": "La narración plantea una pregunta clara y acaba distinguiendo con acierto la posibilidad técnica de la vulnerabilidad concreta de Madrid. Sin embargo, el precedente de 2006 no demuestra por sí solo la posibilidad de un ataque equivalente en la actualidad, y varias afirmaciones factuales importantes están expresamente pendientes de verificación. Además, el gancho y la progresión son claros, pero el tramo de consecuencias acumula impactos hipotéticos sin desarrollar el mecanismo que los conectaría con el precedente.",
+    "scores": {
+      "hook": 4,
+      "causality": 3,
+      "fluency": 4,
+      "payoff": 4,
+      "factualCare": 2,
+      "visualPotential": 4,
+      "originality": 3,
+      "entertainment": 3,
+      "curiosity": 4,
+      "pacing": 3,
+      "clarity": 4,
+      "endingQuality": 4
+    },
+    "strengths": [
+      "La pregunta inicial establece rápidamente el tema y la condición central: una alteración sin cortar la electricidad.",
+      "La secuencia entre escala del sistema, posibles defensas y precedente histórico hace avanzar la explicación sin afirmar que Madrid sea vulnerable.",
+      "El desenlace responde de forma prudente a la pregunta de probabilidad y separa lo demostrado de lo desconocido.",
+      "El guion ofrece imágenes concretas y comprensibles: cruces, reguladores, mapas y circulación afectada."
+    ],
+    "issues": [
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+        "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación.",
+        "suggestion": "Aportar una fuente verificable para la fecha y el alcance descrito, o matizar la frase hasta que esos detalles estén confirmados."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+        "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada.",
+        "suggestion": "Verificar la cifra y precisar qué significa «centralizados» en este contexto antes de usarla como base del argumento."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "blocking",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas.",
+        "suggestion": "Verificar los detalles con una fuente fiable; si no se confirman, retirar o matizar el ejemplo."
+      },
+      {
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+        "reason": "El caso apoya que hubo una alteración de tráfico en otro lugar, pero no explica qué demuestra sobre los sistemas actuales ni permite inferir el alcance posible en Madrid. El salto queda especialmente abierto después de la pregunta sobre controlar todos los cruces.",
+        "suggestion": "Aclarar el alcance exacto del precedente y qué conclusión limitada permite extraer, sin equipararlo a la arquitectura o vulnerabilidad de Madrid."
+      },
+      {
+        "criterion": "causality",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La enumeración describe consecuencias graves, pero no explica cómo un ataque podría producir cada una ni qué parte es una posibilidad especulativa. El condicional ayuda, aunque no sustituye esa distinción.",
+        "suggestion": "Delimitar estas consecuencias como escenarios hipotéticos y enlazarlas con el efecto concreto que se está planteando, evitando una lista que parezca una predicción."
+      },
+      {
+        "criterion": "factualCare",
+        "severity": "warning",
+        "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada.",
+        "suggestion": "Verificar esa relación o explicitar que la continuidad del Metro es una posibilidad hipotética, no una conclusión establecida."
+      },
+      {
+        "criterion": "originality",
+        "severity": "warning",
+        "quote": "¿Un hacker podría paralizar Madrid?",
+        "reason": "Es un gancho directo y pertinente, pero la oposición entre hacker y ciudad paralizada es familiar. La especificidad distintiva —qué puede y qué no puede concluirse de los casos citados— aparece más tarde.",
+        "suggestion": "Hacer que la tensión distintiva entre escala del sistema y límites de lo que se sabe quede más presente desde el arranque, sin prometer una vulnerabilidad no demostrada."
+      },
+      {
+        "criterion": "entertainment",
+        "severity": "warning",
+        "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "reason": "La lista eleva la gravedad, pero ofrece impactos consecutivos sin una acción o consecuencia concreta que permita seguir cómo se desarrolla el escenario.",
+        "suggestion": "Priorizar una consecuencia ilustrativa y mostrar su relación con la interrupción hipotética, en vez de acumular cuatro efectos."
+      }
+    ]
+  },
+  "outputHash": "0d6143869dd53af086bdd2ef045e3182f95a0bbacdcadc898664ebd8762fb076",
+  "promptHash": "87bf1ae22d356cf41f2de91c5e8030ae3a271254c99c16e987ba5fc39dfc4c4a"
+}

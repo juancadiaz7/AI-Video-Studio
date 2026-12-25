@@ -1,0 +1,114 @@
+{
+  "inputHash": "11c507db740d0cb5da05e3c3f2be90ca4670185ebd048b27d595692de6fff5ab",
+  "catalogHash": "9b457c967a30e1926e231781064fd3b7c9da5eb69b8d60efb8e98212c2ea900c",
+  "initialIssues": [],
+  "timingIssuesBeforeFit": [],
+  "errors": [],
+  "warnings": [],
+  "changes": [],
+  "simulations": [
+    {
+      "pace": 0.4,
+      "seconds": 69.6,
+      "actions": 23,
+      "shots": 20,
+      "layers": 48,
+      "captionEvents": 171,
+      "files": "pending inventory"
+    },
+    {
+      "pace": 0.25,
+      "seconds": 44,
+      "actions": 23,
+      "shots": 20,
+      "layers": 48,
+      "captionEvents": 171,
+      "files": "pending inventory"
+    },
+    {
+      "pace": 0.55,
+      "seconds": 95.23333333333333,
+      "actions": 23,
+      "shots": 20,
+      "layers": 48,
+      "captionEvents": 171,
+      "files": "pending inventory"
+    }
+  ],
+  "reflections": [],
+  "valid": true,
+  "storyboardHash": "11c507db740d0cb5da05e3c3f2be90ca4670185ebd048b27d595692de6fff5ab",
+  "directionHash": "126b77a73b26dba4118c19a9e3275aab88343bda2e2233f3a51951726b1b2107",
+  "resourceResolution": [
+    {
+      "code": "RESOURCE_KIND_ADAPTED",
+      "from": "mapa-madrid",
+      "to": "mapa-madrid-scene",
+      "kind": "environments",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_KIND_ADAPTED",
+      "from": "mapa-los-angeles",
+      "to": "mapa-los-angeles-scene",
+      "kind": "environments",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "ambulancia",
+      "to": "ambulancia",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "autobus",
+      "to": "autobus",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "silbato",
+      "to": "silbato",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "OBJECT_ACTION_FALLBACK",
+      "scene": "consecuencias",
+      "target": "autobus",
+      "from": "stand",
+      "to": "pulse"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "tren-metro",
+      "to": "tren-metro",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "interrogante",
+      "to": "interrogante",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "RESOURCE_GENERATED",
+      "from": "calculadora",
+      "to": "calculadora",
+      "kind": "objects",
+      "format": "svg"
+    },
+    {
+      "code": "OBJECT_ACTION_FALLBACK",
+      "scene": "cierre-y-pregunta",
+      "target": "mapa-madrid",
+      "from": "think",
+      "to": "pulse"
+    }
+  ]
+}

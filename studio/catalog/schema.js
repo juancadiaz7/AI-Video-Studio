@@ -52,7 +52,12 @@ function createSchemas(catalogData) {
     captionSize: num(.055, .085), shade: num(0, .55), tail: num(.12, 3),
     pauses: array(object({ beforeWord: word, seconds: num(.1, 3) }), 12), reprise: array(object({ clip: id, word }), 2),
   }, ['captionSize', 'shade', 'tail', 'pauses']));
-  return { STORY_SCHEMA: story, STORY_SCHEMA_V2: storyV2, compiled: ajv.compile(story), compiledV2: ajv.compile(storyV2) };
+  // Local direction may lock an anticipation to an earlier spoken word.
+  // Keep the provider's strict schema and existing request hashes unchanged.
+  const localV2=structuredClone(storyV2);
+  const replay=localV2.properties.scenes.items.properties.staging.properties.inserts.items.properties.replay;
+  replay.items={oneOf:[replay.items,object({action:id,leadWord:word})]};
+  return { STORY_SCHEMA: story, STORY_SCHEMA_V2: storyV2, compiled: ajv.compile(story), compiledV2: ajv.compile(localV2) };
 }
 
 function schemasFor(catalog = loadCatalog()) {

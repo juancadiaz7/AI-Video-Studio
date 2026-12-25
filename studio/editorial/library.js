@@ -24,9 +24,12 @@ function loadLibrary({ root = LIBRARY_ROOT, referenceIds, excludeId } = {}) {
   if (!Array.isArray(ids) || ids.length > 6 || new Set(ids).size !== ids.length || ids.some(id => !entries.some(e => e.id === id))) throw new StudioError('EDITORIAL_REFERENCE_INVALID', 'Select up to six existing, distinct reference identifiers.');
   const selected = entries.filter(e => ids.includes(e.id) && e.id !== excludeId);
   const skills = {};
-  for (const name of ['narrative', 'art-direction', 'editorial-review']) skills[name] = fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
-  const version = hashValue({ provenance, skills });
-  return { entries, selected, skills, provenance, version, fingerprint: hashValue({ version, references: selected.map(e => ({ id: e.id, hash: e.hash })) }) };
+  for (const name of ['narrative', 'art-direction', 'editorial-review', 'youtube-intelligence']) skills[name] = fs.readFileSync(path.join(root, 'skills', name, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
+  const youtubeSkills = Object.fromEntries(['yt-audit', 'yt-chapters', 'yt-comment', 'yt-edit', 'yt-package', 'yt-plan', 'yt-retention', 'yt-script', 'yt-seo', 'yt-shorts', 'yt-viral'].map(name => [
+    name, fs.readFileSync(path.join(root, 'vendor', 'youtube-agent-skill', 'skills', name, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n'),
+  ]));
+  const version = hashValue({ provenance, skills, youtubeSkills });
+  return { entries, selected, skills, youtubeSkills, provenance, version, fingerprint: hashValue({ version, references: selected.map(e => ({ id: e.id, hash: e.hash })) }) };
 }
 function referenceContext(library, { blind = false, document } = {}) {
   return library.selected.filter(e => !blind || e.document?.narration !== document?.narration).map(e => e.kind === 'audiovisual'

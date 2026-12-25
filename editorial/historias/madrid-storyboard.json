@@ -1,0 +1,593 @@
+{
+  "title": "Madrid paralizado: ¿podría un hacker provocar el caos?",
+  "musicMood": "mystery",
+  "style": {
+    "look": "Cartoon 2D editorial de divulgación tecnológica, contornos negros limpios, geometría expresiva, sombras suaves, Madrid reconocible de forma estilizada, escenarios urbanos detallados, sin brillos amarillos ni horror, composición vertical 9:16 con zona inferior libre para subtítulos, sin textos salvo fechas indispensables, sin logotipos ni interfaces técnicas reales. Mantener paleta y proporciones coherentes.",
+    "palette": [
+      "#17233B",
+      "#E7E1D5",
+      "#547C9B",
+      "#D84B4B",
+      "#55A878"
+    ]
+  },
+  "entities": [],
+  "beats": [
+    {
+      "narration": "¿Un hacker podría paralizar Madrid?",
+      "seconds": 2.3,
+      "shotType": "aerial",
+      "visual": "Vista aérea nocturna de Madrid con avenidas iluminadas y un semáforo destacado en primer plano. Una silueta abstracta de ordenador sugiere la pregunta, sin mostrar accesos reales.",
+      "elements": [
+        "Madrid",
+        "semáforo",
+        "ordenador"
+      ],
+      "emotion": "tensión informativa",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "El 28 de abril de 2025,",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "Calendario de pared abierto en abril de 2025 con el día 28 destacado junto a una ventana madrileña.",
+      "elements": [
+        "calendario",
+        "ventana",
+        "ciudad"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Madrid sufrió algo que muchos consideraban impensable:",
+      "seconds": 3.1,
+      "shotType": "wide",
+      "visual": "Panorámica diurna de Madrid con comercios sin iluminación y personas sorprendidas en las aceras, ilustración del apagón histórico.",
+      "elements": [
+        "edificios",
+        "peatones",
+        "comercios"
+      ],
+      "emotion": "tensión informativa",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "un apagón dejó sus semáforos fuera de servicio",
+      "seconds": 3.5,
+      "shotType": "close-up",
+      "visual": "Semáforo con las tres luces apagadas sobre una avenida madrileña, conductores deteniéndose con incertidumbre al fondo.",
+      "elements": [
+        "semáforo apagado",
+        "avenida",
+        "coches"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "y colapsó la circulación.",
+      "seconds": 1.9,
+      "shotType": "top-down",
+      "visual": "Cruce urbano cenital repleto de vehículos detenidos en varias direcciones, carriles bloqueados y peatones esperando en las esquinas.",
+      "elements": [
+        "cruce",
+        "coches",
+        "peatones"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Pero ¿podría un hacker provocar algo parecido",
+      "seconds": 3.1,
+      "shotType": "diagram",
+      "visual": "Composición conceptual dividida entre un ordenador abstracto y una calle con semáforos, unidos por una línea discontinua con interrogación. No mostrar interfaces técnicas reales.",
+      "elements": [
+        "ordenador",
+        "semáforos",
+        "interrogación"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "sin cortar la electricidad?",
+      "seconds": 1.9,
+      "shotType": "medium",
+      "visual": "Farolas y escaparates encendidos en una calle mientras un semáforo presenta un estado incierto, representación hipotética sin apagón.",
+      "elements": [
+        "farolas encendidas",
+        "escaparates",
+        "semáforo"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Madrid disponía en 2024 de casi tres mil",
+      "seconds": 3.5,
+      "shotType": "diagram",
+      "visual": "Mapa esquemático de Madrid con red de calles estilizadas y numerosos puntos luminosos; cifra aproximada representada mediante grupos de puntos, no mapa de instalaciones reales.",
+      "elements": [
+        "mapa esquemático",
+        "red de calles",
+        "puntos"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "cruces semaforizados centralizados.",
+      "seconds": 1.5,
+      "shotType": "wide",
+      "visual": "Sala de control de tráfico ficticia con varias pantallas de cruces y operadores, composición ilustrativa sin detalles de sistemas reales.",
+      "elements": [
+        "pantallas",
+        "operadores",
+        "cruces"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "¿Significa eso que un atacante podría controlarlos todos?",
+      "seconds": 3.5,
+      "shotType": "diagram",
+      "visual": "Diagrama conceptual de un ordenador frente a múltiples semáforos separados por barreras visuales e interrogaciones, sin diagramas técnicos operativos.",
+      "elements": [
+        "ordenador",
+        "semáforos",
+        "barreras"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "No necesariamente. Los reguladores pueden funcionar de manera autónoma",
+      "seconds": 3.9,
+      "shotType": "medium",
+      "visual": "Ilustración conceptual de un regulador genérico junto a un cruce funcionando localmente, separado visualmente de una nube de control central.",
+      "elements": [
+        "regulador genérico",
+        "cruce",
+        "nube"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "e incorporar mecanismos de seguridad que impiden señales incompatibles.",
+      "seconds": 3.9,
+      "shotType": "diagram",
+      "visual": "Diagrama simple de dos direcciones de tráfico con un semáforo verde y otro rojo, escudo visual que simboliza mecanismos de seguridad.",
+      "elements": [
+        "semáforo verde",
+        "semáforo rojo",
+        "escudo"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Pero la amenaza es real. En 2006,",
+      "seconds": 3.1,
+      "shotType": "wide",
+      "visual": "Calendario con el año 2006 junto a una panorámica reconocible pero estilizada de Los Ángeles, con calles y palmeras.",
+      "elements": [
+        "calendario",
+        "palmeras",
+        "ciudad"
+      ],
+      "emotion": "tensión informativa",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal,",
+      "seconds": 4.7,
+      "shotType": "over-the-shoulder",
+      "visual": "Recreación genérica de dos ingenieros adultos frente a ordenadores en una oficina de 2006, pantallas abstractas sin comandos ni detalles del ataque.",
+      "elements": [
+        "dos ingenieros",
+        "ordenadores",
+        "oficina"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "afectando a cuatro intersecciones y provocando importantes atascos.",
+      "seconds": 3.5,
+      "shotType": "top-down",
+      "visual": "Cuatro viñetas de intersecciones urbanas con largas filas de coches detenidos, representación esquemática del incidente histórico de Los Ángeles.",
+      "elements": [
+        "cuatro cruces",
+        "coches",
+        "colas"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Un ataque generalizado en Madrid podría retrasar ambulancias,",
+      "seconds": 3.5,
+      "shotType": "low-angle",
+      "visual": "Ambulancia con luces azules atrapada entre coches inmóviles en una avenida madrileña, recreación hipotética con ambiente de urgencia.",
+      "elements": [
+        "ambulancia",
+        "coches",
+        "avenida"
+      ],
+      "emotion": "tensión informativa",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "paralizar autobuses, aumentar los accidentes y obligar a",
+      "seconds": 3.5,
+      "shotType": "wide",
+      "visual": "Autobús urbano detenido junto a un cruce con dos coches tras una colisión leve, sin heridas ni imágenes gráficas.",
+      "elements": [
+        "autobús",
+        "coches",
+        "cruce"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "regular manualmente la circulación.",
+      "seconds": 1.9,
+      "shotType": "medium",
+      "visual": "Agente de tráfico con chaleco reflectante dirige con los brazos a vehículos que avanzan por turnos en una intersección.",
+      "elements": [
+        "agente",
+        "vehículos",
+        "intersección"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "A diferencia del apagón, el Metro podría seguir funcionando.",
+      "seconds": 3.9,
+      "shotType": "diagram",
+      "visual": "Corte transversal ilustrado de una calle congestionada sobre un túnel independiente con un tren de Metro circulando, posibilidad hipotética.",
+      "elements": [
+        "calle",
+        "tren",
+        "túnel"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "¿Qué probabilidad existe de que ocurra?",
+      "seconds": 2.7,
+      "shotType": "detail",
+      "visual": "Primer plano de una hoja de análisis de riesgo con un gran signo de interrogación, sin porcentajes inventados.",
+      "elements": [
+        "hoja de análisis",
+        "interrogación",
+        "bolígrafo"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "No hay datos públicos suficientes para calcularla.",
+      "seconds": 3.1,
+      "shotType": "top-down",
+      "visual": "Mesa de investigación con documentos públicos incompletos y un gráfico sin valores, transmitiendo la falta de evidencia cuantitativa.",
+      "elements": [
+        "documentos",
+        "gráfico vacío",
+        "mesa"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "La posibilidad técnica está demostrada. La vulnerabilidad concreta de Madrid, no.",
+      "seconds": 4.7,
+      "shotType": "diagram",
+      "visual": "Dos viñetas contrastadas: incidente histórico de tráfico representado con coches detenidos y Madrid con un signo de interrogación, sin declarar vulnerabilidades reales.",
+      "elements": [
+        "tráfico histórico",
+        "Madrid",
+        "interrogación"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "¿Crees que nuestras ciudades están preparadas para un ciberataque?",
+      "seconds": 3.9,
+      "shotType": "aerial",
+      "visual": "Panorámica al anochecer de una ciudad moderna con transporte, semáforos e infraestructura urbana; una interrogación visual invita a reflexionar.",
+      "elements": [
+        "ciudad",
+        "transporte",
+        "semáforos"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": []
+      }
+    },
+    {
+      "narration": "Te leo en los comentarios.",
+      "seconds": 2.3,
+      "shotType": "close-up",
+      "visual": "Primer plano de un teléfono mostrando burbujas de conversación genéricas con una ciudad ilustrada al fondo, sin texto ni logotipos.",
+      "elements": [
+        "teléfono",
+        "burbujas de conversación",
+        "ciudad"
+      ],
+      "emotion": "claridad documental",
+      "entities": [],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.44,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "falling",
+        "pause": "none",
+        "emphasis": []
+      }
+    }
+  ]
+}

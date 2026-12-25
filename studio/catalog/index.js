@@ -11,8 +11,13 @@ function validateGenerated(kind, id, item) {
   if (!item || typeof item !== 'object' || Array.isArray(item)) invalid();
   if (kind === 'characters' && (item.rig !== 'schu-minimal-v1' || !HEX.test(item.shirt ?? '') || !HEX.test(item.skin ?? '') || !Number.isInteger(item.height) || item.height < 40 || item.height > 800)) invalid();
   if (kind === 'outfits' && (Object.keys(item).some(k => !['shirt', 'pants', 'accessories', 'trim'].includes(k)) || ['shirt', 'pants', 'trim'].some(k => item[k] !== undefined && !HEX.test(item[k])) || !Array.isArray(item.accessories))) invalid();
-  if (kind === 'objects' && (item.file !== `assets/${id}.svg` || !Number.isInteger(item.height) || item.height < 40 || item.height > 800 || typeof item.base !== 'number' || item.base < 0 || item.base > 1 || typeof item.set !== 'boolean')) invalid();
-  if (kind === 'environments' && item.file !== `assets/${id}.svg`) invalid();
+  const fileValid = ['svg', 'png'].some(ext => item.file === `assets/${id}.${ext}`);
+  if (kind === 'objects' && (!fileValid || !Number.isInteger(item.height) || item.height < 40 || item.height > 800 || typeof item.base !== 'number' || item.base < 0 || item.base > 1 || typeof item.set !== 'boolean')) invalid();
+  if (kind === 'environments' && !fileValid) invalid();
+  if (item.file?.endsWith('.png')) {
+    if (!Number.isFinite(item.widthRatio) || item.widthRatio < 0.1 || item.widthRatio > 10) invalid();
+    if (kind === 'objects' && (!item.anchor || !Number.isFinite(item.anchor.x) || item.anchor.x < 0 || item.anchor.x > 1 || !Number.isFinite(item.anchor.y) || item.anchor.y < 0 || item.anchor.y > 1)) invalid();
+  }
 }
 function mergeGenerated(data, generated) {
   if (!generated || typeof generated !== 'object' || Array.isArray(generated) || Object.keys(generated).some(k => !['version', ...RESOURCE_KINDS].includes(k))) throw new StudioError('CATALOG_GENERATED_INVALID', 'Generated catalog registry has unsupported properties.');
@@ -35,7 +40,13 @@ function loadCatalog({ root = CATALOG_ROOT, generatedRoot = root === CATALOG_ROO
   for (const [kind, entries] of Object.entries({ objects: data.objects, environments: data.environments })) for (const [id, resource] of Object.entries(entries)) {
     const assetRoot = generatedAssets.has(`${kind}:${id}`) ? generatedRoot : root, file = path.resolve(assetRoot, resource.file);
     if (!file.startsWith(path.resolve(assetRoot) + path.sep) || !fs.existsSync(file)) throw new StudioError('CATALOG_ASSET_MISSING', `Missing local resource ${kind}/${id}.`);
-    if (generatedAssets.has(`${kind}:${id}`) && /<script\b|<foreignObject\b|\bon[a-z]+\s*=|\bhref\s*=|url\s*\(/iu.test(fs.readFileSync(file, 'utf8'))) throw new StudioError('CATALOG_GENERATED_INVALID', `Generated SVG ${kind}/${id} contains unsupported markup.`);
+    if (generatedAssets.has(`${kind}:${id}`) && resource.file.endsWith('.svg') && /<script\b|<foreignObject\b|\bon[a-z]+\s*=|\bhref\s*=|url\s*\(/iu.test(fs.readFileSync(file, 'utf8'))) throw new StudioError('CATALOG_GENERATED_INVALID', `Generated SVG ${kind}/${id} contains unsupported markup.`);
+    if (generatedAssets.has(`${kind}:${id}`) && resource.file.endsWith('.png')) {
+      const bytes = fs.readFileSync(file);
+      if (bytes.length < 24 || !bytes.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])) || bytes.toString('ascii', 12, 16) !== 'IHDR') throw new StudioError('CATALOG_GENERATED_INVALID', `Generated PNG ${kind}/${id} has an invalid header.`);
+      const ratio = bytes.readUInt32BE(16) / bytes.readUInt32BE(20);
+      if (Math.abs(ratio - resource.widthRatio) > 0.001) throw new StudioError('CATALOG_GENERATED_INVALID', `Generated PNG ${kind}/${id} dimensions do not match its catalog metadata.`);
+    }
     assets[`${kind}:${id}`] = { file, hash: sha256File(file) };
   }
   const fingerprint = hashValue({ data, files: Object.fromEntries(Object.entries(assets).map(([id, asset]) => [id, asset.hash])) });

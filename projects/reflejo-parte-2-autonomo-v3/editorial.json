@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "id": "reflejo-parte-2-autonomo-v3",
+  "inputHash": "633d563c922e5cd3dc443d38cb5abe39f1249e6c41ebcd77f4e122e87e5604cd",
+  "document": {
+    "path": "editorial/series/reflejo/historia-v2.md",
+    "hash": "af7069cb3b1c7ea9fd5033b438e1cd3df73ee0a82b447c7a3c3ca2de30edab8b"
+  },
+  "stages": [
+    {
+      "stage": "interpret",
+      "requestHash": "2519de3c26981196bd7062c287f5933a487619c8669e4296883d91a24d15eaa9",
+      "promptHash": "8928ac7fa242b23a4edaafe8a1779129d585c706d24a5962c979bcb395167d34",
+      "at": "2026-12-16T16:56:13.087Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "9e1683323750225c9384ca1e4a94206987006d8363f4c0acf2f6643eedc7bb4b",
+      "model": "gpt-6-luna",
+      "costEur": 0.0004348,
+      "runId": "markdown-produce-2026-12-16T16-56-13-090Z-bfac58"
+    },
+    {
+      "stage": "evaluate",
+      "requestHash": "868b4afd3f554e3f7251682e0abb5b3544ea562c6e0eac5bf0136054991aa11d",
+      "promptHash": "f7051bce8d34638416dfec7819e3c17c289e9d17ebac5d98e43279fab02562fd",
+      "at": "2026-12-16T16:56:18.767Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "12db9ea30dd59f322a1e0075085de7c850234f62607fc11c9929c87d533f4d92",
+      "model": "gpt-6-luna",
+      "costEur": 0.0003801,
+      "runId": "markdown-produce-2026-12-16T16-56-13-090Z-bfac58"
+    },
+    {
+      "stage": "youtube-package",
+      "requestHash": "f2a3eae3016a6e79011c67bf73a03b059a582d97b3d435af26d367822cf17fa2",
+      "promptHash": "733f3815bb250cb95a861f86b7d5293a3275f81f66612bedd3d2dd38acbdfeb5",
+      "at": "2026-12-16T16:56:23.075Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "fc4d04a402903271b2a07abbec765d002c29773a3c3a7716ab5ac473d0bc9e43",
+      "model": "gpt-6-luna",
+      "costEur": 0.00048300000000000003,
+      "runId": "markdown-produce-2026-12-16T16-56-13-090Z-bfac58"
+    },
+    {
+      "stage": "inventory",
+      "requestHash": "731e3785607c28aaa384eebe2e20c81dcb3f848eeae1b59dc159ce20a96586c6",
+      "promptHash": "76bf02393dc9dfcbc4cba024b51c64fdd962cb438b423e56c9bb42ea0fe85523",
+      "at": "2026-12-16T16:56:29.889Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "8503f26a4b4fdccf191f0fa6909cc47c2ec137fd81d6821af47bd0e122992b12",
+      "model": "gpt-6-luna",
+      "costEur": 0.0003443999999999999,
+      "runId": "markdown-produce-2026-12-16T16-56-13-090Z-bfac58"
+    },
+    {
+      "stage": "storyboard",
+      "requestHash": "e1b2c7f6e564701ee0bc3857ef9238f78562d9405ceb9d904a032034c84876f1",
+      "promptHash": "cdd1c9cfc1c2627f6677e00a2ec2de856cb21e345396b15085675e6857adf54f",
+      "at": "2026-12-16T16:56:33.914Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "4de296005d02be0b88cb42fb29000c11864afa0503f9f3b4ce5a85d7c50849d2",
+      "model": "gpt-6-luna",
+      "costEur": 0.0025521999999999993,
+      "runId": "markdown-produce-2026-12-16T16-56-13-090Z-bfac58"
+    },
+    {
+      "stage": "storyboard-repair",
+      "requestHash": "9a40c022cb7364ef86e67f3ea0eacbab04f2e644178fb21cbebe4363ec14a9fc",
+      "promptHash": "41f6234c2b43420637e453b4a52666266cb791eaa967a290c34df7da84bca9ad",
+      "at": "2026-12-16T16:56:58.195Z",
+      "status": "failed",
+      "errorCode": "OPENAI_BAD_RESPONSE",
+      "message": "The model did not return valid JSON.",
+      "costEur": 0.0016474000000000003
+    },
+    {
+      "stage": "storyboard-repair",
+      "requestHash": "9a40c022cb7364ef86e67f3ea0eacbab04f2e644178fb21cbebe4363ec14a9fc",
+      "promptHash": "41f6234c2b43420637e453b4a52666266cb791eaa967a290c34df7da84bca9ad",
+      "at": "2026-12-16T17:01:18.384Z",
+      "status": "failed",
+      "errorCode": "OPENAI_BAD_RESPONSE",
+      "message": "The model did not return valid JSON.",
+      "costEur": 0.00129001
+    },
+    {
+      "stage": "storyboard-repair",
+      "requestHash": "b008d8a9fb4dd8105c9410f2ff3a9139c712f1f1042e21f7c7f9fa1c90dcfb59",
+      "promptHash": "41f6234c2b43420637e453b4a52666266cb791eaa967a290c34df7da84bca9ad",
+      "model": "gpt-6-luna",
+      "maxOutputTokens": 16000,
+      "at": "2026-12-16T21:40:39.383Z",
+      "status": "succeeded",
+      "cached": false,
+      "outputHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd",
+      "costEur": 0.0041749,
+      "runId": "markdown-produce-2026-12-16T21-40-39-387Z-8f434e",
+      "responseDetails": {
+        "responseId": "resp_0d4063f6c550b0ca016b230559720c87d29731428ca15f34a0",
+        "status": "completed",
+        "incompleteDetails": null,
+        "maxOutputTokens": 16000
+      }
+    }
+  ],
+  "status": "produced",
+  "updatedAt": "2026-12-16T22:13:43.941Z",
+  "narrationSourceHash": "633d563c922e5cd3dc443d38cb5abe39f1249e6c41ebcd77f4e122e87e5604cd",
+  "narrationArtifactHash": "9e1683323750225c9384ca1e4a94206987006d8363f4c0acf2f6643eedc7bb4b",
+  "narrationHash": "f4446902b7a1f32ff23b5e0b703bc3896256d7508b75e6489ffccb4df2288d3e",
+  "evaluationHash": "607e5e58a64713ffa18bf50260939b4a429e7835efec6b9bcf41b090dfd8d37c",
+  "editorialAuthorization": {
+    "flag": "--accept-editorial-warnings",
+    "status": "accepted",
+    "authorizedAt": "2026-12-16T21:40:38.982Z",
+    "narrationHash": "f4446902b7a1f32ff23b5e0b703bc3896256d7508b75e6489ffccb4df2288d3e",
+    "acceptedWarnings": [
+      {
+        "source": "semantic_score",
+        "criterion": "originality",
+        "score": 3,
+        "threshold": 4
+      },
+      {
+        "source": "local_warning",
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "El reflejo no busca limitarse a copiar a Alex: está aprendiendo a ocupar su lugar, y empieza a tomar la iniciativa cuando levanta la mano antes que él."
+      }
+    ],
+    "supersededFindings": []
+  },
+  "youtubeHash": "38c563c94668b7172a7d6728196566726b26dbfaf616440c21811eeba09dd493",
+  "preflightHash": "337fa001966fcd9e778e42a0dcdf18e8c7608c472570d8cf2c870159d3a315be",
+  "storyboardHash": "959393f5fadb00751bcc1b1525deaad2c0422db0ef07273e8cb69294796367a1",
+  "localDirection": {
+    "baseHash": "05e8870603c2a55297689119dcb11721885dd9e172d0e5f02a106d8f6a8cab48",
+    "stageHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd",
+    "storyboardHash": "959393f5fadb00751bcc1b1525deaad2c0422db0ef07273e8cb69294796367a1"
+  },
+  "production": {
+    "id": "reflejo-parte-2-autonomo-v3",
+    "backend": "layers",
+    "output": "output/reflejo-parte-2-autonomo-v3/reflejo-parte-2-autonomo-v3.mp4",
+    "projectFile": "projects/reflejo-parte-2-autonomo-v3/project.json",
+    "sceneFile": ".studio/work/reflejo-parte-2-autonomo-v3/catalog-scene.json",
+    "runId": "2026-12-16T22-12-26-789Z-0c3124",
+    "costEur": 0.0478,
+    "recording": null,
+    "scenes": 5,
+    "actions": 26,
+    "steps": [
+      {
+        "id": "tts.synthesize",
+        "status": "ran",
+        "durationMs": 9798,
+        "attempts": 1
+      },
+      {
+        "id": "narration.sync",
+        "status": "ran",
+        "durationMs": 876,
+        "attempts": 1
+      },
+      {
+        "id": "captions.build",
+        "status": "ran",
+        "durationMs": 27,
+        "attempts": 1
+      },
+      {
+        "id": "audio.mix",
+        "status": "ran",
+        "durationMs": 7070,
+        "attempts": 1
+      },
+      {
+        "id": "catalog.render",
+        "status": "ran",
+        "durationMs": 47856,
+        "attempts": 1
+      },
+      {
+        "id": "video.mux",
+        "status": "ran",
+        "durationMs": 3466,
+        "attempts": 1
+      },
+      {
+        "id": "quality.verify",
+        "status": "ran",
+        "durationMs": 2860,
+        "attempts": 1
+      }
+    ],
+    "catalogHash": "e1e2aef55eadb406be2549ca2af9813f4ac809473a05df673c22bd6d39e75011"
+  }
+}

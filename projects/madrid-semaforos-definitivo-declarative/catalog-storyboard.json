@@ -1,0 +1,1211 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "madrid-semaforos-definitivo-declarative",
+  "title": "Madrid paralizado",
+  "language": "es-ES",
+  "narration": "¿Un hacker podría paralizar Madrid? El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación. Pero ¿podría un hacker provocar algo parecido sin cortar la electricidad? Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados. ¿Significa eso que un atacante podría controlarlos todos? No necesariamente. Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles. Pero la amenaza es real. En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos. Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación. A diferencia del apagón, el Metro podría seguir funcionando. ¿Qué probabilidad existe de que ocurra? No hay datos públicos suficientes para calcularla. La posibilidad técnica está demostrada. La vulnerabilidad concreta de Madrid, no. ¿Crees que nuestras ciudades están preparadas para un ciberataque? Te leo en los comentarios.",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "gancho-apagon",
+      "environment": "cruce-cenital",
+      "fromWord": 0,
+      "toWord": 30,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "semaforos",
+          "resource": "semaforos",
+          "x": 0.44,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "coches",
+          "resource": "coches",
+          "x": 0.8400000000000001,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 0,
+          "toWord": 5,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Plantear la pregunta mientras dos semáforos muestran verde y dos coches se acercan; congelar la acción antes de que se toquen."
+        },
+        {
+          "id": "sh1",
+          "fromWord": 5,
+          "toWord": 18,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "semaforos"
+          ],
+          "purpose": "Mostrar la fecha y revelar una calle madrileña con semáforos apagados."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 18,
+          "toWord": 30,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "coches"
+          ],
+          "purpose": "Amontonar coches ante el cruce mientras un agente de tráfico intenta ordenar la circulación."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Plantear la pregunta mientras dos semáforos muestran verde y dos coches se acercan; congelar la acción antes de que se toquen.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 5
+          }
+        },
+        {
+          "id": "a1",
+          "target": "semaforos",
+          "action": "reveal",
+          "when": {
+            "word": 5,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Mostrar la fecha y revelar una calle madrileña con semáforos apagados.",
+          "illustrates": {
+            "fromWord": 5,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "a2",
+          "target": "coches",
+          "action": "move",
+          "when": {
+            "word": 18,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "x": 0.88,
+            "y": 0.60703125
+          },
+          "purpose": "illustrate",
+          "intent": "Amontonar coches ante el cruce mientras un agente de tráfico intenta ordenar la circulación.",
+          "illustrates": {
+            "fromWord": 18,
+            "toWord": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "pregunta-y-escala",
+      "environment": "mapa-madrid-scene",
+      "fromWord": 30,
+      "toWord": 60,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "portatil",
+          "resource": "portatil",
+          "x": 0.44,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "enchufe",
+          "resource": "enchufe",
+          "x": 0.5733333333333334,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "mapa-madrid",
+          "resource": "mapa-madrid",
+          "x": 0.7066666666666667,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "puntos-cruces",
+          "resource": "puntos-cruces",
+          "x": 0.8400000000000001,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 30,
+          "toWord": 41,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Contraponer el portátil a un enchufe desconectado y tachado; dejar claro visualmente que la pregunta es hipotética."
+        },
+        {
+          "id": "sh1",
+          "fromWord": 41,
+          "toWord": 52,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "puntos-cruces"
+          ],
+          "purpose": "Hacer aparecer oleadas de puntos sobre el mapa y rematar con un contador cercano a tres mil."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 52,
+          "toWord": 60,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Observar el mapa cubierto de puntos y expresar duda sobre el control total."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Contraponer el portátil a un enchufe desconectado y tachado; dejar claro visualmente que la pregunta es hipotética.",
+          "illustrates": {
+            "fromWord": 30,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "a1",
+          "target": "puntos-cruces",
+          "action": "pulse",
+          "when": {
+            "word": 41,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "scale": 1.08
+          },
+          "purpose": "illustrate",
+          "intent": "Hacer aparecer oleadas de puntos sobre el mapa y rematar con un contador cercano a tres mil.",
+          "illustrates": {
+            "fromWord": 41,
+            "toWord": 52
+          }
+        },
+        {
+          "id": "a2",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 52,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Observar el mapa cubierto de puntos y expresar duda sobre el control total.",
+          "illustrates": {
+            "fromWord": 52,
+            "toWord": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "defensas",
+      "environment": "centro-control",
+      "fromWord": 60,
+      "toWord": 78,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "portatil",
+          "resource": "portatil",
+          "x": 0.44,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "escudo",
+          "resource": "escudo",
+          "x": 0.5733333333333334,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "regulador",
+          "resource": "regulador",
+          "x": 0.7066666666666667,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "semaforo",
+          "resource": "semaforo",
+          "x": 0.8400000000000001,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh1",
+          "fromWord": 60,
+          "toWord": 78,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "regulador"
+          ],
+          "purpose": "Presentar una caja reguladora autónoma; un intento de activar dos verdes queda bloqueado por un escudo y el semáforo pasa a ámbar intermiten"
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "alex",
+          "action": "shrug",
+          "when": {
+            "word": 60,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Marcar una reserva clara antes de explicar las defensas.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 62
+          }
+        },
+        {
+          "id": "a1",
+          "target": "regulador",
+          "action": "reveal",
+          "when": {
+            "word": 62,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Presentar una caja reguladora autónoma; un intento de activar dos verdes queda bloqueado por un escudo y el semáforo pasa a ámbar intermitente.",
+          "illustrates": {
+            "fromWord": 62,
+            "toWord": 76
+          }
+        }
+      ]
+    },
+    {
+      "id": "precedente",
+      "environment": "mapa-los-angeles-scene",
+      "fromWord": 78,
+      "toWord": 104,
+      "actors": [
+        {
+          "id": "sami",
+          "resource": "sami",
+          "x": 0.18,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        },
+        {
+          "id": "nora",
+          "resource": "nora",
+          "x": 0.8200000000000001,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "portatiles",
+          "resource": "portatiles",
+          "x": 0.44,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "mapa-los-angeles",
+          "resource": "mapa-los-angeles",
+          "x": 0.64,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "coches",
+          "resource": "coches",
+          "x": 0.8400000000000001,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 78,
+          "toWord": 83,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "mapa-los-angeles"
+          ],
+          "purpose": "Cambiar a una paleta fría con acentos rojos e introducir el mapa de Los Ángeles."
+        },
+        {
+          "id": "sh1",
+          "fromWord": 83,
+          "toWord": 96,
+          "type": "pair",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "sami"
+          ],
+          "purpose": "Mostrar dos figuras genéricas trabajando con portátiles; no identificarlas como personas reales."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 96,
+          "toWord": 104,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "mapa-los-angeles"
+          ],
+          "purpose": "Resaltar cuatro cruces en el mapa y mostrar el atasco resultante."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "mapa-los-angeles",
+          "action": "reveal",
+          "when": {
+            "word": 78,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Cambiar a una paleta fría con acentos rojos e introducir el mapa de Los Ángeles.",
+          "illustrates": {
+            "fromWord": 78,
+            "toWord": 83
+          }
+        },
+        {
+          "id": "a1",
+          "target": "sami",
+          "action": "point",
+          "when": {
+            "word": 83,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Mostrar dos figuras genéricas trabajando con portátiles; no identificarlas como personas reales.",
+          "illustrates": {
+            "fromWord": 83,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "a2",
+          "target": "mapa-los-angeles",
+          "action": "pulse",
+          "when": {
+            "word": 96,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "scale": 1.08
+          },
+          "purpose": "illustrate",
+          "intent": "Resaltar cuatro cruces en el mapa y mostrar el atasco resultante.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "support-nora",
+          "target": "nora",
+          "action": "walk",
+          "when": {
+            "word": 78,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "x": 0.7400000000000001,
+            "y": 0.65
+          },
+          "purpose": "illustrate",
+          "intent": "Cambiar a una paleta fría con acentos rojos e introducir el mapa de Los Ángeles.",
+          "illustrates": {
+            "fromWord": 78,
+            "toWord": 86
+          }
+        }
+      ]
+    },
+    {
+      "id": "consecuencias",
+      "environment": "cruce-atascado",
+      "fromWord": 104,
+      "toWord": 124,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ambulancia",
+          "resource": "ambulancia",
+          "x": 0.44,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "autobus",
+          "resource": "autobus",
+          "x": 0.5733333333333334,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "coches",
+          "resource": "coches",
+          "x": 0.7066666666666667,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "silbato",
+          "resource": "silbato",
+          "x": 0.8400000000000001,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 104,
+          "toWord": 114,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "ambulancia"
+          ],
+          "purpose": "Mostrar una ambulancia avanzando con dificultad entre coches detenidos; mantener el escenario en condicional, no como hecho ocurrido."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 114,
+          "toWord": 117,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "coches"
+          ],
+          "purpose": "Mostrar dos coches rozándose sin representar daños graves."
+        },
+        {
+          "id": "sh3",
+          "fromWord": 117,
+          "toWord": 124,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Representar a un agente genérico dirigiendo manualmente el cruce con un silbato."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "ambulancia",
+          "action": "move",
+          "when": {
+            "word": 104,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "x": 0.52,
+            "y": 0.615625
+          },
+          "purpose": "illustrate",
+          "intent": "Mostrar una ambulancia avanzando con dificultad entre coches detenidos; mantener el escenario en condicional, no como hecho ocurrido.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 112
+          }
+        },
+        {
+          "id": "a1",
+          "target": "autobus",
+          "action": "pulse",
+          "when": {
+            "word": 112,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "scale": 1.08
+          },
+          "purpose": "illustrate",
+          "intent": "Dejar un autobús urbano detenido en el atasco.",
+          "illustrates": {
+            "fromWord": 112,
+            "toWord": 114
+          }
+        },
+        {
+          "id": "a2",
+          "target": "coches",
+          "action": "move",
+          "when": {
+            "word": 114,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "x": 0.7866666666666666,
+            "y": 0.60703125
+          },
+          "purpose": "illustrate",
+          "intent": "Mostrar dos coches rozándose sin representar daños graves.",
+          "illustrates": {
+            "fromWord": 114,
+            "toWord": 117
+          }
+        },
+        {
+          "id": "a3",
+          "target": "alex",
+          "action": "wave",
+          "when": {
+            "word": 117,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Representar a un agente genérico dirigiendo manualmente el cruce con un silbato.",
+          "illustrates": {
+            "fromWord": 117,
+            "toWord": 124
+          }
+        }
+      ]
+    },
+    {
+      "id": "metro-y-probabilidad",
+      "environment": "calle-y-tunel-metro",
+      "fromWord": 124,
+      "toWord": 146,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ambulancia",
+          "resource": "ambulancia",
+          "x": 0.44,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "coches",
+          "resource": "coches",
+          "x": 0.54,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "tren-metro",
+          "resource": "tren-metro",
+          "x": 0.64,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "interrogante",
+          "resource": "interrogante",
+          "x": 0.74,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "calculadora",
+          "resource": "calculadora",
+          "x": 0.8400000000000001,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 124,
+          "toWord": 133,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "tren-metro"
+          ],
+          "purpose": "Mostrar coches apartándose para abrir un pasillo a la ambulancia y, bajo la calle, un tren de Metro circulando; presentar ambas cosas como p"
+        },
+        {
+          "id": "sh1",
+          "fromWord": 133,
+          "toWord": 139,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Dejar un interrogante sobre la ciudad y expresar incertidumbre."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 139,
+          "toWord": 146,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "calculadora"
+          ],
+          "purpose": "Mostrar una calculadora con un resultado de error, sin añadir cifras ni estimaciones."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "tren-metro",
+          "action": "move",
+          "when": {
+            "word": 124,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "x": 0.72,
+            "y": 0.615625
+          },
+          "purpose": "illustrate",
+          "intent": "Mostrar coches apartándose para abrir un pasillo a la ambulancia y, bajo la calle, un tren de Metro circulando; presentar ambas cosas como posibilidad.",
+          "illustrates": {
+            "fromWord": 124,
+            "toWord": 133
+          }
+        },
+        {
+          "id": "a1",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Dejar un interrogante sobre la ciudad y expresar incertidumbre.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 139
+          }
+        },
+        {
+          "id": "a2",
+          "target": "calculadora",
+          "action": "reveal",
+          "when": {
+            "word": 139,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Mostrar una calculadora con un resultado de error, sin añadir cifras ni estimaciones.",
+          "illustrates": {
+            "fromWord": 139,
+            "toWord": 146
+          }
+        }
+      ]
+    },
+    {
+      "id": "cierre-y-pregunta",
+      "environment": "panoramica-madrid",
+      "fromWord": 146,
+      "toWord": 171,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "x": 0.36,
+          "y": 0.65,
+          "scale": 1.05,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "neutral",
+          "outfit": "casual",
+          "pallor": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "semaforo",
+          "resource": "semaforo",
+          "x": 0.44,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "mapa-madrid",
+          "resource": "mapa-madrid",
+          "x": 0.64,
+          "y": 0.60703125,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "interrogante",
+          "resource": "interrogante",
+          "x": 0.8400000000000001,
+          "y": 0.615625,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "shots": [
+        {
+          "id": "sh0",
+          "fromWord": 146,
+          "toWord": 151,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "semaforo"
+          ],
+          "purpose": "Mostrar un semáforo como símbolo de posibilidad técnica, sin representar un ataque ocurrido en Madrid."
+        },
+        {
+          "id": "sh1",
+          "fromWord": 151,
+          "toWord": 157,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "mapa-madrid"
+          ],
+          "purpose": "Contraponer el mapa de Madrid con un interrogante para distinguir posibilidad de vulnerabilidad confirmada."
+        },
+        {
+          "id": "sh2",
+          "fromWord": 157,
+          "toWord": 166,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Invitar a la audiencia a reflexionar con una panorámica cálida de la ciudad."
+        },
+        {
+          "id": "sh3",
+          "fromWord": 166,
+          "toWord": 171,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Cerrar mirando a cámara con un gesto amable; terminar acercándose al semáforo del gancho para facilitar el bucle visual."
+        }
+      ],
+      "actions": [
+        {
+          "id": "a0",
+          "target": "semaforo",
+          "action": "reveal",
+          "when": {
+            "word": 146,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Mostrar un semáforo como símbolo de posibilidad técnica, sin representar un ataque ocurrido en Madrid.",
+          "illustrates": {
+            "fromWord": 146,
+            "toWord": 151
+          }
+        },
+        {
+          "id": "a1",
+          "target": "mapa-madrid",
+          "action": "pulse",
+          "when": {
+            "word": 151,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {
+            "scale": 1.08
+          },
+          "purpose": "illustrate",
+          "intent": "Contraponer el mapa de Madrid con un interrogante para distinguir posibilidad de vulnerabilidad confirmada.",
+          "illustrates": {
+            "fromWord": 151,
+            "toWord": 157
+          }
+        },
+        {
+          "id": "a2",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 157,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Invitar a la audiencia a reflexionar con una panorámica cálida de la ciudad.",
+          "illustrates": {
+            "fromWord": 157,
+            "toWord": 166
+          }
+        },
+        {
+          "id": "a3",
+          "target": "alex",
+          "action": "wave",
+          "when": {
+            "word": 166,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.22,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Cerrar mirando a cámara con un gesto amable; terminar acercándose al semáforo del gancho para facilitar el bucle visual.",
+          "illustrates": {
+            "fromWord": 166,
+            "toWord": 171
+          }
+        }
+      ]
+    }
+  ],
+  "performance": {
+    "captionSize": 0.067,
+    "shade": 0.18,
+    "tail": 0.2,
+    "pauses": [
+      {
+        "beforeWord": 5,
+        "seconds": 0.5
+      },
+      {
+        "beforeWord": 146,
+        "seconds": 0.5
+      }
+    ],
+    "reprise": []
+  }
+}

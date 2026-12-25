@@ -1,0 +1,1240 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "noche-seis-meses",
+  "title": "¿Qué pasaría si la noche durara seis meses?",
+  "language": "es",
+  "narration": "Imagina despertar mañana y descubrir que no volverás a ver el Sol durante seis meses. Parece una película de ciencia ficción, pero en los polos de nuestro planeta ocurre algo parecido cada año. Durante los primeros días, perderías la referencia natural del tiempo. Sin la luz solar, tu reloj biológico podría desajustarse. Dormir bien sería cada vez más complicado y tu estado de ánimo podría cambiar. Las temperaturas descenderían, necesitarías más calefacción y cultivar alimentos al aire libre sería mucho más difícil. Pero la vida no desaparecería. De hecho, existen comunidades que sobreviven durante meses de oscuridad, utilizando iluminación artificial, rutinas estrictas e infraestructuras adaptadas. Ahora imagina despertar, después de medio año, y ver finalmente cómo el Sol aparece por el horizonte. Probablemente nunca volverías a mirar un amanecer de la misma manera. ¿Serías capaz de vivir seis meses sin ver el Sol?",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "despertar",
+      "environment": "polar-room",
+      "fromWord": 0,
+      "toWord": 15,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.64,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "surprised"
+        }
+      ],
+      "objects": [
+        {
+          "id": "window",
+          "resource": "window",
+          "x": 0.23,
+          "y": 0.38,
+          "scale": 0.8,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "wall",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex despierta y busca la luz tras la ventana.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 8
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 7,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Alex despierta y busca la luz tras la ventana.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 15
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 0,
+          "toWord": 7,
+          "type": "medium",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex despierta y busca la luz tras la ventana."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 7,
+          "toWord": 15,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex despierta y busca la luz tras la ventana."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 0,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "polos",
+      "environment": "polar-night",
+      "fromWord": 15,
+      "toWord": 33,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.31,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "thinking"
+        }
+      ],
+      "objects": [
+        {
+          "id": "axis",
+          "resource": "polar-axis",
+          "x": 0.7,
+          "y": 0.35,
+          "scale": 0.86,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Diagrama astronómico: polo norte inclinado en dirección contraria a la luz incidente."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 15,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "El eje inclinado deja el polo norte fuera de la luz solar.",
+          "illustrates": {
+            "fromWord": 15,
+            "toWord": 25
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "twist",
+          "when": {
+            "word": 24,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "El eje inclinado deja el polo norte fuera de la luz solar.",
+          "illustrates": {
+            "fromWord": 24,
+            "toWord": 33
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 15,
+          "toWord": 24,
+          "type": "wide",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "axis"
+          ],
+          "purpose": "El eje inclinado deja el polo norte fuera de la luz solar."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 24,
+          "toWord": 33,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "axis"
+          ],
+          "purpose": "El eje inclinado deja el polo norte fuera de la luz solar."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 15,
+            "x": 0.7,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiempo",
+      "environment": "polar-room",
+      "fromWord": 33,
+      "toWord": 43,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "casual",
+          "x": 0.69,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "thinking"
+        }
+      ],
+      "objects": [
+        {
+          "id": "table",
+          "resource": "table",
+          "x": 0.73,
+          "y": 0.63,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "clock",
+          "resource": "clock",
+          "x": 0.73,
+          "y": 0.51,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "table",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 33,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex consulta un reloj sin luz natural que marque el día.",
+          "illustrates": {
+            "fromWord": 33,
+            "toWord": 39
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "clock",
+          "action": "rotate",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "angle": 315
+          },
+          "purpose": "illustrate",
+          "intent": "Alex consulta un reloj sin luz natural que marque el día.",
+          "illustrates": {
+            "fromWord": 38,
+            "toWord": 43
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 33,
+          "toWord": 43,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "clock"
+          ],
+          "purpose": "Alex consulta un reloj sin luz natural que marque el día."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 33,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "ritmo",
+      "environment": "polar-room",
+      "fromWord": 43,
+      "toWord": 66,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "night",
+          "x": 0.34,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [
+        {
+          "id": "table",
+          "resource": "table",
+          "x": 0.73,
+          "y": 0.63,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "clock",
+          "resource": "clock",
+          "x": 0.73,
+          "y": 0.51,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "table",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "think",
+          "when": {
+            "word": 43,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex intenta dormir y acusa la pérdida del ritmo circadiano.",
+          "illustrates": {
+            "fromWord": 43,
+            "toWord": 54
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 54,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "expression": "worried"
+          },
+          "purpose": "react",
+          "intent": "Alex intenta dormir y acusa la pérdida del ritmo circadiano.",
+          "illustrates": {
+            "fromWord": 54,
+            "toWord": 66
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 43,
+          "toWord": 54,
+          "type": "medium",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "clock"
+          ],
+          "purpose": "Alex intenta dormir y acusa la pérdida del ritmo circadiano."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 54,
+          "toWord": 66,
+          "type": "detail",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "clock"
+          ],
+          "purpose": "Alex intenta dormir y acusa la pérdida del ritmo circadiano."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 43,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "frio",
+      "environment": "polar-night",
+      "fromWord": 66,
+      "toWord": 82,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.64,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "worried"
+        }
+      ],
+      "objects": [],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "walk",
+          "when": {
+            "word": 66,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "x": 0.47,
+            "y": 0.65
+          },
+          "purpose": "illustrate",
+          "intent": "Alex atraviesa el exterior helado y vuelve hacia el refugio.",
+          "illustrates": {
+            "fromWord": 66,
+            "toWord": 75
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "shrug",
+          "when": {
+            "word": 74,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex atraviesa el exterior helado y vuelve hacia el refugio.",
+          "illustrates": {
+            "fromWord": 74,
+            "toWord": 82
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 66,
+          "toWord": 74,
+          "type": "medium",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex atraviesa el exterior helado y vuelve hacia el refugio."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 74,
+          "toWord": 82,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex atraviesa el exterior helado y vuelve hacia el refugio."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 66,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "vida",
+      "environment": "polar-room",
+      "fromWord": 82,
+      "toWord": 87,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.31,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "table",
+          "resource": "table",
+          "x": 0.75,
+          "y": 0.63,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "lamp",
+          "resource": "lamp",
+          "x": 0.75,
+          "y": 0.5,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "table",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 82,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex levanta la vista: la comunidad sigue activa.",
+          "illustrates": {
+            "fromWord": 82,
+            "toWord": 85
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 82,
+          "toWord": 87,
+          "type": "wide",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex levanta la vista: la comunidad sigue activa."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 82,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "comunidad",
+      "environment": "polar-room",
+      "fromWord": 87,
+      "toWord": 105,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.65,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "neutral"
+        }
+      ],
+      "objects": [
+        {
+          "id": "table",
+          "resource": "table",
+          "x": 0.75,
+          "y": 0.63,
+          "scale": 0.7,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "lamp",
+          "resource": "lamp",
+          "x": 0.75,
+          "y": 0.5,
+          "scale": 0.75,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "table",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "walk",
+          "when": {
+            "word": 87,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "x": 0.47,
+            "y": 0.65
+          },
+          "purpose": "illustrate",
+          "intent": "Alex entra en el refugio y señala la luz y las rutinas.",
+          "illustrates": {
+            "fromWord": 87,
+            "toWord": 97
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 96,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex entra en el refugio y señala la luz y las rutinas.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 105
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 87,
+          "toWord": 96,
+          "type": "medium",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex entra en el refugio y señala la luz y las rutinas."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 96,
+          "toWord": 105,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex entra en el refugio y señala la luz y las rutinas."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 87,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "retorno",
+      "environment": "polar-dawn",
+      "fromWord": 105,
+      "toWord": 122,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.33,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "surprised"
+        }
+      ],
+      "objects": [
+        {
+          "id": "sun",
+          "resource": "polar-sun",
+          "x": 0.74,
+          "y": 0.61,
+          "scale": 0.55,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Sol sobre el horizonte en el regreso de la luz; no representa la distancia a escala."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "walk",
+          "when": {
+            "word": 105,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "x": 0.52,
+            "y": 0.65
+          },
+          "purpose": "illustrate",
+          "intent": "Alex sale y observa el Sol asomar por el horizonte.",
+          "illustrates": {
+            "fromWord": 105,
+            "toWord": 114
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "raise",
+          "when": {
+            "word": 113,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex sale y observa el Sol asomar por el horizonte.",
+          "illustrates": {
+            "fromWord": 113,
+            "toWord": 122
+          }
+        },
+        {
+          "id": "sunrise",
+          "target": "sun",
+          "action": "move",
+          "when": {
+            "word": 113,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.4,
+          "params": {
+            "x": 0.74,
+            "y": 0.56
+          },
+          "purpose": "illustrate",
+          "intent": "El Sol cruza lentamente el horizonte polar.",
+          "illustrates": {
+            "fromWord": 113,
+            "toWord": 122
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 105,
+          "toWord": 113,
+          "type": "medium",
+          "angle": "level",
+          "move": "pan-right",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "sun"
+          ],
+          "purpose": "Alex sale y observa el Sol asomar por el horizonte."
+        },
+        {
+          "id": "shot-b",
+          "fromWord": 113,
+          "toWord": 122,
+          "type": "closeup",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex"
+          ],
+          "purpose": "Alex sale y observa el Sol asomar por el horizonte."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 105,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "amanecer",
+      "environment": "polar-dawn",
+      "fromWord": 122,
+      "toWord": 133,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.65,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "left",
+          "pose": "stand",
+          "expression": "happy"
+        }
+      ],
+      "objects": [
+        {
+          "id": "sun",
+          "resource": "polar-sun",
+          "x": 0.74,
+          "y": 0.55,
+          "scale": 0.55,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Sol sobre el horizonte en el regreso de la luz; no representa la distancia a escala."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "point",
+          "when": {
+            "word": 122,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex sigue el Sol con la mirada y sonríe.",
+          "illustrates": {
+            "fromWord": 122,
+            "toWord": 128
+          }
+        },
+        {
+          "id": "gesture-2",
+          "target": "alex",
+          "action": "express",
+          "when": {
+            "word": 130,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "expression": "happy"
+          },
+          "purpose": "react",
+          "intent": "Alex sigue el Sol con la mirada y sonríe.",
+          "illustrates": {
+            "fromWord": 130,
+            "toWord": 133
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 122,
+          "toWord": 133,
+          "type": "medium",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "sun"
+          ],
+          "purpose": "Alex sigue el Sol con la mirada y sonríe."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 122,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "pregunta",
+      "environment": "polar-dawn",
+      "fromWord": 133,
+      "toWord": 143,
+      "actors": [
+        {
+          "id": "alex",
+          "resource": "alex",
+          "outfit": "winter",
+          "x": 0.35,
+          "y": 0.65,
+          "scale": 1.04,
+          "facing": "right",
+          "pose": "stand",
+          "expression": "thinking"
+        }
+      ],
+      "objects": [
+        {
+          "id": "sun",
+          "resource": "polar-sun",
+          "x": 0.74,
+          "y": 0.52,
+          "scale": 0.55,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Sol sobre el horizonte en el regreso de la luz; no representa la distancia a escala."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "gesture-1",
+          "target": "alex",
+          "action": "shrug",
+          "when": {
+            "word": 133,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Alex se vuelve hacia el espectador y plantea la pregunta.",
+          "illustrates": {
+            "fromWord": 133,
+            "toWord": 139
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-a",
+          "fromWord": 133,
+          "toWord": 143,
+          "type": "portrait",
+          "angle": "level",
+          "move": "hold",
+          "transition": "cut",
+          "focus": [
+            "alex",
+            "sun"
+          ],
+          "purpose": "Alex se vuelve hacia el espectador y plantea la pregunta."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "alex",
+            "word": 133,
+            "x": 0.45,
+            "y": -0.2,
+            "blink": false
+          }
+        ]
+      }
+    }
+  ],
+  "score": {
+    "humHz": 52,
+    "ticks": [
+      {
+        "word": 33,
+        "edge": "start",
+        "offset": 0
+      },
+      {
+        "word": 47,
+        "edge": "start",
+        "offset": 0
+      }
+    ],
+    "silence": [],
+    "hits": [
+      {
+        "word": 0,
+        "edge": "start",
+        "kind": "sharp",
+        "gain": 0.5
+      },
+      {
+        "word": 114,
+        "edge": "start",
+        "kind": "sharp",
+        "gain": 0.35
+      }
+    ],
+    "swell": [
+      {
+        "fromWord": 105,
+        "toWord": 133,
+        "gain": 2.2
+      }
+    ]
+  },
+  "performance": {
+    "captionSize": 0.067,
+    "shade": 0.1,
+    "tail": 0.45,
+    "pauses": [
+      {
+        "beforeWord": 15,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 33,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 43,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 66,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 82,
+        "seconds": 1
+      },
+      {
+        "beforeWord": 87,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 105,
+        "seconds": 1
+      },
+      {
+        "beforeWord": 122,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 133,
+        "seconds": 0.75
+      }
+    ]
+  }
+}

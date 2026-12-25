@@ -46,11 +46,34 @@ function actingAt(cues = [], t) {
   return { ...cue, pose: cue.pose ?? 'stand', expression: cue.expression ?? 'neutral', angles };
 }
 /** Minimal articulated cartoon. Mouth follows measured words; it is not phoneme-accurate lip sync. */
-const ACCESSORIES = new Set(['lab-coat', 'apron', 'scarf', 'glasses', 'hard-hat', 'explorer-hat', 'cap', 'tie']);
+const ACCESSORIES = new Set(['lab-coat', 'apron', 'scarf', 'glasses', 'hard-hat', 'explorer-hat', 'cap', 'tie', 'long-hair', 'curly-hair', 'freckles', 'hoodie']);
+/** Hair drawn behind the head (and over the shoulders). */
+function drawLongHair(ctx, hair, ink) {
+  ctx.fillStyle = hair;ctx.strokeStyle = ink;ctx.lineWidth = 4;ctx.beginPath();
+  ctx.moveTo(-40, -26);ctx.bezierCurveTo(-66, 4, -58, 50, -70, 74);ctx.quadraticCurveTo(-44, 82, -30, 58);ctx.quadraticCurveTo(0, 70, 30, 58);
+  ctx.quadraticCurveTo(44, 82, 70, 74);ctx.bezierCurveTo(58, 50, 66, 4, 40, -26);ctx.bezierCurveTo(30, -64, -30, -64, -40, -26);ctx.closePath();ctx.fill();ctx.stroke();
+}
 /** Clothing drawn over the torso (before the head) or over the head. Colours come from the catalog outfit. */
-function drawAccessory(ctx, name, ink, trim) {
+function drawAccessory(ctx, name, ink, trim, hair = ink) {
   ctx.lineWidth = 4;ctx.strokeStyle = ink;
-  if (name === 'lab-coat') { ctx.fillStyle = '#F4F7FA';ctx.beginPath();ctx.roundRect(-37, -146, 74, 96, [20, 20, 6, 6]);ctx.fill();ctx.stroke();ctx.fillStyle = trim;ctx.beginPath();ctx.moveTo(-3, -143);ctx.lineTo(3, -143);ctx.lineTo(3, -52);ctx.lineTo(-3, -52);ctx.fill(); }
+  if (name === 'hoodie') {
+    ctx.strokeStyle = ink;ctx.fillStyle = trim;ctx.beginPath();ctx.moveTo(-30, -142);ctx.quadraticCurveTo(0, -112, 30, -142);ctx.quadraticCurveTo(0, -128, -30, -142);ctx.closePath();ctx.fill();ctx.stroke();
+    ctx.lineWidth = 3;ctx.beginPath();ctx.moveTo(-8, -128);ctx.lineTo(-10, -102);ctx.moveTo(8, -128);ctx.lineTo(10, -106);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(-20, -66);ctx.lineTo(-14, -88);ctx.lineTo(14, -88);ctx.lineTo(20, -66);ctx.stroke();
+  }
+  else if (name === 'freckles') {
+    ctx.fillStyle = 'rgba(232,110,100,0.35)';for (const x of [-25, 25]) { ctx.beginPath();ctx.ellipse(x, 14, 8, 5, 0, 0, Math.PI * 2);ctx.fill(); }
+    ctx.fillStyle = '#A8603F';for (const [x, y] of [[-23, 9], [-18, 13], [-27, 14], [23, 9], [18, 13], [27, 14]]) { ctx.beginPath();ctx.arc(x, y, 1.7, 0, Math.PI * 2);ctx.fill(); }
+    ctx.lineWidth = 2;for (const x of [-15, 15]) { const s = Math.sign(x);ctx.beginPath();ctx.moveTo(x + s * 4, -5);ctx.lineTo(x + s * 9, -8);ctx.stroke(); }
+  }
+  else if (name === 'long-hair') {
+    ctx.fillStyle = hair;ctx.beginPath();ctx.moveTo(-42, -10);ctx.bezierCurveTo(-52, -62, 14, -66, 20, -40);ctx.quadraticCurveTo(-6, -20, -32, -22);ctx.quadraticCurveTo(-38, -4, -42, 12);ctx.closePath();ctx.fill();ctx.stroke();
+    ctx.fillStyle = trim;ctx.beginPath();ctx.roundRect(18, -40, 18, 8, 4);ctx.fill();ctx.stroke();
+  }
+  else if (name === 'curly-hair') {
+    ctx.fillStyle = hair;for (const [x, y, r] of [[-34, -26, 14], [-20, -42, 16], [0, -48, 17], [20, -42, 16], [34, -26, 14]]) { ctx.beginPath();ctx.arc(x, y, r, 0, Math.PI * 2);ctx.fill();ctx.stroke(); }
+  }
+  else if (name === 'lab-coat') { ctx.fillStyle = '#F4F7FA';ctx.beginPath();ctx.roundRect(-37, -146, 74, 96, [20, 20, 6, 6]);ctx.fill();ctx.stroke();ctx.fillStyle = trim;ctx.beginPath();ctx.moveTo(-3, -143);ctx.lineTo(3, -143);ctx.lineTo(3, -52);ctx.lineTo(-3, -52);ctx.fill(); }
   else if (name === 'apron') { ctx.fillStyle = trim;ctx.beginPath();ctx.roundRect(-24, -122, 48, 66, [8, 8, 6, 6]);ctx.fill();ctx.stroke(); }
   else if (name === 'scarf') { ctx.fillStyle = trim;ctx.beginPath();ctx.roundRect(-30, -150, 60, 16, 7);ctx.fill();ctx.stroke();ctx.beginPath();ctx.roundRect(8, -138, 14, 40, 5);ctx.fill();ctx.stroke(); }
   else if (name === 'tie') { ctx.fillStyle = trim;ctx.beginPath();ctx.moveTo(-6, -142);ctx.lineTo(6, -142);ctx.lineTo(9, -100);ctx.lineTo(0, -90);ctx.lineTo(-9, -100);ctx.closePath();ctx.fill();ctx.stroke(); }
@@ -59,8 +82,8 @@ function drawAccessory(ctx, name, ink, trim) {
   else if (name === 'explorer-hat') { ctx.fillStyle = trim;ctx.beginPath();ctx.ellipse(0, -22, 62, 12, 0, 0, Math.PI * 2);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-34, -26);ctx.bezierCurveTo(-34, -72, 34, -72, 34, -26);ctx.closePath();ctx.fill();ctx.stroke(); }
   else if (name === 'cap') { ctx.fillStyle = trim;ctx.beginPath();ctx.moveTo(-42, -16);ctx.bezierCurveTo(-42, -74, 42, -74, 42, -16);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.roundRect(10, -24, 48, 9, 4);ctx.fill();ctx.stroke(); }
 }
-const BODY_ACCESSORIES = new Set(['lab-coat', 'apron', 'scarf', 'tie']);
-function drawCharacter(ctx, { time, gaze = [], staged, rear, cues = [], faceCues = [], walk = [], words = [], shirt = '#F07472', skin = '#FFE0C4', pants = '#404C77', accessories = [], trim = '#66D9CC' }) {
+const BODY_ACCESSORIES = new Set(['lab-coat', 'apron', 'scarf', 'tie', 'hoodie']);
+function drawCharacter(ctx, { time, gaze = [], staged, rear, cues = [], faceCues = [], walk = [], words = [], shirt = '#F07472', skin = '#FFE0C4', pants = '#404C77', accessories = [], trim = '#66D9CC', hair }) {
   const acting = actingAt(cues, time);
   for (const cue of faceCues) { if (cue.at > time) break; acting.expression = cue.expression; }
   const face = EXPRESSIONS[acting.expression], ink = '#17263D';
@@ -89,11 +112,14 @@ function drawCharacter(ctx, { time, gaze = [], staged, rear, cues = [], faceCues
   ctx.fillStyle = shirt;ctx.strokeStyle = ink;ctx.lineWidth = 4;ctx.beginPath();ctx.roundRect(-34, -143, 68, 87, [20, 20, 10, 10]);ctx.fill();ctx.stroke();
   for (const name of accessories) if (BODY_ACCESSORIES.has(name)) drawAccessory(ctx, name, ink, trim);
   ctx.save();ctx.translate(0, -180);ctx.rotate(radians(acting.angles.head));
-  ctx.fillStyle = skin;ctx.beginPath();ctx.ellipse(0, 0, 42, 48, 0, 0, Math.PI * 2);ctx.fill();ctx.stroke();
-  ctx.fillStyle = ink;ctx.beginPath();ctx.moveTo(-41, -11);ctx.bezierCurveTo(-55, -69, 55, -68, 40, -8);ctx.lineTo(30, -30);ctx.quadraticCurveTo(0, -12, -32, -28);ctx.closePath();ctx.fill();
+  const hairColor = hair ?? ink;
+  if (accessories.includes('long-hair')) drawLongHair(ctx, hairColor, ink);
+  ctx.fillStyle = skin;ctx.strokeStyle = ink;ctx.lineWidth = 4;ctx.beginPath();ctx.ellipse(0, 0, 42, 48, 0, 0, Math.PI * 2);ctx.fill();ctx.stroke();
+  ctx.fillStyle = hairColor;ctx.beginPath();ctx.moveTo(-41, -11);ctx.bezierCurveTo(-55, -69, 55, -68, 40, -8);ctx.lineTo(30, -30);ctx.quadraticCurveTo(0, -12, -32, -28);ctx.closePath();ctx.fill();
   if (rear) {
     ctx.beginPath();ctx.ellipse(0,-5,43,46,0,0,Math.PI*2);ctx.fill();
     stroke([[-26,-23],[-15,-31],[2,-34]],'#344961',5);
+    if (accessories.includes('long-hair')) drawLongHair(ctx, hairColor, ink);
     ctx.restore();ctx.restore();return acting;
   }
   let dx=0,dy=0,closing=false;
@@ -121,7 +147,7 @@ function drawCharacter(ctx, { time, gaze = [], staged, rear, cues = [], faceCues
       staged && acting.expression === 'neutral' ? 22 : (face.mouth?.scale?.[1] ?? 0.7) < 0 ? 13 : 33;
     ctx.strokeStyle=ink;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-10,22);ctx.quadraticCurveTo(0,curve,10,22);ctx.stroke();
   }
-  for (const name of accessories) if (!BODY_ACCESSORIES.has(name)) drawAccessory(ctx, name, ink, trim);
+  for (const name of accessories) if (!BODY_ACCESSORIES.has(name)) drawAccessory(ctx, name, ink, trim, hairColor);
   ctx.restore();ctx.restore();return acting;
 }
 module.exports = { ACCESSORIES, POSES, EXPRESSIONS, solveTwoBone, actingAt, drawCharacter };

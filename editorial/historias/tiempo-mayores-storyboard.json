@@ -1,0 +1,468 @@
+{
+  "title": "¿Por qué cuando somos mayores el tiempo pasa más rápido?",
+  "musicMood": "mystery",
+  "style": {
+    "illustration": "Cinematic 2D animated feature film illustration: clean confident linework, painterly cel shading, soft directional light, gentle atmosphere, shallow depth of field, cohesive colour grading. Not photorealistic, not 3D render. No text, no watermark",
+    "look": "Film ilustrado 2D cálido y emotivo sobre la memoria: infancia en tonos dorados y turquesa con luz de verano; adultez en azules fríos y grises; composiciones cinematográficas en vertical con primer plano, plano medio y fondo definidos; rostros expresivos y siempre reconocibles",
+    "palette": [
+      "#1F3A5F",
+      "#2A9D8F",
+      "#E9C46A",
+      "#F4A261",
+      "#E76F51",
+      "#F1FAEE"
+    ]
+  },
+  "entities": [
+    {
+      "id": "leo-nino",
+      "description": "Leo de niño, 8 años: pelo castaño oscuro muy rizado con un mechón rebelde que cae sobre la frente, gafas redondas finas de montura negra, pecas sobre la nariz, un lunar pequeño bajo el ojo izquierdo, ojos verdes grandes, jersey verde azulado (#2A9D8F) con las mangas remangadas"
+    },
+    {
+      "id": "leo-adulto",
+      "description": "Leo de adulto, 40 años, la misma persona: mismo pelo castaño oscuro muy rizado con el mismo mechón rebelde sobre la frente, mismas gafas redondas finas de montura negra, mismas pecas, mismo lunar bajo el ojo izquierdo, mismos ojos verdes, barba corta, jersey verde azulado (#2A9D8F) con las mangas remangadas"
+    },
+    {
+      "id": "despertador",
+      "description": "Despertador antiguo redondo de color rojo con dos campanas plateadas arriba y esfera crema sin números"
+    }
+  ],
+  "beats": [
+    {
+      "narration": "De niño, un verano parecía no acabar.",
+      "seconds": 3,
+      "shotType": "wide",
+      "visual": "Leo niño tumbado en un prado dorado mirando nubes enormes en un atardecer que parece eterno",
+      "elements": [
+        "Leo niño tumbado en la hierba",
+        "cielo inmenso con nubes",
+        "bicicleta roja apoyada en un árbol"
+      ],
+      "emotion": "nostalgia luminosa",
+      "entities": ["leo-nino"],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.55,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["verano"]
+      }
+    },
+    {
+      "narration": "Hoy parpadeas y ya es Navidad otra vez.",
+      "seconds": 3,
+      "shotType": "medium",
+      "visual": "Leo adulto sorprendido junto a una ventana mientras fuera nieva y dentro se encienden luces navideñas",
+      "elements": [
+        "Leo adulto con cara de sorpresa",
+        "árbol de Navidad iluminado",
+        "nieve tras la ventana"
+      ],
+      "emotion": "desconcierto",
+      "entities": ["leo-adulto"],
+      "camera": "pull-out",
+      "focusX": 0.45,
+      "focusY": 0.4,
+      "transition": "flash",
+      "effect": "none",
+      "delivery": {
+        "emotion": "surprised",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["Navidad"]
+      }
+    },
+    {
+      "narration": "¿Qué le ha pasado al tiempo?",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "Primer plano del despertador rojo con las manecillas girando tan rápido que dejan una estela",
+      "elements": ["despertador rojo", "manecillas borrosas por la velocidad"],
+      "emotion": "intriga",
+      "entities": ["despertador"],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "mysterious",
+        "intonation": "rising",
+        "pause": "short",
+        "emphasis": ["tiempo"]
+      }
+    },
+    {
+      "narration": "Y lo más inquietante es que, según una teoría,",
+      "seconds": 3.5,
+      "shotType": "detail",
+      "visual": "Un libro antiguo abierto bajo una lámpara con un dibujo de un reloj de arena en sus páginas",
+      "elements": [
+        "libro antiguo abierto",
+        "lámpara de escritorio",
+        "dibujo de un reloj de arena en la página"
+      ],
+      "emotion": "misterio",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "flash",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": ["inquietante"]
+      }
+    },
+    {
+      "narration": "a los veinte podrías haber vivido ya",
+      "seconds": 3,
+      "shotType": "diagram",
+      "visual": "Un gran reloj de arena con la mitad de la arena ya abajo y una figura joven mirándolo asombrada",
+      "elements": [
+        "reloj de arena gigante",
+        "arena dividida por la mitad",
+        "silueta de un joven de veinte años"
+      ],
+      "emotion": "alarma contenida",
+      "entities": [],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "suspenseful",
+        "intonation": "suspended",
+        "pause": "none",
+        "emphasis": ["veinte"]
+      }
+    },
+    {
+      "narration": "la mitad de tu vida percibida.",
+      "seconds": 2.5,
+      "shotType": "close-up",
+      "visual": "Rostro de Leo adulto con los ojos abiertos y en sus gafas reflejados recuerdos de infancia",
+      "elements": [
+        "ojos verdes de Leo adulto",
+        "reflejos de recuerdos en las gafas"
+      ],
+      "emotion": "reflexión",
+      "entities": ["leo-adulto"],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "long",
+        "emphasis": ["mitad"]
+      }
+    },
+    {
+      "narration": "A los diez, un año es la décima parte de todo.",
+      "seconds": 4,
+      "shotType": "top-down",
+      "visual": "Vista cenital de Leo niño sentado junto a una tarta redonda dividida en diez porciones grandes",
+      "elements": [
+        "Leo niño",
+        "tarta dividida en diez porciones",
+        "una porción separada y brillante"
+      ],
+      "emotion": "curiosidad",
+      "entities": ["leo-nino"],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "neutral",
+        "pause": "none",
+        "emphasis": ["décima"]
+      }
+    },
+    {
+      "narration": "A los cincuenta, apenas una parte entre cincuenta.",
+      "seconds": 3.5,
+      "shotType": "detail",
+      "visual": "Una tarta idéntica cortada en cincuenta porciones finísimas mientras la mano de Leo adulto toma una",
+      "elements": [
+        "tarta con cincuenta porciones finas",
+        "mano de adulto con jersey verde azulado"
+      ],
+      "emotion": "sorpresa",
+      "entities": [],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["cincuenta"]
+      }
+    },
+    {
+      "narration": "Pero esa cuenta no lo explica todo.",
+      "seconds": 3,
+      "shotType": "over-the-shoulder",
+      "visual": "Por encima del hombro de Leo adulto vemos una pizarra con un gran signo de interrogación dibujado",
+      "elements": [
+        "pizarra oscura",
+        "gran signo de interrogación dibujado con tiza",
+        "hombro de Leo adulto"
+      ],
+      "emotion": "duda",
+      "entities": ["leo-adulto"],
+      "camera": "pan-right",
+      "focusX": 0.55,
+      "focusY": 0.35,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "intrigued",
+        "intonation": "suspended",
+        "pause": "short",
+        "emphasis": ["todo"]
+      }
+    },
+    {
+      "narration": "De niño todo es nuevo: tu primer mar, tu primera bici.",
+      "seconds": 5,
+      "shotType": "wide",
+      "visual": "Leo niño de pie en la orilla descubriendo el mar por primera vez con la bici roja detrás",
+      "elements": [
+        "Leo niño con los pies en la orilla",
+        "olas con espuma",
+        "bicicleta roja en la arena"
+      ],
+      "emotion": "asombro",
+      "entities": ["leo-nino"],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "fade",
+      "effect": "none",
+      "delivery": {
+        "emotion": "amazed",
+        "intonation": "neutral",
+        "pause": "short",
+        "emphasis": ["nuevo"]
+      },
+      "animate": {
+        "provider": "higgsfield",
+        "model": "wan-3.0",
+        "resolution": "480p",
+        "motion": "Gentle waves roll in and foam reaches the boy's feet; he takes a small step back, laughing, hair and sweater moving in the sea breeze. Slow camera push in."
+      }
+    },
+    {
+      "narration": "Se cree que lo nuevo deja recuerdos más ricos.",
+      "seconds": 3.5,
+      "shotType": "diagram",
+      "visual": "La silueta de la cabeza de un niño llena de muchas fotografías brillantes de momentos distintos",
+      "elements": [
+        "silueta de cabeza de perfil",
+        "muchas fotografías de recuerdos de colores"
+      ],
+      "emotion": "maravilla",
+      "entities": [],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.4,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "thoughtful",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["nuevo"]
+      }
+    },
+    {
+      "narration": "De adulto, los días se parecen demasiado entre sí.",
+      "seconds": 3.5,
+      "shotType": "low-angle",
+      "visual": "Contrapicado de Leo adulto entre una multitud gris que camina igual frente a edificios repetidos",
+      "elements": [
+        "Leo adulto caminando con gesto cansado",
+        "multitud gris",
+        "edificios idénticos"
+      ],
+      "emotion": "monotonía",
+      "entities": ["leo-adulto"],
+      "camera": "pan-left",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "neutral",
+        "pause": "none",
+        "emphasis": ["demasiado"]
+      }
+    },
+    {
+      "narration": "Mismo camino, misma mesa, misma pantalla, y los meses vuelan.",
+      "seconds": 5,
+      "shotType": "medium",
+      "visual": "Leo adulto tecleando en un escritorio de oficina mientras hojas de calendario sin números salen volando",
+      "elements": [
+        "Leo adulto ante el ordenador",
+        "hojas de calendario volando",
+        "reloj de pared sin números",
+        "taza de café"
+      ],
+      "emotion": "vértigo",
+      "entities": ["leo-adulto"],
+      "camera": "hold",
+      "focusX": 0.45,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "tense",
+        "intonation": "neutral",
+        "pause": "short",
+        "emphasis": ["vuelan"]
+      },
+      "animate": {
+        "provider": "higgsfield",
+        "model": "wan-3.0",
+        "resolution": "480p",
+        "motion": "Calendar pages tear off and fly past the man while the wall clock hands spin faster and faster; he keeps typing without looking up and the window light shifts from day to night."
+      }
+    },
+    {
+      "narration": "Al recordar, un año sin novedades parece casi vacío.",
+      "seconds": 4,
+      "shotType": "silhouette",
+      "visual": "Silueta de Leo adulto ante un gran álbum de fotos abierto con casi todas las páginas en blanco",
+      "elements": ["silueta de Leo adulto", "álbum enorme con páginas vacías"],
+      "emotion": "melancolía",
+      "entities": ["leo-adulto"],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "serious",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["vacío"]
+      }
+    },
+    {
+      "narration": "Por eso un viaje corto puede parecer larguísimo después.",
+      "seconds": 3.5,
+      "shotType": "aerial",
+      "visual": "Vista aérea de un camino serpenteante entre montañas y pueblos con Leo adulto caminando con mochila",
+      "elements": [
+        "camino largo y serpenteante",
+        "pueblos y montañas distintos",
+        "Leo adulto con mochila"
+      ],
+      "emotion": "aventura",
+      "entities": ["leo-adulto"],
+      "camera": "pan-right",
+      "focusX": 0.5,
+      "focusY": 0.55,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "curious",
+        "intonation": "neutral",
+        "pause": "short",
+        "emphasis": ["larguísimo"]
+      }
+    },
+    {
+      "narration": "La buena noticia: puedes estirar tu próximo año.",
+      "seconds": 3.5,
+      "shotType": "close-up",
+      "visual": "Leo adulto sonríe con esperanza mientras sujeta con las dos manos el despertador rojo detenido",
+      "elements": ["sonrisa de Leo adulto", "despertador rojo entre sus manos"],
+      "emotion": "esperanza",
+      "entities": ["leo-adulto", "despertador"],
+      "camera": "push-in",
+      "focusX": 0.5,
+      "focusY": 0.45,
+      "transition": "flash",
+      "effect": "none",
+      "delivery": {
+        "emotion": "excited",
+        "intonation": "falling",
+        "pause": "short",
+        "emphasis": ["estirar"]
+      }
+    },
+    {
+      "narration": "Aprende algo, cambia de ruta, vuelve a subirte a la bici.",
+      "seconds": 5,
+      "shotType": "medium",
+      "visual": "Leo adulto pedaleando feliz en una bicicleta roja por una calle soleada llena de árboles y colores",
+      "elements": [
+        "Leo adulto en bicicleta roja",
+        "calle soleada con árboles",
+        "hojas en el aire"
+      ],
+      "emotion": "libertad",
+      "entities": ["leo-adulto"],
+      "camera": "hold",
+      "focusX": 0.5,
+      "focusY": 0.5,
+      "transition": "cut",
+      "effect": "none",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "neutral",
+        "pause": "short",
+        "emphasis": ["bici"]
+      },
+      "animate": {
+        "provider": "higgsfield",
+        "model": "wan-3.0",
+        "resolution": "480p",
+        "motion": "The man pedals the red bicycle down the sunny street, wheels turning, leaves swirling and his curly hair moving; he smiles wider. The camera tracks alongside him."
+      }
+    },
+    {
+      "narration": "¿Cuándo fue la última vez que estrenaste algo?",
+      "seconds": 3.5,
+      "shotType": "wide",
+      "visual": "Leo niño y Leo adulto de espaldas sentados juntos frente al mar al atardecer mirando el horizonte",
+      "elements": [
+        "Leo niño y Leo adulto juntos",
+        "mar al atardecer",
+        "bicicleta roja al lado"
+      ],
+      "emotion": "ternura",
+      "entities": ["leo-nino", "leo-adulto"],
+      "camera": "pull-out",
+      "focusX": 0.5,
+      "focusY": 0.55,
+      "transition": "fade",
+      "effect": "none",
+      "delivery": {
+        "emotion": "warm",
+        "intonation": "rising",
+        "pause": "none",
+        "emphasis": ["última"]
+      }
+    }
+  ]
+}

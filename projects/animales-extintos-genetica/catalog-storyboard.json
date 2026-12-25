@@ -1,0 +1,5893 @@
+{
+  "kind": "plotrush-catalog",
+  "version": 2,
+  "id": "animales-extintos-genetica",
+  "title": "¿Han vuelto los lobos terribles? El reto de recuperar rasgos de animales extintos",
+  "language": "es",
+  "narration": "¿Sabías que los científicos han creado lobos con características de un animal que desapareció hace más de diez mil años? Pero esto es solo el principio. También están intentando recuperar características del mamut lanudo, una criatura que podía pesar varias toneladas. ¿Cómo lo están haciendo? Mediante el estudio del ADN antiguo y la modificación genética de especies que todavía existen. En el caso del lobo terrible, los científicos de Colossal modificaron células de lobos grises para reproducir algunos de sus rasgos. Pero hay una diferencia fundamental. Son lobos grises modificados. No ha vuelto la especie extinta. Y otro gran desafío es conseguir elefantes asiáticos con rasgos que les permitan resistir el frío extremo, como los mamuts. ¿Estamos ante el comienzo de una nueva era para la conservación animal? Si pudieras recuperar una especie extinta, ¿cuál elegirías? Deja tu respuesta en los comentarios, dale like y síguenos para no perderte más descubrimientos increíbles.",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "mirada",
+      "environment": "fauna-taiga-paint",
+      "fromWord": 0,
+      "toWord": 7,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 1.04,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "dirus-brush",
+          "x": 0.27259259259259255,
+          "y": 0.4209583333333333,
+          "scale": 1.04,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "dirus-hind-far",
+          "x": 0.35348148148148145,
+          "y": 0.5195416666666667,
+          "scale": 1.0192,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "dirus-paw-far",
+          "x": 0.652,
+          "y": 0.5195416666666667,
+          "scale": 1.0192,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "dirus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.4502083333333333,
+          "scale": 1.04,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "dirus-hind",
+          "x": 0.29185185185185186,
+          "y": 0.5184583333333334,
+          "scale": 1.04,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "dirus-paw",
+          "x": 0.6077037037037036,
+          "y": 0.5184583333333334,
+          "scale": 1.04,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "dirus-head",
+          "x": 0.704,
+          "y": 0.39170833333333327,
+          "scale": 1.04,
+          "rotation": 6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "snow",
+          "resource": "frost-flakes",
+          "x": 0.54,
+          "y": 0.291,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-0-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-1-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-4-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 4,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-4-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 4,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "pulse-0-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-1-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-1-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-4-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 4,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "rotate-4-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 4,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        },
+        {
+          "id": "move-0-snow",
+          "target": "snow",
+          "action": "move",
+          "when": {
+            "word": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.61,
+          "params": {
+            "x": 0.43,
+            "y": 0.524
+          },
+          "purpose": "illustrate",
+          "intent": "El viento arrastra los copos sobre el animal.",
+          "illustrates": {
+            "fromWord": 0,
+            "toWord": 7
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-0",
+          "fromWord": 0,
+          "toWord": 4,
+          "type": "detail",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El hocico se eleva desde el primer fotograma."
+        },
+        {
+          "id": "cut-1",
+          "fromWord": 4,
+          "toWord": 7,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Revelamos el cuerpo en la nieve."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "LOBO TERRIBLE",
+            "fromWord": 0,
+            "toWord": 7,
+            "x": 0.5,
+            "y": 0.128,
+            "size": 0.071,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Reconstrucción artística",
+            "fromWord": 0,
+            "toWord": 7,
+            "x": 0.5,
+            "y": 0.19,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "huella",
+      "environment": "fauna-dusk-paint",
+      "fromWord": 7,
+      "toWord": 20,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.84,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "dirus-brush",
+          "x": 0.30777777777777776,
+          "y": 0.4672083333333334,
+          "scale": 0.84,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "dirus-hind-far",
+          "x": 0.37311111111111117,
+          "y": 0.5468333333333334,
+          "scale": 0.8231999999999999,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "dirus-paw-far",
+          "x": 0.6142222222222222,
+          "y": 0.5468333333333334,
+          "scale": 0.8231999999999999,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "dirus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.4908333333333334,
+          "scale": 0.84,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "dirus-hind",
+          "x": 0.32333333333333336,
+          "y": 0.5459583333333333,
+          "scale": 0.84,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "dirus-paw",
+          "x": 0.5784444444444444,
+          "y": 0.5459583333333333,
+          "scale": 0.84,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "dirus-head",
+          "x": 0.6562222222222223,
+          "y": 0.4435833333333334,
+          "scale": 0.84,
+          "rotation": -6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fosil",
+          "resource": "fauna-tooth",
+          "x": 0.5,
+          "y": 0.551,
+          "scale": 0.86,
+          "rotation": 25,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-7-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 7,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": 8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 14
+          }
+        },
+        {
+          "id": "rotate-8-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 8,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 15
+          }
+        },
+        {
+          "id": "rotate-11-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "rotate-11-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "pulse-7-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 7,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 14
+          }
+        },
+        {
+          "id": "rotate-8-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 8,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 15
+          }
+        },
+        {
+          "id": "rotate-8-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 8,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 15
+          }
+        },
+        {
+          "id": "rotate-11-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "rotate-11-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 11,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 7,
+            "toWord": 18
+          }
+        },
+        {
+          "id": "rotate-14-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 14,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Reacciona al cambio del entorno.",
+          "illustrates": {
+            "fromWord": 9,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "pulse-14-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 14,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.57,
+          "params": {
+            "scale": 1.03
+          },
+          "purpose": "illustrate",
+          "intent": "Segunda respiración.",
+          "illustrates": {
+            "fromWord": 9,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-shadow",
+          "target": "shadow",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-tail",
+          "target": "tail",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-hindfar",
+          "target": "hindfar",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-forefar",
+          "target": "forefar",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-body",
+          "target": "body",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-hind",
+          "target": "hind",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-fore",
+          "target": "fore",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "hide-13-head",
+          "target": "head",
+          "action": "hide",
+          "when": {
+            "word": 13,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.56,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "La silueta se desvanece con el paso del tiempo.",
+          "illustrates": {
+            "fromWord": 8,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "reveal-15-fosil",
+          "target": "fosil",
+          "action": "reveal",
+          "when": {
+            "word": 15,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Solo queda el diente.",
+          "illustrates": {
+            "fromWord": 10,
+            "toWord": 20
+          }
+        },
+        {
+          "id": "turn-fossil",
+          "target": "fosil",
+          "action": "rotate",
+          "when": {
+            "word": 19,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.13,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "El diente gira mientras el lobo desaparece y da paso a la doble hélice.",
+          "illustrates": {
+            "fromWord": 17,
+            "toWord": 20
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-2",
+          "fromWord": 7,
+          "toWord": 13,
+          "type": "pair",
+          "focus": [
+            "body"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El animal recorta su silueta."
+        },
+        {
+          "id": "cut-3",
+          "fromWord": 13,
+          "toWord": 20,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Desaparece y deja una pieza fósil."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Más de 10.000 años",
+            "fromWord": 15,
+            "toWord": 20,
+            "x": 0.5,
+            "y": 0.16,
+            "size": 0.073,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "principio",
+      "environment": "genome-field",
+      "fromWord": 20,
+      "toWord": 26,
+      "actors": [],
+      "objects": [
+        {
+          "id": "adn",
+          "resource": "fauna-dna",
+          "x": 0.5,
+          "y": 0.44,
+          "scale": 0.86,
+          "rotation": -15,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "banda",
+          "resource": "fauna-scan",
+          "x": 0.5,
+          "y": 0.28,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "fosil",
+          "resource": "fauna-tooth",
+          "x": 0.5,
+          "y": 0.47,
+          "scale": 0.85,
+          "rotation": -8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-20-adn",
+          "target": "adn",
+          "action": "rotate",
+          "when": {
+            "word": 20,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.32,
+          "params": {
+            "angle": 12
+          },
+          "purpose": "illustrate",
+          "intent": "La doble hélice gira en el plano.",
+          "illustrates": {
+            "fromWord": 20,
+            "toWord": 26
+          }
+        },
+        {
+          "id": "move-21-banda",
+          "target": "banda",
+          "action": "move",
+          "when": {
+            "word": 21,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.075,
+          "params": {
+            "x": 0.5,
+            "y": 0.602
+          },
+          "purpose": "illustrate",
+          "intent": "La banda recorre la hélice como recurso gráfico.",
+          "illustrates": {
+            "fromWord": 20,
+            "toWord": 26
+          }
+        },
+        {
+          "id": "rotate-20-fosil",
+          "target": "fosil",
+          "action": "rotate",
+          "when": {
+            "word": 20,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {
+            "angle": -12
+          },
+          "purpose": "illustrate",
+          "intent": "Orienta el diente.",
+          "illustrates": {
+            "fromWord": 20,
+            "toWord": 26
+          }
+        },
+        {
+          "id": "hide-22-fosil",
+          "target": "fosil",
+          "action": "hide",
+          "when": {
+            "word": 22,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "El diente da paso al gráfico.",
+          "illustrates": {
+            "fromWord": 20,
+            "toWord": 26
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-4",
+          "fromWord": 20,
+          "toWord": 23,
+          "type": "medium",
+          "focus": [
+            "fosil"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El diente abre una segunda incógnita."
+        },
+        {
+          "id": "cut-5",
+          "fromWord": 23,
+          "toWord": 26,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La hélice aparece tras el fósil."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "¿Y el mamut?",
+            "fromWord": 23,
+            "toWord": 26,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.072,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "gigante",
+      "environment": "fauna-tundra-paint",
+      "fromWord": 26,
+      "toWord": 34,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "hindfar",
+          "resource": "woolly-leg-far",
+          "x": 0.299462962962963,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "woolly-leg-far",
+          "x": 0.5664074074074075,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "woolly-flank",
+          "x": 0.3907407407407407,
+          "y": 0.4725520833333333,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "woolly-leg",
+          "x": 0.24435185185185182,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "woolly-leg",
+          "x": 0.5267962962962963,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "woolly-head",
+          "x": 0.5732962962962963,
+          "y": 0.45898958333333334,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "ear",
+          "resource": "woolly-ear",
+          "x": 0.6473518518518518,
+          "y": 0.4105520833333333,
+          "scale": 0.6696,
+          "rotation": -5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "trunk",
+          "resource": "woolly-trunk",
+          "x": 0.7334629629629631,
+          "y": 0.4715833333333333,
+          "scale": 0.93,
+          "rotation": -9,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "tusk",
+          "resource": "woolly-tusk",
+          "x": 0.6835185185185185,
+          "y": 0.4861145833333333,
+          "scale": 0.6789000000000001,
+          "rotation": 4,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "snow",
+          "resource": "frost-flakes",
+          "x": 0.54,
+          "y": 0.291,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-26-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 26,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {
+            "angle": 18
+          },
+          "purpose": "illustrate",
+          "intent": "La trompa se curva hacia el pecho.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 33
+          }
+        },
+        {
+          "id": "rotate-27-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 27,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.58,
+          "params": {
+            "angle": 21
+          },
+          "purpose": "illustrate",
+          "intent": "Abanica la oreja.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-30-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la oreja.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-30-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.46,
+          "params": {
+            "angle": -15
+          },
+          "purpose": "illustrate",
+          "intent": "Extiende la trompa.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-28-tusk",
+          "target": "tusk",
+          "action": "rotate",
+          "when": {
+            "word": 28,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la defensa con el movimiento de la cabeza.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-28-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 28,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la cabeza.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "pulse-26-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 26,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 33
+          }
+        },
+        {
+          "id": "rotate-27-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 27,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-27-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 27,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-30-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "rotate-30-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 30,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 34
+          }
+        },
+        {
+          "id": "move-26-snow",
+          "target": "snow",
+          "action": "move",
+          "when": {
+            "word": 26,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.84,
+          "params": {
+            "x": 0.43,
+            "y": 0.524
+          },
+          "purpose": "illustrate",
+          "intent": "El viento arrastra los copos sobre el animal.",
+          "illustrates": {
+            "fromWord": 26,
+            "toWord": 33
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-6",
+          "fromWord": 26,
+          "toWord": 30,
+          "type": "detail",
+          "focus": [
+            "tusk"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Un colmillo entra en movimiento."
+        },
+        {
+          "id": "cut-7",
+          "fromWord": 30,
+          "toWord": 34,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Se revela el mamut lanudo."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "MAMUT LANUDO",
+            "fromWord": 31,
+            "toWord": 34,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.075,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "peso",
+      "environment": "fauna-taiga-paint",
+      "fromWord": 34,
+      "toWord": 41,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.78,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "hindfar",
+          "resource": "woolly-leg-far",
+          "x": 0.3141851851851852,
+          "y": 0.5550208333333333,
+          "scale": 0.7644,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "woolly-leg-far",
+          "x": 0.538074074074074,
+          "y": 0.5550208333333333,
+          "scale": 0.7644,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "woolly-flank",
+          "x": 0.3907407407407407,
+          "y": 0.5030208333333334,
+          "scale": 0.78,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "woolly-leg",
+          "x": 0.26796296296296296,
+          "y": 0.5542083333333333,
+          "scale": 0.78,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "woolly-leg",
+          "x": 0.5048518518518519,
+          "y": 0.5542083333333333,
+          "scale": 0.78,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "woolly-head",
+          "x": 0.5438518518518519,
+          "y": 0.4916458333333333,
+          "scale": 0.78,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "ear",
+          "resource": "woolly-ear",
+          "x": 0.605962962962963,
+          "y": 0.4510208333333333,
+          "scale": 0.5616,
+          "rotation": -5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "trunk",
+          "resource": "woolly-trunk",
+          "x": 0.6781851851851852,
+          "y": 0.5022083333333334,
+          "scale": 0.78,
+          "rotation": -9,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "tusk",
+          "resource": "woolly-tusk",
+          "x": 0.6362962962962964,
+          "y": 0.5143958333333333,
+          "scale": 0.5694,
+          "rotation": 4,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "snow",
+          "resource": "frost-flakes",
+          "x": 0.54,
+          "y": 0.291,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-34-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 34,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {
+            "angle": 18
+          },
+          "purpose": "illustrate",
+          "intent": "La trompa se curva hacia el pecho.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-35-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 35,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.58,
+          "params": {
+            "angle": 21
+          },
+          "purpose": "illustrate",
+          "intent": "Abanica la oreja.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-38-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la oreja.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-38-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.46,
+          "params": {
+            "angle": -15
+          },
+          "purpose": "illustrate",
+          "intent": "Extiende la trompa.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-36-tusk",
+          "target": "tusk",
+          "action": "rotate",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la defensa con el movimiento de la cabeza.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-36-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 36,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la cabeza.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "pulse-34-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 34,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-35-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 35,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-35-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 35,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-38-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "rotate-38-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 38,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        },
+        {
+          "id": "move-34-snow",
+          "target": "snow",
+          "action": "move",
+          "when": {
+            "word": 34,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.61,
+          "params": {
+            "x": 0.43,
+            "y": 0.524
+          },
+          "purpose": "illustrate",
+          "intent": "El viento arrastra los copos sobre el animal.",
+          "illustrates": {
+            "fromWord": 34,
+            "toWord": 41
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-8",
+          "fromWord": 34,
+          "toWord": 41,
+          "type": "pair",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Se aprecia el cambio de apoyo del animal."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Varias toneladas",
+            "fromWord": 37,
+            "toWord": 41,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "pregunta",
+      "environment": "fauna-lab-paint",
+      "fromWord": 41,
+      "toWord": 45,
+      "actors": [
+        {
+          "id": "vera",
+          "resource": "nora-vega",
+          "x": 0.32,
+          "y": 0.66,
+          "scale": 1.04,
+          "facing": "right",
+          "expression": "thinking",
+          "pose": "stand",
+          "outfit": "lab"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mesa",
+          "resource": "table",
+          "x": 0.56,
+          "y": 0.59,
+          "scale": 1.12,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "ficha",
+          "resource": "fauna-tag",
+          "x": 0.55,
+          "y": 0.55,
+          "scale": 0.49,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "take-41-vera",
+          "target": "vera",
+          "action": "take",
+          "when": {
+            "word": 41,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.46,
+          "params": {
+            "object": "ficha",
+            "hand": "front"
+          },
+          "purpose": "illustrate",
+          "intent": "Consulta la ficha del museo.",
+          "illustrates": {
+            "fromWord": 41,
+            "toWord": 45
+          }
+        },
+        {
+          "id": "express-43-vera",
+          "target": "vera",
+          "action": "express",
+          "when": {
+            "word": 43,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "illustrate",
+          "intent": "Se pregunta cómo interpretarla.",
+          "illustrates": {
+            "fromWord": 41,
+            "toWord": 45
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-9",
+          "fromWord": 41,
+          "toWord": 45,
+          "type": "medium",
+          "focus": [
+            "vera",
+            "ficha"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La investigadora levanta una ficha."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "vera",
+            "word": 42,
+            "x": 1,
+            "y": 0.3,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "antiguo",
+      "environment": "genome-field",
+      "fromWord": 45,
+      "toWord": 51,
+      "actors": [],
+      "objects": [
+        {
+          "id": "adn",
+          "resource": "fauna-dna",
+          "x": 0.5,
+          "y": 0.44,
+          "scale": 0.86,
+          "rotation": -15,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "banda",
+          "resource": "fauna-scan",
+          "x": 0.5,
+          "y": 0.28,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "fosil",
+          "resource": "fauna-tooth",
+          "x": 0.3,
+          "y": 0.46,
+          "scale": 0.74,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-45-adn",
+          "target": "adn",
+          "action": "rotate",
+          "when": {
+            "word": 45,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.32,
+          "params": {
+            "angle": 12
+          },
+          "purpose": "illustrate",
+          "intent": "La doble hélice gira en el plano.",
+          "illustrates": {
+            "fromWord": 45,
+            "toWord": 51
+          }
+        },
+        {
+          "id": "move-46-banda",
+          "target": "banda",
+          "action": "move",
+          "when": {
+            "word": 46,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.075,
+          "params": {
+            "x": 0.5,
+            "y": 0.602
+          },
+          "purpose": "illustrate",
+          "intent": "La banda recorre la hélice como recurso gráfico.",
+          "illustrates": {
+            "fromWord": 45,
+            "toWord": 51
+          }
+        },
+        {
+          "id": "move-45-fosil",
+          "target": "fosil",
+          "action": "move",
+          "when": {
+            "word": 45,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.64,
+          "params": {
+            "x": 0.16,
+            "y": 0.57
+          },
+          "purpose": "illustrate",
+          "intent": "Separa el fósil del gráfico.",
+          "illustrates": {
+            "fromWord": 45,
+            "toWord": 51
+          }
+        },
+        {
+          "id": "hide-48-fosil",
+          "target": "fosil",
+          "action": "hide",
+          "when": {
+            "word": 48,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Funde a la doble hélice.",
+          "illustrates": {
+            "fromWord": 45,
+            "toWord": 51
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-10",
+          "fromWord": 45,
+          "toWord": 51,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Un fósil se transforma en información visual."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "ADN ANTIGUO",
+            "fromWord": 47,
+            "toWord": 51,
+            "x": 0.5,
+            "y": 0.14,
+            "size": 0.079,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "presente",
+      "environment": "fauna-lab-paint",
+      "fromWord": 51,
+      "toWord": 60,
+      "actors": [
+        {
+          "id": "vera",
+          "resource": "nora-vega",
+          "x": 0.263,
+          "y": 0.66,
+          "scale": 1.04,
+          "facing": "right",
+          "expression": "thinking",
+          "pose": "stand",
+          "outfit": "lab"
+        },
+        {
+          "id": "dan",
+          "resource": "ivan",
+          "x": 0.793,
+          "y": 0.66,
+          "scale": 1.04,
+          "facing": "left",
+          "expression": "thinking",
+          "pose": "stand",
+          "outfit": "lab"
+        }
+      ],
+      "objects": [
+        {
+          "id": "adn",
+          "resource": "fauna-dna",
+          "x": 0.5,
+          "y": 0.403,
+          "scale": 0.395,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-51-adn",
+          "target": "adn",
+          "action": "rotate",
+          "when": {
+            "word": 51,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.1,
+          "params": {
+            "angle": 14
+          },
+          "purpose": "illustrate",
+          "intent": "Cambia el ángulo del modelo.",
+          "illustrates": {
+            "fromWord": 51,
+            "toWord": 58
+          }
+        },
+        {
+          "id": "point-52-vera",
+          "target": "vera",
+          "action": "point",
+          "when": {
+            "word": 52,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Señala el modelo.",
+          "illustrates": {
+            "fromWord": 51,
+            "toWord": 59
+          }
+        },
+        {
+          "id": "walk-51-dan",
+          "target": "dan",
+          "action": "walk",
+          "when": {
+            "word": 51,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "x": 0.724,
+            "y": 0.66
+          },
+          "purpose": "illustrate",
+          "intent": "Se acerca a la proyección.",
+          "illustrates": {
+            "fromWord": 51,
+            "toWord": 58
+          }
+        },
+        {
+          "id": "think-54-dan",
+          "target": "dan",
+          "action": "think",
+          "when": {
+            "word": 54,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.43,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Examina el modelo.",
+          "illustrates": {
+            "fromWord": 51,
+            "toWord": 60
+          }
+        },
+        {
+          "id": "express-57-dan",
+          "target": "dan",
+          "action": "express",
+          "when": {
+            "word": 57,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "surprised"
+          },
+          "purpose": "illustrate",
+          "intent": "Reconoce la diferencia.",
+          "illustrates": {
+            "fromWord": 52,
+            "toWord": 60
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-11",
+          "fromWord": 51,
+          "toWord": 56,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Dos investigadores examinan una representación del ADN."
+        },
+        {
+          "id": "cut-12",
+          "fromWord": 56,
+          "toWord": 60,
+          "type": "pair",
+          "focus": [
+            "adn"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Comparten una observación."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "vera",
+            "word": 52,
+            "x": 1,
+            "y": 0.3,
+            "blink": true
+          },
+          {
+            "target": "dan",
+            "word": 52,
+            "x": -1,
+            "y": 0.3,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pasado",
+      "environment": "fauna-dusk-paint",
+      "fromWord": 60,
+      "toWord": 66,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 1.07,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "dirus-brush",
+          "x": 0.2673148148148148,
+          "y": 0.4140208333333334,
+          "scale": 1.07,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "dirus-hind-far",
+          "x": 0.35053703703703704,
+          "y": 0.5154479166666667,
+          "scale": 1.0486,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "dirus-paw-far",
+          "x": 0.6576666666666666,
+          "y": 0.5154479166666667,
+          "scale": 1.0486,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "dirus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.44411458333333337,
+          "scale": 1.07,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "dirus-hind",
+          "x": 0.2871296296296296,
+          "y": 0.5143333333333334,
+          "scale": 1.07,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "dirus-paw",
+          "x": 0.6120925925925925,
+          "y": 0.5143333333333334,
+          "scale": 1.07,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "dirus-head",
+          "x": 0.7111666666666666,
+          "y": 0.38392708333333336,
+          "scale": 1.07,
+          "rotation": 6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-60-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 60,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "rotate-61-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 61,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "rotate-64-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 64,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "rotate-64-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 64,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "pulse-60-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 60,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.32,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "rotate-61-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 61,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        },
+        {
+          "id": "rotate-61-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 61,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 60,
+            "toWord": 66
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-13",
+          "fromWord": 60,
+          "toWord": 66,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Volvemos al cánido prehistórico."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Lobo terrible · Recreación",
+            "fromWord": 60,
+            "toWord": 66,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "gris",
+      "environment": "fauna-lab-paint",
+      "fromWord": 66,
+      "toWord": 75,
+      "actors": [
+        {
+          "id": "dan",
+          "resource": "ivan",
+          "x": 0.32,
+          "y": 0.66,
+          "scale": 1.04,
+          "facing": "right",
+          "expression": "thinking",
+          "pose": "stand",
+          "outfit": "lab"
+        }
+      ],
+      "objects": [
+        {
+          "id": "mesa",
+          "resource": "table",
+          "x": 0.56,
+          "y": 0.59,
+          "scale": 1.12,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "floor",
+          "metaphor": null
+        },
+        {
+          "id": "ficha",
+          "resource": "fauna-tag",
+          "x": 0.55,
+          "y": 0.55,
+          "scale": 0.49,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "mesa",
+          "metaphor": null
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "think-66-dan",
+          "target": "dan",
+          "action": "think",
+          "when": {
+            "word": 66,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.52,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Estudia la ficha.",
+          "illustrates": {
+            "fromWord": 66,
+            "toWord": 73
+          }
+        },
+        {
+          "id": "stand-69-dan",
+          "target": "dan",
+          "action": "stand",
+          "when": {
+            "word": 69,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.19,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Baja la mano.",
+          "illustrates": {
+            "fromWord": 66,
+            "toWord": 75
+          }
+        },
+        {
+          "id": "take-70-dan",
+          "target": "dan",
+          "action": "take",
+          "when": {
+            "word": 70,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.48,
+          "params": {
+            "object": "ficha",
+            "hand": "front"
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge el registro.",
+          "illustrates": {
+            "fromWord": 66,
+            "toWord": 75
+          }
+        },
+        {
+          "id": "express-72-dan",
+          "target": "dan",
+          "action": "express",
+          "when": {
+            "word": 72,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.17,
+          "params": {
+            "expression": "thinking"
+          },
+          "purpose": "illustrate",
+          "intent": "Revisa el resultado.",
+          "illustrates": {
+            "fromWord": 67,
+            "toWord": 75
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-14",
+          "fromWord": 66,
+          "toWord": 70,
+          "type": "medium",
+          "focus": [
+            "dan"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El científico compara registros."
+        },
+        {
+          "id": "cut-15",
+          "fromWord": 70,
+          "toWord": 75,
+          "type": "detail",
+          "focus": [
+            "ficha"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Acercamos la ficha del lobo gris."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Colossal Biosciences",
+            "fromWord": 66,
+            "toWord": 70,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "dan",
+            "word": 67,
+            "x": 1,
+            "y": 0.3,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "rasgos",
+      "environment": "fauna-pines-paint",
+      "fromWord": 75,
+      "toWord": 81,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "lupus-brush",
+          "x": 0.2866666666666667,
+          "y": 0.43945833333333334,
+          "scale": 0.96,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "lupus-hind-far",
+          "x": 0.36133333333333334,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "lupus-paw-far",
+          "x": 0.636888888888889,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "lupus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.46645833333333336,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "lupus-hind",
+          "x": 0.30444444444444446,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "lupus-paw",
+          "x": 0.5960000000000001,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "lupus-head",
+          "x": 0.6848888888888889,
+          "y": 0.41245833333333337,
+          "scale": 0.96,
+          "rotation": -6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-75-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 75,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": 8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "rotate-76-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 76,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "rotate-79-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 79,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "rotate-79-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 79,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "pulse-75-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 75,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.32,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "rotate-76-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 76,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        },
+        {
+          "id": "rotate-76-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 76,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 75,
+            "toWord": 81
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-16",
+          "fromWord": 75,
+          "toWord": 81,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El lobo gris ocupa la misma posición que la reconstrucción."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Lobo gris",
+            "fromWord": 75,
+            "toWord": 81,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "diferencia",
+      "environment": "fauna-pines-paint",
+      "fromWord": 81,
+      "toWord": 86,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "niveo-brush",
+          "x": 0.2866666666666667,
+          "y": 0.43945833333333334,
+          "scale": 0.96,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "niveo-hind-far",
+          "x": 0.36133333333333334,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "niveo-paw-far",
+          "x": 0.636888888888889,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "niveo-flank",
+          "x": 0.45555555555555555,
+          "y": 0.46645833333333336,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "niveo-hind",
+          "x": 0.30444444444444446,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "niveo-paw",
+          "x": 0.5960000000000001,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "niveo-head",
+          "x": 0.6848888888888889,
+          "y": 0.41245833333333337,
+          "scale": 0.96,
+          "rotation": 6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-81-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 81,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 81,
+            "toWord": 86
+          }
+        },
+        {
+          "id": "rotate-82-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 82,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 81,
+            "toWord": 86
+          }
+        },
+        {
+          "id": "pulse-81-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 81,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.1,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 81,
+            "toWord": 86
+          }
+        },
+        {
+          "id": "rotate-82-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 82,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 81,
+            "toWord": 86
+          }
+        },
+        {
+          "id": "rotate-82-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 82,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 81,
+            "toWord": 86
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-17",
+          "fromWord": 81,
+          "toWord": 86,
+          "type": "detail",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Corte por semejanza sobre el hocico de un ejemplar modificado."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "¿La misma especie?",
+            "fromWord": 82,
+            "toWord": 86,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "actual",
+      "environment": "fauna-pines-paint",
+      "fromWord": 86,
+      "toWord": 90,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "niveo-brush",
+          "x": 0.2866666666666667,
+          "y": 0.43945833333333334,
+          "scale": 0.96,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "niveo-hind-far",
+          "x": 0.36133333333333334,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "niveo-paw-far",
+          "x": 0.636888888888889,
+          "y": 0.5304583333333334,
+          "scale": 0.9408,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "niveo-flank",
+          "x": 0.45555555555555555,
+          "y": 0.46645833333333336,
+          "scale": 0.96,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "niveo-hind",
+          "x": 0.30444444444444446,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "niveo-paw",
+          "x": 0.5960000000000001,
+          "y": 0.5294583333333334,
+          "scale": 0.96,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "niveo-head",
+          "x": 0.6848888888888889,
+          "y": 0.41245833333333337,
+          "scale": 0.96,
+          "rotation": -6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de niveo unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-86-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 86,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": 8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 86,
+            "toWord": 90
+          }
+        },
+        {
+          "id": "rotate-87-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 87,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 86,
+            "toWord": 90
+          }
+        },
+        {
+          "id": "pulse-86-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 86,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.88,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 86,
+            "toWord": 90
+          }
+        },
+        {
+          "id": "rotate-87-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 87,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 86,
+            "toWord": 90
+          }
+        },
+        {
+          "id": "rotate-87-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 87,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 86,
+            "toWord": 90
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-18",
+          "fromWord": 86,
+          "toWord": 90,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Revelamos al lobo gris modificado."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Lobo gris modificado",
+            "fromWord": 86,
+            "toWord": 90,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "distincion",
+      "environment": "fauna-dusk-paint",
+      "fromWord": 90,
+      "toWord": 96,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.83,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "dirus-brush",
+          "x": 0.30953703703703705,
+          "y": 0.4695208333333333,
+          "scale": 0.83,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "dirus-hind-far",
+          "x": 0.3740925925925926,
+          "y": 0.5481979166666666,
+          "scale": 0.8133999999999999,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "dirus-paw-far",
+          "x": 0.6123333333333333,
+          "y": 0.5481979166666666,
+          "scale": 0.8133999999999999,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "dirus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.49286458333333333,
+          "scale": 0.83,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "dirus-hind",
+          "x": 0.32490740740740737,
+          "y": 0.5473333333333332,
+          "scale": 0.83,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "dirus-paw",
+          "x": 0.5769814814814814,
+          "y": 0.5473333333333332,
+          "scale": 0.83,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "dirus-head",
+          "x": 0.6538333333333333,
+          "y": 0.44617708333333334,
+          "scale": 0.83,
+          "rotation": 6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-90-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 90,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "rotate-91-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 91,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.5,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "rotate-94-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 94,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "rotate-94-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 94,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "pulse-90-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 90,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.32,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "rotate-91-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 91,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        },
+        {
+          "id": "rotate-91-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 91,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 90,
+            "toWord": 96
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-19",
+          "fromWord": 90,
+          "toWord": 96,
+          "type": "pair",
+          "focus": [
+            "body",
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Contraplano del animal extinto con la misma referencia de suelo."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Lobo terrible · Extinto",
+            "fromWord": 90,
+            "toWord": 96,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Reconstrucción artística",
+            "fromWord": 91,
+            "toWord": 96,
+            "x": 0.5,
+            "y": 0.207,
+            "size": 0.04,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "elefante",
+      "environment": "fauna-valley-paint",
+      "fromWord": 96,
+      "toWord": 104,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "hindfar",
+          "resource": "asian-leg-far",
+          "x": 0.299462962962963,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "asian-leg-far",
+          "x": 0.5664074074074075,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "asian-flank",
+          "x": 0.3907407407407407,
+          "y": 0.4725520833333333,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "asian-leg",
+          "x": 0.24435185185185182,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "asian-leg",
+          "x": 0.5267962962962963,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "asian-head",
+          "x": 0.5732962962962963,
+          "y": 0.45898958333333334,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "ear",
+          "resource": "asian-ear",
+          "x": 0.6473518518518518,
+          "y": 0.4105520833333333,
+          "scale": 0.93,
+          "rotation": -5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "trunk",
+          "resource": "asian-trunk",
+          "x": 0.7334629629629631,
+          "y": 0.4715833333333333,
+          "scale": 0.93,
+          "rotation": -9,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        },
+        {
+          "id": "tusk",
+          "resource": "asian-tusk",
+          "x": 0.6835185185185185,
+          "y": 0.4861145833333333,
+          "scale": 0.4464,
+          "rotation": 4,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de asian unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-96-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 96,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {
+            "angle": 18
+          },
+          "purpose": "illustrate",
+          "intent": "La trompa se curva hacia el pecho.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 103
+          }
+        },
+        {
+          "id": "rotate-97-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 97,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.58,
+          "params": {
+            "angle": 21
+          },
+          "purpose": "illustrate",
+          "intent": "Abanica la oreja.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-100-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 100,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la oreja.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-100-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 100,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.46,
+          "params": {
+            "angle": -15
+          },
+          "purpose": "illustrate",
+          "intent": "Extiende la trompa.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-98-tusk",
+          "target": "tusk",
+          "action": "rotate",
+          "when": {
+            "word": 98,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la defensa con el movimiento de la cabeza.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-98-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 98,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la cabeza.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "pulse-96-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 96,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 103
+          }
+        },
+        {
+          "id": "rotate-97-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 97,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-97-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 97,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-100-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 100,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        },
+        {
+          "id": "rotate-100-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 100,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 96,
+            "toWord": 104
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-20",
+          "fromWord": 96,
+          "toWord": 100,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El elefante mueve su trompa."
+        },
+        {
+          "id": "cut-21",
+          "fromWord": 100,
+          "toWord": 104,
+          "type": "pair",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El encuadre se centra en la oreja."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Elefante asiático",
+            "fromWord": 99,
+            "toWord": 104,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "frio",
+      "environment": "fauna-tundra-paint",
+      "fromWord": 104,
+      "toWord": 116,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "hindfar",
+          "resource": "woolly-leg-far",
+          "x": 0.299462962962963,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "woolly-leg-far",
+          "x": 0.5664074074074075,
+          "y": 0.5345520833333333,
+          "scale": 0.9114,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "woolly-flank",
+          "x": 0.3907407407407407,
+          "y": 0.4725520833333333,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "woolly-leg",
+          "x": 0.24435185185185182,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "woolly-leg",
+          "x": 0.5267962962962963,
+          "y": 0.5335833333333333,
+          "scale": 0.93,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "woolly-head",
+          "x": 0.5732962962962963,
+          "y": 0.45898958333333334,
+          "scale": 0.93,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "ear",
+          "resource": "woolly-ear",
+          "x": 0.6473518518518518,
+          "y": 0.4105520833333333,
+          "scale": 0.6696,
+          "rotation": -5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "trunk",
+          "resource": "woolly-trunk",
+          "x": 0.7334629629629631,
+          "y": 0.4715833333333333,
+          "scale": 0.93,
+          "rotation": -9,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "tusk",
+          "resource": "woolly-tusk",
+          "x": 0.6835185185185185,
+          "y": 0.4861145833333333,
+          "scale": 0.6789000000000001,
+          "rotation": 4,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de woolly unida por un pivote al cuerpo."
+        },
+        {
+          "id": "snow",
+          "resource": "frost-flakes",
+          "x": 0.54,
+          "y": 0.291,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-104-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 104,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.8,
+          "params": {
+            "angle": 18
+          },
+          "purpose": "illustrate",
+          "intent": "La trompa se curva hacia el pecho.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 111
+          }
+        },
+        {
+          "id": "rotate-105-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 105,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.58,
+          "params": {
+            "angle": 21
+          },
+          "purpose": "illustrate",
+          "intent": "Abanica la oreja.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 112
+          }
+        },
+        {
+          "id": "rotate-108-ear",
+          "target": "ear",
+          "action": "rotate",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.42,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la oreja.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 115
+          }
+        },
+        {
+          "id": "rotate-108-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.46,
+          "params": {
+            "angle": -15
+          },
+          "purpose": "illustrate",
+          "intent": "Extiende la trompa.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 115
+          }
+        },
+        {
+          "id": "rotate-106-tusk",
+          "target": "tusk",
+          "action": "rotate",
+          "when": {
+            "word": 106,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la defensa con el movimiento de la cabeza.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 113
+          }
+        },
+        {
+          "id": "rotate-106-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 106,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {
+            "angle": -4
+          },
+          "purpose": "illustrate",
+          "intent": "Levanta la cabeza.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 113
+          }
+        },
+        {
+          "id": "pulse-104-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 104,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 111
+          }
+        },
+        {
+          "id": "rotate-105-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 105,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 112
+          }
+        },
+        {
+          "id": "rotate-105-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 105,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 112
+          }
+        },
+        {
+          "id": "rotate-108-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 115
+          }
+        },
+        {
+          "id": "rotate-108-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 108,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 115
+          }
+        },
+        {
+          "id": "rotate-111-trunk",
+          "target": "trunk",
+          "action": "rotate",
+          "when": {
+            "word": 111,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 19
+          },
+          "purpose": "illustrate",
+          "intent": "Reacciona al cambio del entorno.",
+          "illustrates": {
+            "fromWord": 106,
+            "toWord": 116
+          }
+        },
+        {
+          "id": "pulse-111-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 111,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.57,
+          "params": {
+            "scale": 1.03
+          },
+          "purpose": "illustrate",
+          "intent": "Segunda respiración.",
+          "illustrates": {
+            "fromWord": 106,
+            "toWord": 116
+          }
+        },
+        {
+          "id": "move-104-snow",
+          "target": "snow",
+          "action": "move",
+          "when": {
+            "word": 104,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 2.7600000000000002,
+          "params": {
+            "x": 0.43,
+            "y": 0.524
+          },
+          "purpose": "illustrate",
+          "intent": "El viento arrastra los copos sobre el animal.",
+          "illustrates": {
+            "fromWord": 104,
+            "toWord": 111
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-22",
+          "fromWord": 104,
+          "toWord": 111,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La misma postura deja ver el pelaje del mamut."
+        },
+        {
+          "id": "cut-23",
+          "fromWord": 111,
+          "toWord": 116,
+          "type": "detail",
+          "focus": [
+            "ear"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Contraste entre la oreja y el pelaje."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "Objetivo en investigación",
+            "fromWord": 104,
+            "toWord": 116,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Tolerancia al frío",
+            "fromWord": 108,
+            "toWord": 116,
+            "x": 0.5,
+            "y": 0.21,
+            "size": 0.048,
+            "color": "#9BF5E4"
+          },
+          {
+            "text": "Mamut · Recreación",
+            "fromWord": 113,
+            "toWord": 116,
+            "x": 0.5,
+            "y": 0.269,
+            "size": 0.04,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "conservacion",
+      "environment": "fauna-wild-paint",
+      "fromWord": 116,
+      "toWord": 128,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 0.94,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "lupus-brush",
+          "x": 0.29018518518518516,
+          "y": 0.4440833333333334,
+          "scale": 0.94,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "lupus-hind-far",
+          "x": 0.3632962962962963,
+          "y": 0.5331875,
+          "scale": 0.9211999999999999,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "lupus-paw-far",
+          "x": 0.6331111111111111,
+          "y": 0.5331875,
+          "scale": 0.9211999999999999,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "lupus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.4705208333333334,
+          "scale": 0.94,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "lupus-hind",
+          "x": 0.30759259259259264,
+          "y": 0.5322083333333334,
+          "scale": 0.94,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "lupus-paw",
+          "x": 0.5930740740740741,
+          "y": 0.5322083333333334,
+          "scale": 0.94,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "lupus-head",
+          "x": 0.6801111111111111,
+          "y": 0.4176458333333334,
+          "scale": 0.94,
+          "rotation": 6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de lupus unida por un pivote al cuerpo."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-116-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 116,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 123
+          }
+        },
+        {
+          "id": "rotate-117-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 117,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 124
+          }
+        },
+        {
+          "id": "rotate-120-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 120,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 127
+          }
+        },
+        {
+          "id": "rotate-120-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 120,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 127
+          }
+        },
+        {
+          "id": "pulse-116-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 116,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 123
+          }
+        },
+        {
+          "id": "rotate-117-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 117,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 124
+          }
+        },
+        {
+          "id": "rotate-117-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 117,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 124
+          }
+        },
+        {
+          "id": "rotate-120-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 120,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 127
+          }
+        },
+        {
+          "id": "rotate-120-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 120,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 116,
+            "toWord": 127
+          }
+        },
+        {
+          "id": "rotate-123-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 123,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -8
+          },
+          "purpose": "illustrate",
+          "intent": "Reacciona al cambio del entorno.",
+          "illustrates": {
+            "fromWord": 118,
+            "toWord": 128
+          }
+        },
+        {
+          "id": "pulse-123-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 123,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.57,
+          "params": {
+            "scale": 1.03
+          },
+          "purpose": "illustrate",
+          "intent": "Segunda respiración.",
+          "illustrates": {
+            "fromWord": 118,
+            "toWord": 128
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-24",
+          "fromWord": 116,
+          "toWord": 122,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "El lobo actual en su hábitat."
+        },
+        {
+          "id": "cut-25",
+          "fromWord": 122,
+          "toWord": 128,
+          "type": "medium",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Busca el origen de un sonido."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "¿Conservación?",
+            "fromWord": 122,
+            "toWord": 128,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "eleccion",
+      "environment": "genome-field",
+      "fromWord": 128,
+      "toWord": 136,
+      "actors": [],
+      "objects": [
+        {
+          "id": "adn",
+          "resource": "fauna-dna",
+          "x": 0.5,
+          "y": 0.44,
+          "scale": 0.86,
+          "rotation": -15,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "banda",
+          "resource": "fauna-scan",
+          "x": 0.5,
+          "y": 0.28,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "duda",
+          "resource": "fauna-question",
+          "x": 0.5,
+          "y": 0.435,
+          "scale": 1.12,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-128-adn",
+          "target": "adn",
+          "action": "rotate",
+          "when": {
+            "word": 128,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.76,
+          "params": {
+            "angle": 12
+          },
+          "purpose": "illustrate",
+          "intent": "La doble hélice gira en el plano.",
+          "illustrates": {
+            "fromWord": 128,
+            "toWord": 135
+          }
+        },
+        {
+          "id": "move-129-banda",
+          "target": "banda",
+          "action": "move",
+          "when": {
+            "word": 129,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.505,
+          "params": {
+            "x": 0.5,
+            "y": 0.602
+          },
+          "purpose": "illustrate",
+          "intent": "La banda recorre la hélice como recurso gráfico.",
+          "illustrates": {
+            "fromWord": 128,
+            "toWord": 136
+          }
+        },
+        {
+          "id": "pulse-130-duda",
+          "target": "duda",
+          "action": "pulse",
+          "when": {
+            "word": 130,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "scale": 1.21
+          },
+          "purpose": "illustrate",
+          "intent": "Pregunta dirigida al público.",
+          "illustrates": {
+            "fromWord": 128,
+            "toWord": 136
+          }
+        },
+        {
+          "id": "hide-132-adn",
+          "target": "adn",
+          "action": "hide",
+          "when": {
+            "word": 132,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.51,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Deja la decisión al espectador.",
+          "illustrates": {
+            "fromWord": 128,
+            "toWord": 136
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-26",
+          "fromWord": 128,
+          "toWord": 136,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La incógnita ocupa el centro de la hélice."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "¿Qué especie elegirías?",
+            "fromWord": 131,
+            "toWord": 136,
+            "x": 0.5,
+            "y": 0.145,
+            "size": 0.055,
+            "color": "#FFFFFF"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    },
+    {
+      "id": "comentarios",
+      "environment": "fauna-lab-paint",
+      "fromWord": 136,
+      "toWord": 144,
+      "actors": [
+        {
+          "id": "vera",
+          "resource": "nora-vega",
+          "x": 0.4,
+          "y": 0.66,
+          "scale": 1.04,
+          "facing": "right",
+          "expression": "thinking",
+          "pose": "stand",
+          "outfit": "lab"
+        }
+      ],
+      "objects": [
+        {
+          "id": "like",
+          "resource": "fauna-pulse",
+          "x": 0.621,
+          "y": 0.47,
+          "scale": 0.52,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "point-136-vera",
+          "target": "vera",
+          "action": "point",
+          "when": {
+            "word": 136,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Señala el corazón.",
+          "illustrates": {
+            "fromWord": 136,
+            "toWord": 143
+          }
+        },
+        {
+          "id": "reveal-139-like",
+          "target": "like",
+          "action": "reveal",
+          "when": {
+            "word": 139,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.55,
+          "params": {},
+          "purpose": "illustrate",
+          "intent": "Aparece el corazón.",
+          "illustrates": {
+            "fromWord": 136,
+            "toWord": 144
+          }
+        },
+        {
+          "id": "pulse-142-like",
+          "target": "like",
+          "action": "pulse",
+          "when": {
+            "word": 142,
+            "edge": "start",
+            "offset": 0.14
+          },
+          "duration": 0.36,
+          "params": {
+            "scale": 1.25
+          },
+          "purpose": "illustrate",
+          "intent": "El corazón late con el like.",
+          "illustrates": {
+            "fromWord": 137,
+            "toWord": 144
+          }
+        },
+        {
+          "id": "express-140-vera",
+          "target": "vera",
+          "action": "express",
+          "when": {
+            "word": 140,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.14,
+          "params": {
+            "expression": "happy"
+          },
+          "purpose": "illustrate",
+          "intent": "Sonríe al espectador.",
+          "illustrates": {
+            "fromWord": 136,
+            "toWord": 144
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-27",
+          "fromWord": 136,
+          "toWord": 144,
+          "type": "medium",
+          "focus": [
+            "vera"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "Invita al público a comentar."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [],
+        "flicker": [],
+        "gaze": [
+          {
+            "target": "vera",
+            "word": 137,
+            "x": 1,
+            "y": 0.3,
+            "blink": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "despedida",
+      "environment": "fauna-taiga-paint",
+      "fromWord": 144,
+      "toWord": 152,
+      "actors": [],
+      "objects": [
+        {
+          "id": "shadow",
+          "resource": "fauna-shadow",
+          "x": 0.5,
+          "y": 0.659,
+          "scale": 1.04,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        },
+        {
+          "id": "tail",
+          "resource": "dirus-brush",
+          "x": 0.27259259259259255,
+          "y": 0.4209583333333333,
+          "scale": 1.04,
+          "rotation": 8,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hindfar",
+          "resource": "dirus-hind-far",
+          "x": 0.35348148148148145,
+          "y": 0.5195416666666667,
+          "scale": 1.0192,
+          "rotation": -13,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "forefar",
+          "resource": "dirus-paw-far",
+          "x": 0.652,
+          "y": 0.5195416666666667,
+          "scale": 1.0192,
+          "rotation": -17,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "body",
+          "resource": "dirus-flank",
+          "x": 0.45555555555555555,
+          "y": 0.4502083333333333,
+          "scale": 1.04,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "hind",
+          "resource": "dirus-hind",
+          "x": 0.29185185185185186,
+          "y": 0.5184583333333334,
+          "scale": 1.04,
+          "rotation": -7,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "fore",
+          "resource": "dirus-paw",
+          "x": 0.6077037037037036,
+          "y": 0.5184583333333334,
+          "scale": 1.04,
+          "rotation": 5,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "head",
+          "resource": "dirus-head",
+          "x": 0.704,
+          "y": 0.39170833333333327,
+          "scale": 1.04,
+          "rotation": -6,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Pieza articulada de dirus unida por un pivote al cuerpo."
+        },
+        {
+          "id": "snow",
+          "resource": "frost-flakes",
+          "x": 0.54,
+          "y": 0.291,
+          "scale": 1,
+          "rotation": 0,
+          "layer": "mid",
+          "support": "air",
+          "metaphor": "Elemento de la representación gráfica."
+        }
+      ],
+      "labels": [],
+      "diagrams": [],
+      "actions": [
+        {
+          "id": "rotate-144-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 144,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.68,
+          "params": {
+            "angle": 8
+          },
+          "purpose": "illustrate",
+          "intent": "Alza el hocico y orienta la mirada.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 151
+          }
+        },
+        {
+          "id": "rotate-145-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 145,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.63,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Balancea la cola desde la base.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "rotate-148-tail",
+          "target": "tail",
+          "action": "rotate",
+          "when": {
+            "word": 148,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.4,
+          "params": {
+            "angle": 7
+          },
+          "purpose": "illustrate",
+          "intent": "Relaja la cola.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "rotate-148-head",
+          "target": "head",
+          "action": "rotate",
+          "when": {
+            "word": 148,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.41,
+          "params": {
+            "angle": 2
+          },
+          "purpose": "illustrate",
+          "intent": "Recupera la posición de escucha.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "pulse-144-body",
+          "target": "body",
+          "action": "pulse",
+          "when": {
+            "word": 144,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.48,
+          "params": {
+            "scale": 1.032
+          },
+          "purpose": "illustrate",
+          "intent": "El pecho se expande al respirar.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 151
+          }
+        },
+        {
+          "id": "rotate-145-fore",
+          "target": "fore",
+          "action": "rotate",
+          "when": {
+            "word": 145,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -9
+          },
+          "purpose": "illustrate",
+          "intent": "Adelanta la pata al cambiar el apoyo.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "rotate-145-hindfar",
+          "target": "hindfar",
+          "action": "rotate",
+          "when": {
+            "word": 145,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.47,
+          "params": {
+            "angle": -3
+          },
+          "purpose": "illustrate",
+          "intent": "Equilibra el peso con la pata opuesta.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "rotate-148-forefar",
+          "target": "forefar",
+          "action": "rotate",
+          "when": {
+            "word": 148,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": -13
+          },
+          "purpose": "illustrate",
+          "intent": "Asienta el apoyo posterior del paso.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "rotate-148-hind",
+          "target": "hind",
+          "action": "rotate",
+          "when": {
+            "word": 148,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 0.54,
+          "params": {
+            "angle": 3
+          },
+          "purpose": "illustrate",
+          "intent": "Recoge la pata trasera.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 152
+          }
+        },
+        {
+          "id": "move-144-snow",
+          "target": "snow",
+          "action": "move",
+          "when": {
+            "word": 144,
+            "edge": "start",
+            "offset": 0
+          },
+          "duration": 1.84,
+          "params": {
+            "x": 0.43,
+            "y": 0.524
+          },
+          "purpose": "illustrate",
+          "intent": "El viento arrastra los copos sobre el animal.",
+          "illustrates": {
+            "fromWord": 144,
+            "toWord": 151
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "cut-28",
+          "fromWord": 144,
+          "toWord": 149,
+          "type": "wide",
+          "focus": [],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La nieve cierra el círculo narrativo."
+        },
+        {
+          "id": "cut-29",
+          "fromWord": 149,
+          "toWord": 152,
+          "type": "detail",
+          "focus": [
+            "head"
+          ],
+          "angle": "level",
+          "transition": "cut",
+          "move": "hold",
+          "purpose": "La mirada del comienzo enlaza con la repetición."
+        }
+      ],
+      "staging": {
+        "rear": [],
+        "hidden": [],
+        "inserts": [],
+        "titles": [
+          {
+            "text": "PlotRush",
+            "fromWord": 144,
+            "toWord": 152,
+            "x": 0.5,
+            "y": 0.16,
+            "size": 0.084,
+            "color": "#FFFFFF"
+          },
+          {
+            "text": "Síguenos",
+            "fromWord": 145,
+            "toWord": 152,
+            "x": 0.5,
+            "y": 0.22,
+            "size": 0.045,
+            "color": "#9BF5E4"
+          }
+        ],
+        "flicker": [],
+        "gaze": []
+      }
+    }
+  ],
+  "performance": {
+    "tail": 0.58,
+    "captionSize": 0.062,
+    "shade": 0.08,
+    "pauses": [
+      {
+        "beforeWord": 20,
+        "seconds": 1.24
+      },
+      {
+        "beforeWord": 26,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 41,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 45,
+        "seconds": 0.18
+      },
+      {
+        "beforeWord": 60,
+        "seconds": 0.22
+      },
+      {
+        "beforeWord": 81,
+        "seconds": 0.43
+      },
+      {
+        "beforeWord": 86,
+        "seconds": 0.31
+      },
+      {
+        "beforeWord": 90,
+        "seconds": 0.33
+      },
+      {
+        "beforeWord": 96,
+        "seconds": 0.36
+      },
+      {
+        "beforeWord": 116,
+        "seconds": 0.23
+      },
+      {
+        "beforeWord": 128,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 136,
+        "seconds": 0.2
+      }
+    ]
+  },
+  "score": {
+    "humHz": 48,
+    "ticks": [],
+    "hits": [
+      {
+        "word": 0,
+        "kind": "thud",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 20,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 32,
+        "kind": "thud",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 41,
+        "kind": "page",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 49,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 69,
+        "kind": "page",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 81,
+        "kind": "thud",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 90,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 128,
+        "kind": "page",
+        "edge": "start",
+        "gain": 0.34
+      },
+      {
+        "word": 143,
+        "kind": "sharp",
+        "edge": "start",
+        "gain": 0.34
+      }
+    ],
+    "silence": []
+  }
+}

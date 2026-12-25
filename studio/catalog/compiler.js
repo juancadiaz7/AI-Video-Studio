@@ -7,8 +7,12 @@ const { normalizeTrack, evalTrack } = require('../animation/timeline');
 const canonical = text => String(text).normalize('NFC').replace(/\s+/gu, ' ').trim();
 const tokens = text => canonical(text).split(' ');
 const fail = (code, message) => { throw new StudioError(code, message); };
-function validateStory(story, { catalog = loadCatalog(), document } = {}) {
+function validateStory(story, { catalog = loadCatalog(), document, issues } = {}) {
   validateStructure(story, { catalog });
+  const fail = (code,message) => {
+    if (!issues) throw new StudioError(code,message);
+    issues.push({code,message});
+  };
   if (story.format.width % 2 || story.format.height % 2) fail('CATALOG_FORMAT', 'Video dimensions must be even.');
   if (document && canonical(document.narration) !== canonical(story.narration)) fail('SCRIPT_NARRATION_CHANGED', 'Catalog scenes must preserve the complete evaluated narration.');
   const count = tokens(story.narration).length, sceneIds = new Set();let cursor = 0;
@@ -16,8 +20,18 @@ function validateStory(story, { catalog = loadCatalog(), document } = {}) {
     if (!p.beforeWord || p.beforeWord >= count || i && p.beforeWord <= story.performance.pauses[i-1].beforeWord || !/[.!?…]["»]?$/u.test(tokens(story.narration)[p.beforeWord-1]))
       fail('CATALOG_PAUSE','Dramatic pauses must be ordered and follow punctuation inside the narration.');
   }
-  if (story.score && (story.score.ticks.some(t => t.word >= count) || story.score.silence.some(t => t.beforeWord > count) || (story.score.hits ?? []).some(h => h.word >= count) || (story.score.swell ?? []).some(s => s.toWord > count || s.toWord <= s.fromWord))) fail('CATALOG_SCORE','Unknown word in soundtrack.');
-  for (const cue of story.performance?.reprise ?? []) require('./reprise').clipFor(cue, canonical(story.narration));
+  for (const key of ['ticks','hits','silence','swell']) {
+    for (const [i,cue] of (story.score?.[key] ?? []).entries()) {
+      const field=key==='silence'?'beforeWord':key==='swell'?'fromWord':'word';
+      const bad=key==='silence' ? cue.beforeWord>count : key==='swell'
+        ? cue.toWord>count || cue.toWord<=cue.fromWord : cue.word>=count;
+      if (bad) fail('CATALOG_SCORE', `score.${key}[${i}].${field}=${cue[field]}${key==='swell'?'..'+cue.toWord:''} (${cue.kind??key}) outside ${count} narrated words.`);
+    }
+  }
+  for (const cue of story.performance?.reprise ?? []) {
+    try { require('./reprise').clipFor(cue, canonical(story.narration)); }
+    catch(e) { fail(e.code, `Clip ${cue.clip} at word ${cue.word}: ${e.message}`); }
+  }
   for (const scene of story.scenes) {
     if (sceneIds.has(scene.id)) fail('CATALOG_DUPLICATE', `Duplicate scene ${scene.id}.`);sceneIds.add(scene.id);
     if (scene.fromWord !== cursor || scene.toWord <= cursor || scene.toWord > count) fail('CATALOG_WORD_RANGE', `Scene ${scene.id} must partition narration without gaps or overlaps.`);
@@ -39,6 +53,8 @@ function validateStory(story, { catalog = loadCatalog(), document } = {}) {
         for (const r of copy.replay) {
           const a = scene.actions.find(a => a.id === r.action && a.target === copy.source);
           if (!a || !['face','pose','mouth'].includes(catalog.data.actions[a.action].channels[0])) fail('CATALOG_REPLAY', copy.id + ': replay requires a source gesture, expression or speech.');
+          if (r.leadWord!=null && (!inside(r.leadWord) || !a || r.leadWord>=a.when.word))
+            fail('CATALOG_REPLAY',copy.id+': anticipation must precede the source within this scene.');
         }
         if (scene.actions.some(a => (a.target === copy.id || a.params.to === copy.id) && catalog.data.actions[a.action].interaction)) fail('CATALOG_STAGE','A masked copy cannot transfer external props.');
       }
@@ -61,23 +77,23 @@ function validateStory(story, { catalog = loadCatalog(), document } = {}) {
     }
   }
   if (cursor !== count) fail('CATALOG_WORD_RANGE', 'The scenes omit the end of the narration.');
-  const direction = story.version === 2 ? require('./director').validateDirection(story, catalog, { tokens }) : { warnings: [] };
-  return { valid: true, catalogHash: catalog.fingerprint, storyHash: hashValue(story), words: count, warnings: direction.warnings };
+  const direction = story.version === 2 ? require('./director').validateDirection(story, catalog, { tokens, issues }) : { warnings: [] };
+  return { valid: !issues?.length, catalogHash: catalog.fingerprint, storyHash: hashValue(story), words: count, warnings: direction.warnings };
 }
-function bindStory(story, narration, { catalog = loadCatalog() } = {}) {
+function bindStory(story, narration, { catalog = loadCatalog(), timingIssues } = {}) {
   validateStory(story, { catalog });
+  const timingFailure = (code,message,scene,action) => {
+    if (!timingIssues) fail(code,message);
+    timingIssues.push({code,message,scene,action});
+  };
   const words = narration.words, plain = tokens(story.narration);
   if (!Array.isArray(words) || words.length !== plain.length || canonical(words.map(w => w.text).join(' ')) !== canonical(story.narration)) fail('CATALOG_ALIGNMENT', 'Recorded word timings do not match the storyboard narration.');
   let end = 0;
   for (const word of words) { if (!Number.isFinite(word.start) || !Number.isFinite(word.end) || word.end <= word.start || word.start < end - 0.002 || word.end > narration.duration + 0.05) fail('CATALOG_ALIGNMENT', 'Invalid or out-of-range recorded word timing.');end = word.end; }
   if (!Number.isFinite(narration.duration) || narration.duration <= 0 || narration.duration > 120) fail('CATALOG_DURATION', 'Catalog productions support 0-120 seconds.');
-  for (const tick of story.score?.ticks ?? []) {
-    const at = words[tick.word][tick.edge] + tick.offset;
-    if (at < 0 || at >= narration.duration) fail('CATALOG_SCORE','A clock cue is outside the narration.');
-  }
-  for (const hit of story.score?.hits ?? []) {
-    const at = words[hit.word][hit.edge] + (hit.offset ?? 0);
-    if (at < 0 || at >= narration.duration) fail('CATALOG_SCORE','A sound cue is outside the narration.');
+  for (const key of ['ticks','hits']) for (const [i,cue] of (story.score?.[key]??[]).entries()) {
+    const at=words[cue.word][cue.edge]+(cue.offset??0);
+    if (at<0 || at>=narration.duration) timingFailure('CATALOG_SCORE',`score.${key}[${i}] at ${at}s is outside the narration.`);
   }
   const cuts = story.scenes.map((scene,i) => i ? words[scene.fromWord].start : 0);
   cuts.push(narration.duration);
@@ -91,7 +107,7 @@ function bindStory(story, narration, { catalog = loadCatalog() } = {}) {
     const limit = Math.min(cuts[i+1]+1.25, ...next.actions.map(onset),
       (words[first.toWord]?.start ?? narration.duration)-.9);
     for (const insert of scene.staging?.inserts ?? []) for (const r of insert.replay) {
-      if (r.delay<=0) continue;
+      if (!(r.delay>0)) continue;
       const a = scene.actions.find(a=>a.id===r.action);
       const needed = onset(a)+r.delay+a.duration+.12;
       cuts[i+1]=Math.max(cuts[i+1],Math.min(limit,needed));
@@ -101,25 +117,27 @@ function bindStory(story, narration, { catalog = loadCatalog() } = {}) {
     const start = cuts[index], finish = cuts[index+1];
     const actions = scene.actions.map(action => {
       const when = words[action.when.word], at = when[action.when.edge] + action.when.offset, to = at + action.duration;
-      if (at < start - 0.001 || to > finish + 0.001) fail('CATALOG_ACTION_WINDOW', `${scene.id}/${action.id} crosses a scene boundary; choose a measured word or shorter action.`);
+      if (at < start - 0.001 || to > finish + 0.001) timingFailure('CATALOG_ACTION_WINDOW', `${scene.id}/${action.id} crosses a scene boundary; choose a measured word or shorter action.`,scene.id,action.id);
       return { ...action, at, to };
     }).sort((a, b) => a.at - b.at);
     for (const copy of scene.staging?.inserts ?? []) for (const r of copy.replay) {
       const a = actions.find(item => item.id === r.action && item.target === copy.source);
-      const at = a.at + r.delay, to = a.to + r.delay;
-      if (at < start - .000001 || to > finish + .000001) fail('CATALOG_ACTION_WINDOW', copy.id + ': replay crosses a cut between scenes.');
-      actions.push({...a, id:copy.id + ':' + a.id, target:copy.id, at, to, delay:r.delay});
+      const at = r.leadWord==null ? a.at+r.delay : words[r.leadWord].start;
+      const delay=at-a.at, to = at+a.duration;
+      if (r.leadWord!=null && delay>=0) timingFailure('CATALOG_REPLAY',copy.id+': anticipation must start before the original.',scene.id);
+      if (at < start - .000001 || to > finish + .000001) timingFailure('CATALOG_ACTION_WINDOW', copy.id + ': replay crosses a cut between scenes.',scene.id);
+      actions.push({...a, id:copy.id + ':' + a.id, target:copy.id, at, to, delay});
     }
     actions.sort((a,b) => a.at-b.at);
     const claims = a => [{ target: a.target, channels: catalog.data.actions[a.action].channels }, ...(catalog.data.actions[a.action].interaction && a.params.object ? [{ target: a.params.object, channels: ['x', 'y'] }] : [])];
     for (let i = 0; i < actions.length; i++) for (let j = i + 1; j < actions.length; j++) {
       const a = actions[i], b = actions[j];
-      if (a.to > b.at + 0.001 && claims(a).some(x => claims(b).some(y => x.target === y.target && x.channels.some(c => y.channels.includes(c))))) fail('CATALOG_ACTION_CONFLICT', `${a.id} conflicts with ${b.id} on ${a.target}.`);
+      if (a.to > b.at + 0.001 && claims(a).some(x => claims(b).some(y => x.target === y.target && x.channels.some(c => y.channels.includes(c))))) timingFailure('CATALOG_ACTION_CONFLICT', `${a.id} conflicts with ${b.id} on ${a.target}.`,scene.id,a.id);
     }
     const startOf = w => w === scene.fromWord ? start : words[w].start, endOf = w => w >= scene.toWord ? finish : words[w].start;
     const shots = (scene.shots ?? []).map(s => ({ ...s, at: startOf(s.fromWord), to: endOf(s.toWord) }));
     const minShot = story.performance ? .6 : .9;
-    for (const s of shots) if (s.to - s.at < minShot-1e-6) fail('CATALOG_SHOT_TIMING', `${scene.id}/${s.id} lasts ${(s.to - s.at).toFixed(2)} s; a shot needs at least ${minShot} s of narration (merge it with a neighbour).`);
+    for (const s of shots) if (s.to - s.at < minShot-1e-6) timingFailure('CATALOG_SHOT_TIMING', `${scene.id}/${s.id} lasts ${(s.to - s.at).toFixed(2)} s; a shot needs at least ${minShot} s of narration (merge it with a neighbour).`,scene.id);
     const labels = (scene.labels ?? []).map(l => ({ ...l, at: l.fromWord === undefined ? start : startOf(l.fromWord), to: endOf(l.toWord ?? scene.toWord) }));
     const diagrams = (scene.diagrams ?? []).map(d => ({ ...d, nodes: d.nodes.map(n => ({ ...n, at: words[n.word].start })), at: words[Math.min(...d.nodes.map(n => n.word))].start, to: endOf(d.toWord ?? scene.toWord) }));
     return { ...scene, start, end: finish, narration: plain.slice(scene.fromWord, scene.toWord).join(' '), actions, shots, labels, diagrams };
@@ -138,7 +156,7 @@ function compileStory(story, narration, options = {}) {
     const targets = new Map(), propInfo = new Map();
     for (const actor of scene.actors) {
       const resource = catalog.data.characters[actor.resource], outfit = directed ? catalog.data.outfits[actor.outfit] : {};
-      const layer = { id: `${scene.id}-${actor.id}`, type: 'character', x: actor.x * W, y: actor.y * H, scale: actor.scale * resource.height / 230 * scale, flipX: actor.facing === 'left', shirt: outfit.shirt ?? resource.shirt, skin: resource.skin, ...(directed ? { pants: outfit.pants, accessories: outfit.accessories ?? [], trim: outfit.trim } : {}), cues: [{ at: scene.start, pose: actor.pose, expression: actor.expression, transition: 0 }], faceCues: [{ at: scene.start, expression: actor.expression }], walk: [], words: [], from: scene.start, to: scene.end, z: 4 };
+      const layer = { id: `${scene.id}-${actor.id}`, type: 'character', x: actor.x * W, y: actor.y * H, scale: actor.scale * resource.height / 230 * scale, flipX: actor.facing === 'left', shirt: outfit.shirt ?? resource.shirt, skin: resource.skin, ...(resource.hair ? { hair: resource.hair } : {}), ...(directed ? { pants: outfit.pants, accessories: [...(resource.accessories ?? []), ...(outfit.accessories ?? [])], trim: outfit.trim } : {}), cues: [{ at: scene.start, pose: actor.pose, expression: actor.expression, transition: 0 }], faceCues: [{ at: scene.start, expression: actor.expression }], walk: [], words: [], from: scene.start, to: scene.end, z: 4 };
       if (actor.pallor) {
         const tint = [228,240,244];
         layer.skin = '#' + tint.map((target,i) => {
@@ -154,7 +172,7 @@ function compileStory(story, narration, options = {}) {
       let y = prop.y * H;
       if (directed && supports.has(prop.support) && supports.get(prop.support).top != null) y = supports.get(prop.support).top - (supports.get(prop.id).foot - supports.get(prop.id).y);
       const z = directed ? { back: 2, mid: resource.set ? 3 : 5, front: 8 }[prop.layer] : 5, depth = directed ? { back: 0.94, mid: 1, front: 1.08 }[prop.layer] : undefined;
-      const layer = { id: `${scene.id}-${prop.id}`, type: 'image', src: key, x: prop.x * W, y, height: resource.height * scale, scale: prop.scale, rotation: prop.rotation, from: scene.start, to: scene.end, z, ...(depth && depth !== 1 ? { depth } : {}) };
+      const layer = { id: `${scene.id}-${prop.id}`, type: 'image', src: key, x: prop.x * W, y, height: resource.height * scale, scale: prop.scale, rotation: prop.rotation, from: scene.start, to: scene.end, z, ...(resource.anchor ? { anchor: resource.anchor } : {}), ...(depth && depth !== 1 ? { depth } : {}) };
       targets.set(prop.id, layer);propInfo.set(prop.id, { prop, resource });layers.push(layer);
     }
     if (scene.staging) {

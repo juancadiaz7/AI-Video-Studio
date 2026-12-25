@@ -1,0 +1,1691 @@
+{
+  "id": "animales-extintos-genetica",
+  "estado": "Finalizado sin publicación automática",
+  "storyboard": "editorial/historias/animales-extintos-genetica.json",
+  "catalogo": ".studio/catalog/generated/catalog.json",
+  "motor": "layers",
+  "nuevos": [
+    {
+      "id": "dirus-flank",
+      "file": "assets/dirus-flank.svg",
+      "height": 150,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.6666666666666667,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "dirus-brush",
+      "file": "assets/dirus-brush.svg",
+      "height": 123,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.2276422764227641,
+      "anchor": {
+        "x": 0.9006622516556292,
+        "y": 0.14634146341463414
+      }
+    },
+    {
+      "id": "dirus-head",
+      "file": "assets/dirus-head.svg",
+      "height": 177,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.0508474576271187,
+      "anchor": {
+        "x": 0.532258064516129,
+        "y": 0.5310734463276836
+      }
+    },
+    {
+      "id": "dirus-hind",
+      "file": "assets/dirus-hind.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "dirus-paw",
+      "file": "assets/dirus-paw.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "lupus-flank",
+      "file": "assets/lupus-flank.svg",
+      "height": 150,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.6666666666666667,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "lupus-brush",
+      "file": "assets/lupus-brush.svg",
+      "height": 123,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.2276422764227641,
+      "anchor": {
+        "x": 0.9006622516556292,
+        "y": 0.14634146341463414
+      }
+    },
+    {
+      "id": "lupus-head",
+      "file": "assets/lupus-head.svg",
+      "height": 177,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.0508474576271187,
+      "anchor": {
+        "x": 0.532258064516129,
+        "y": 0.5310734463276836
+      }
+    },
+    {
+      "id": "lupus-hind",
+      "file": "assets/lupus-hind.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "lupus-paw",
+      "file": "assets/lupus-paw.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "niveo-flank",
+      "file": "assets/niveo-flank.svg",
+      "height": 150,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.6666666666666667,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "niveo-brush",
+      "file": "assets/niveo-brush.svg",
+      "height": 123,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.2276422764227641,
+      "anchor": {
+        "x": 0.9006622516556292,
+        "y": 0.14634146341463414
+      }
+    },
+    {
+      "id": "niveo-head",
+      "file": "assets/niveo-head.svg",
+      "height": 177,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.0508474576271187,
+      "anchor": {
+        "x": 0.532258064516129,
+        "y": 0.5310734463276836
+      }
+    },
+    {
+      "id": "niveo-hind",
+      "file": "assets/niveo-hind.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "niveo-paw",
+      "file": "assets/niveo-paw.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "woolly-flank",
+      "file": "assets/woolly-flank.svg",
+      "height": 235,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.2851063829787235,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.4978723404255319
+      }
+    },
+    {
+      "id": "woolly-leg",
+      "file": "assets/woolly-leg.svg",
+      "height": 169,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5207100591715976,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.16568047337278108
+      }
+    },
+    {
+      "id": "woolly-head",
+      "file": "assets/woolly-head.svg",
+      "height": 173,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.9826589595375722,
+      "anchor": {
+        "x": 0.29411764705882354,
+        "y": 0.5260115606936416
+      }
+    },
+    {
+      "id": "woolly-ear",
+      "file": "assets/woolly-ear.svg",
+      "height": 145,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.7103448275862069,
+      "anchor": {
+        "x": 0.8252427184466019,
+        "y": 0.2206896551724138
+      }
+    },
+    {
+      "id": "woolly-trunk",
+      "file": "assets/woolly-trunk.svg",
+      "height": 190,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5789473684210527,
+      "anchor": {
+        "x": 0.2818181818181818,
+        "y": 0.10526315789473684
+      }
+    },
+    {
+      "id": "woolly-tusk",
+      "file": "assets/woolly-tusk.svg",
+      "height": 141,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.4893617021276595,
+      "anchor": {
+        "x": 0.11904761904761904,
+        "y": 0.22695035460992907
+      }
+    },
+    {
+      "id": "asian-flank",
+      "file": "assets/asian-flank.svg",
+      "height": 235,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.2851063829787235,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.4978723404255319
+      }
+    },
+    {
+      "id": "asian-leg",
+      "file": "assets/asian-leg.svg",
+      "height": 169,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5207100591715976,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.16568047337278108
+      }
+    },
+    {
+      "id": "asian-head",
+      "file": "assets/asian-head.svg",
+      "height": 173,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.9826589595375722,
+      "anchor": {
+        "x": 0.29411764705882354,
+        "y": 0.5260115606936416
+      }
+    },
+    {
+      "id": "asian-ear",
+      "file": "assets/asian-ear.svg",
+      "height": 145,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.7103448275862069,
+      "anchor": {
+        "x": 0.8252427184466019,
+        "y": 0.2206896551724138
+      }
+    },
+    {
+      "id": "asian-trunk",
+      "file": "assets/asian-trunk.svg",
+      "height": 190,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5789473684210527,
+      "anchor": {
+        "x": 0.2818181818181818,
+        "y": 0.10526315789473684
+      }
+    },
+    {
+      "id": "asian-tusk",
+      "file": "assets/asian-tusk.svg",
+      "height": 141,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.4893617021276595,
+      "anchor": {
+        "x": 0.11904761904761904,
+        "y": 0.22695035460992907
+      }
+    },
+    {
+      "id": "fauna-shadow",
+      "file": "assets/fauna-shadow.svg",
+      "height": 46,
+      "base": 1,
+      "set": false,
+      "widthRatio": 9.130434782608695,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "frost-flakes",
+      "file": "assets/frost-flakes.svg",
+      "height": 540,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1.1481481481481481,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "fauna-dna",
+      "file": "assets/fauna-dna.svg",
+      "height": 460,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.42391304347826086,
+      "anchor": {
+        "x": 0.49743589743589745,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "fauna-scan",
+      "file": "assets/fauna-scan.svg",
+      "height": 49,
+      "base": 1,
+      "set": false,
+      "widthRatio": 5.489795918367347,
+      "anchor": {
+        "x": 0.49814126394052044,
+        "y": 0.4897959183673469
+      }
+    },
+    {
+      "id": "fauna-tooth",
+      "file": "assets/fauna-tooth.svg",
+      "height": 215,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.7441860465116279,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.49767441860465117
+      }
+    },
+    {
+      "id": "fauna-tag",
+      "file": "assets/fauna-tag.svg",
+      "height": 125,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.72,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.496
+      }
+    },
+    {
+      "id": "fauna-pulse",
+      "file": "assets/fauna-pulse.svg",
+      "height": 160,
+      "base": 1,
+      "set": false,
+      "widthRatio": 1,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "fauna-question",
+      "file": "assets/fauna-question.svg",
+      "height": 200,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.75,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "genome-field",
+      "file": "assets/genome-field.svg"
+    },
+    {
+      "id": "fauna-taiga",
+      "file": "assets/fauna-taiga.svg"
+    },
+    {
+      "id": "fauna-tundra",
+      "file": "assets/fauna-tundra.svg"
+    },
+    {
+      "id": "fauna-pines",
+      "file": "assets/fauna-pines.svg"
+    },
+    {
+      "id": "fauna-valley",
+      "file": "assets/fauna-valley.svg"
+    },
+    {
+      "id": "fauna-wild",
+      "file": "assets/fauna-wild.svg"
+    },
+    {
+      "id": "fauna-dusk",
+      "file": "assets/fauna-dusk.svg"
+    },
+    {
+      "id": "fauna-lab",
+      "file": "assets/fauna-lab.svg"
+    },
+    {
+      "id": "dirus-hind-far",
+      "file": "assets/dirus-hind-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "dirus-paw-far",
+      "file": "assets/dirus-paw-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "lupus-hind-far",
+      "file": "assets/lupus-hind-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "lupus-paw-far",
+      "file": "assets/lupus-paw-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "niveo-hind-far",
+      "file": "assets/niveo-hind-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "niveo-paw-far",
+      "file": "assets/niveo-paw-far.svg",
+      "height": 167,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5508982035928144,
+      "anchor": {
+        "x": 0.45652173913043476,
+        "y": 0.17964071856287425
+      }
+    },
+    {
+      "id": "woolly-leg-far",
+      "file": "assets/woolly-leg-far.svg",
+      "height": 169,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5207100591715976,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.16568047337278108
+      }
+    },
+    {
+      "id": "asian-leg-far",
+      "file": "assets/asian-leg-far.svg",
+      "height": 169,
+      "base": 1,
+      "set": false,
+      "widthRatio": 0.5207100591715976,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.16568047337278108
+      }
+    }
+  ],
+  "reutilizados": [
+    "nora-vega",
+    "ivan",
+    "lab",
+    "table"
+  ],
+  "simulacion": {
+    "archivo": "output/animales-extintos-genetica/previa.mp4",
+    "hoja": "output/animales-extintos-genetica/planos.jpg",
+    "segundosPorPalabra": 0.38,
+    "duracion": 61.93333333333333,
+    "gancho": 8.602,
+    "texto": "Pero esto es solo el principio.",
+    "planos": [
+      {
+        "scene": "mirada",
+        "shot": "cut-0",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 0,
+        "to": 1.6,
+        "zoom": 2.4
+      },
+      {
+        "scene": "mirada",
+        "shot": "cut-1",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 1.6,
+        "to": 2.74,
+        "zoom": 1
+      },
+      {
+        "scene": "huella",
+        "shot": "cut-2",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "body"
+        ],
+        "from": 2.74,
+        "to": 5.0200000000000005,
+        "zoom": 1.32
+      },
+      {
+        "scene": "huella",
+        "shot": "cut-3",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 5.0200000000000005,
+        "to": 8.602,
+        "zoom": 1
+      },
+      {
+        "scene": "principio",
+        "shot": "cut-4",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "fosil"
+        ],
+        "from": 8.602,
+        "to": 9.742,
+        "zoom": 1.45
+      },
+      {
+        "scene": "principio",
+        "shot": "cut-5",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 9.742,
+        "to": 11.084000000000001,
+        "zoom": 1
+      },
+      {
+        "scene": "gigante",
+        "shot": "cut-6",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "tusk"
+        ],
+        "from": 11.084000000000001,
+        "to": 12.604000000000001,
+        "zoom": 2.4
+      },
+      {
+        "scene": "gigante",
+        "shot": "cut-7",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 12.604000000000001,
+        "to": 14.124,
+        "zoom": 1
+      },
+      {
+        "scene": "peso",
+        "shot": "cut-8",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 14.124,
+        "to": 16.986,
+        "zoom": 1.32
+      },
+      {
+        "scene": "pregunta",
+        "shot": "cut-9",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "vera",
+          "ficha"
+        ],
+        "from": 16.986,
+        "to": 18.648000000000003,
+        "zoom": 1.45
+      },
+      {
+        "scene": "antiguo",
+        "shot": "cut-10",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 18.648000000000003,
+        "to": 20.928,
+        "zoom": 1
+      },
+      {
+        "scene": "presente",
+        "shot": "cut-11",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 20.928,
+        "to": 22.828000000000003,
+        "zoom": 1
+      },
+      {
+        "scene": "presente",
+        "shot": "cut-12",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "adn"
+        ],
+        "from": 22.828000000000003,
+        "to": 24.53,
+        "zoom": 1.32
+      },
+      {
+        "scene": "pasado",
+        "shot": "cut-13",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 24.53,
+        "to": 26.810000000000002,
+        "zoom": 1
+      },
+      {
+        "scene": "gris",
+        "shot": "cut-14",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "dan"
+        ],
+        "from": 26.810000000000002,
+        "to": 28.330000000000002,
+        "zoom": 1.45
+      },
+      {
+        "scene": "gris",
+        "shot": "cut-15",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "ficha"
+        ],
+        "from": 28.330000000000002,
+        "to": 30.23,
+        "zoom": 2.4
+      },
+      {
+        "scene": "rasgos",
+        "shot": "cut-16",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 30.23,
+        "to": 32.90200000000001,
+        "zoom": 1
+      },
+      {
+        "scene": "diferencia",
+        "shot": "cut-17",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 32.90200000000001,
+        "to": 35.074,
+        "zoom": 2.4
+      },
+      {
+        "scene": "actual",
+        "shot": "cut-18",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 35.074,
+        "to": 36.886,
+        "zoom": 1
+      },
+      {
+        "scene": "distincion",
+        "shot": "cut-19",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "body",
+          "head"
+        ],
+        "from": 36.886,
+        "to": 39.48800000000001,
+        "zoom": 1.32
+      },
+      {
+        "scene": "elefante",
+        "shot": "cut-20",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 39.48800000000001,
+        "to": 41.008,
+        "zoom": 1
+      },
+      {
+        "scene": "elefante",
+        "shot": "cut-21",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 41.008,
+        "to": 42.528000000000006,
+        "zoom": 1.32
+      },
+      {
+        "scene": "frio",
+        "shot": "cut-22",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 42.528000000000006,
+        "to": 45.188,
+        "zoom": 1
+      },
+      {
+        "scene": "frio",
+        "shot": "cut-23",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "ear"
+        ],
+        "from": 45.188,
+        "to": 47.28,
+        "zoom": 2.4
+      },
+      {
+        "scene": "conservacion",
+        "shot": "cut-24",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 47.28,
+        "to": 49.56,
+        "zoom": 1
+      },
+      {
+        "scene": "conservacion",
+        "shot": "cut-25",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 49.56,
+        "to": 52.042,
+        "zoom": 1.45
+      },
+      {
+        "scene": "eleccion",
+        "shot": "cut-26",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 52.042,
+        "to": 55.244,
+        "zoom": 1
+      },
+      {
+        "scene": "comentarios",
+        "shot": "cut-27",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "vera"
+        ],
+        "from": 55.244,
+        "to": 58.284,
+        "zoom": 1.45
+      },
+      {
+        "scene": "despedida",
+        "shot": "cut-28",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 58.284,
+        "to": 60.184,
+        "zoom": 1
+      },
+      {
+        "scene": "despedida",
+        "shot": "cut-29",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 60.184,
+        "to": 61.93333333333333,
+        "zoom": 2.4
+      }
+    ]
+  },
+  "validacion": {
+    "valido": true,
+    "errores": [],
+    "avisos": [],
+    "escenas": 20,
+    "pace": null,
+    "seconds": 60.9,
+    "actions": 159,
+    "shots": 30,
+    "layers": 201,
+    "captionEvents": 152,
+    "files": "verified"
+  },
+  "dryRun": {
+    "comando": "node studio/cli.js produce --storyboard=editorial/historias/animales-extintos-genetica.json --tts=elevenlabs --voice=851ejYcv2BoNPjrkw93G --voice-model=eleven_v4 --budget=2 --dry-run --offline",
+    "voz": "851ejYcv2BoNPjrkw93G",
+    "modelo": "eleven_v4",
+    "eur": 0.1972
+  },
+  "euros": {
+    "maximo": 2,
+    "estimacionInicial": 1.680185,
+    "registrado": {
+      "openai": 0.288375,
+      "elevenlabs": 0.0788,
+      "local": 0
+    },
+    "total": 0.367175,
+    "desglose": [
+      {
+        "step": "catalog.background.fauna-taiga-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.04122,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-tundra-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.041215,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-pines-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.041205,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-valley-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.04118,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-lab-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.041205,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-wild-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.04117,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.fauna-dusk-paint",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.04118,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "tts.synthesize",
+        "model": "eleven_v4",
+        "estimatedEur": 0.07880000000000001,
+        "actualEur": null,
+        "outcome": "succeeded"
+      }
+    ],
+    "nota": "OpenAI según tokens de uso y tarifas del estudio. ElevenLabs según estimación registrada. No hay importe facturado confirmado."
+  },
+  "criterio": "Los ejemplares actuales son lobos grises modificados. Los colores y proporciones del animal extinto son una recreación artística. La tolerancia al frío en elefantes asiáticos se presenta como objetivo de investigación.",
+  "fuentes": [
+    [
+      "Colossal · anuncio y rasgos atribuidos",
+      "https://colossal.com/direwolf/"
+    ],
+    [
+      "UC Santa Cruz · lobos grises modificados",
+      "https://news.ucsc.edu/2025/04/dire-wolf-genome"
+    ],
+    [
+      "Universidad de Buffalo · diferencia entre modificar y recuperar una especie",
+      "https://www.buffalo.edu/news/ub-in-the-news/2026/12/003.html"
+    ],
+    [
+      "Nature · linaje extinto",
+      "https://www.nature.com/articles/s41586-020-03082-x"
+    ],
+    [
+      "Colossal · objetivo del proyecto de mamut",
+      "https://colossal.com/mammoth/"
+    ],
+    [
+      "Museo de Historia Natural de Londres · masa corporal",
+      "https://www.nhm.ac.uk/discover/were-all-mammoths-woolly.html"
+    ]
+  ],
+  "fondosOpenAI": {
+    "quality": "high",
+    "size": "1024x1536",
+    "estado": "Generados y registrados",
+    "resources": [
+      {
+        "id": "fauna-taiga-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Pleistocene North America, purple dawn over a turquoise glacial lake, dark spruce forest framing the edges and frosty meadow, coral dawn rim light.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Pleistocene North America, purple dawn over a turquoise glacial lake, dark spruce forest framing the edges and frosty meadow, coral dawn rim light. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-taiga",
+        "eur": 0.211875,
+        "archivo": ".studio/catalog/generated/assets/fauna-taiga-paint.png",
+        "escenas": [
+          "mirada",
+          "peso",
+          "despedida"
+        ],
+        "usage": {
+          "tokensIn": 126,
+          "textIn": 126,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.04122
+      },
+      {
+        "id": "fauna-tundra-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Ice age mammoth steppe, immense snowcapped peaks in brilliant alpine light, glacial river, golden dry grasses piercing windblown snow.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Ice age mammoth steppe, immense snowcapped peaks in brilliant alpine light, glacial river, golden dry grasses piercing windblown snow. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-tundra",
+        "eur": 0.211855,
+        "archivo": ".studio/catalog/generated/assets/fauna-tundra-paint.png",
+        "escenas": [
+          "gigante",
+          "frio"
+        ],
+        "usage": {
+          "tokensIn": 125,
+          "textIn": 125,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.041215
+      },
+      {
+        "id": "fauna-pines-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Modern enclosed wildlife reserve at dusk, pines, fern leaves, mossy rocks, muted warm misty forest clearing, subtle distant fence.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Modern enclosed wildlife reserve at dusk, pines, fern leaves, mossy rocks, muted warm misty forest clearing, subtle distant fence. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-pines",
+        "eur": 0.21185,
+        "archivo": ".studio/catalog/generated/assets/fauna-pines-paint.png",
+        "escenas": [
+          "rasgos",
+          "diferencia",
+          "actual"
+        ],
+        "usage": {
+          "tokensIn": 123,
+          "textIn": 123,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.041205
+      },
+      {
+        "id": "fauna-valley-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Asian elephant habitat, warm saffron morning rays through bamboo forest and a winding riverbank in Assam, broad leaves.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Asian elephant habitat, warm saffron morning rays through bamboo forest and a winding riverbank in Assam, broad leaves. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-valley",
+        "eur": 0.21183,
+        "archivo": ".studio/catalog/generated/assets/fauna-valley-paint.png",
+        "escenas": [
+          "elefante"
+        ],
+        "usage": {
+          "tokensIn": 118,
+          "textIn": 118,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.04118
+      },
+      {
+        "id": "fauna-lab-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "room",
+        "description": "Contemporary genetics museum laboratory interior with teal edge lighting, distant screens with abstract glowing icons, cabinets and glass partitions. No foreground furniture or tables.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Contemporary genetics museum laboratory interior with teal edge lighting, distant screens with abstract glowing icons, cabinets and glass partitions. No foreground furniture or tables. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-lab",
+        "eur": 0.21194,
+        "archivo": ".studio/catalog/generated/assets/fauna-lab-paint.png",
+        "escenas": [
+          "pregunta",
+          "presente",
+          "gris",
+          "comentarios"
+        ],
+        "usage": {
+          "tokensIn": 123,
+          "textIn": 123,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.041205
+      },
+      {
+        "id": "fauna-wild-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Modern mountain wildlife corridor, rolling emerald hills, an old footpath beside a winding river in evening sun.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Modern mountain wildlife corridor, rolling emerald hills, an old footpath beside a winding river in evening sun. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-wild",
+        "eur": 0.21182,
+        "archivo": ".studio/catalog/generated/assets/fauna-wild-paint.png",
+        "escenas": [
+          "conservacion"
+        ],
+        "usage": {
+          "tokensIn": 116,
+          "textIn": 116,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.04117
+      },
+      {
+        "id": "fauna-dusk-paint",
+        "kind": "environments",
+        "assetFormat": "png",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "set": true,
+        "height": 640,
+        "palette": [
+          "#112443",
+          "#42B6BA",
+          "#FDC88A"
+        ],
+        "shape": "landscape",
+        "description": "Late Pleistocene grassland in golden light, sculpted sandstone ridges on horizon and scattered small conifers.",
+        "imagePrompt": "Fine 2D hand-painted cinematic cartoon background plate only, lush gouache texture, clean cel shapes, portrait, full bleed. Late Pleistocene grassland in golden light, sculpted sandstone ridges on horizon and scattered small conifers. Keep center 9:16 clear for compositing. Dark uncluttered upper quarter. Distant horizon at 48%, open level ground from 60% down, sparse foreground detail at lower corners. No lettering, no humans, no animals, no bones, no props, no logos, no snowflakes.",
+        "reemplaza": "fauna-dusk",
+        "eur": 0.211815,
+        "archivo": ".studio/catalog/generated/assets/fauna-dusk-paint.png",
+        "escenas": [
+          "huella",
+          "pasado",
+          "distincion"
+        ],
+        "usage": {
+          "tokensIn": 118,
+          "textIn": 118,
+          "imageIn": 0,
+          "tokensOut": 1353
+        },
+        "costeUsoEUR": 0.04118
+      }
+    ]
+  },
+  "produccion": {
+    "mp4": "output/animales-extintos-genetica/animales-extintos-genetica.mp4",
+    "hoja": "output/animales-extintos-genetica/planos-high.jpg",
+    "informe": "output/animales-extintos-genetica/comprobacion.json",
+    "subtitulos": "output/animales-extintos-genetica/subtitulos.srt",
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "fotogramas": 1827,
+    "duracion": 60.9,
+    "audio": 60.9,
+    "voz": "851ejYcv2BoNPjrkw93G",
+    "modelo": "eleven_v4",
+    "ganchoVisual": 0,
+    "primeraPalabra": 0.08,
+    "segundoGancho": 8.2,
+    "pregunta": 50.773,
+    "comentarios": 54.533,
+    "like": 56.693,
+    "pulso": 56.733,
+    "seguimiento": 57.173,
+    "pruebasVoz": 173,
+    "desfaseMaximoVoz": 0,
+    "subtitulosSincronizados": 152,
+    "planos": [
+      {
+        "scene": "mirada",
+        "shot": "cut-0",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 0,
+        "to": 1.52,
+        "zoom": 2.4
+      },
+      {
+        "scene": "mirada",
+        "shot": "cut-1",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 1.52,
+        "to": 2.4,
+        "zoom": 1
+      },
+      {
+        "scene": "huella",
+        "shot": "cut-2",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "body"
+        ],
+        "from": 2.4,
+        "to": 4.24,
+        "zoom": 1.32
+      },
+      {
+        "scene": "huella",
+        "shot": "cut-3",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 4.24,
+        "to": 8.200000000000001,
+        "zoom": 1
+      },
+      {
+        "scene": "principio",
+        "shot": "cut-4",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "fosil"
+        ],
+        "from": 8.200000000000001,
+        "to": 8.973,
+        "zoom": 1.45
+      },
+      {
+        "scene": "principio",
+        "shot": "cut-5",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 8.973,
+        "to": 10.493,
+        "zoom": 1
+      },
+      {
+        "scene": "gigante",
+        "shot": "cut-6",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "tusk"
+        ],
+        "from": 10.493,
+        "to": 12.613000000000001,
+        "zoom": 2.4
+      },
+      {
+        "scene": "gigante",
+        "shot": "cut-7",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 12.613000000000001,
+        "to": 14.493,
+        "zoom": 1
+      },
+      {
+        "scene": "peso",
+        "shot": "cut-8",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 14.493,
+        "to": 17.612999999999996,
+        "zoom": 1.32
+      },
+      {
+        "scene": "pregunta",
+        "shot": "cut-9",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "vera",
+          "ficha"
+        ],
+        "from": 17.612999999999996,
+        "to": 19.052999999999997,
+        "zoom": 1.45
+      },
+      {
+        "scene": "antiguo",
+        "shot": "cut-10",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 19.052999999999997,
+        "to": 21.212999999999997,
+        "zoom": 1
+      },
+      {
+        "scene": "presente",
+        "shot": "cut-11",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 21.212999999999997,
+        "to": 22.732999999999997,
+        "zoom": 1
+      },
+      {
+        "scene": "presente",
+        "shot": "cut-12",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "adn"
+        ],
+        "from": 22.732999999999997,
+        "to": 25.052999999999997,
+        "zoom": 1.32
+      },
+      {
+        "scene": "pasado",
+        "shot": "cut-13",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 25.052999999999997,
+        "to": 26.813,
+        "zoom": 1
+      },
+      {
+        "scene": "gris",
+        "shot": "cut-14",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "dan"
+        ],
+        "from": 26.813,
+        "to": 28.173,
+        "zoom": 1.45
+      },
+      {
+        "scene": "gris",
+        "shot": "cut-15",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "ficha"
+        ],
+        "from": 28.173,
+        "to": 30.092999999999996,
+        "zoom": 2.4
+      },
+      {
+        "scene": "rasgos",
+        "shot": "cut-16",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 30.092999999999996,
+        "to": 32.57299999999999,
+        "zoom": 1
+      },
+      {
+        "scene": "diferencia",
+        "shot": "cut-17",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 32.57299999999999,
+        "to": 34.803,
+        "zoom": 2.4
+      },
+      {
+        "scene": "actual",
+        "shot": "cut-18",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 34.803,
+        "to": 37.173,
+        "zoom": 1
+      },
+      {
+        "scene": "distincion",
+        "shot": "cut-19",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "body",
+          "head"
+        ],
+        "from": 37.173,
+        "to": 39.413000000000004,
+        "zoom": 1.32
+      },
+      {
+        "scene": "elefante",
+        "shot": "cut-20",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 39.413000000000004,
+        "to": 40.533,
+        "zoom": 1
+      },
+      {
+        "scene": "elefante",
+        "shot": "cut-21",
+        "type": "pair",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 40.533,
+        "to": 42.373,
+        "zoom": 1.32
+      },
+      {
+        "scene": "frio",
+        "shot": "cut-22",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 42.373,
+        "to": 44.373,
+        "zoom": 1
+      },
+      {
+        "scene": "frio",
+        "shot": "cut-23",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "ear"
+        ],
+        "from": 44.373,
+        "to": 46.613,
+        "zoom": 2.4
+      },
+      {
+        "scene": "conservacion",
+        "shot": "cut-24",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 46.613,
+        "to": 48.213,
+        "zoom": 1
+      },
+      {
+        "scene": "conservacion",
+        "shot": "cut-25",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 48.213,
+        "to": 50.773,
+        "zoom": 1.45
+      },
+      {
+        "scene": "eleccion",
+        "shot": "cut-26",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 50.773,
+        "to": 54.533,
+        "zoom": 1
+      },
+      {
+        "scene": "comentarios",
+        "shot": "cut-27",
+        "type": "medium",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "vera"
+        ],
+        "from": 54.533,
+        "to": 57.093,
+        "zoom": 1.45
+      },
+      {
+        "scene": "despedida",
+        "shot": "cut-28",
+        "type": "wide",
+        "angle": "level",
+        "move": "hold",
+        "focus": [],
+        "from": 57.093,
+        "to": 58.453,
+        "zoom": 1
+      },
+      {
+        "scene": "despedida",
+        "shot": "cut-29",
+        "type": "detail",
+        "angle": "level",
+        "move": "hold",
+        "focus": [
+          "head"
+        ],
+        "from": 58.453,
+        "to": 60.9,
+        "zoom": 2.4
+      }
+    ]
+  }
+}

@@ -90,13 +90,20 @@ function parseMarkdownDocument(markdown, { episode, series } = {}) {
   const instructionSections = contained.filter(s => isInstruction(s.title));
   const instructionBlocks = instructionSections.map(s => `${s.title}\n${stripMarkup(bodyFor(s))}`);
   const directionsFromVoice = bodyFor(narrationSection ?? { start: 0, end: 0 }).filter(line => /\[(?:pausa|silencio|voz|susurr)/iu.test(line)).join(' ');
+  const performanceCues = bodyFor(narrationSection ?? { start: 0, end: 0 }).join('\n')
+    .match(/\\?\[(?:pausa|silencio|voz|susurr|tono|instrucci[oó]n)[^\]]*\]/giu) ?? [];
   const instructions = [...instructionBlocks, directionsFromVoice].filter(Boolean).join('\n\n').trim();
   const frontMatterSeries = markdown.match(/^serie\s*:\s*([a-z0-9-]+)\s*$/imu)?.[1];
-  const title = selectedEpisode.title || lines.slice(selectedEpisode.start, selectedEpisode.end).find(l => /^#\s+/.test(l))?.replace(/^#\s+/u, '').trim() || 'Producción editorial';
+  const documentHeading = lines.slice(selectedEpisode.start, selectedEpisode.end).find(l => /^#\s+/.test(l))?.replace(/^#\s+/u, '').trim();
+  const title = selectedEpisode.title || documentHeading || 'Producción editorial';
+  const titleSource = selectedEpisode.title ? 'episode-heading' : documentHeading ? 'document-heading' : 'fallback';
   const source = selectedEpisode.start === 0 && selectedEpisode.end === lines.length ? markdown.trim() : lines.slice(selectedEpisode.start, selectedEpisode.end).join('\n').trim();
+  const creativeSource = narrationSection
+    ? [...lines.slice(selectedEpisode.start, narrationSection.start), ...lines.slice(Math.min(narrationSection.end, selectedEpisode.end), selectedEpisode.end)].join('\n').trim()
+    : source;
   return {
-    title, episode: selectedEpisode.number, series: series ?? frontMatterSeries ?? null,
-    approvedNarration, narration, pauses: parsedNarration.pauses, instructions, source, sourceHash: hashValue(source),
+    title, titleExplicit: titleSource !== 'fallback', titleSource, episode: selectedEpisode.number, series: series ?? frontMatterSeries ?? null,
+    approvedNarration, narration, pauses: parsedNarration.pauses, instructions, creativeSource, performanceCues, source, sourceHash: hashValue(source),
     content: stripMarkup(lines.slice(selectedEpisode.start, selectedEpisode.end)),
   };
 }

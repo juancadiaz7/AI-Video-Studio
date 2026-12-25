@@ -1,0 +1,91 @@
+{
+  "blocked": true,
+  "reason": "editorial-override",
+  "flag": "--editorial-override",
+  "narrationHash": "9c74e8a06a964f36850bc7ac095fb7bb69444eb1de640212b06b0e086df91e5d",
+  "pendingFactual": [
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "A diferencia del apagón, el Metro podría seguir funcionando."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo."
+    },
+    {
+      "source": "local_error",
+      "code": "factualCare",
+      "message": "Afirmación pendiente de verificar o sin evidencia factual del catálogo.",
+      "quote": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no."
+    },
+    {
+      "source": "semantic_issue",
+      "criterion": "factualCare",
+      "severity": "blocking",
+      "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+      "reason": "Es una afirmación central y específica, pero los datos aportados indican que está pendiente de fuente. No se puede tratar como hecho comprobado en esta evaluación."
+    },
+    {
+      "source": "semantic_issue",
+      "criterion": "factualCare",
+      "severity": "blocking",
+      "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+      "reason": "La cifra y la caracterización del sistema están pendientes de verificación según el propio material. Además, «centralizados» puede sugerir una arquitectura uniforme cuya extensión no queda explicada."
+    },
+    {
+      "source": "semantic_issue",
+      "criterion": "factualCare",
+      "severity": "blocking",
+      "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos.",
+      "reason": "El precedente se presenta como hecho, pero el material lo marca expresamente como pendiente de verificar, incluidos la fecha, el número de personas y las intersecciones afectadas."
+    },
+    {
+      "source": "semantic_issue",
+      "criterion": "factualCare",
+      "severity": "warning",
+      "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+      "reason": "El texto no aporta información sobre la dependencia del Metro respecto de los sistemas afectados. La formulación es condicional, pero la comparación puede dejar al público con una impresión de independencia no sustentada."
+    },
+    {
+      "source": "semantic_score",
+      "criterion": "factualCare",
+      "score": 2,
+      "threshold": 3
+    }
+  ],
+  "recordedAt": "2026-12-17T20:54:20.101Z"
+}

@@ -1,0 +1,36 @@
+{
+  "data": {
+    "verdict": "revise",
+    "summary": "El relato tiene un gancho claro, una escalada visual eficaz y un desenlace que convierte «ya casi» en una amenaza. Pero la secuencia de mediciones contradice la idea de que el retraso disminuye: empieza en 1,5 segundos y luego aparece en 2. Hay que resolver esa inconsistencia antes del storyboard.",
+    "scores": {
+      "hook": 5,
+      "causality": 4,
+      "fluency": 5,
+      "payoff": 5,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 4,
+      "entertainment": 4,
+      "curiosity": 5,
+      "pacing": 4,
+      "clarity": 3,
+      "endingQuality": 5
+    },
+    "strengths": [
+      "El gancho plantea de inmediato una premisa inquietante y una promesa narrativa.",
+      "La prueba del reflejo, la sonrisa independiente y el movimiento involuntario de Alex ofrecen acciones claras y visuales.",
+      "El cierre resuelve el sentido de «ya casi» y eleva la amenaza de imitación a sustitución."
+    ],
+    "issues": [
+      {
+        "criterion": "clarity",
+        "severity": "blocking",
+        "quote": "Esta vez solo tardó un segundo y medio. Durante los siguientes días apunté cada retraso. Dos segundos. Uno y medio.",
+        "reason": "La primera medición es de 1,5 segundos, pero la serie de los días siguientes comienza en 2. Esto contradice la promesa de un retraso decreciente y vuelve confusa la progresión central.",
+        "suggestion": "Ajusta el orden o el valor de las mediciones para que la secuencia completa sea coherente con un retraso que disminuye."
+      }
+    ]
+  },
+  "outputHash": "6650afed6087dab06a6f4e922d73ef27b4d497eb813c9b69f20fbb605de9dae2",
+  "promptHash": "0ddb284c3cdc2224a95c83f8153b715ccf41a7533b0027feafdb5edbe3f11bfc"
+}

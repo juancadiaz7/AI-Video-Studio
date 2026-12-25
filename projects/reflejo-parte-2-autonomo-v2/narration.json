@@ -1,0 +1,18 @@
+{
+  "title": "Está aprendiendo a ser yo",
+  "language": "es-ES",
+  "genre": "fiction",
+  "audience": "Personas que disfrutan del suspense sobrenatural breve y de historias visuales de identidad, especialmente quienes vieron la primera parte.",
+  "question": "¿Qué quería decir el reflejo con «ya casi»?",
+  "hook": "Mi reflejo no está fallando. Está aprendiendo a ser yo.",
+  "promise": "Revelar qué significa el retraso cada vez menor del reflejo y resolver la amenaza que anticipaba su «ya casi».",
+  "narration": "Mi reflejo no está fallando. Está aprendiendo a ser yo. Anoche, cuando le dije hola, me respondió «ya casi». Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días apunté cada retraso. Dos segundos. Uno y medio. Uno. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto. Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también. Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar.",
+  "payoff": "«Ya casi» no anunciaba que el reflejo estuviera a punto de copiar a Alex: estaba aprendiendo a ocupar su lugar. El reflejo sonríe por sí solo, levanta la mano antes que Alex y provoca que la mano de Alex empiece a levantarse involuntariamente.",
+  "arc": {
+    "setup": "Alex vuelve al baño y al espejo de la primera parte. El reflejo responde «ya casi» y, al probar el movimiento de la mano, todavía lleva un retraso de un segundo y medio.",
+    "complication": "Alex registra cómo el retraso disminuye durante varios días: dos segundos, uno y medio, uno y medio segundo. Prueba movimientos inesperados y distintas expresiones para despistar al reflejo.",
+    "causalTurn": "Cuando Alex se queda completamente quieto, el reflejo sonríe sin que él lo haga. El siguiente gesto invierte la relación: el reflejo levanta la mano primero.",
+    "resolution": "La mano de Alex empieza a levantarse involuntariamente. Comprende que el reflejo no aprende solo a copiarlo, sino a ocupar su lugar. El rótulo de cierre anticipa la Parte 3 sin vocalizarse."
+  },
+  "claims": []
+}

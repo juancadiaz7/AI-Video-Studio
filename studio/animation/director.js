@@ -34,7 +34,7 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
   const sceneById = Object.fromEntries(timeline.scenes.map((s, i) => [s.id, { ...s, index: i }]));
   const starts = timeline.scenes.map((s, i) => (i === 0 ? 0 : s.start));
   const bounds = i => [starts[i], i + 1 < starts.length ? starts[i + 1] : timeline.duration];
-  const assets = {}, layers = [], cuts = [];
+  const assets = {}, videos = {}, layers = [], cuts = [];
   const cam = { x: [], y: [], zoom: [], shake: [] };
   const cx = width / 2, cy = height / 2;
   let prevBackground = null;
@@ -47,7 +47,7 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
     const bgFile = production.backgrounds[shot.background];
     if (!bgFile) throw bad('PRODUCTION_ASSET', `Shot ${i + 1}: unknown background "${shot.background}".`);
     const bgName = `bg:${shot.background}`;
-    assets[bgName] = bgFile;
+    if (shot.clip) videos[`clip:${shot.scene}`] = shot.clip; else assets[bgName] = bgFile;
     if (i > 0) cuts.push(a);
 
     // Camera: a hard cut at every shot boundary (two keys at the same time) hides expression and background swaps.
@@ -64,7 +64,7 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
     cam.shake.push([a, kick, 'outCubic'], [r2(Math.min(a + 0.4, e)), 0, 'hold']);
 
     layers.push({
-      id: `bg${i}`, type: 'image', src: bgName, fit: 'cover', overscan: BG_OVERSCAN, depth: BG_DEPTH, z: 0, from: a, to: e,
+      id: `bg${i}`, ...(shot.clip ? { type: 'video', src: `clip:${shot.scene}` } : { type: 'image', src: bgName }), fit: 'cover', overscan: BG_OVERSCAN, depth: BG_DEPTH, z: 0, from: a, to: e,
       ...(prevBackground === shot.background ? { flipX: true } : {}),
     });
     prevBackground = shot.background;
@@ -110,7 +110,7 @@ function buildScene(production, timeline, { id = 'production', width = 1080, hei
   if (production.visualProfile !== 'minimal-cartoon-v1') layers.push({ id: 'vignette', type: 'vignette', z: 98, strength: 0.5, color: '#050a18' });
   return {
     version: 1, id, size: { width, height }, fps, duration: timeline.duration, ...(output ? { output } : {}),
-    cuts, assets, camera: cam, layers,
+    cuts, assets, ...(Object.keys(videos).length ? { videos } : {}), camera: cam, layers,
   };
 }
 

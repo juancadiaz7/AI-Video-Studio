@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "id": "animales-extintos-genetica",
+  "title": "¿Han vuelto los lobos terribles? El reto de recuperar rasgos de animales extintos",
+  "topic": "¿Han vuelto los lobos terribles? El reto de recuperar rasgos de animales extintos",
+  "audience": "PlotRush",
+  "language": "es",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 0.58,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 20,
+        "seconds": 1.24
+      },
+      {
+        "beforeWord": 26,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 41,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 45,
+        "seconds": 0.18
+      },
+      {
+        "beforeWord": 60,
+        "seconds": 0.22
+      },
+      {
+        "beforeWord": 81,
+        "seconds": 0.43
+      },
+      {
+        "beforeWord": 86,
+        "seconds": 0.31
+      },
+      {
+        "beforeWord": 90,
+        "seconds": 0.33
+      },
+      {
+        "beforeWord": 96,
+        "seconds": 0.36
+      },
+      {
+        "beforeWord": 116,
+        "seconds": 0.23
+      },
+      {
+        "beforeWord": 128,
+        "seconds": 0.24
+      },
+      {
+        "beforeWord": 136,
+        "seconds": 0.2
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "mirada",
+      "name": "mirada",
+      "narration": {
+        "text": "¿Sabías que los científicos han creado lobos"
+      }
+    },
+    {
+      "id": "huella",
+      "name": "huella",
+      "narration": {
+        "text": "con características de un animal que desapareció hace más de diez mil años?"
+      }
+    },
+    {
+      "id": "principio",
+      "name": "principio",
+      "narration": {
+        "text": "Pero esto es solo el principio."
+      }
+    },
+    {
+      "id": "gigante",
+      "name": "gigante",
+      "narration": {
+        "text": "También están intentando recuperar características del mamut lanudo,"
+      }
+    },
+    {
+      "id": "peso",
+      "name": "peso",
+      "narration": {
+        "text": "una criatura que podía pesar varias toneladas."
+      }
+    },
+    {
+      "id": "pregunta",
+      "name": "pregunta",
+      "narration": {
+        "text": "¿Cómo lo están haciendo?"
+      }
+    },
+    {
+      "id": "antiguo",
+      "name": "antiguo",
+      "narration": {
+        "text": "Mediante el estudio del ADN antiguo"
+      }
+    },
+    {
+      "id": "presente",
+      "name": "presente",
+      "narration": {
+        "text": "y la modificación genética de especies que todavía existen."
+      }
+    },
+    {
+      "id": "pasado",
+      "name": "pasado",
+      "narration": {
+        "text": "En el caso del lobo terrible,"
+      }
+    },
+    {
+      "id": "gris",
+      "name": "gris",
+      "narration": {
+        "text": "los científicos de Colossal modificaron células de lobos grises"
+      }
+    },
+    {
+      "id": "rasgos",
+      "name": "rasgos",
+      "narration": {
+        "text": "para reproducir algunos de sus rasgos."
+      }
+    },
+    {
+      "id": "diferencia",
+      "name": "diferencia",
+      "narration": {
+        "text": "Pero hay una diferencia fundamental."
+      }
+    },
+    {
+      "id": "actual",
+      "name": "actual",
+      "narration": {
+        "text": "Son lobos grises modificados."
+      }
+    },
+    {
+      "id": "distincion",
+      "name": "distincion",
+      "narration": {
+        "text": "No ha vuelto la especie extinta."
+      }
+    },
+    {
+      "id": "elefante",
+      "name": "elefante",
+      "narration": {
+        "text": "Y otro gran desafío es conseguir elefantes asiáticos"
+      }
+    },
+    {
+      "id": "frio",
+      "name": "frio",
+      "narration": {
+        "text": "con rasgos que les permitan resistir el frío extremo, como los mamuts."
+      }
+    },
+    {
+      "id": "conservacion",
+      "name": "conservacion",
+      "narration": {
+        "text": "¿Estamos ante el comienzo de una nueva era para la conservación animal?"
+      }
+    },
+    {
+      "id": "eleccion",
+      "name": "eleccion",
+      "narration": {
+        "text": "Si pudieras recuperar una especie extinta, ¿cuál elegirías?"
+      }
+    },
+    {
+      "id": "comentarios",
+      "name": "comentarios",
+      "narration": {
+        "text": "Deja tu respuesta en los comentarios, dale like"
+      }
+    },
+    {
+      "id": "despedida",
+      "name": "despedida",
+      "narration": {
+        "text": "y síguenos para no perderte más descubrimientos increíbles."
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "1a3fd913eccda58f9d5c82b95f65ecbbec1986e4485d4b8bdf3b9d77e18c4bd8",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 66.96,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 2
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/animales-extintos-genetica",
+    "filename": "animales-extintos-genetica.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

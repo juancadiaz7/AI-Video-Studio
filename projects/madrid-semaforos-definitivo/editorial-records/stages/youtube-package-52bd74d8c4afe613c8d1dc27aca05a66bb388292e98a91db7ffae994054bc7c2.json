@@ -1,0 +1,41 @@
+{
+  "data": {
+    "hookAlternatives": [
+      "¿Podría un ciberataque dejar los semáforos de Madrid fuera de control?",
+      "Madrid tiene miles de cruces semaforizados centralizados. ¿Eso significa que un hacker podría controlarlos?",
+      "Un ataque a los semáforos ya provocó atascos en otra ciudad. ¿Qué podría pasar en Madrid?"
+    ],
+    "titles": [
+      "¿Podría un hacker paralizar los semáforos de Madrid?",
+      "Semáforos de Madrid: ¿qué podría hacer un ciberataque?",
+      "El ciberataque a semáforos que provocó atascos en Los Ángeles"
+    ],
+    "thumbnailText": "¿CONTROL TOTAL?",
+    "thumbnailConcept": "Vista de un cruce urbano congestionado, con un semáforo en primer plano y señales contradictorias solo como recurso visual, no como afirmación sobre Madrid. Añadir una silueta de Madrid al fondo. Contraste alto y pocos elementos; el texto «",
+    "description": "Un ciberataque podría afectar los semáforos de una ciudad, pero eso no demuestra que un atacante pueda controlar todos los cruces de Madrid. Este vídeo explica las defensas posibles, el precedente de Los Ángeles y lo que se sabe —y no se sabe— sobre la vulnerabilidad concreta de Madrid.\n\nTambién se aborda por qué no hay datos públicos suficientes para calcular la probabilidad de un ataque de este tipo y qué consecuencias podría tener para el tráfico y los servicios urbanos.",
+    "tags": [
+      "ciberseguridad",
+      "ciberataque",
+      "semáforos",
+      "tráfico urbano",
+      "Madrid",
+      "seguridad informática",
+      "infraestructura crítica",
+      "Los Ángeles"
+    ],
+    "searchQueries": [
+      "¿Puede un ciberataque controlar los semáforos de Madrid?",
+      "ciberataque a semáforos de tráfico",
+      "hackeo del sistema de tráfico de Los Ángeles"
+    ],
+    "audienceHypothesis": "La audiencia prevista es público general interesado en tecnología, ciberseguridad y servicios urbanos, según la descripción facilitada. No hay datos de canal o audiencia observada para validar esta hipótesis.",
+    "retentionHypothesis": "No disponible: no se aportaron datos de retención. Como hipótesis editorial, el precedente de Los Ángeles y la distinción entre posibilidad técnica y vulnerabilidad concreta de Madrid pueden ayudar a sostener el hilo explicativo; esto no es una predicción de rendimiento.",
+    "nextShortIdeas": [
+      "¿Qué significa que un sistema de semáforos esté centralizado?",
+      "El precedente de Los Ángeles: un ciberataque que afectó a cuatro intersecciones",
+      "Posibilidad técnica no es lo mismo que vulnerabilidad demostrada"
+    ]
+  },
+  "outputHash": "63d65c2b2532128874430dc72fd9ad161a989d3fdaeee9d745eb68c4b68a4a16",
+  "promptHash": "644212e1d73b6c24fd58669fce6b53eca3b6a099b032e9e66a2e68858db27594"
+}

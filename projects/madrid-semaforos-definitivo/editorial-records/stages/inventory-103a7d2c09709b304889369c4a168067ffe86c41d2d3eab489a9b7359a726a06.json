@@ -1,0 +1,1283 @@
+{
+  "data": {
+    "resources": [
+      {
+        "kind": "objects",
+        "id": "traffic-light",
+        "description": "Modular three-lamp traffic signal, reusable in green, red, unlit, or amber-flashing states; simple ink-blue outline and flat colors.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#E8E8E3",
+          "#E56A55",
+          "#F2A65A"
+        ],
+        "height": 120,
+        "set": true,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.28,
+            "y": 0.08,
+            "width": 0.44,
+            "height": 0.76,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.24,
+            "width": 0.2,
+            "height": 0.16,
+            "fill": "#E56A55",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.46,
+            "width": 0.2,
+            "height": 0.16,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.68,
+            "width": 0.2,
+            "height": 0.16,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.5,
+            "y": 0.84,
+            "width": 0,
+            "height": 0.16,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "car",
+        "description": "Compact generic city car viewed from above or side, readable as a reusable traffic prop; no logos.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#F2A65A",
+          "#E8E8E3",
+          "#58BDB4"
+        ],
+        "height": 72,
+        "set": true,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.08,
+            "y": 0.2,
+            "width": 0.84,
+            "height": 0.6,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.28,
+            "y": 0.28,
+            "width": 0.44,
+            "height": 0.44,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.2,
+            "y": 0.18,
+            "width": 0.12,
+            "height": 0.12,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.8,
+            "y": 0.18,
+            "width": 0.12,
+            "height": 0.12,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.2,
+            "y": 0.82,
+            "width": 0.12,
+            "height": 0.12,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.8,
+            "y": 0.82,
+            "width": 0.12,
+            "height": 0.12,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "ambulance",
+        "description": "Generic compact ambulance with simple medical cross and roof siren, without official markings.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#E8E8E3",
+          "#E56A55",
+          "#58BDB4"
+        ],
+        "height": 100,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.08,
+            "y": 0.28,
+            "width": 0.84,
+            "height": 0.56,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.58,
+            "y": 0.36,
+            "width": 0.25,
+            "height": 0.28,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.35,
+            "y": 0.39,
+            "width": 0.08,
+            "height": 0.25,
+            "fill": "#E56A55",
+            "stroke": "#17263D",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.27,
+            "y": 0.47,
+            "width": 0.24,
+            "height": 0.08,
+            "fill": "#E56A55",
+            "stroke": "#17263D",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.26,
+            "y": 0.86,
+            "width": 0.18,
+            "height": 0.16,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.74,
+            "y": 0.86,
+            "width": 0.18,
+            "height": 0.16,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.42,
+            "y": 0.18,
+            "width": 0.16,
+            "height": 0.08,
+            "fill": "#E56A55",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "bus",
+        "description": "Generic stationary city bus with simple windows and wheels, no transit logos.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#58BDB4",
+          "#F2A65A",
+          "#E8E8E3"
+        ],
+        "height": 112,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.08,
+            "y": 0.14,
+            "width": 0.84,
+            "height": 0.68,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.18,
+            "y": 0.23,
+            "width": 0.64,
+            "height": 0.28,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.2,
+            "y": 0.58,
+            "width": 0.6,
+            "height": 0.18,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.26,
+            "y": 0.84,
+            "width": 0.16,
+            "height": 0.14,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.74,
+            "y": 0.84,
+            "width": 0.16,
+            "height": 0.14,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "train",
+        "description": "Simple generic Metro train car for the underground cutaway; no logos or route markings.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#E8E8E3",
+          "#58BDB4",
+          "#F2A65A"
+        ],
+        "height": 90,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.08,
+            "y": 0.18,
+            "width": 0.84,
+            "height": 0.64,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.2,
+            "y": 0.3,
+            "width": 0.2,
+            "height": 0.24,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.43,
+            "y": 0.3,
+            "width": 0.2,
+            "height": 0.24,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.66,
+            "y": 0.3,
+            "width": 0.16,
+            "height": 0.24,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.18,
+            "y": 0.72,
+            "width": 0.64,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#F2A65A",
+            "strokeWidth": 0.08,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "controller",
+        "description": "Plain gray traffic signal controller cabinet with a simple displeased face, conveying an autonomous safety check.",
+        "shape": "box",
+        "palette": [
+          "#17263D",
+          "#AEB9C4",
+          "#E8E8E3",
+          "#E56A55"
+        ],
+        "height": 100,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.12,
+            "y": 0.08,
+            "width": 0.76,
+            "height": 0.84,
+            "fill": "#AEB9C4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.38,
+            "y": 0.4,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.62,
+            "y": 0.4,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#17263D",
+            "stroke": "#17263D",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.38,
+            "y": 0.66,
+            "width": 0.24,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.22,
+            "y": 0.78,
+            "width": 0.56,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "shield",
+        "description": "Compact flat defensive shield icon used to show the attempted control being blocked.",
+        "shape": "symbol",
+        "palette": [
+          "#17263D",
+          "#58BDB4",
+          "#E8E8E3"
+        ],
+        "height": 100,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "ellipse",
+            "x": 0.5,
+            "y": 0.45,
+            "width": 0.72,
+            "height": 0.78,
+            "fill": "#58BDB4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.05,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.32,
+            "y": 0.48,
+            "width": 0.14,
+            "height": 0.14,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.06,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.46,
+            "y": 0.62,
+            "width": 0.24,
+            "height": 0.28,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.06,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "plug",
+        "description": "Disconnected electrical plug with short cord, for the contrast between a power outage and a cyberattack.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#E8E8E3",
+          "#E56A55"
+        ],
+        "height": 76,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.3,
+            "y": 0.28,
+            "width": 0.4,
+            "height": 0.38,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.4,
+            "y": 0.28,
+            "width": 0,
+            "height": 0.18,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.6,
+            "y": 0.28,
+            "width": 0,
+            "height": 0.18,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.5,
+            "y": 0.66,
+            "width": 0.28,
+            "height": 0.28,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "laptop",
+        "description": "Unbranded open laptop for the hypothetical attacker and historical engineers; blank screen with no interface detail.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#AEB9C4",
+          "#E8E8E3"
+        ],
+        "height": 72,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.24,
+            "y": 0.08,
+            "width": 0.52,
+            "height": 0.62,
+            "fill": "#AEB9C4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.3,
+            "y": 0.16,
+            "width": 0.4,
+            "height": 0.44,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.1,
+            "y": 0.72,
+            "width": 0.8,
+            "height": 0.16,
+            "fill": "#AEB9C4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "calculator",
+        "description": "Simple calculator with blank display area, usable for an ERROR indication supplied separately as screen text.",
+        "shape": "device",
+        "palette": [
+          "#17263D",
+          "#E8E8E3",
+          "#AEB9C4"
+        ],
+        "height": 92,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0.18,
+            "y": 0.06,
+            "width": 0.64,
+            "height": 0.88,
+            "fill": "#AEB9C4",
+            "stroke": "#17263D",
+            "strokeWidth": 0.04,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.27,
+            "y": 0.16,
+            "width": 0.46,
+            "height": 0.2,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.36,
+            "y": 0.52,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.52,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.64,
+            "y": 0.52,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.36,
+            "y": 0.7,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.7,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.64,
+            "y": 0.7,
+            "width": 0.08,
+            "height": 0.08,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "objects",
+        "id": "question-mark",
+        "description": "Large bold question-mark symbol for the uncertainty beat, distinct from subtitle text.",
+        "shape": "symbol",
+        "palette": [
+          "#17263D",
+          "#F2A65A"
+        ],
+        "height": 160,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": true,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.24,
+            "width": 0.46,
+            "height": 0.34,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.12,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.5,
+            "y": 0.4,
+            "width": 0,
+            "height": 0.34,
+            "fill": "none",
+            "stroke": "#17263D",
+            "strokeWidth": 0.12,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.5,
+            "y": 0.9,
+            "width": 0.1,
+            "height": 0.1,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "intersection",
+        "description": "Minimal top-down Madrid-style urban intersection at dawn: four clean road arms, sparse sidewalks, two opposing signal poles and room for vehicles; no text or landmarks.",
+        "shape": "landscape",
+        "palette": [
+          "#91B8CE",
+          "#F2A65A",
+          "#647C8C",
+          "#17263D"
+        ],
+        "height": 192,
+        "set": true,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#91B8CE",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.32,
+            "y": 0,
+            "width": 0.36,
+            "height": 1,
+            "fill": "#647C8C",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0.32,
+            "width": 1,
+            "height": 0.36,
+            "fill": "#647C8C",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.5,
+            "y": 0,
+            "width": 0,
+            "height": 0.32,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.5,
+            "y": 0.68,
+            "width": 0,
+            "height": 0.32,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.32,
+            "y": 0.5,
+            "width": 0.18,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.68,
+            "y": 0.5,
+            "width": 0.32,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.01,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "city-map",
+        "description": "Minimal abstract map silhouette of Madrid with sparse connected junction dots and streets, designed for animated point cascades and count overlays; no labels or geographic claims.",
+        "shape": "landscape",
+        "palette": [
+          "#91B8CE",
+          "#E8E8E3",
+          "#58BDB4",
+          "#17263D"
+        ],
+        "height": 192,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#91B8CE",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "ellipse",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 0.72,
+            "height": 0.82,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.26,
+            "y": 0.42,
+            "width": 0.48,
+            "height": 0.16,
+            "fill": "none",
+            "stroke": "#91B8CE",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.38,
+            "y": 0.2,
+            "width": 0.18,
+            "height": 0.6,
+            "fill": "none",
+            "stroke": "#91B8CE",
+            "strokeWidth": 0.03,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.36,
+            "y": 0.34,
+            "width": 0.05,
+            "height": 0.05,
+            "fill": "#58BDB4",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.6,
+            "y": 0.45,
+            "width": 0.05,
+            "height": 0.05,
+            "fill": "#58BDB4",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "circle",
+            "x": 0.46,
+            "y": 0.64,
+            "width": 0.05,
+            "height": 0.05,
+            "fill": "#58BDB4",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "street",
+        "description": "Sparse Madrid street at dawn with simple building silhouettes, road, and inactive signal heads; supports congestion and traffic-agent action while keeping the lower third uncluttered.",
+        "shape": "landscape",
+        "palette": [
+          "#91B8CE",
+          "#F2A65A",
+          "#647C8C",
+          "#17263D"
+        ],
+        "height": 192,
+        "set": true,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1,
+            "fill": "#91B8CE",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.04,
+            "y": 0.18,
+            "width": 0.26,
+            "height": 0.48,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.7,
+            "y": 0.1,
+            "width": 0.26,
+            "height": 0.56,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0.66,
+            "width": 1,
+            "height": 0.34,
+            "fill": "#647C8C",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.04,
+            "y": 0.84,
+            "width": 0.92,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#E8E8E3",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "metro-cutaway",
+        "description": "Simple street cross-section with a clear underground tunnel and road above, allowing the surface traffic and running Metro train to be shown together.",
+        "shape": "landscape",
+        "palette": [
+          "#91B8CE",
+          "#647C8C",
+          "#17263D",
+          "#F2A65A"
+        ],
+        "height": 192,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 0.55,
+            "fill": "#91B8CE",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0.55,
+            "width": 1,
+            "height": 0.16,
+            "fill": "#647C8C",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0.71,
+            "width": 1,
+            "height": 0.29,
+            "fill": "#17263D",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "line",
+            "x": 0.08,
+            "y": 0.8,
+            "width": 0.84,
+            "height": 0,
+            "fill": "none",
+            "stroke": "#F2A65A",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "city-panorama",
+        "description": "Minimal generic Madrid skyline panorama at dawn, with flat building silhouettes and open sky; avoids identifiable landmarks and leaves space for an end-card signal.",
+        "shape": "landscape",
+        "palette": [
+          "#91B8CE",
+          "#F2A65A",
+          "#647C8C",
+          "#17263D"
+        ],
+        "height": 192,
+        "set": false,
+        "assetFormat": "svg",
+        "imagePrompt": "",
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "elements": [
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 0.72,
+            "fill": "#91B8CE",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0,
+            "y": 0.72,
+            "width": 1,
+            "height": 0.28,
+            "fill": "#647C8C",
+            "stroke": "none",
+            "strokeWidth": 0,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.06,
+            "y": 0.4,
+            "width": 0.18,
+            "height": 0.32,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.31,
+            "y": 0.28,
+            "width": 0.16,
+            "height": 0.44,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.56,
+            "y": 0.36,
+            "width": 0.2,
+            "height": 0.36,
+            "fill": "#F2A65A",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          },
+          {
+            "type": "rect",
+            "x": 0.82,
+            "y": 0.46,
+            "width": 0.12,
+            "height": 0.26,
+            "fill": "#E8E8E3",
+            "stroke": "#17263D",
+            "strokeWidth": 0.02,
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "outputHash": "7d541cc369b568ef5b31a5e2947a9f1fc19f278af34d91cba275d00fbac33b62",
+  "promptHash": "287c8723ba178db5a045bba9dc19e32bf6e64cbc665ad0fefd59d05ce40d6b56"
+}

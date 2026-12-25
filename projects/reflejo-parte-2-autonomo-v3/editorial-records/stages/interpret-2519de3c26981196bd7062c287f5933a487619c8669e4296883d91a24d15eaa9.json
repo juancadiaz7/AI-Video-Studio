@@ -1,0 +1,22 @@
+{
+  "data": {
+    "title": "Está aprendiendo a ser yo",
+    "language": "es-ES",
+    "genre": "fiction",
+    "audience": "Audiencia de suspense animado que sigue la serie «¿Y si tu reflejo se retrasara 2 segundos?»",
+    "question": "¿Qué significa que el reflejo de Alex responda «ya casi» y empiece a moverse antes que él?",
+    "hook": "Mi reflejo está aprendiendo a sustituirme.",
+    "promise": "Seguir la reducción del retraso hasta descubrir qué quería decir el reflejo con «ya casi».",
+    "narration": "Mi reflejo está aprendiendo a sustituirme. Anoche, cuando le dije hola, me respondió «ya casi». Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días seguí midiendo el retraso. Un segundo. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto. Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también. Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar.",
+    "payoff": "El reflejo no busca limitarse a copiar a Alex: está aprendiendo a ocupar su lugar, y empieza a tomar la iniciativa cuando levanta la mano antes que él.",
+    "arc": {
+      "setup": "Alex vuelve al espejo tras oír «ya casi» de su reflejo y comprueba que todavía hay un retraso.",
+      "complication": "Durante los días siguientes, el retraso disminuye mientras Alex intenta sorprender al reflejo con gestos, expresiones y quietud.",
+      "causalTurn": "En el silencio, el reflejo sonríe sin que Alex lo haga; después levanta la mano primero y el brazo de Alex empieza a imitarlo involuntariamente.",
+      "resolution": "Alex comprende que el reflejo no está aprendiendo a copiarlo, sino a ocupar su lugar."
+    },
+    "claims": []
+  },
+  "outputHash": "9e1683323750225c9384ca1e4a94206987006d8363f4c0acf2f6643eedc7bb4b",
+  "promptHash": "8928ac7fa242b23a4edaafe8a1779129d585c706d24a5962c979bcb395167d34"
+}

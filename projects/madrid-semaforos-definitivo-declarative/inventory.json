@@ -1,0 +1,1496 @@
+{
+  "resources": [
+    {
+      "kind": "environments",
+      "id": "cruce-cenital",
+      "description": "Cruce urbano madrileño visto desde arriba, minimalista y despejado, con tonos suaves de amanecer.",
+      "shape": "landscape",
+      "palette": [
+        "#6B8DAA",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Cruce urbano madrileño visto desde arriba, minimalista y despejado, con tonos suaves de amanecer.",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "fill": "#B8C9CD",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.22,
+          "y": 0.1,
+          "width": 0.56,
+          "height": 0.8,
+          "fill": "#5A6978",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.05,
+          "y": 0.4,
+          "width": 0.9,
+          "height": 0.2,
+          "fill": "#5A6978",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.23,
+          "y": 0.44,
+          "width": 0.12,
+          "height": 0.025,
+          "fill": "#F1EBD7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.51,
+          "y": 0.44,
+          "width": 0.12,
+          "height": 0.025,
+          "fill": "#F1EBD7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-madrid",
+      "description": "Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante.",
+      "shape": "symbol",
+      "palette": [
+        "#527A96",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.08,
+          "y": 0.12,
+          "width": 0.84,
+          "height": 0.76,
+          "fill": "#E1E9E4",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.45,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.4,
+          "y": 0.39,
+          "width": 0.05,
+          "height": 0.05,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "environments",
+      "id": "centro-control",
+      "description": "Entorno urbano simplificado para representar un regulador de tráfico y semáforos, sin marcas institucionales.",
+      "shape": "room",
+      "palette": [
+        "#80919C",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Entorno urbano simplificado para representar un regulador de tráfico y semáforos, sin marcas institucionales.",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": []
+    },
+    {
+      "kind": "objects",
+      "id": "mapa-los-angeles",
+      "description": "Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones.",
+      "shape": "symbol",
+      "palette": [
+        "#A94E4B",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.08,
+          "y": 0.12,
+          "width": 0.84,
+          "height": 0.76,
+          "fill": "#E1E9E4",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.45,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.4,
+          "y": 0.39,
+          "width": 0.05,
+          "height": 0.05,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "environments",
+      "id": "cruce-atascado",
+      "description": "Cruce urbano congestionado con espacio para ambulancia, autobús y agente de tráfico genérico.",
+      "shape": "landscape",
+      "palette": [
+        "#A64B47",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Cruce urbano congestionado con espacio para ambulancia, autobús y agente de tráfico genérico.",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "fill": "#B8C9CD",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.22,
+          "y": 0.1,
+          "width": 0.56,
+          "height": 0.8,
+          "fill": "#5A6978",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.05,
+          "y": 0.4,
+          "width": 0.9,
+          "height": 0.2,
+          "fill": "#5A6978",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.23,
+          "y": 0.44,
+          "width": 0.12,
+          "height": 0.025,
+          "fill": "#F1EBD7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.51,
+          "y": 0.44,
+          "width": 0.12,
+          "height": 0.025,
+          "fill": "#F1EBD7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "environments",
+      "id": "calle-y-tunel-metro",
+      "description": "Corte lateral simple de una calle con vehículos en superficie y túnel de Metro debajo.",
+      "shape": "landscape",
+      "palette": [
+        "#7795A3",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Corte lateral simple de una calle con vehículos en superficie y túnel de Metro debajo.",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "fill": "#BECED3",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0.52,
+          "width": 1,
+          "height": 0.48,
+          "fill": "#34445A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.08,
+          "y": 0.15,
+          "width": 0.84,
+          "height": 0.12,
+          "fill": "#63798D",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.12,
+          "y": 0.68,
+          "width": 0.76,
+          "height": 0.16,
+          "fill": "#748B9A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.25,
+          "y": 0.87,
+          "width": 0.09,
+          "height": 0.09,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.75,
+          "y": 0.87,
+          "width": 0.09,
+          "height": 0.09,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "environments",
+      "id": "panoramica-madrid",
+      "description": "Panorámica urbana genérica inspirada en Madrid, sin logotipos ni edificios identificables.",
+      "shape": "landscape",
+      "palette": [
+        "#D99768",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Panorámica urbana genérica inspirada en Madrid, sin logotipos ni edificios identificables.",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": []
+    },
+    {
+      "kind": "objects",
+      "id": "semaforos",
+      "description": "Pareja de semáforos urbanos genéricos, con luces representables como verdes, apagadas o ámbar intermitente.",
+      "shape": "symbol",
+      "palette": [
+        "#35434A",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Pareja de semáforos urbanos genéricos, con luces representables como verdes, apagadas o ámbar intermitente.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.4,
+          "y": 0.1,
+          "width": 0.2,
+          "height": 0.77,
+          "fill": "#35434A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.27,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#D9B382",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.67,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#66D9CC",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "coches",
+      "description": "Grupo de coches urbanos genéricos para representar circulación y atasco.",
+      "shape": "device",
+      "palette": [
+        "#65798A",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Grupo de coches urbanos genéricos para representar circulación y atasco.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.06,
+          "y": 0.38,
+          "width": 0.88,
+          "height": 0.34,
+          "fill": "#65798A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.18,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.24,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.76,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "portatil",
+      "description": "Portátil genérico, sin marcas ni interfaz con instrucciones legibles.",
+      "shape": "device",
+      "palette": [
+        "#526578",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Portátil genérico, sin marcas ni interfaz con instrucciones legibles.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": []
+    },
+    {
+      "kind": "objects",
+      "id": "enchufe",
+      "description": "Enchufe desconectado usado como símbolo de corte eléctrico.",
+      "shape": "symbol",
+      "palette": [
+        "#D0B48F",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Enchufe desconectado usado como símbolo de corte eléctrico.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": []
+    },
+    {
+      "kind": "objects",
+      "id": "puntos-cruces",
+      "description": "Grupo de puntos gráficos para representar cruces semaforizados en un mapa.",
+      "shape": "symbol",
+      "palette": [
+        "#E69A62",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Grupo de puntos gráficos para representar cruces semaforizados en un mapa.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.4,
+          "y": 0.1,
+          "width": 0.2,
+          "height": 0.77,
+          "fill": "#35434A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.27,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#D9B382",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.67,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#66D9CC",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "escudo",
+      "description": "Escudo gráfico sencillo que simboliza mecanismos de seguridad.",
+      "shape": "symbol",
+      "palette": [
+        "#6C9B9D",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Escudo gráfico sencillo que simboliza mecanismos de seguridad.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.26,
+          "y": 0.17,
+          "width": 0.48,
+          "height": 0.63,
+          "fill": "#6C9B9D",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.43,
+          "y": 0.29,
+          "width": 0.14,
+          "height": 0.38,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.33,
+          "y": 0.41,
+          "width": 0.34,
+          "height": 0.12,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "regulador",
+      "description": "Caja gris genérica de control semafórico, sin marcas ni paneles técnicos detallados.",
+      "shape": "box",
+      "palette": [
+        "#92999B",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Caja gris genérica de control semafórico, sin marcas ni paneles técnicos detallados.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.4,
+          "y": 0.1,
+          "width": 0.2,
+          "height": 0.77,
+          "fill": "#35434A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.27,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#D9B382",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.67,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#66D9CC",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "semaforo",
+      "description": "Semáforo urbano individual genérico con señales de color representables.",
+      "shape": "symbol",
+      "palette": [
+        "#35434A",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Semáforo urbano individual genérico con señales de color representables.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.4,
+          "y": 0.1,
+          "width": 0.2,
+          "height": 0.77,
+          "fill": "#35434A",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.27,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#D9B382",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.67,
+          "width": 0.11,
+          "height": 0.11,
+          "fill": "#66D9CC",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "portatiles",
+      "description": "Dos portátiles genéricos para personajes adultos no identificados.",
+      "shape": "device",
+      "palette": [
+        "#526578",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "png",
+      "imagePrompt": "Minimal 2D cartoon, flat colors, defined contours. Dos portátiles genéricos para personajes adultos no identificados.",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": []
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-madrid-scene",
+      "description": "Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante. Visual de escenario del mismo concepto.",
+      "shape": "landscape",
+      "palette": [
+        "#527A96",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "fill": "#DDE9E9",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.1,
+          "y": 0.18,
+          "width": 0.8,
+          "height": 0.54,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.36,
+          "y": 0.1,
+          "width": 0.25,
+          "height": 0.77,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.29,
+          "y": 0.33,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.55,
+          "y": 0.53,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.74,
+          "y": 0.37,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "environments",
+      "id": "mapa-los-angeles-scene",
+      "description": "Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones. Visual de escenario del mismo concepto.",
+      "shape": "landscape",
+      "palette": [
+        "#A94E4B",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 400,
+      "set": true,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "fill": "#DDE9E9",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.1,
+          "y": 0.18,
+          "width": 0.8,
+          "height": 0.54,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.36,
+          "y": 0.1,
+          "width": 0.25,
+          "height": 0.77,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.29,
+          "y": 0.33,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.55,
+          "y": 0.53,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.74,
+          "y": 0.37,
+          "width": 0.034,
+          "height": 0.034,
+          "fill": "#D99768",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "ambulancia",
+      "description": "Representación gráfica local y esquemática de ambulancia.",
+      "shape": "device",
+      "palette": [
+        "#5B7086",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.06,
+          "y": 0.38,
+          "width": 0.88,
+          "height": 0.34,
+          "fill": "#5B7086",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.18,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.24,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.76,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.43,
+          "y": 0.43,
+          "width": 0.14,
+          "height": 0.05,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.48,
+          "y": 0.38,
+          "width": 0.05,
+          "height": 0.15,
+          "fill": "#C75C52",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "autobus",
+      "description": "Representación gráfica local y esquemática de autobus.",
+      "shape": "device",
+      "palette": [
+        "#5B7086",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.06,
+          "y": 0.38,
+          "width": 0.88,
+          "height": 0.34,
+          "fill": "#5B7086",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.18,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.24,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.76,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "silbato",
+      "description": "Representación gráfica local y esquemática de silbato.",
+      "shape": "device",
+      "palette": [
+        "#647B91",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.17,
+          "y": 0.37,
+          "width": 0.65,
+          "height": 0.25,
+          "fill": "#647B91",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.37,
+          "y": 0.5,
+          "width": 0.18,
+          "height": 0.18,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.68,
+          "y": 0.4,
+          "width": 0.18,
+          "height": 0.16,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "tren-metro",
+      "description": "Representación gráfica local y esquemática de tren metro.",
+      "shape": "device",
+      "palette": [
+        "#5B7086",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.06,
+          "y": 0.38,
+          "width": 0.88,
+          "height": 0.34,
+          "fill": "#5B7086",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.2,
+          "y": 0.25,
+          "width": 0.55,
+          "height": 0.18,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.24,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.76,
+          "y": 0.76,
+          "width": 0.15,
+          "height": 0.15,
+          "fill": "#273954",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "interrogante",
+      "description": "Representación gráfica local y esquemática de interrogante.",
+      "shape": "symbol",
+      "palette": [
+        "#647B91",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.3,
+          "width": 0.26,
+          "height": 0.26,
+          "fill": "#647B91",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x": 0.53,
+          "y": 0.44,
+          "width": 0,
+          "height": 0.2,
+          "fill": "none",
+          "stroke": "#17263D",
+          "strokeWidth": 0.015,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.53,
+          "y": 0.74,
+          "width": 0.05,
+          "height": 0.05,
+          "fill": "#17263D",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "objects",
+      "id": "calculadora",
+      "description": "Representación gráfica local y esquemática de calculadora.",
+      "shape": "device",
+      "palette": [
+        "#647B91",
+        "#273954",
+        "#F6B18C"
+      ],
+      "height": 110,
+      "set": false,
+      "assetFormat": "svg",
+      "imagePrompt": "",
+      "transparent": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "elements": [
+        {
+          "type": "rect",
+          "x": 0.2,
+          "y": 0.08,
+          "width": 0.6,
+          "height": 0.84,
+          "fill": "#647B91",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "rect",
+          "x": 0.29,
+          "y": 0.18,
+          "width": 0.42,
+          "height": 0.13,
+          "fill": "#DCE9EE",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.33,
+          "y": 0.38,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.38,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.67,
+          "y": 0.38,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.33,
+          "y": 0.52,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.52,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.67,
+          "y": 0.52,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.33,
+          "y": 0.66,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.66,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        },
+        {
+          "type": "circle",
+          "x": 0.67,
+          "y": 0.66,
+          "width": 0.07,
+          "height": 0.07,
+          "fill": "#E9E4D7",
+          "stroke": "#17263D",
+          "strokeWidth": 0.012,
+          "opacity": 1
+        }
+      ]
+    }
+  ],
+  "catalogHash": "e1e2aef55eadb406be2549ca2af9813f4ac809473a05df673c22bd6d39e75011"
+}

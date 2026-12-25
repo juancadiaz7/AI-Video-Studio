@@ -1,0 +1,71 @@
+{
+  "data": {
+    "title": "Madrid paralizado",
+    "language": "es-ES",
+    "genre": "explainer",
+    "audience": "Público general interesado en tecnología, ciberseguridad y servicios urbanos",
+    "question": "¿Podría un ciberataque paralizar los semáforos de Madrid sin cortar la electricidad?",
+    "hook": "¿Un hacker podría paralizar Madrid?",
+    "promise": "Explicar qué demuestra un precedente de ciberataque a semáforos, qué defensas pueden limitarlo y qué se sabe —y qué no— sobre Madrid.",
+    "narration": "¿Un hacker podría paralizar Madrid? El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable: un apagón dejó sus semáforos fuera de servicio y colapsó la circulación. Pero ¿podría un hacker provocar algo parecido sin cortar la electricidad? Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados. ¿Significa eso que un atacante podría controlarlos todos? No necesariamente. Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles. Pero la amenaza es real. En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectando a cuatro intersecciones y provocando importantes atascos. Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación. A diferencia del apagón, el Metro podría seguir funcionando. ¿Qué probabilidad existe de que ocurra? No hay datos públicos suficientes para calcularla. La posibilidad técnica está demostrada. La vulnerabilidad concreta de Madrid, no. ¿Crees que nuestras ciudades están preparadas para un ciberataque? Te leo en los comentarios.",
+    "payoff": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no; tampoco hay datos públicos suficientes para calcular la probabilidad de que ocurra.",
+    "arc": {
+      "setup": "Un apagón dejó fuera de servicio semáforos en Madrid y plantea la pregunta de si un atacante podría causar una alteración similar sin cortar la electricidad.",
+      "complication": "La centralización de casi tres mil cruces podría sugerir un riesgo amplio, pero los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad.",
+      "causalTurn": "El precedente de Los Ángeles muestra que un ataque a sistemas de tráfico puede afectar intersecciones y provocar atascos, aunque no demuestra que Madrid sea vulnerable del mismo modo.",
+      "resolution": "Se distinguen la posibilidad técnica y la vulnerabilidad concreta de Madrid: la primera está demostrada, la segunda no, y no hay datos públicos suficientes para estimar la probabilidad."
+    },
+    "claims": [
+      {
+        "id": "claim-1",
+        "text": "El 28 de abril de 2025, un apagón dejó semáforos de Madrid fuera de servicio y colapsó la circulación.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-2",
+        "text": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-3",
+        "text": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-4",
+        "text": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal, afectaron a cuatro intersecciones y provocaron importantes atascos.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-5",
+        "text": "Un ataque generalizado en Madrid podría retrasar ambulancias, paralizar autobuses, aumentar los accidentes y obligar a regular manualmente la circulación.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-6",
+        "text": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-7",
+        "text": "No hay datos públicos suficientes para calcular la probabilidad de que ocurra un ataque de este tipo.",
+        "sourceIds": [],
+        "needsVerification": true
+      },
+      {
+        "id": "claim-8",
+        "text": "La posibilidad técnica está demostrada, pero la vulnerabilidad concreta de Madrid no.",
+        "sourceIds": [],
+        "needsVerification": true
+      }
+    ]
+  },
+  "outputHash": "b9c61508eaeea93928495a94629e5e507e56ae953a5bd61ec7dcd0ec341c25b9",
+  "promptHash": "0f4f2c0a541bad7dbe1e23dae52fb2c8782578546042d561ad5c94d75a4223dc"
+}

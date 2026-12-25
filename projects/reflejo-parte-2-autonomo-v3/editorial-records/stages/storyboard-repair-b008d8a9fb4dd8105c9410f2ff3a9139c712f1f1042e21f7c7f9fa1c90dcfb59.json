@@ -1,0 +1,1155 @@
+{
+  "data": {
+    "kind": "plotrush-catalog",
+    "version": 2,
+    "id": "reflejo-parte-2-autonomo-v3",
+    "title": "Está aprendiendo a ser yo",
+    "language": "es-ES",
+    "narration": "Mi reflejo está aprendiendo a sustituirme. Anoche, cuando le dije hola, me respondió «ya casi». Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días seguí midiendo el retraso. Un segundo. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto. Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también. Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar.",
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "environment": "bathroom",
+        "fromWord": 1,
+        "toWord": 15,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.36,
+            "y": 0.58,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "stand",
+            "expression": "worried",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.72,
+            "y": 0.45,
+            "scale": 1.2,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El reflejo como una presencia que aprende."
+          }
+        ],
+        "labels": [
+          {
+            "id": "quote",
+            "text": "«ya casi»",
+            "x": 0.7,
+            "y": 0.26,
+            "size": 0.065,
+            "purpose": "quote",
+            "fromWord": 13,
+            "toWord": 15
+          }
+        ],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh1",
+            "fromWord": 1,
+            "toWord": 6,
+            "type": "pair",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Presentar la amenaza en el espejo."
+          },
+          {
+            "id": "sh2",
+            "fromWord": 7,
+            "toWord": 15,
+            "type": "closeup",
+            "angle": "tilt-left",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "mirror",
+              "quote"
+            ],
+            "purpose": "Hacer que la respuesta parezca inquietantemente cercana."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a1",
+            "target": "alex",
+            "action": "express",
+            "when": {
+              "word": 1,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 3,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex percibe que su reflejo está cambiando.",
+            "illustrates": {
+              "fromWord": 1,
+              "toWord": 6
+            }
+          },
+          {
+            "id": "a2",
+            "target": "alex",
+            "action": "wave",
+            "when": {
+              "word": 10,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "illustrate",
+            "intent": "Saludar al espejo.",
+            "illustrates": {
+              "fromWord": 7,
+              "toWord": 12
+            }
+          },
+          {
+            "id": "a3",
+            "target": "mirror",
+            "action": "pulse",
+            "when": {
+              "word": 13,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.05,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Dar a la réplica un latido visual al responder.",
+            "illustrates": {
+              "fromWord": 13,
+              "toWord": 15
+            }
+          }
+        ],
+        "staging": {
+          "rear": [
+            "mirror"
+          ],
+          "hidden": [],
+          "inserts": [],
+          "flicker": [],
+          "titles": [],
+          "gaze": [
+            {
+              "target": "alex",
+              "word": 10,
+              "x": 0.72,
+              "y": 0.45,
+              "blink": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "environment": "bathroom",
+        "fromWord": 16,
+        "toWord": 39,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.36,
+            "y": 0.58,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "raised",
+            "expression": "thinking",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.72,
+            "y": 0.45,
+            "scale": 1.2,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El plano donde Alex mide la diferencia entre ambos."
+          },
+          {
+            "id": "stopwatch",
+            "resource": "stopwatch",
+            "x": 0.76,
+            "y": 0.72,
+            "scale": 0.7,
+            "rotation": 0,
+            "layer": "front",
+            "support": "hand",
+            "metaphor": null
+          }
+        ],
+        "labels": [
+          {
+            "id": "time",
+            "text": "1,5 s",
+            "x": 0.73,
+            "y": 0.22,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 29,
+            "toWord": 31
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "delay",
+            "kind": "meter",
+            "x": 0.5,
+            "y": 0.16,
+            "width": 0.52,
+            "height": 0.12,
+            "size": 0.06,
+            "polarity": "bad",
+            "nodes": [
+              {
+                "text": "retraso",
+                "word": 39,
+                "level": 1,
+                "side": null
+              }
+            ],
+            "toWord": 39
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh3",
+            "fromWord": 16,
+            "toWord": 23,
+            "type": "medium",
+            "angle": "level",
+            "move": "pan-right",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Mostrar la nueva prueba frente al mismo espejo."
+          },
+          {
+            "id": "sh4",
+            "fromWord": 24,
+            "toWord": 39,
+            "type": "detail",
+            "angle": "top",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "stopwatch",
+              "time"
+            ],
+            "purpose": "Convertir la demora en una medida concreta."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a4",
+            "target": "alex",
+            "action": "raise",
+            "when": {
+              "word": 21,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "illustrate",
+            "intent": "Repetir la prueba de levantar la mano.",
+            "illustrates": {
+              "fromWord": 16,
+              "toWord": 23
+            }
+          },
+          {
+            "id": "a5",
+            "target": "stopwatch",
+            "action": "pulse",
+            "when": {
+              "word": 27,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "emphasize",
+            "intent": "Marcar el tiempo de espera hasta la respuesta.",
+            "illustrates": {
+              "fromWord": 24,
+              "toWord": 31
+            }
+          },
+          {
+            "id": "a6",
+            "target": "alex",
+            "action": "think",
+            "when": {
+              "word": 32,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex registra cada demora durante los días siguientes.",
+            "illustrates": {
+              "fromWord": 32,
+              "toWord": 39
+            }
+          }
+        ],
+        "staging": {
+          "rear": [
+            "mirror"
+          ],
+          "hidden": [],
+          "inserts": [],
+          "flicker": [],
+          "titles": [],
+          "gaze": [
+            {
+              "target": "alex",
+              "word": 21,
+              "x": 0.72,
+              "y": 0.45,
+              "blink": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "environment": "bathroom",
+        "fromWord": 40,
+        "toWord": 56,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.36,
+            "y": 0.58,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "twisted",
+            "expression": "surprised",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.72,
+            "y": 0.45,
+            "scale": 1.2,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "La réplica parece anticipar cualquier intento de Alex."
+          },
+          {
+            "id": "stopwatch",
+            "resource": "stopwatch",
+            "x": 0.76,
+            "y": 0.72,
+            "scale": 0.6,
+            "rotation": 0,
+            "layer": "front",
+            "support": "hand",
+            "metaphor": null
+          }
+        ],
+        "labels": [
+          {
+            "id": "one",
+            "text": "1 s",
+            "x": 0.28,
+            "y": 0.23,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 40,
+            "toWord": 41
+          },
+          {
+            "id": "half",
+            "text": "0,5 s",
+            "x": 0.72,
+            "y": 0.23,
+            "size": 0.07,
+            "purpose": "number",
+            "fromWord": 42,
+            "toWord": 43
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "shrinking-delay",
+            "kind": "compare",
+            "x": 0.5,
+            "y": 0.18,
+            "width": 0.58,
+            "height": 0.12,
+            "size": 0.055,
+            "polarity": "bad",
+            "nodes": [
+              {
+                "text": "1 s",
+                "word": 41,
+                "level": 1,
+                "side": "left"
+              },
+              {
+                "text": "0,5 s",
+                "word": 43,
+                "level": 0.5,
+                "side": "right"
+              }
+            ],
+            "toWord": 43
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh5",
+            "fromWord": 40,
+            "toWord": 45,
+            "type": "detail",
+            "angle": "top",
+            "move": "pan-left",
+            "transition": "cut",
+            "focus": [
+              "one",
+              "half"
+            ],
+            "purpose": "Hacer visible la reducción del retraso."
+          },
+          {
+            "id": "sh6",
+            "fromWord": 46,
+            "toWord": 56,
+            "type": "pair",
+            "angle": "tilt-right",
+            "move": "tremor",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Contraponer los movimientos improvisados con la quietud final."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a7",
+            "target": "stopwatch",
+            "action": "pulse",
+            "when": {
+              "word": 40,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 0.9,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Acentuar la caída de un segundo a medio segundo.",
+            "illustrates": {
+              "fromWord": 40,
+              "toWord": 43
+            }
+          },
+          {
+            "id": "a8",
+            "target": "alex",
+            "action": "twist",
+            "when": {
+              "word": 46,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 3,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "surprised",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Probar movimientos deliberadamente inesperados.",
+            "illustrates": {
+              "fromWord": 46,
+              "toWord": 48
+            }
+          },
+          {
+            "id": "a9",
+            "target": "alex",
+            "action": "express",
+            "when": {
+              "word": 49,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "angry",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Cambiar de expresión para confundir a la réplica.",
+            "illustrates": {
+              "fromWord": 49,
+              "toWord": 51
+            }
+          },
+          {
+            "id": "a10",
+            "target": "alex",
+            "action": "stand",
+            "when": {
+              "word": 52,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 3,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "neutral",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Sostener una inmovilidad completa como último intento.",
+            "illustrates": {
+              "fromWord": 52,
+              "toWord": 56
+            }
+          }
+        ],
+        "staging": {
+          "rear": [
+            "mirror"
+          ],
+          "hidden": [],
+          "inserts": [],
+          "flicker": [],
+          "titles": [],
+          "gaze": [
+            {
+              "target": "alex",
+              "word": 52,
+              "x": 0.72,
+              "y": 0.45,
+              "blink": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "environment": "mirror-void",
+        "fromWord": 57,
+        "toWord": 78,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.36,
+            "y": 0.58,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "raised",
+            "expression": "worried",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.72,
+            "y": 0.45,
+            "scale": 1.3,
+            "rotation": 0,
+            "layer": "back",
+            "support": "none",
+            "metaphor": "Un umbral visual entre Alex y la iniciativa del reflejo."
+          }
+        ],
+        "labels": [],
+        "diagrams": [],
+        "shots": [
+          {
+            "id": "sh7",
+            "fromWord": 57,
+            "toWord": 60,
+            "type": "eyes",
+            "angle": "level",
+            "move": "hold",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Dejar que la sonrisa del reflejo contraste con la inmovilidad de Alex."
+          },
+          {
+            "id": "sh8",
+            "fromWord": 61,
+            "toWord": 78,
+            "type": "wide",
+            "angle": "low",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Mostrar el retroceso y la inversión de quién inicia el gesto."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a11",
+            "target": "mirror",
+            "action": "pulse",
+            "when": {
+              "word": 57,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.06,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Insinuar una sonrisa que no procede de Alex.",
+            "illustrates": {
+              "fromWord": 57,
+              "toWord": 60
+            }
+          },
+          {
+            "id": "a12",
+            "target": "alex",
+            "action": "walk",
+            "when": {
+              "word": 61,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": 0.2,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Retroceder asustado ante la sonrisa ajena.",
+            "illustrates": {
+              "fromWord": 61,
+              "toWord": 62
+            }
+          },
+          {
+            "id": "a13",
+            "target": "mirror",
+            "action": "reveal",
+            "when": {
+              "word": 63,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 1,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Dar prioridad visual al gesto de la réplica, antes de que Alex reaccione.",
+            "illustrates": {
+              "fromWord": 63,
+              "toWord": 69
+            }
+          },
+          {
+            "id": "a14",
+            "target": "alex",
+            "action": "raise",
+            "when": {
+              "word": 70,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "worried",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": "front"
+            },
+            "purpose": "illustrate",
+            "intent": "Mostrar que la mano de Alex se levanta involuntariamente después.",
+            "illustrates": {
+              "fromWord": 70,
+              "toWord": 78
+            }
+          }
+        ],
+        "staging": {
+          "rear": [
+            "mirror"
+          ],
+          "hidden": [],
+          "inserts": [],
+          "flicker": [],
+          "titles": [],
+          "gaze": [
+            {
+              "target": "alex",
+              "word": 57,
+              "x": 0.72,
+              "y": 0.45,
+              "blink": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "environment": "bathroom",
+        "fromWord": 79,
+        "toWord": 95,
+        "actors": [
+          {
+            "id": "alex",
+            "resource": "alex",
+            "x": 0.36,
+            "y": 0.58,
+            "scale": 1.2,
+            "facing": "right",
+            "pose": "stand",
+            "expression": "sad",
+            "outfit": "night",
+            "pallor": null
+          }
+        ],
+        "objects": [
+          {
+            "id": "mirror",
+            "resource": "mirror",
+            "x": 0.72,
+            "y": 0.45,
+            "scale": 1.2,
+            "rotation": 0,
+            "layer": "back",
+            "support": "wall",
+            "metaphor": "El reflejo deja de ser una copia y se vuelve un lugar que puede ocupar."
+          }
+        ],
+        "labels": [
+          {
+            "id": "quote2",
+            "text": "«ya casi»",
+            "x": 0.7,
+            "y": 0.24,
+            "size": 0.065,
+            "purpose": "quote",
+            "fromWord": 82,
+            "toWord": 84
+          }
+        ],
+        "diagrams": [
+          {
+            "id": "copy-to-place",
+            "kind": "flow",
+            "x": 0.5,
+            "y": 0.17,
+            "width": 0.62,
+            "height": 0.12,
+            "size": 0.05,
+            "polarity": "bad",
+            "nodes": [
+              {
+                "text": "copiar",
+                "word": 89,
+                "level": 1,
+                "side": "left"
+              },
+              {
+                "text": "ocupar su lugar",
+                "word": 95,
+                "level": 1,
+                "side": "right"
+              }
+            ],
+            "toWord": 95
+          }
+        ],
+        "shots": [
+          {
+            "id": "sh9",
+            "fromWord": 79,
+            "toWord": 84,
+            "type": "closeup",
+            "angle": "level",
+            "move": "push",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "quote2"
+            ],
+            "purpose": "Conectar la comprensión de Alex con la frase inicial."
+          },
+          {
+            "id": "sh10",
+            "fromWord": 85,
+            "toWord": 95,
+            "type": "pair",
+            "angle": "high",
+            "move": "pull",
+            "transition": "cut",
+            "focus": [
+              "alex",
+              "mirror"
+            ],
+            "purpose": "Cerrar con la diferencia entre imitar y ocupar el lugar."
+          }
+        ],
+        "actions": [
+          {
+            "id": "a15",
+            "target": "alex",
+            "action": "think",
+            "when": {
+              "word": 79,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 2,
+            "params": {
+              "x": null,
+              "y": null,
+              "expression": "thinking",
+              "angle": null,
+              "scale": null,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "illustrate",
+            "intent": "Alex comprende el sentido de «ya casi».",
+            "illustrates": {
+              "fromWord": 79,
+              "toWord": 84
+            }
+          },
+          {
+            "id": "a16",
+            "target": "mirror",
+            "action": "move",
+            "when": {
+              "word": 90,
+              "edge": "start",
+              "offset": 0
+            },
+            "duration": 3,
+            "params": {
+              "x": 0.58,
+              "y": null,
+              "expression": null,
+              "angle": null,
+              "scale": 1.1,
+              "height": null,
+              "object": null,
+              "to": null,
+              "hand": null
+            },
+            "purpose": "metaphor",
+            "intent": "Acercar simbólicamente el espejo al espacio de Alex, sugiriendo sustitución.",
+            "illustrates": {
+              "fromWord": 85,
+              "toWord": 95
+            }
+          }
+        ],
+        "staging": {
+          "rear": [
+            "mirror"
+          ],
+          "hidden": [],
+          "inserts": [],
+          "flicker": [],
+          "titles": [],
+          "gaze": [
+            {
+              "target": "alex",
+              "word": 79,
+              "x": 0.72,
+              "y": 0.45,
+              "blink": false
+            }
+          ]
+        }
+      }
+    ],
+    "score": {
+      "humHz": 48,
+      "ticks": [
+        {
+          "word": 15,
+          "edge": "end",
+          "offset": 0
+        },
+        {
+          "word": 31,
+          "edge": "end",
+          "offset": 0
+        },
+        {
+          "word": 43,
+          "edge": "end",
+          "offset": 0
+        },
+        {
+          "word": 60,
+          "edge": "end",
+          "offset": 0
+        },
+        {
+          "word": 69,
+          "edge": "end",
+          "offset": 0
+        },
+        {
+          "word": 95,
+          "edge": "end",
+          "offset": 0
+        }
+      ],
+      "silence": [
+        {
+          "beforeWord": 57,
+          "seconds": 0.8
+        },
+        {
+          "beforeWord": 79,
+          "seconds": 0.5
+        }
+      ],
+      "hits": [
+        {
+          "word": 15,
+          "edge": "end",
+          "offset": 0,
+          "kind": "sharp",
+          "gain": 0.55
+        },
+        {
+          "word": 43,
+          "edge": "end",
+          "offset": 0,
+          "kind": "thud",
+          "gain": 0.35
+        },
+        {
+          "word": 57,
+          "edge": "start",
+          "offset": 0,
+          "kind": "sharp",
+          "gain": 0.7
+        },
+        {
+          "word": 69,
+          "edge": "end",
+          "offset": 0,
+          "kind": "thud",
+          "gain": 0.65
+        },
+        {
+          "word": 95,
+          "edge": "end",
+          "offset": 0,
+          "kind": "door",
+          "gain": 0.55
+        }
+      ],
+      "swell": [
+        {
+          "fromWord": 1,
+          "toWord": 15,
+          "gain": 1
+        },
+        {
+          "fromWord": 57,
+          "toWord": 78,
+          "gain": 1
+        }
+      ]
+    },
+    "performance": {
+      "captionSize": 0.055,
+      "shade": 0.32,
+      "tail": 1.2,
+      "pauses": [
+        {
+          "beforeWord": 57,
+          "seconds": 0.8
+        },
+        {
+          "beforeWord": 79,
+          "seconds": 0.5
+        }
+      ],
+      "reprise": [
+        {
+          "clip": "s1",
+          "word": 82
+        }
+      ]
+    }
+  },
+  "outputHash": "f689b604708271eb002dd27b9ccbe77e6d48023d5f452b883dede73bd7e01ebd",
+  "promptHash": "41f6234c2b43420637e453b4a52666266cb791eaa967a290c34df7da84bca9ad"
+}

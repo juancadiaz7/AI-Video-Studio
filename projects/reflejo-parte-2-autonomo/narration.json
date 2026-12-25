@@ -1,0 +1,18 @@
+{
+  "title": "Está aprendiendo a ser yo",
+  "language": "es-ES",
+  "genre": "fiction",
+  "audience": "Personas que disfrutan de relatos breves de suspense sobrenatural y siguen la serie «¿Y si tu reflejo se retrasara 2 segundos?»",
+  "question": "¿Qué quería decir el reflejo cuando respondió «ya casi»?",
+  "hook": "Mi reflejo no está fallando. Está aprendiendo a ser yo.",
+  "promise": "La prueba de Alex y el retraso decreciente revelarán el significado de «ya casi» y convertirán el reflejo en una amenaza inmediata.",
+  "narration": "Mi reflejo no está fallando. Está aprendiendo a ser yo. Anoche, cuando le dije hola, me respondió «ya casi». Hoy volví al espejo y levanté la mano. Esta vez solo tardó un segundo y medio. Durante los siguientes días apunté cada retraso. Dos segundos. Uno y medio. Uno. Medio segundo. Intenté engañarlo. Hice movimientos inesperados, cambié de expresión y me quedé completamente quieto. Entonces sonrió. Yo no. Retrocedí asustado. Él levantó la mano antes que yo. Y, sin querer, mi mano empezó a levantarse también. Entendí lo que significaba «ya casi». No estaba aprendiendo a copiarme. Estaba aprendiendo a ocupar mi lugar.",
+  "payoff": "«Ya casi» no anunciaba que el reflejo estaba aprendiendo a copiar a Alex, sino que estaba aprendiendo a ocupar su lugar. El reflejo levanta la mano primero y la de Alex empieza a levantarse involuntariamente.",
+  "arc": {
+    "setup": "Tras el «ya casi» de la noche anterior, Alex vuelve al baño y prueba el reflejo levantando la mano; el retraso es de un segundo y medio.",
+    "complication": "Durante los días siguientes, Alex anota cómo el retraso disminuye de dos segundos a medio segundo. Intenta engañar al reflejo con movimientos inesperados y expresiones cambiantes.",
+    "causalTurn": "Mientras Alex permanece completamente quieto, solo el reflejo sonríe. Después, el reflejo levanta la mano primero y la mano de Alex comienza a alzarse sin que él quiera.",
+    "resolution": "Alex comprende que el reflejo no está aprendiendo a copiarlo, sino a ocupar su lugar."
+  },
+  "claims": []
+}

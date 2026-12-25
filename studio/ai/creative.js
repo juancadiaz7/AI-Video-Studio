@@ -30,7 +30,7 @@ const STYLE = 'Minimal expressive 2D cartoon / vector illustration, clearly defi
 const SYSTEM = 'You are the creative director of a short-form vertical video studio (TikTok, YouTube Shorts). Answer only with the requested JSON. Be concrete, original and concise; keep claims factual.';
 
 /** Accounted paid work: budget check -> call -> ledger entry (failures included). Cached calls cost nothing. */
-function createSession({ project, store, allowSpend = false, log = () => {}, label = 'ai', textProvider }) {
+function createSession({ project, store, allowSpend = false, offline = false, log = () => {}, label = 'ai', textProvider, imageProvider }) {
   if (!project?.id) throw new StudioError('AI_NO_PROJECT', 'A project is required: costs are attributed to it.', { hint: 'Pass --project <id>.' });
   const runId = `${label}-${new Date().toISOString().replace(/[:.]/g, '-')}-${crypto.randomBytes(3).toString('hex')}`, startedAt = new Date().toISOString();
   let spent = 0;
@@ -51,7 +51,7 @@ function createSession({ project, store, allowSpend = false, log = () => {}, lab
       return out;
     } catch (e) {
       // Certain refusal: nothing billed. Billed-but-unusable answer: charge by usage. Ambiguous failure: keep the estimate.
-      const eur = e.billed === false ? 0 : (e.usage && provider.costOfUsage ? provider.costOfUsage(e.usage) : est.eur);
+      const eur = e.billed === false ? 0 : ((e.usage && provider.costOfUsage ? provider.costOfUsage(e.usage) : null) ?? est.eur);
       const row = cost.record(store, { runId, projectId: project.id, step, provider: provider.id, model: est.model, estimatedEur: eur, tokensIn: e.usage?.tokensIn, tokensOut: e.usage?.tokensOut, units: 1, retries: Math.max(0, (e.attempts ?? 1) - 1), durationMs: Date.now() - t0, outcome: 'failed' });
       spent += Number(row.estimatedEur ?? 0);
       throw e;
@@ -63,15 +63,20 @@ function createSession({ project, store, allowSpend = false, log = () => {}, lab
     const est = { ...p.estimate(req), model: req.model, cached: p.isCached(req) };
     // A cached request cannot fall through to a paid HTTP call if the file expires
     // or disappears between the cache check and the read.
-    const out = await paid(step, p, est, () => p.complete({ ...req, cacheOnly: Boolean(req.cacheOnly || est.cached) }, { log }), o => ({ tokensIn: o.usage.tokensIn, tokensOut: o.usage.tokensOut }));
-    log(`  ${step}: ${out.cached ? 'cache' : `${out.usage.tokensIn}+${out.usage.tokensOut} tokens, €${(out.costEur ?? 0).toFixed(4)}`}`);
+    const out = await paid(step, p, est, () => p.complete({ ...req, cacheOnly: Boolean(req.cacheOnly || est.cached) }, { log }), o => ({ tokensIn: o.usage?.tokensIn, tokensOut: o.usage?.tokensOut }));
+    log(`  ${step}: ${out.cached ? 'cache' : `${out.usage ? `${out.usage.tokensIn}+${out.usage.tokensOut} tokens` : 'usage unavailable'}, €${(out.costEur ?? est.eur)?.toFixed(4) ?? 'unknown'}`}`);
     return out.data;
   };
 
   const image = async (step, req, dims = {}) => {
-    const p = getProvider('image', 'openai-image'), r = p.requestOf(req, dims);
-    const est = { ...p.estimate(1, { quality: r.quality, size: r.size, promptChars: r.prompt.length }), model: r.model, cached: fs.existsSync(path.join(p.cacheDir(req, dims), 'image.png')) };
-    const out = await paid(step, p, est, () => p.image(req, dims, { log }), o => ({ tokensIn: o.usage?.tokensIn, tokensOut: o.usage?.tokensOut }));
+    const p = req.provider ? getProvider('image', req.provider) : imageProvider ?? getProvider('image', 'openai-image');
+    if (typeof p.requestOf !== 'function' || typeof p.image !== 'function') throw new StudioError('PROVIDER_NOT_CONFIGURED', `Image provider ${p.id} is not integrated for beat illustrations.`);
+    const { provider: _selectedProvider, ...request } = req, r = p.requestOf(request, dims);
+    if (request.transparent && !r.transparent) throw new StudioError('IMAGE_TRANSPARENCY_UNSUPPORTED', 'The configured image provider cannot produce transparent layers.');
+    const cached = p.isCached ? p.isCached(request, dims) : fs.existsSync(path.join(p.cacheDir(request, dims), 'image.png'));
+    if (offline && !cached) throw Object.assign(new StudioError('OPENAI_CACHE_MISS', 'This image request is not cached; offline mode made no provider call.'), { billed: false });
+    const est = { ...p.estimate(1, { quality: r.quality, size: r.size, promptChars: r.prompt.length }), model: r.model, cached };
+    const out = await paid(step, p, est, () => p.image(request, dims, { log }), o => ({ tokensIn: o.usage?.tokensIn, tokensOut: o.usage?.tokensOut }));
     log(`  ${step}: ${out.cached ? 'cache' : `€${(out.costEur ?? 0).toFixed(4)}`}`);
     return out;
   };
@@ -120,9 +125,11 @@ async function renderBackground(s, { project, background, props = [] }) {
 }
 
 /** One complete, opaque portrait illustration for a narrated beat (no layers): the prompt is built by the caller. */
-async function renderIllustration(s, { project, id, prompt, quality, seed = 0 }) {
+async function renderIllustration(s, { project, id, prompt, quality, seed = 0, providerId = 'openai-image' }) {
   const dir = outDir(project.id);
-  const out = await s.image(`ai.scene.${id}`, { prompt, size: '1024x1536', seed, ...(quality ? { quality } : {}) });
+  const out = providerId === 'placeholder'
+    ? await getProvider('image', 'placeholder').image({ prompt, seed }, { width: 1024, height: 1536 })
+    : await s.image(`ai.scene.${id}`, { prompt, size: '1024x1536', seed, ...(quality ? { quality } : {}), provider: providerId });
   const file = path.join(dir, `${id}.scene.png`); fs.copyFileSync(out.file, file);
   return { file, cached: out.cached, costEur: out.costEur ?? 0 };
 }

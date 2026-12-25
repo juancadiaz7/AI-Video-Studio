@@ -51,15 +51,18 @@ function createYouTubeClient({ apiKey = process.env.YOUTUBE_API_KEY, fetchImpl =
       if (ids.some(id => typeof id !== 'string' || !/^[\w-]{11}$/.test(id)) || (body.nextPageToken !== undefined && typeof body.nextPageToken !== 'string')) throw new StudioError('YOUTUBE_INVALID_RESPONSE', 'Invalid search identifiers or page token.');
       return { ids: [...new Set(ids)], nextPageToken: body.nextPageToken || null, queriedAt };
     },
-    async videos(ids) {
+    async videos(ids, { details = false } = {}) {
       const unique = [...new Set(ids)];
       if (!unique.length || unique.length > 50 || unique.some(id => !/^[\w-]{11}$/.test(id))) throw new StudioError('YOUTUBE_INVALID_IDS', 'videos.list requires between 1 and 50 valid unique video ids.');
       const { body, queriedAt } = await request('videos', {
         part: 'snippet,contentDetails,statistics', id: unique.join(','),
-        fields: 'items(id,snippet(title,description,channelId,channelTitle,publishedAt),contentDetails/duration,statistics(viewCount,likeCount,commentCount))',
+        fields: `items(id,snippet(title,description,channelId,channelTitle,publishedAt${details ? ',categoryId,tags,defaultLanguage,defaultAudioLanguage' : ''}),contentDetails/duration,statistics(viewCount,likeCount,commentCount))`,
       });
       if (body.items.some(v => !unique.includes(v?.id))) throw new StudioError('YOUTUBE_INVALID_RESPONSE', 'YouTube returned an unrequested video.');
-      return body.items.map(v => normalizeVideo(v, queriedAt));
+      return body.items.map(v => ({
+        ...normalizeVideo(v, queriedAt),
+        ...(details ? { categoryId: v.snippet.categoryId ?? null, tags: v.snippet.tags ?? [], audioLanguage: v.snippet.defaultAudioLanguage ?? v.snippet.defaultLanguage ?? null } : {}),
+      }));
     },
   };
 }

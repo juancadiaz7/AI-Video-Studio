@@ -1,0 +1,300 @@
+{
+  "storyboard": "editorial/historias/nora-antes-de-pensarlo.json",
+  "catalogo": "studio/catalog/catalog.json",
+  "motor": "catalog v2 / layers",
+  "personajes": {
+    "nora-vega": {
+      "rig": "schu-minimal-v1",
+      "detalles": [
+        "long-hair",
+        "freckles"
+      ],
+      "vestuario": [
+        "pajama",
+        "hoodie"
+      ]
+    },
+    "ivan": {
+      "rig": "schu-minimal-v1",
+      "detalles": [
+        "curly-hair",
+        "glasses"
+      ],
+      "vestuario": [
+        "casual"
+      ]
+    }
+  },
+  "recursos": [
+    {
+      "id": "bedroom-night",
+      "archivo": "studio/catalog/assets/bedroom-night.svg",
+      "escenas": [
+        "vibracion",
+        "reflejo"
+      ]
+    },
+    {
+      "id": "bed",
+      "archivo": "studio/catalog/assets/bed.svg",
+      "escenas": [
+        "vibracion",
+        "reflejo"
+      ]
+    },
+    {
+      "id": "table",
+      "archivo": "studio/catalog/assets/table.svg",
+      "escenas": [
+        "vibracion",
+        "reflejo",
+        "testigo",
+        "desafio",
+        "portatil"
+      ]
+    },
+    {
+      "id": "phone",
+      "archivo": "studio/catalog/assets/phone.svg",
+      "escenas": [
+        "vibracion",
+        "reflejo",
+        "cafe",
+        "testigo"
+      ]
+    },
+    {
+      "id": "phone-screen",
+      "archivo": "studio/catalog/assets/phone-screen.svg",
+      "escenas": [
+        "prediccion",
+        "segundo-gancho",
+        "primera-pista",
+        "relectura"
+      ]
+    },
+    {
+      "id": "chat-in",
+      "archivo": "studio/catalog/assets/chat-in.svg",
+      "escenas": [
+        "prediccion",
+        "segundo-gancho",
+        "primera-pista",
+        "registro",
+        "relectura"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "archivo": "studio/catalog/assets/kitchen.svg",
+      "escenas": [
+        "cafe"
+      ]
+    },
+    {
+      "id": "fridge",
+      "archivo": "studio/catalog/assets/fridge.svg",
+      "escenas": [
+        "cafe"
+      ]
+    },
+    {
+      "id": "counter",
+      "archivo": "studio/catalog/assets/counter.svg",
+      "escenas": [
+        "cafe"
+      ]
+    },
+    {
+      "id": "mug",
+      "archivo": "studio/catalog/assets/mug.svg",
+      "escenas": [
+        "cafe"
+      ]
+    },
+    {
+      "id": "chat-out",
+      "archivo": "studio/catalog/assets/chat-out.svg",
+      "escenas": [
+        "primera-pista",
+        "registro",
+        "relectura"
+      ]
+    },
+    {
+      "id": "living-room",
+      "archivo": "studio/catalog/assets/living-room.svg",
+      "escenas": [
+        "testigo",
+        "desafio",
+        "portatil",
+        "control",
+        "tu-turno"
+      ]
+    },
+    {
+      "id": "sofa",
+      "archivo": "studio/catalog/assets/sofa.svg",
+      "escenas": [
+        "testigo",
+        "portatil",
+        "control",
+        "tu-turno"
+      ]
+    },
+    {
+      "id": "key",
+      "archivo": "studio/catalog/assets/key.svg",
+      "escenas": [
+        "desafio"
+      ]
+    },
+    {
+      "id": "door",
+      "archivo": "studio/catalog/assets/door.svg",
+      "escenas": [
+        "desafio"
+      ]
+    },
+    {
+      "id": "street-night",
+      "archivo": "studio/catalog/assets/street-night.svg",
+      "escenas": [
+        "farola"
+      ]
+    },
+    {
+      "id": "streetlamp",
+      "archivo": "studio/catalog/assets/streetlamp.svg",
+      "escenas": [
+        "farola"
+      ]
+    },
+    {
+      "id": "laptop",
+      "archivo": "studio/catalog/assets/laptop.svg",
+      "escenas": [
+        "portatil"
+      ]
+    },
+    {
+      "id": "laptop-log",
+      "archivo": "studio/catalog/assets/laptop-log.svg",
+      "escenas": [
+        "registro"
+      ]
+    }
+  ],
+  "acciones": [
+    "rotate",
+    "twist",
+    "take",
+    "place",
+    "express",
+    "reveal",
+    "raise",
+    "walk",
+    "pulse",
+    "talk",
+    "give",
+    "think",
+    "move",
+    "point",
+    "stand"
+  ],
+  "mensajes": [
+    [
+      9,
+      "Vas a levantar"
+    ],
+    [
+      12,
+      "la mano derecha."
+    ],
+    [
+      21,
+      "También sabía"
+    ],
+    [
+      23,
+      "que intentarías"
+    ],
+    [
+      25,
+      "engañarme."
+    ],
+    [
+      42,
+      "Beberás café."
+    ],
+    [
+      43,
+      "Objetivo cumplido."
+    ],
+    [
+      109,
+      "Que Nora salga."
+    ],
+    [
+      113,
+      "Conseguir que Iván"
+    ],
+    [
+      116,
+      "se lo prohíba."
+    ],
+    [
+      109,
+      "REGISTRO"
+    ],
+    [
+      120,
+      "Beberás café."
+    ],
+    [
+      122,
+      "Objetivo cumplido."
+    ],
+    [
+      124,
+      "Objetivo: evitar el café."
+    ]
+  ],
+  "audio": "Voz continua ElevenLabs V4, música y efectos procedimentales locales",
+  "validacion": {
+    "palabras": 147,
+    "avisos": 0,
+    "capas": 90,
+    "acciones": 61,
+    "planos": 25,
+    "subtitulos": 147,
+    "segundosPorPalabra": [
+      0.25,
+      0.4,
+      0.55
+    ],
+    "archivos": "verified"
+  },
+  "simulacion": {
+    "segundosPorPalabra": 0.4,
+    "duracion": 69,
+    "segundoGancho": 10.73
+  },
+  "euros": {
+    "limite": 2,
+    "recursos": 0,
+    "estimacionInicial": 0.1654,
+    "estimacionVozRegistrada": 0.0662,
+    "facturaVoz": null,
+    "reanudacion": 0
+  },
+  "vozSincronizada": {
+    "duracion": 62.233,
+    "segundoGancho": 8.65,
+    "escenas": 14,
+    "pausas": 12,
+    "errores": 0,
+    "avisos": 0,
+    "archivos": "verified"
+  }
+}

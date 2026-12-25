@@ -119,7 +119,7 @@ const PROVIDERS = {
   asr: { 'whisper-local': whisperLocal },
   llm: { 'openai-text': require('./openai').openaiText },
   image: { placeholder, 'openai-image': require('./openai').openaiImage, 'stability-image': paidStub('stability-image', 'image', 'Stability AI images (not integrated).') },
-  video: { placeholder, 'runway-video': paidStub('runway-video', 'video', 'Runway image-to-video (not integrated).'), 'luma-video': paidStub('luma-video', 'video', 'Luma Dream Machine (not integrated).') },
+  video: { placeholder, higgsfield: require('./higgsfield').higgsfield, 'runway-video': paidStub('runway-video', 'video', 'Runway image-to-video (not integrated).'), 'luma-video': paidStub('luma-video', 'video', 'Luma Dream Machine (not integrated).') },
 };
 
 function getProvider(kind, id) {

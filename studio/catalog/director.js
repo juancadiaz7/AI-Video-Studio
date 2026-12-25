@@ -2,7 +2,6 @@
 /** Direction rules for contract v2. Pure and offline: they judge the structure of the direction, not its taste.
  * Every rule is generic (no subject-matter patterns); each failure names the scene and how to fix it. */
 const { StudioError } = require('../core/errors');
-const fail = (code, message) => { throw new StudioError(code, message); };
 const norm = text => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
 const NON_CONTENT = new Set(['talk']);
 const INTERACTIONS = new Set(['take', 'place', 'give']);
@@ -10,12 +9,18 @@ const INTERACTIONS = new Set(['take', 'place', 'give']);
 /** Size of an object in story pixels (the 540-wide reference scaled to the video). */
 function geometry(catalog, object, format) {
   const resource = catalog.data.objects[object.resource], k = format.width / 540, h = resource.height * object.scale * k;
-  const width = h * (resource.surface?.widthRatio ?? 1);
-  return { x: object.x * format.width, y: object.y * format.height, h, w: width, resource, foot: object.y * format.height + ((resource.base ?? 1) - 0.5) * h, top: resource.surface ? object.y * format.height + (resource.surface.top - 0.5) * h : null };
+  const width = h * (resource.surface?.widthRatio ?? resource.widthRatio ?? 1);
+  const y = object.y * format.height;
+  const foot = resource.anchor ? y + (1 - resource.anchor.y) * h : y + ((resource.base ?? 1) - 0.5) * h;
+  return { x: object.x * format.width, y, h, w: width, resource, foot, top: resource.surface ? y + (resource.surface.top - 0.5) * h : null };
 }
 const surfaceTop = (g) => g.top;
 
-function validateDirection(story, catalog, { tokens }) {
+function validateDirection(story, catalog, { tokens, issues }) {
+  const fail = (code,message) => {
+    if (!issues) throw new StudioError(code,message);
+    issues.push({code,message});
+  };
   const warnings = [], words = tokens(story.narration), F = story.format, shotsFlat = [];
   const covered = new Array(words.length).fill(false);
   let labelCount = 0, previousScene = null;
@@ -36,8 +41,8 @@ function validateDirection(story, catalog, { tokens }) {
         continue;
       }
       const base = objects.get(o.support);
-      if (!base || base.id === o.id) fail('CATALOG_COMPOSITION', at(`${o.id}: support "${o.support}" is not an object of this scene.`));
-      if (!base.g.resource.surface) fail('CATALOG_COMPOSITION', at(`${o.id}: ${base.id} (${base.resource}) has no flat surface to rest on.`));
+      if (!base || base.id === o.id) { fail('CATALOG_COMPOSITION', at(`${o.id}: support "${o.support}" is not an object of this scene.`)); continue; }
+      if (!base.g.resource.surface) { fail('CATALOG_COMPOSITION', at(`${o.id}: ${base.id} (${base.resource}) has no flat surface to rest on.`)); continue; }
       if (!['floor'].includes(base.support)) fail('CATALOG_COMPOSITION', at(`${base.id} must stand on the floor to support ${o.id}.`));
       if (Math.abs(o.g.x - base.g.x) > base.g.w * 0.45) fail('CATALOG_COMPOSITION', at(`${o.id} is not above the surface of ${base.id}.`));
     }
@@ -48,14 +53,14 @@ function validateDirection(story, catalog, { tokens }) {
       const { illustrates: span, params: p } = action;
       if (!ids.has(action.target)) fail('CATALOG_ACTION_TARGET', at(`${action.id} targets unknown ${action.target}.`));
       if (span.toWord <= span.fromWord || span.fromWord < scene.fromWord || span.toWord > scene.toWord || span.toWord - span.fromWord > 14 || action.when.word < span.fromWord || action.when.word >= span.toWord) fail('CATALOG_MEANING', at(`${action.id}: "illustrates" must be a range of at most 14 words inside the scene that contains the action's word anchor.`));
-      if (!NON_CONTENT.has(action.action)) for (let w = span.fromWord; w < span.toWord; w++) covered[w] = true;
+      if (!NON_CONTENT.has(action.action)) for (let w = span.fromWord; w < Math.min(span.toWord, words.length); w++) covered[w] = true;
       if (!['talk', 'express'].includes(action.action) && ids.get(action.target) === 'actor') active.add(action.target);
       if (['walk', 'move'].includes(action.action)) movers.add(action.target);
       const interaction = catalog.data.actions[action.action].interaction;
       if (!interaction) continue;
       movers.add(action.target); active.add(action.target);
       const object = objects.get(p.object);
-      if (!object) fail('CATALOG_ACTION_PARAMS', at(`${action.id}: ${action.action} needs params.object naming an object of the scene.`));
+      if (!object) { fail('CATALOG_ACTION_PARAMS', at(`${action.id}: ${action.action} needs params.object naming an object of the scene.`)); continue; }
       if (interaction === 'take') {
         const hand = p.hand ?? 'front';
         if (held.has(object.id)) fail('CATALOG_INTERACTION', at(`${action.id}: ${object.id} is already held by ${held.get(object.id)}.`));

@@ -1,0 +1,29 @@
+{
+  "data": {
+    "verdict": "pass",
+    "summary": "Narración breve y clara, con una escalada legible desde la reducción del retraso hasta la iniciativa del reflejo. El desenlace explica «ya casi» y paga la promesa sin añadir elementos ajenos a la historia.",
+    "scores": {
+      "hook": 5,
+      "causality": 4,
+      "fluency": 5,
+      "payoff": 5,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 3,
+      "entertainment": 4,
+      "curiosity": 4,
+      "pacing": 5,
+      "clarity": 5,
+      "endingQuality": 5
+    },
+    "strengths": [
+      "El gancho plantea de inmediato una amenaza concreta y personal.",
+      "La reducción del retraso aporta progresión y se entiende en una primera escucha.",
+      "Las pruebas de Alex y las reacciones del reflejo ofrecen acciones claras y visualizables.",
+      "El desenlace transforma la idea de copiar en la de ocupar el lugar de Alex y resuelve el «ya casi»."
+    ],
+    "issues": []
+  },
+  "outputHash": "12db9ea30dd59f322a1e0075085de7c850234f62607fc11c9929c87d533f4d92",
+  "promptHash": "f7051bce8d34638416dfec7819e3c17c289e9d17ebac5d98e43279fab02562fd"
+}

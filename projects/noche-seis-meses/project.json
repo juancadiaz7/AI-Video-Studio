@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "id": "noche-seis-meses",
+  "title": "¿Qué pasaría si la noche durara seis meses?",
+  "topic": "¿Qué pasaría si la noche durara seis meses?",
+  "audience": "PlotRush",
+  "language": "es",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "name": "plotrush-approved-v1",
+    "font": "Arial",
+    "palette": {
+      "ink": "#17263D",
+      "accent": "#66D9CC"
+    },
+    "background": {
+      "type": "color",
+      "color": "#F6F7FB"
+    }
+  },
+  "narration": {
+    "provider": "tts",
+    "tts": {
+      "engine": "elevenlabs",
+      "mode": "continuous",
+      "fit": "natural",
+      "rate": 1,
+      "leadIn": 0.08,
+      "tail": 0.45,
+      "voiceId": "851ejYcv2BoNPjrkw93G",
+      "modelId": "eleven_v4"
+    }
+  },
+  "timing": {
+    "mode": "narration",
+    "minSceneDuration": 0.5,
+    "endPadding": 0,
+    "dramaticPauses": [
+      {
+        "beforeWord": 15,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 33,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 43,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 66,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 82,
+        "seconds": 1
+      },
+      {
+        "beforeWord": 87,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 105,
+        "seconds": 1
+      },
+      {
+        "beforeWord": 122,
+        "seconds": 0.75
+      },
+      {
+        "beforeWord": 133,
+        "seconds": 0.75
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "despertar",
+      "name": "despertar",
+      "narration": {
+        "text": "Imagina despertar mañana y descubrir que no volverás a ver el Sol durante seis meses."
+      }
+    },
+    {
+      "id": "polos",
+      "name": "polos",
+      "narration": {
+        "text": "Parece una película de ciencia ficción, pero en los polos de nuestro planeta ocurre algo parecido cada año."
+      }
+    },
+    {
+      "id": "tiempo",
+      "name": "tiempo",
+      "narration": {
+        "text": "Durante los primeros días, perderías la referencia natural del tiempo."
+      }
+    },
+    {
+      "id": "ritmo",
+      "name": "ritmo",
+      "narration": {
+        "text": "Sin la luz solar, tu reloj biológico podría desajustarse. Dormir bien sería cada vez más complicado y tu estado de ánimo podría cambiar."
+      }
+    },
+    {
+      "id": "frio",
+      "name": "frio",
+      "narration": {
+        "text": "Las temperaturas descenderían, necesitarías más calefacción y cultivar alimentos al aire libre sería mucho más difícil."
+      }
+    },
+    {
+      "id": "vida",
+      "name": "vida",
+      "narration": {
+        "text": "Pero la vida no desaparecería."
+      }
+    },
+    {
+      "id": "comunidad",
+      "name": "comunidad",
+      "narration": {
+        "text": "De hecho, existen comunidades que sobreviven durante meses de oscuridad, utilizando iluminación artificial, rutinas estrictas e infraestructuras adaptadas."
+      }
+    },
+    {
+      "id": "retorno",
+      "name": "retorno",
+      "narration": {
+        "text": "Ahora imagina despertar, después de medio año, y ver finalmente cómo el Sol aparece por el horizonte."
+      }
+    },
+    {
+      "id": "amanecer",
+      "name": "amanecer",
+      "narration": {
+        "text": "Probablemente nunca volverías a mirar un amanecer de la misma manera."
+      }
+    },
+    {
+      "id": "pregunta",
+      "name": "pregunta",
+      "narration": {
+        "text": "¿Serías capaz de vivir seis meses sin ver el Sol?"
+      }
+    }
+  ],
+  "production": {
+    "engine": "catalog",
+    "storyboard": "catalog-storyboard.json",
+    "catalogHash": "498ce528a592653378dd9d812ee870dadb6b66905e7cbdd1d3225361e9cae50d",
+    "backend": "layers",
+    "characters": {},
+    "backgrounds": {},
+    "shots": []
+  },
+  "captions": {
+    "mode": "dynamic",
+    "groupSize": 3,
+    "maxLines": 2,
+    "style": {
+      "font": "Arial",
+      "size": 72.36,
+      "color": "#FFFFFF",
+      "highlight": "#66D9CC",
+      "outlineColor": "#17263D",
+      "outline": 4,
+      "shadow": 0,
+      "marginL": 92,
+      "marginR": 92,
+      "marginV": 461
+    }
+  },
+  "music": {
+    "generator": "none"
+  },
+  "mix": {
+    "mode": "envelope",
+    "loudnorm": false,
+    "fadeOut": 0
+  },
+  "budget": {
+    "maxEur": 0.25
+  },
+  "verify": {
+    "voice": true,
+    "minMeanDb": -45,
+    "minCorrelation": 0.5
+  },
+  "export": {
+    "dir": "output/noche-seis-meses",
+    "filename": "noche-seis-meses.mp4",
+    "crf": 18,
+    "preset": "fast",
+    "audioBitrate": "160k",
+    "reviewFrames": []
+  }
+}

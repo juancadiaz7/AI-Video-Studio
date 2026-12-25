@@ -1,0 +1,895 @@
+{
+  "storyboard": "editorial/historias/navidad-superluna-2026.json",
+  "catalogo": "studio/catalog/catalog.json",
+  "motor": "layers",
+  "nuevos": {
+    "characters": {
+      "luz-reyes": {
+        "rig": "schu-minimal-v1",
+        "shirt": "#EE4A4E",
+        "skin": "#FFC79F",
+        "hair": "#59283C",
+        "height": 175,
+        "accessories": [
+          "curly-hair",
+          "freckles"
+        ]
+      },
+      "ines-reyes": {
+        "rig": "schu-minimal-v1",
+        "shirt": "#27AD9A",
+        "skin": "#EEAC83",
+        "hair": "#54283B",
+        "height": 248,
+        "accessories": [
+          "long-hair"
+        ]
+      },
+      "leo-reyes": {
+        "rig": "schu-minimal-v1",
+        "shirt": "#F0A938",
+        "skin": "#FFD1A3",
+        "hair": "#482535",
+        "height": 257,
+        "accessories": [
+          "glasses"
+        ]
+      }
+    },
+    "objects": {
+      "winter-lights": {
+        "file": "assets/winter-lights.svg",
+        "height": 72,
+        "base": 1,
+        "set": true
+      },
+      "winter-roofs": {
+        "file": "assets/winter-roofs.svg",
+        "height": 240,
+        "base": 1,
+        "set": true
+      },
+      "winter-fir": {
+        "file": "assets/winter-fir.svg",
+        "height": 365,
+        "base": 1,
+        "set": true
+      },
+      "lunar-disc": {
+        "file": "assets/lunar-disc.svg",
+        "height": 160,
+        "base": 1,
+        "set": false
+      },
+      "lunar-halo": {
+        "file": "assets/lunar-halo.svg",
+        "height": 320,
+        "base": 1,
+        "set": false
+      },
+      "lunar-path": {
+        "file": "assets/lunar-path.svg",
+        "height": 340,
+        "base": 1,
+        "set": false
+      },
+      "moon-ruler": {
+        "file": "assets/moon-ruler.svg",
+        "height": 174,
+        "base": 1,
+        "set": false
+      },
+      "lunar-scarf-star": {
+        "file": "assets/lunar-scarf-star.svg",
+        "height": 40,
+        "base": 1,
+        "set": false
+      }
+    },
+    "environments": {
+      "solstice-space": {
+        "file": "assets/solstice-space.svg"
+      },
+      "solstice-dusk": {
+        "file": "assets/solstice-dusk.svg"
+      },
+      "winter-home": {
+        "file": "assets/winter-home.svg"
+      }
+    }
+  },
+  "reutilizados": [
+    "earth",
+    "schu-minimal-v1",
+    "casual",
+    "winter"
+  ],
+  "validacion": {
+    "valido": true,
+    "errores": [],
+    "avisos": [],
+    "escenas": 18,
+    "pace": null,
+    "seconds": 61.56666666666667,
+    "actions": 68,
+    "shots": 25,
+    "layers": 110,
+    "captionEvents": 151,
+    "files": "verified"
+  },
+  "previa": {
+    "archivo": "output/navidad-superluna-2026/previa.mp4",
+    "planos": "output/navidad-superluna-2026/planos.jpg",
+    "segundosPorPalabra": 0.38,
+    "voz": false,
+    "gancho": 8.852,
+    "comienzo": "que en cualquier otra luna llena desde 2018",
+    "nota": "Simulación anterior a la producción. La referencia a mañana presupone publicación el 22 de diciembre de 2026."
+  },
+  "dryRun": {
+    "comando": "node studio/cli.js produce --storyboard=editorial/historias/navidad-superluna-2026.json --tts=elevenlabs --voice=851ejYcv2BoNPjrkw93G --voice-model=eleven_v4 --budget=2 --dry-run --offline",
+    "proveedor": "elevenlabs",
+    "modelo": "eleven_v4",
+    "eur": 0.17,
+    "imagenes": 0
+  },
+  "euros": {
+    "limite": 2,
+    "totalEstimado": 0.137035,
+    "desglose": [
+      {
+        "step": "catalog.background.winter-home-painted",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.03459,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "catalog.background.solstice-dusk-painted",
+        "model": "gpt-image-2.6-flare",
+        "estimatedEur": 0.034445,
+        "actualEur": null,
+        "outcome": "succeeded"
+      },
+      {
+        "step": "tts.synthesize",
+        "model": "eleven_v4",
+        "estimatedEur": 0.068,
+        "actualEur": null,
+        "outcome": "succeeded"
+      }
+    ],
+    "renderLocal": 0,
+    "nota": "El registro local contiene estimaciones de uso. No hay importe de factura confirmado."
+  },
+  "astronomia": {
+    "fuentes": [
+      "https://eclipse.gsfc.nasa.gov/phase/phases2001.html",
+      "https://ssd.jpl.nasa.gov/horizons/",
+      "https://science.nasa.gov/moon/supermoons/",
+      "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+    ],
+    "metodo": "Plenilunios de NASA entre 2017 y 2026, ordenados por distancia aparente geocéntrica en JPL Horizons, COMMAND=301, CENTER=500@399, QUANTITIES=20, RANGE_UNITS=KM. Valores redondeados al km. 01:28 UTC = 02:28 CET. El 14 % y el 30 % son máximos entre extremos. La órbita tiene excentricidad exagerada y el disco muestra la cara visible desde la Tierra.",
+    "distances": [
+      {
+        "fechaUTC": "2018-Jan-02",
+        "horaUTC": "02:24",
+        "km": 356602
+      },
+      {
+        "fechaUTC": "2026-Dec-24",
+        "horaUTC": "01:28",
+        "km": 356738
+      },
+      {
+        "fechaUTC": "2019-Feb-19",
+        "horaUTC": "15:53",
+        "km": 356842
+      },
+      {
+        "fechaUTC": "2025-Nov-05",
+        "horaUTC": "13:19",
+        "km": 356979
+      },
+      {
+        "fechaUTC": "2020-Apr-08",
+        "horaUTC": "02:35",
+        "km": 357029
+      },
+      {
+        "fechaUTC": "2025-Dec-04",
+        "horaUTC": "23:14",
+        "km": 357218
+      },
+      {
+        "fechaUTC": "2023-Aug-31",
+        "horaUTC": "01:35",
+        "km": 357341
+      },
+      {
+        "fechaUTC": "2024-Oct-17",
+        "horaUTC": "11:26",
+        "km": 357368
+      },
+      {
+        "fechaUTC": "2020-Mar-09",
+        "horaUTC": "17:48",
+        "km": 357399
+      },
+      {
+        "fechaUTC": "2022-Jul-13",
+        "horaUTC": "18:37",
+        "km": 357418
+      },
+      {
+        "fechaUTC": "2021-May-26",
+        "horaUTC": "11:14",
+        "km": 357461
+      },
+      {
+        "fechaUTC": "2024-Sep-18",
+        "horaUTC": "02:34",
+        "km": 357486
+      },
+      {
+        "fechaUTC": "2023-Aug-01",
+        "horaUTC": "18:31",
+        "km": 357529
+      },
+      {
+        "fechaUTC": "2021-Apr-27",
+        "horaUTC": "03:31",
+        "km": 357616
+      },
+      {
+        "fechaUTC": "2022-Jun-14",
+        "horaUTC": "11:52",
+        "km": 357656
+      },
+      {
+        "fechaUTC": "2019-Jan-21",
+        "horaUTC": "05:16",
+        "km": 357715
+      },
+      {
+        "fechaUTC": "2017-Dec-03",
+        "horaUTC": "15:47",
+        "km": 357983
+      },
+      {
+        "fechaUTC": "2018-Jan-31",
+        "horaUTC": "13:27",
+        "km": 360198
+      },
+      {
+        "fechaUTC": "2026-Nov-24",
+        "horaUTC": "14:53",
+        "km": 360766
+      },
+      {
+        "fechaUTC": "2019-Mar-21",
+        "horaUTC": "01:43",
+        "km": 360767
+      },
+      {
+        "fechaUTC": "2020-May-07",
+        "horaUTC": "10:45",
+        "km": 361182
+      },
+      {
+        "fechaUTC": "2022-Aug-12",
+        "horaUTC": "01:36",
+        "km": 361413
+      },
+      {
+        "fechaUTC": "2025-Oct-07",
+        "horaUTC": "03:47",
+        "km": 361458
+      },
+      {
+        "fechaUTC": "2023-Sep-29",
+        "horaUTC": "09:57",
+        "km": 361553
+      },
+      {
+        "fechaUTC": "2021-Jun-24",
+        "horaUTC": "18:40",
+        "km": 361561
+      },
+      {
+        "fechaUTC": "2024-Nov-15",
+        "horaUTC": "21:29",
+        "km": 361875
+      },
+      {
+        "fechaUTC": "2023-Jul-03",
+        "horaUTC": "11:39",
+        "km": 361934
+      },
+      {
+        "fechaUTC": "2024-Aug-19",
+        "horaUTC": "18:26",
+        "km": 361969
+      },
+      {
+        "fechaUTC": "2022-May-16",
+        "horaUTC": "04:14",
+        "km": 362126
+      },
+      {
+        "fechaUTC": "2021-Mar-28",
+        "horaUTC": "18:48",
+        "km": 362174
+      },
+      {
+        "fechaUTC": "2026-Jan-03",
+        "horaUTC": "10:03",
+        "km": 362312
+      },
+      {
+        "fechaUTC": "2020-Feb-09",
+        "horaUTC": "07:33",
+        "km": 362477
+      },
+      {
+        "fechaUTC": "2018-Dec-22",
+        "horaUTC": "17:49",
+        "km": 363368
+      },
+      {
+        "fechaUTC": "2017-Nov-04",
+        "horaUTC": "05:23",
+        "km": 364002
+      },
+      {
+        "fechaUTC": "2017-Jan-12",
+        "horaUTC": "11:34",
+        "km": 366879
+      },
+      {
+        "fechaUTC": "2018-Mar-02",
+        "horaUTC": "00:51",
+        "km": 368036
+      },
+      {
+        "fechaUTC": "2019-Apr-19",
+        "horaUTC": "11:12",
+        "km": 368583
+      },
+      {
+        "fechaUTC": "2026-Oct-26",
+        "horaUTC": "04:12",
+        "km": 368872
+      },
+      {
+        "fechaUTC": "2020-Jun-05",
+        "horaUTC": "19:12",
+        "km": 369004
+      },
+      {
+        "fechaUTC": "2022-Sep-10",
+        "horaUTC": "09:59",
+        "km": 369132
+      },
+      {
+        "fechaUTC": "2021-Jul-24",
+        "horaUTC": "02:37",
+        "km": 369212
+      },
+      {
+        "fechaUTC": "2025-Sep-07",
+        "horaUTC": "18:09",
+        "km": 369671
+      },
+      {
+        "fechaUTC": "2023-Oct-28",
+        "horaUTC": "20:24",
+        "km": 369702
+      },
+      {
+        "fechaUTC": "2023-Jun-04",
+        "horaUTC": "03:42",
+        "km": 369884
+      },
+      {
+        "fechaUTC": "2024-Jul-21",
+        "horaUTC": "10:17",
+        "km": 369929
+      },
+      {
+        "fechaUTC": "2022-Apr-16",
+        "horaUTC": "18:55",
+        "km": 370264
+      },
+      {
+        "fechaUTC": "2024-Dec-15",
+        "horaUTC": "09:02",
+        "km": 370403
+      },
+      {
+        "fechaUTC": "2021-Feb-27",
+        "horaUTC": "08:17",
+        "km": 370595
+      },
+      {
+        "fechaUTC": "2026-Feb-01",
+        "horaUTC": "22:09",
+        "km": 371386
+      },
+      {
+        "fechaUTC": "2020-Jan-10",
+        "horaUTC": "19:21",
+        "km": 371543
+      },
+      {
+        "fechaUTC": "2018-Nov-23",
+        "horaUTC": "05:39",
+        "km": 372722
+      },
+      {
+        "fechaUTC": "2017-Oct-05",
+        "horaUTC": "18:40",
+        "km": 373413
+      },
+      {
+        "fechaUTC": "2017-Feb-11",
+        "horaUTC": "00:33",
+        "km": 377420
+      },
+      {
+        "fechaUTC": "2018-Mar-31",
+        "horaUTC": "12:37",
+        "km": 378489
+      },
+      {
+        "fechaUTC": "2019-May-18",
+        "horaUTC": "21:11",
+        "km": 378791
+      },
+      {
+        "fechaUTC": "2020-Jul-05",
+        "horaUTC": "04:44",
+        "km": 379148
+      },
+      {
+        "fechaUTC": "2021-Aug-22",
+        "horaUTC": "12:02",
+        "km": 379233
+      },
+      {
+        "fechaUTC": "2026-Sep-26",
+        "horaUTC": "16:49",
+        "km": 379436
+      },
+      {
+        "fechaUTC": "2022-Oct-09",
+        "horaUTC": "20:55",
+        "km": 379484
+      },
+      {
+        "fechaUTC": "2024-Jun-22",
+        "horaUTC": "01:08",
+        "km": 380041
+      },
+      {
+        "fechaUTC": "2025-Aug-09",
+        "horaUTC": "07:55",
+        "km": 380057
+      },
+      {
+        "fechaUTC": "2023-May-05",
+        "horaUTC": "17:34",
+        "km": 380202
+      },
+      {
+        "fechaUTC": "2023-Nov-27",
+        "horaUTC": "09:16",
+        "km": 380485
+      },
+      {
+        "fechaUTC": "2022-Mar-18",
+        "horaUTC": "07:17",
+        "km": 380832
+      },
+      {
+        "fechaUTC": "2025-Jan-13",
+        "horaUTC": "22:27",
+        "km": 381416
+      },
+      {
+        "fechaUTC": "2021-Jan-28",
+        "horaUTC": "19:16",
+        "km": 381521
+      },
+      {
+        "fechaUTC": "2026-Mar-03",
+        "horaUTC": "11:38",
+        "km": 382612
+      },
+      {
+        "fechaUTC": "2019-Dec-12",
+        "horaUTC": "05:12",
+        "km": 382865
+      },
+      {
+        "fechaUTC": "2018-Oct-24",
+        "horaUTC": "16:45",
+        "km": 383849
+      },
+      {
+        "fechaUTC": "2017-Sep-06",
+        "horaUTC": "07:03",
+        "km": 384378
+      },
+      {
+        "fechaUTC": "2017-Mar-12",
+        "horaUTC": "14:54",
+        "km": 388858
+      },
+      {
+        "fechaUTC": "2018-Apr-30",
+        "horaUTC": "00:58",
+        "km": 389459
+      },
+      {
+        "fechaUTC": "2019-Jun-17",
+        "horaUTC": "08:31",
+        "km": 389564
+      },
+      {
+        "fechaUTC": "2020-Aug-03",
+        "horaUTC": "15:59",
+        "km": 389878
+      },
+      {
+        "fechaUTC": "2021-Sep-20",
+        "horaUTC": "23:55",
+        "km": 389989
+      },
+      {
+        "fechaUTC": "2026-Aug-28",
+        "horaUTC": "04:18",
+        "km": 390399
+      },
+      {
+        "fechaUTC": "2024-May-23",
+        "horaUTC": "13:53",
+        "km": 390646
+      },
+      {
+        "fechaUTC": "2022-Nov-08",
+        "horaUTC": "11:02",
+        "km": 390660
+      },
+      {
+        "fechaUTC": "2025-Jul-10",
+        "horaUTC": "20:37",
+        "km": 390732
+      },
+      {
+        "fechaUTC": "2023-Apr-06",
+        "horaUTC": "04:35",
+        "km": 391133
+      },
+      {
+        "fechaUTC": "2023-Dec-27",
+        "horaUTC": "00:33",
+        "km": 391769
+      },
+      {
+        "fechaUTC": "2022-Feb-16",
+        "horaUTC": "16:57",
+        "km": 391886
+      },
+      {
+        "fechaUTC": "2025-Feb-12",
+        "horaUTC": "13:53",
+        "km": 392625
+      },
+      {
+        "fechaUTC": "2020-Dec-30",
+        "horaUTC": "03:28",
+        "km": 392773
+      },
+      {
+        "fechaUTC": "2026-Apr-02",
+        "horaUTC": "02:12",
+        "km": 393595
+      },
+      {
+        "fechaUTC": "2019-Nov-12",
+        "horaUTC": "13:34",
+        "km": 393974
+      },
+      {
+        "fechaUTC": "2018-Sep-25",
+        "horaUTC": "02:53",
+        "km": 394466
+      },
+      {
+        "fechaUTC": "2017-Aug-07",
+        "horaUTC": "18:11",
+        "km": 394794
+      },
+      {
+        "fechaUTC": "2017-Apr-11",
+        "horaUTC": "06:08",
+        "km": 398715
+      },
+      {
+        "fechaUTC": "2018-May-29",
+        "horaUTC": "14:20",
+        "km": 398834
+      },
+      {
+        "fechaUTC": "2019-Jul-16",
+        "horaUTC": "21:38",
+        "km": 398907
+      },
+      {
+        "fechaUTC": "2020-Sep-02",
+        "horaUTC": "05:22",
+        "km": 399204
+      },
+      {
+        "fechaUTC": "2021-Oct-20",
+        "horaUTC": "14:57",
+        "km": 399421
+      },
+      {
+        "fechaUTC": "2026-Jul-29",
+        "horaUTC": "14:36",
+        "km": 399617
+      },
+      {
+        "fechaUTC": "2025-Jun-11",
+        "horaUTC": "07:44",
+        "km": 399740
+      },
+      {
+        "fechaUTC": "2024-Apr-23",
+        "horaUTC": "23:49",
+        "km": 399780
+      },
+      {
+        "fechaUTC": "2022-Dec-08",
+        "horaUTC": "04:08",
+        "km": 400239
+      },
+      {
+        "fechaUTC": "2023-Mar-07",
+        "horaUTC": "12:40",
+        "km": 400436
+      },
+      {
+        "fechaUTC": "2024-Jan-25",
+        "horaUTC": "17:54",
+        "km": 400994
+      },
+      {
+        "fechaUTC": "2022-Jan-17",
+        "horaUTC": "23:49",
+        "km": 401023
+      },
+      {
+        "fechaUTC": "2025-Mar-14",
+        "horaUTC": "06:55",
+        "km": 401500
+      },
+      {
+        "fechaUTC": "2020-Nov-30",
+        "horaUTC": "09:30",
+        "km": 401726
+      },
+      {
+        "fechaUTC": "2026-May-01",
+        "horaUTC": "17:23",
+        "km": 401999
+      },
+      {
+        "fechaUTC": "2019-Oct-13",
+        "horaUTC": "21:08",
+        "km": 402367
+      },
+      {
+        "fechaUTC": "2018-Aug-26",
+        "horaUTC": "11:56",
+        "km": 402421
+      },
+      {
+        "fechaUTC": "2017-Jul-09",
+        "horaUTC": "04:07",
+        "km": 402624
+      },
+      {
+        "fechaUTC": "2018-Jun-28",
+        "horaUTC": "04:53",
+        "km": 404791
+      },
+      {
+        "fechaUTC": "2017-May-10",
+        "horaUTC": "21:43",
+        "km": 404917
+      },
+      {
+        "fechaUTC": "2019-Aug-15",
+        "horaUTC": "12:29",
+        "km": 404935
+      },
+      {
+        "fechaUTC": "2020-Oct-01",
+        "horaUTC": "21:05",
+        "km": 405150
+      },
+      {
+        "fechaUTC": "2026-Jun-29",
+        "horaUTC": "23:57",
+        "km": 405254
+      },
+      {
+        "fechaUTC": "2025-May-12",
+        "horaUTC": "16:56",
+        "km": 405279
+      },
+      {
+        "fechaUTC": "2021-Nov-19",
+        "horaUTC": "08:58",
+        "km": 405301
+      },
+      {
+        "fechaUTC": "2024-Mar-25",
+        "horaUTC": "07:00",
+        "km": 405393
+      },
+      {
+        "fechaUTC": "2023-Jan-06",
+        "horaUTC": "23:08",
+        "km": 405791
+      },
+      {
+        "fechaUTC": "2023-Feb-05",
+        "horaUTC": "18:29",
+        "km": 405829
+      },
+      {
+        "fechaUTC": "2024-Feb-24",
+        "horaUTC": "12:30",
+        "km": 405917
+      },
+      {
+        "fechaUTC": "2021-Dec-19",
+        "horaUTC": "04:36",
+        "km": 405935
+      },
+      {
+        "fechaUTC": "2025-Apr-13",
+        "horaUTC": "00:22",
+        "km": 406005
+      },
+      {
+        "fechaUTC": "2018-Jul-27",
+        "horaUTC": "20:20",
+        "km": 406099
+      },
+      {
+        "fechaUTC": "2026-May-31",
+        "horaUTC": "08:45",
+        "km": 406135
+      },
+      {
+        "fechaUTC": "2020-Oct-31",
+        "horaUTC": "14:49",
+        "km": 406167
+      },
+      {
+        "fechaUTC": "2019-Sep-14",
+        "horaUTC": "04:33",
+        "km": 406248
+      },
+      {
+        "fechaUTC": "2017-Jun-09",
+        "horaUTC": "13:10",
+        "km": 406272
+      }
+    ]
+  },
+  "fondosOpenAI": {
+    "quality": "medium",
+    "size": "1024x1536",
+    "resources": [
+      {
+        "kind": "environments",
+        "id": "winter-home-painted",
+        "shape": "room",
+        "description": "Interior navideño vacío",
+        "assetFormat": "png",
+        "palette": [
+          "#151B46",
+          "#E39679",
+          "#422E53"
+        ],
+        "height": 640,
+        "set": true,
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "imagePrompt": "Vertical 2D cartoon background plate only, soft gouache paper grain and restrained graphic shapes, midnight blue shadows, amber highlights, central 9:16 safe area. No text, figures, moon, sun, planets, Christmas tree, strings of lights or props. Empty mulberry panelled wall with warm pine trim and dark wood floor starting at 64 percent height. Single large brass framed window from 37 to 93 percent width and 16 to 50 percent height in final crop, deep indigo clear starry sky outside. Keep top right pane unobstructed. No furniture.",
+        "archivo": ".studio/catalog/generated/assets/winter-home-painted.png",
+        "escenas": [
+          "deseo",
+          "medir",
+          "cita"
+        ]
+      },
+      {
+        "kind": "environments",
+        "id": "solstice-dusk-painted",
+        "shape": "landscape",
+        "description": "Fondo de crepúsculo invernal",
+        "assetFormat": "png",
+        "palette": [
+          "#151B46",
+          "#E39679",
+          "#422E53"
+        ],
+        "height": 640,
+        "set": true,
+        "transparent": false,
+        "anchor": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "imagePrompt": "Vertical 2D cartoon background plate only, soft gouache paper grain and restrained graphic shapes, midnight blue shadows, amber highlights, central 9:16 safe area. No text, figures, moon, sun, planets, Christmas tree, strings of lights or props. Twilight sky fading to blush peach at 50 percent height, far blue mountain ridge at 54 percent height and dark blue pavement from 64 percent down. No buildings or street furniture.",
+        "archivo": ".studio/catalog/generated/assets/solstice-dusk-painted.png",
+        "escenas": [
+          "noche",
+          "asoma",
+          "horizonte",
+          "ilusion",
+          "paseo",
+          "reto"
+        ]
+      }
+    ],
+    "registro": ".studio/catalog/generated/catalog.json",
+    "estado": "Registrados y usados en el MP4"
+  },
+  "produccion": {
+    "mp4": "output/navidad-superluna-2026/navidad-superluna-2026.mp4",
+    "revision": "output/navidad-superluna-2026/fondos.jpg",
+    "informe": "output/navidad-superluna-2026/comprobacion.json",
+    "subtitulos": "output/navidad-superluna-2026/subtitulos.srt",
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "fotogramas": 1847,
+    "duracion": 61.566992,
+    "audio": 61.566,
+    "voz": "851ejYcv2BoNPjrkw93G",
+    "modelo": "eleven_v4",
+    "gancho": {
+      "texto": "que en cualquier otra luna llena desde 2018.",
+      "inicio": 8.46,
+      "fin": 11.819999999999999
+    },
+    "pruebasVoz": 170,
+    "desfaseMaximoVoz": 0,
+    "subtitulosSincronizados": 151,
+    "recursosUsados": {
+      "environment:winter-home-painted": ".studio/catalog/generated/assets/winter-home-painted.png",
+      "object:winter-lights": "studio/catalog/assets/winter-lights.svg",
+      "object:winter-fir": "studio/catalog/assets/winter-fir.svg",
+      "object:lunar-scarf-star": "studio/catalog/assets/lunar-scarf-star.svg",
+      "environment:solstice-dusk-painted": ".studio/catalog/generated/assets/solstice-dusk-painted.png",
+      "object:winter-roofs": "studio/catalog/assets/winter-roofs.svg",
+      "object:lunar-disc": "studio/catalog/assets/lunar-disc.svg",
+      "environment:solstice-space": "studio/catalog/assets/solstice-space.svg",
+      "object:lunar-halo": "studio/catalog/assets/lunar-halo.svg",
+      "object:moon-ruler": "studio/catalog/assets/moon-ruler.svg",
+      "object:lunar-path": "studio/catalog/assets/lunar-path.svg",
+      "object:earth": "studio/catalog/assets/earth.svg"
+    }
+  }
+}

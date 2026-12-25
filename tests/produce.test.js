@@ -173,6 +173,102 @@ function writeStoryboard(tag, beats = 30, mutate = sb => sb) {
   return file;
 }
 
+const animatedStoryboard = (tag, mutate = sb => sb) => writeStoryboard(tag, 17, sb => {
+  sb.beats[8].animate = { provider: 'higgsfield', model: 'wan-3.0', resolution: '480p', motion: 'Waves roll in.' };
+  return mutate(sb);
+});
+
+test('animated beats: dry-run adds the clips, bad settings or a missing executor stop before any call', async () => {
+  const tag = tagOf(), calls = mockHttp(() => { throw new Error('no call expected'); });
+  const o = options(tag, { topic: undefined, storyboard: animatedStoryboard(tag), budget: 3, dryRun: true, allowSpend: false, planOnly: false });
+  const dry = await produce(o);
+  assert.ok(Math.abs(dry.parts.clips - 0.1875) < 1e-9); assert.ok(dry.estimateEur <= 3);
+  const bad = tagOf();
+  await assert.rejects(produce(options(bad, { topic: undefined, storyboard: animatedStoryboard(bad, sb => { sb.beats[8].animate.resolution = '4k'; return sb; }) })), e => e.code === 'PRODUCE_STORYBOARD_INVALID' && /480p/.test(e.message));
+  const executor = process.env.STUDIO_PAID_EXECUTOR;
+  delete process.env.STUDIO_PAID_EXECUTOR;
+  try { await assert.rejects(produce({ ...o, dryRun: false, allowSpend: true }), e => e.code === 'BUDGET_EXECUTOR_NOT_AUTHORISED'); }
+  finally { if (executor !== undefined) process.env.STUDIO_PAID_EXECUTOR = executor; }
+  assert.equal(calls.image.length + calls.text.length, 0);
+});
+
+test('animated beats: one clip per beat from a 9:16 crop, charged to the project, and drawn by the renderer', async () => {
+  const { generateClips, clipsRemaining } = require('../studio/ai/animated-beats');
+  const { higgsfield } = require('../studio/providers/higgsfield');
+  const { ffmpeg } = require('../studio/core/ffmpeg');
+  const id = `prod-test-anim-${tagOf()}`, dir = ensureDir(path.join(ROOT, '.studio', 'ai', id)), tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anim-'));
+  cleanup.push(dir, tmp);
+  const fixture = path.join(tmp, 'green.mp4'), illustration = path.join(dir, 'escena-01.scene.png'), clip = path.join(dir, 'escena-01.clip.mp4');
+  await ffmpeg(['-f', 'lavfi', '-i', 'color=c=0x00ff00:s=90x160:r=24:d=5', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', fixture]);
+  fs.writeFileSync(illustration, PNG);
+  const uploads = [], submits = [], saved = higgsfield.fetchImpl;
+  higgsfield.fetchImpl = async (input, init = {}) => {
+    const url = new URL(input), reply = data => new Response(JSON.stringify(data));
+    if (url.pathname === '/files/generate-upload-url') return reply({ public_url: 'https://cdn.example.com/a.png', upload_url: 'https://storage.example.com/put' });
+    if (url.host === 'storage.example.com') { uploads.push(Buffer.from(init.body)); return new Response(''); }
+    if (url.pathname.startsWith('/estimate/')) return reply({ usd: '0.1875' });
+    if (url.pathname.startsWith('/requests/')) return reply({ status: 'completed', video: { url: 'https://cdn.example.com/a.mp4' } });
+    if (url.host === 'cdn.example.com') return new Response(fs.readFileSync(fixture));
+    submits.push(JSON.parse(init.body)); return reply({ request_id: 'd7e6c0f3-6699-4f6c-bb45-2ad7fd9158ff' });
+  };
+  try {
+    const plan = { beats: [{ animate: { provider: 'higgsfield', motion: 'Waves roll in.' } }] };
+    const store = localStore(path.join(tmp, 'store'));
+    const provider = { ...higgsfield, credentials: () => 'id:secret', call: higgsfield.call };
+    const run = () => generateClips(plan, { projectId: id, budget: 1, allowSpend: true, store, illustration: () => illustration, clip: () => clip, log: () => {}, dependencies: { provider, jobsDir: path.join(tmp, 'jobs'), env: { STUDIO_PAID_EXECUTOR: 'true' } } });
+    assert.ok(Math.abs(clipsRemaining(plan, store, id) - 0.1875) < 1e-9);
+    const env = { id: process.env.HF_API_KEY_ID, secret: process.env.HF_API_KEY_SECRET };
+    Object.assign(process.env, { HF_API_KEY_ID: 'test-id', HF_API_KEY_SECRET: 'test-secret' });
+    try { await run(); await run(); }
+    finally { for (const [k, v] of [['HF_API_KEY_ID', env.id], ['HF_API_KEY_SECRET', env.secret]]) { if (v === undefined) delete process.env[k]; else process.env[k] = v; } }
+    assert.equal(submits.length, 1); assert.equal(clipsRemaining(plan, store, id), 0);
+    assert.deepEqual(store.list('costs', () => true).map(c => [c.projectId, c.provider, c.estimatedEur]), [[id, 'higgsfield', 0.1875]]);
+    const { loadImage } = require('@napi-rs/canvas');
+    const reference = await loadImage(uploads[0]);
+    assert.ok(Math.abs(reference.width / reference.height - 9 / 16) < 0.01);
+
+    const rel = file => path.relative(ROOT, file).split(path.sep).join('/');
+    const production = { backgrounds: { a: rel(illustration) }, characters: {}, visualProfile: 'minimal-cartoon-v1', shots: [{ scene: 's', background: 'a', clip: rel(clip), camera: 'hold' }] };
+    const scene = buildScene(production, { duration: 2, scenes: [{ id: 's', start: 0, end: 2 }] }, { width: 90, height: 160 });
+    const still = path.join(dir, 'frame.png');
+    await renderStill(scene, 1, still);
+    const image = await loadImage(still), probeCanvas = createCanvas(90, 160);
+    probeCanvas.getContext('2d').drawImage(image, 0, 0);
+    const [r, gr, b] = probeCanvas.getContext('2d').getImageData(45, 80, 1, 1).data;
+    assert.ok(gr > 200 && r < 80 && b < 80, `the clip is drawn, not the still (${r},${gr},${b})`);
+  } finally { higgsfield.fetchImpl = saved; }
+});
+
+test('hybrid storyboard skips OpenAI images for Text-to-Video and keeps mixed beats on the same timeline', async () => {
+  const tag = tagOf(), calls = mockHttp(() => { throw new Error('OpenAI must not be called'); });
+  const image = path.join(ROOT, '.studio', `hybrid-reference-${tag}.png`);
+  fs.writeFileSync(image, PNG); cleanup.push(image);
+  const storyboard = writeStoryboard(tag, 17, sb => {
+    sb.style.look = 'cinematic 3D animation with physical character motion';
+    for (let i = 0; i < 5; i++) sb.beats[i].animate = { provider: 'higgsfield', model: 'kling-3.0-turbo', resolution: '720p' };
+    sb.beats[5].animate = { provider: 'higgsfield', model: 'kling-3.0-turbo-i2v', resolution: '720p', image: path.relative(ROOT, image), motion: 'The subject turns and walks.' };
+    for (let i = 6; i < 16; i++) sb.beats[i].animate = { provider: 'local', imageProvider: 'placeholder' };
+    sb.beats[16].animate = { provider: 'graphics', source: 'studio/catalog/assets/desk.svg' };
+    return sb;
+  });
+  const o = options(tag, { topic: undefined, storyboard, budget: 3, tts: 'edge', dryRun: true, planOnly: false, allowSpend: false });
+  const dry = await produce(o);
+  assert.equal(dry.parts.images, 0); assert.ok(Math.abs(dry.parts.clips - 2.517) < 1e-9);
+  assert.equal(calls.image.length + calls.text.length, 0);
+  const planned = await produce({ ...o, dryRun: false, planOnly: true, allowSpend: true });
+  assert.ok(planned.planOnly);
+  const spec = readJson(path.join(ROOT, 'projects', o.id, 'project.json'));
+  assert.deepEqual(validateProject(spec), []);
+  assert.equal(spec.narration.tts.mode, 'continuous'); assert.equal(spec.captions.mode, 'dynamic');
+  assert.ok(spec.production.shots.slice(0, 6).every(s => s.clip));
+  assert.ok(!fs.existsSync(path.join(ROOT, '.studio', 'ai', o.id, 'escena-01.scene.png')));
+  assert.ok(fs.existsSync(path.join(ROOT, '.studio', 'ai', o.id, 'escena-07.scene.png')));
+  assert.match(spec.production.backgrounds['escena-17'], /desk\.svg$/);
+  const renderKey = require('../studio/steps/animation-render').key({ project: loadProject(o.id) });
+  assert.ok(!renderKey.images.some(([file]) => /escena-01\.scene\.png$/.test(file)));
+  assert.equal(calls.image.length + calls.text.length, 0);
+});
+
 test('storyboard: a human-written storyboard is produced without any planning call, beyond the topic-mode limits', async () => {
   const tag = tagOf(), calls = mockHttp(() => { throw new Error('no planning call expected'); });
   const o = options(tag, { topic: undefined, storyboard: writeStoryboard(tag), budget: 3 });

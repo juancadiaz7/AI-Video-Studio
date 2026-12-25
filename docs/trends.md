@@ -2,6 +2,22 @@
 
 Módulo independiente de la producción audiovisual. Consulta metadatos públicos de YouTube Data API v3 usando `YOUTUBE_API_KEY`, cargada desde `.env` con el mecanismo existente. `research`, `top` y `status` no usan LLM. La capa opcional `analyze` utiliza el proveedor de texto existente, con presupuesto y autorización explícita para gastar. No usa ElevenLabs, descargas, scraping ni publicación y no produce vídeos. No incorpora un planificador. La hoja de ruta oficial permanece intacta.
 
+## Descubrir qué funciona ahora (`discover`)
+
+Es el comando habitual para buscar ideas. No usa LLM, Supabase ni las colecciones de investigación, y no borra datos.
+
+```powershell
+node studio/cli.js trends discover --days=2 --limit=20
+# Exportar para analizar fuera (cmd /c conserva el UTF-8 en Windows PowerShell):
+cmd /c "node studio\cli.js trends discover --days=2 --limit=20 --json > .studio\tendencias.json"
+```
+
+- Consulta ciencia, historia, misterios, curiosidades y tecnología en español e inglés: una búsqueda por combinación, 10 en total, ordenadas por visualizaciones.
+- Muestra vídeos de hasta 180 segundos publicados dentro de `--days`, con título, enlace, visualizaciones, fecha y canal.
+- Filtra con reglas, sin IA: categorías de música, deporte, videojuegos, comedia y cine; otros idiomas; títulos sin palabras; y términos de ruido. Elimina duplicados por vídeo y título y admite dos vídeos por canal. Alterna español e inglés. Puede colarse algún resultado irrelevante.
+- Guarda los candidatos una hora en `.studio/store/trends-discover-cache.json`. `--refresh` vuelve a consultar. Cada consulta nueva gasta 10 de las 100 búsquedas diarias.
+- El idioma y el tema de cada resultado son una estimación. `queriedAt` indica la fecha de los contadores.
+
 ## Comandos
 
 ```powershell

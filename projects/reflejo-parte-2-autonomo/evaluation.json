@@ -1,0 +1,78 @@
+{
+  "version": "studio-editorial-rubric-v2",
+  "narrationHash": "c0f8e0257ba6d679dac2de65a0954e60c5ad74550d7cdc117c6526b151d347cf",
+  "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+  "reviewedAt": "2026-12-16T16:44:17.410Z",
+  "local": {
+    "version": "studio-editorial-rubric-v2",
+    "narrationHash": "c0f8e0257ba6d679dac2de65a0954e60c5ad74550d7cdc117c6526b151d347cf",
+    "passed": false,
+    "errors": [
+      {
+        "code": "hook",
+        "message": "El gancho debe abrir la narración y tener como máximo ocho palabras.",
+        "quote": "Mi reflejo no está fallando. Está aprendiendo a ser yo."
+      }
+    ],
+    "warnings": [
+      {
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "«Ya casi» no anunciaba que el reflejo estaba aprendiendo a copiar a Alex, sino que estaba aprendiendo a ocupar su lugar. El reflejo levanta la mano primero y la de Alex empieza a levantarse involuntariamente."
+      }
+    ],
+    "wordCount": 102,
+    "estimatedSpeechSeconds": 40.8,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": {
+    "verdict": "revise",
+    "summary": "El relato tiene un gancho claro, una escalada visual eficaz y un desenlace que convierte «ya casi» en una amenaza. Pero la secuencia de mediciones contradice la idea de que el retraso disminuye: empieza en 1,5 segundos y luego aparece en 2. Hay que resolver esa inconsistencia antes del storyboard.",
+    "scores": {
+      "hook": 5,
+      "causality": 4,
+      "fluency": 5,
+      "payoff": 5,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 4,
+      "entertainment": 4,
+      "curiosity": 5,
+      "pacing": 4,
+      "clarity": 3,
+      "endingQuality": 5
+    },
+    "strengths": [
+      "El gancho plantea de inmediato una premisa inquietante y una promesa narrativa.",
+      "La prueba del reflejo, la sonrisa independiente y el movimiento involuntario de Alex ofrecen acciones claras y visuales.",
+      "El cierre resuelve el sentido de «ya casi» y eleva la amenaza de imitación a sustitución."
+    ],
+    "issues": [
+      {
+        "criterion": "clarity",
+        "severity": "blocking",
+        "quote": "Esta vez solo tardó un segundo y medio. Durante los siguientes días apunté cada retraso. Dos segundos. Uno y medio.",
+        "reason": "La primera medición es de 1,5 segundos, pero la serie de los días siguientes comienza en 2. Esto contradice la promesa de un retraso decreciente y vuelve confusa la progresión central.",
+        "suggestion": "Ajusta el orden o el valor de las mediciones para que la secuencia completa sea coherente con un retraso que disminuye."
+      }
+    ]
+  },
+  "passed": false,
+  "requiresSemanticReview": false,
+  "productionGate": {
+    "eligible": false,
+    "basis": "editorial-review",
+    "blockers": [
+      {
+        "code": "local_validation_failed",
+        "errors": [
+          {
+            "code": "hook",
+            "message": "El gancho debe abrir la narración y tener como máximo ocho palabras.",
+            "quote": "Mi reflejo no está fallando. Está aprendiendo a ser yo."
+          }
+        ]
+      }
+    ]
+  }
+}

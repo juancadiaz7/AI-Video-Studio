@@ -1,0 +1,468 @@
+{
+  "data": {
+    "scenes": [
+      {
+        "id": "gancho-apagon",
+        "startQuote": "¿Un hacker podría paralizar Madrid?",
+        "environment": "cruce-cenital",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "semaforos",
+          "coches"
+        ],
+        "beats": [
+          {
+            "quote": "¿Un hacker podría paralizar Madrid?",
+            "target": "alex",
+            "action": "think",
+            "emotion": "worried",
+            "object": null,
+            "recipient": null,
+            "intent": "Plantear la pregunta mientras dos semáforos muestran verde y dos coches se acercan; congelar la acción antes de que se toquen.",
+            "camera": "wide"
+          },
+          {
+            "quote": "El 28 de abril de 2025, Madrid sufrió algo que muchos consideraban impensable:",
+            "target": "semaforos",
+            "action": "reveal",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar la fecha y revelar una calle madrileña con semáforos apagados.",
+            "camera": "wide"
+          },
+          {
+            "quote": "un apagón dejó sus semáforos fuera de servicio y colapsó la circulación.",
+            "target": "coches",
+            "action": "move",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Amontonar coches ante el cruce mientras un agente de tráfico intenta ordenar la circulación.",
+            "camera": "medium"
+          }
+        ]
+      },
+      {
+        "id": "pregunta-y-escala",
+        "startQuote": "Pero ¿podría un hacker provocar algo parecido sin cortar la electricidad?",
+        "environment": "mapa-madrid",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "portatil",
+          "enchufe",
+          "mapa-madrid",
+          "puntos-cruces"
+        ],
+        "beats": [
+          {
+            "quote": "Pero ¿podría un hacker provocar algo parecido sin cortar la electricidad?",
+            "target": "alex",
+            "action": "point",
+            "emotion": "curious",
+            "object": "portatil",
+            "recipient": null,
+            "intent": "Contraponer el portátil a un enchufe desconectado y tachado; dejar claro visualmente que la pregunta es hipotética.",
+            "camera": "pair"
+          },
+          {
+            "quote": "Madrid disponía en 2024 de casi tres mil cruces semaforizados centralizados.",
+            "target": "puntos-cruces",
+            "action": "pulse",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Hacer aparecer oleadas de puntos sobre el mapa y rematar con un contador cercano a tres mil.",
+            "camera": "wide"
+          },
+          {
+            "quote": "¿Significa eso que un atacante podría controlarlos todos?",
+            "target": "alex",
+            "action": "think",
+            "emotion": "thinking",
+            "object": "mapa-madrid",
+            "recipient": null,
+            "intent": "Observar el mapa cubierto de puntos y expresar duda sobre el control total.",
+            "camera": "medium"
+          }
+        ]
+      },
+      {
+        "id": "defensas",
+        "startQuote": "No necesariamente.",
+        "environment": "centro-control",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "portatil",
+          "escudo",
+          "regulador",
+          "semaforo"
+        ],
+        "beats": [
+          {
+            "quote": "No necesariamente.",
+            "target": "alex",
+            "action": "shrug",
+            "emotion": "thinking",
+            "object": null,
+            "recipient": null,
+            "intent": "Marcar una reserva clara antes de explicar las defensas.",
+            "camera": "medium"
+          },
+          {
+            "quote": "Los reguladores pueden funcionar de manera autónoma e incorporar mecanismos de seguridad que impiden señales incompatibles.",
+            "target": "regulador",
+            "action": "reveal",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Presentar una caja reguladora autónoma; un intento de activar dos verdes queda bloqueado por un escudo y el semáforo pasa a ámbar intermitente.",
+            "camera": "detail"
+          }
+        ]
+      },
+      {
+        "id": "precedente",
+        "startQuote": "Pero la amenaza es real.",
+        "environment": "mapa-los-angeles",
+        "characters": [
+          "sami",
+          "nora"
+        ],
+        "objects": [
+          "portatiles",
+          "mapa-los-angeles",
+          "coches"
+        ],
+        "beats": [
+          {
+            "quote": "Pero la amenaza es real.",
+            "target": "mapa-los-angeles",
+            "action": "reveal",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Cambiar a una paleta fría con acentos rojos e introducir el mapa de Los Ángeles.",
+            "camera": "wide"
+          },
+          {
+            "quote": "En 2006, dos ingenieros de Los Ángeles hackearon el sistema de tráfico municipal,",
+            "target": "sami",
+            "action": "point",
+            "emotion": "focused",
+            "object": "portatiles",
+            "recipient": null,
+            "intent": "Mostrar dos figuras genéricas trabajando con portátiles; no identificarlas como personas reales.",
+            "camera": "pair"
+          },
+          {
+            "quote": "afectando a cuatro intersecciones y provocando importantes atascos.",
+            "target": "mapa-los-angeles",
+            "action": "pulse",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Resaltar cuatro cruces en el mapa y mostrar el atasco resultante.",
+            "camera": "wide"
+          }
+        ]
+      },
+      {
+        "id": "consecuencias",
+        "startQuote": "Un ataque generalizado en Madrid podría retrasar ambulancias,",
+        "environment": "cruce-atascado",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "ambulancia",
+          "autobus",
+          "coches",
+          "silbato"
+        ],
+        "beats": [
+          {
+            "quote": "Un ataque generalizado en Madrid podría retrasar ambulancias,",
+            "target": "ambulancia",
+            "action": "move",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar una ambulancia avanzando con dificultad entre coches detenidos; mantener el escenario en condicional, no como hecho ocurrido.",
+            "camera": "wide"
+          },
+          {
+            "quote": "paralizar autobuses,",
+            "target": "autobus",
+            "action": "stand",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Dejar un autobús urbano detenido en el atasco.",
+            "camera": "medium"
+          },
+          {
+            "quote": "aumentar los accidentes",
+            "target": "coches",
+            "action": "move",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar dos coches rozándose sin representar daños graves.",
+            "camera": "medium"
+          },
+          {
+            "quote": "y obligar a regular manualmente la circulación.",
+            "target": "alex",
+            "action": "wave",
+            "emotion": "worried",
+            "object": "silbato",
+            "recipient": null,
+            "intent": "Representar a un agente genérico dirigiendo manualmente el cruce con un silbato.",
+            "camera": "medium"
+          }
+        ]
+      },
+      {
+        "id": "metro-y-probabilidad",
+        "startQuote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+        "environment": "calle-y-tunel-metro",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "ambulancia",
+          "coches",
+          "tren-metro",
+          "interrogante",
+          "calculadora"
+        ],
+        "beats": [
+          {
+            "quote": "A diferencia del apagón, el Metro podría seguir funcionando.",
+            "target": "tren-metro",
+            "action": "move",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar coches apartándose para abrir un pasillo a la ambulancia y, bajo la calle, un tren de Metro circulando; presentar ambas cosas como posibilidad.",
+            "camera": "wide"
+          },
+          {
+            "quote": "¿Qué probabilidad existe de que ocurra?",
+            "target": "alex",
+            "action": "think",
+            "emotion": "thinking",
+            "object": "interrogante",
+            "recipient": null,
+            "intent": "Dejar un interrogante sobre la ciudad y expresar incertidumbre.",
+            "camera": "medium"
+          },
+          {
+            "quote": "No hay datos públicos suficientes para calcularla.",
+            "target": "calculadora",
+            "action": "reveal",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar una calculadora con un resultado de error, sin añadir cifras ni estimaciones.",
+            "camera": "closeup"
+          }
+        ]
+      },
+      {
+        "id": "cierre-y-pregunta",
+        "startQuote": "La posibilidad técnica está demostrada.",
+        "environment": "panoramica-madrid",
+        "characters": [
+          "alex"
+        ],
+        "objects": [
+          "semaforo",
+          "mapa-madrid",
+          "interrogante"
+        ],
+        "beats": [
+          {
+            "quote": "La posibilidad técnica está demostrada.",
+            "target": "semaforo",
+            "action": "reveal",
+            "emotion": null,
+            "object": null,
+            "recipient": null,
+            "intent": "Mostrar un semáforo como símbolo de posibilidad técnica, sin representar un ataque ocurrido en Madrid.",
+            "camera": "detail"
+          },
+          {
+            "quote": "La vulnerabilidad concreta de Madrid, no.",
+            "target": "mapa-madrid",
+            "action": "think",
+            "emotion": null,
+            "object": "interrogante",
+            "recipient": null,
+            "intent": "Contraponer el mapa de Madrid con un interrogante para distinguir posibilidad de vulnerabilidad confirmada.",
+            "camera": "pair"
+          },
+          {
+            "quote": "¿Crees que nuestras ciudades están preparadas para un ciberataque?",
+            "target": "alex",
+            "action": "point",
+            "emotion": "curious",
+            "object": "mapa-madrid",
+            "recipient": null,
+            "intent": "Invitar a la audiencia a reflexionar con una panorámica cálida de la ciudad.",
+            "camera": "medium"
+          },
+          {
+            "quote": "Te leo en los comentarios.",
+            "target": "alex",
+            "action": "wave",
+            "emotion": "warm",
+            "object": null,
+            "recipient": null,
+            "intent": "Cerrar mirando a cámara con un gesto amable; terminar acercándose al semáforo del gancho para facilitar el bucle visual.",
+            "camera": "portrait"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "cruce-cenital",
+        "kind": "environments",
+        "description": "Cruce urbano madrileño visto desde arriba, minimalista y despejado, con tonos suaves de amanecer.",
+        "shape": "landscape",
+        "color": "#6B8DAA",
+        "format": "png"
+      },
+      {
+        "id": "mapa-madrid",
+        "kind": "objects",
+        "description": "Mapa esquemático y no geográficamente detallado de Madrid, preparado para mostrar puntos de cruces y un interrogante.",
+        "shape": "symbol",
+        "color": "#527A96",
+        "format": "png"
+      },
+      {
+        "id": "centro-control",
+        "kind": "environments",
+        "description": "Entorno urbano simplificado para representar un regulador de tráfico y semáforos, sin marcas institucionales.",
+        "shape": "room",
+        "color": "#80919C",
+        "format": "png"
+      },
+      {
+        "id": "mapa-los-angeles",
+        "kind": "objects",
+        "description": "Mapa esquemático genérico de Los Ángeles con espacio para destacar cuatro intersecciones.",
+        "shape": "symbol",
+        "color": "#A94E4B",
+        "format": "png"
+      },
+      {
+        "id": "cruce-atascado",
+        "kind": "environments",
+        "description": "Cruce urbano congestionado con espacio para ambulancia, autobús y agente de tráfico genérico.",
+        "shape": "landscape",
+        "color": "#A64B47",
+        "format": "png"
+      },
+      {
+        "id": "calle-y-tunel-metro",
+        "kind": "environments",
+        "description": "Corte lateral simple de una calle con vehículos en superficie y túnel de Metro debajo.",
+        "shape": "landscape",
+        "color": "#7795A3",
+        "format": "png"
+      },
+      {
+        "id": "panoramica-madrid",
+        "kind": "environments",
+        "description": "Panorámica urbana genérica inspirada en Madrid, sin logotipos ni edificios identificables.",
+        "shape": "landscape",
+        "color": "#D99768",
+        "format": "png"
+      },
+      {
+        "id": "semaforos",
+        "kind": "objects",
+        "description": "Pareja de semáforos urbanos genéricos, con luces representables como verdes, apagadas o ámbar intermitente.",
+        "shape": "symbol",
+        "color": "#35434A",
+        "format": "png"
+      },
+      {
+        "id": "coches",
+        "kind": "objects",
+        "description": "Grupo de coches urbanos genéricos para representar circulación y atasco.",
+        "shape": "device",
+        "color": "#65798A",
+        "format": "png"
+      },
+      {
+        "id": "portatil",
+        "kind": "objects",
+        "description": "Portátil genérico, sin marcas ni interfaz con instrucciones legibles.",
+        "shape": "device",
+        "color": "#526578",
+        "format": "png"
+      },
+      {
+        "id": "enchufe",
+        "kind": "objects",
+        "description": "Enchufe desconectado usado como símbolo de corte eléctrico.",
+        "shape": "symbol",
+        "color": "#D0B48F",
+        "format": "png"
+      },
+      {
+        "id": "puntos-cruces",
+        "kind": "objects",
+        "description": "Grupo de puntos gráficos para representar cruces semaforizados en un mapa.",
+        "shape": "symbol",
+        "color": "#E69A62",
+        "format": "png"
+      },
+      {
+        "id": "escudo",
+        "kind": "objects",
+        "description": "Escudo gráfico sencillo que simboliza mecanismos de seguridad.",
+        "shape": "symbol",
+        "color": "#6C9B9D",
+        "format": "png"
+      },
+      {
+        "id": "regulador",
+        "kind": "objects",
+        "description": "Caja gris genérica de control semafórico, sin marcas ni paneles técnicos detallados.",
+        "shape": "box",
+        "color": "#92999B",
+        "format": "png"
+      },
+      {
+        "id": "semaforo",
+        "kind": "objects",
+        "description": "Semáforo urbano individual genérico con señales de color representables.",
+        "shape": "symbol",
+        "color": "#35434A",
+        "format": "png"
+      },
+      {
+        "id": "portatiles",
+        "kind": "objects",
+        "description": "Dos portátiles genéricos para personajes adultos no identificados.",
+        "shape": "device",
+        "color": "#526578",
+        "format": "png"
+      }
+    ]
+  },
+  "outputHash": "126b77a73b26dba4118c19a9e3275aab88343bda2e2233f3a51951726b1b2107",
+  "promptHash": "254b4ccfab4965960b1c93286a39105bd606d919d5309a35c60ae9bba07bda6e"
+}

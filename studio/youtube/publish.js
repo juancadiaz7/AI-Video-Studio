@@ -71,17 +71,30 @@ function hashFile(file) {
   });
 }
 
+/** An editorial override with pending factual objections blocks publication, even with --force. */
+function assertNoPublicationBlock(file, project) {
+  const stem = path.basename(file, path.extname(file));
+  const dirs = [project?.meta?.dir, path.dirname(file), path.join(ROOT, 'projects', stem), path.join(ROOT, 'projects', path.basename(path.dirname(file)))].filter(Boolean);
+  for (const dir of dirs) {
+    const marker = path.join(dir, 'publication-block.json');
+    if (!fs.existsSync(marker) || readJson(marker).blocked !== true) continue;
+    throw new StudioError('YOUTUBE_PUBLICATION_BLOCKED', `${path.basename(file)} was produced with --editorial-override and has pending factual objections; it is not published.`, { hint: `Verify the factual claims and re-run the editorial review without the override (see ${rel(marker)}). --force does not lift this block.` });
+  }
+}
+
 /** A project id (its final MP4) or a path to an MP4 file. */
 function resolveInput(ref, { force = false } = {}) {
   if (!ref) throw usage('Indicate a project id or an MP4 file.');
   const asFile = path.resolve(ROOT, ref);
   if (/\.mp4$/i.test(ref)) {
     if (!fs.existsSync(asFile)) throw new StudioError('YOUTUBE_FILE_MISSING', `File not found: ${ref}`);
+    assertNoPublicationBlock(asFile, null);
     return { file: asFile, project: null };
   }
   const { loadProject } = require('../project/load');
   const project = loadProject(ref);
   const file = path.join(project.export.dir, project.export.filename);
+  assertNoPublicationBlock(file, project);
   if (!fs.existsSync(file)) throw new StudioError('YOUTUBE_FILE_MISSING', `Project ${project.id} has no final video (${rel(file)}).`, { hint: `Render it first: node studio/cli.js run ${project.id}` });
   const check = path.join(project.export.dir, 'verificacion.json');
   if (!force && fs.existsSync(check) && readJson(check).passed === false) throw new StudioError('YOUTUBE_VIDEO_UNVERIFIED', `The final verification of ${project.id} failed; it is not published.`, { hint: `See ${rel(check)} (or use --force to publish anyway).` });

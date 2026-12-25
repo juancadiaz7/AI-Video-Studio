@@ -13,6 +13,10 @@ const cost = require('../cost');
 async function produceCatalog(options) {
   const story = options.story ?? readJson(path.resolve(options.storyboard)), catalog = loadCatalog();
   validateStory(story, { catalog });
+  if (story.version === 2 && !options.recording) {
+    const { preflight, requireValid } = require('./preflight');
+    requireValid(preflight(story, { catalog, normalize:false }).report);
+  }
   const id = options.id ?? story.id, backend = options.backend ?? 'layers', budget = options.budget ?? 0;
   if (!/^[a-z0-9][a-z0-9-]{1,63}$/.test(id) || !Number.isFinite(budget) || budget < 0) throw new StudioError('CATALOG_USAGE', 'Use a safe project id and a finite nonnegative budget.');
   if (options.allowSpend && options.offline) throw new StudioError('CATALOG_USAGE', 'Offline mode cannot authorize spending.');

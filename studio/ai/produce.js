@@ -30,6 +30,7 @@ const { validateProject, loadProject, PROJECTS_DIR } = require('../project/load'
 const creative = require('./creative');
 const { EMOTIONS, INTONATIONS, PAUSES, MAX_EMPHASIS, normalizeDelivery } = require('../core/performance');
 const { MODELS: ELEVEN_MODELS, modelCapabilities, resolveModel, looksLikeVoiceId } = require('../providers/elevenlabs');
+const { animated, animationProblems, clipsRemaining, assertCanAnimate, generateClips, sourceFile, settingsOf } = require('./animated-beats');
 
 const STATE_VERSION = 2;
 const WORDS_PER_SECOND = 2.5, SCENE_PAD_SECONDS = 0.3, END_PAD_SECONDS = 0.8, CHARS_PER_WORD = 7, NOMINAL_BEATS = 18;
@@ -219,12 +220,30 @@ async function planVideo(session, opts) {
 function illustrationPrompt(plan, beat) {
   const entities = beat.entities.map(id => plan.entities.find(e => e.id === id)).filter(Boolean).map(e => `${e.id}: ${e.description}`);
   return [
-    `${creative.STYLE}.`, `Art direction (identical for every image of the video): ${plan.style.look}. Palette: ${plan.style.palette.join(', ')}.`,
+    `${plan.style.illustration ?? creative.STYLE}.`, `Art direction (identical for every image of the video): ${plan.style.look}. Palette: ${plan.style.palette.join(', ')}.`,
     `Full-frame vertical 9:16 illustration of ONE moment of a narrated story. Shot: ${beat.shotType}.`,
     `It must show: ${beat.visual}.`, `Must clearly appear: ${beat.elements.join('; ')}.`,
     ...(entities.length ? [`Recurring subjects, draw them exactly like this: ${entities.join(' | ')}.`] : []),
     `Mood: ${beat.emotion}. Key element near ${Math.round(beat.focusX * 100)}% from the left and ${Math.round(beat.focusY * 100)}% from the top.`,
     'Keep the subject inside the central 70% of the width and keep the bottom 25% simple (subtitles). Readable at a glance on a phone. No text, letters, numbers, logos or watermarks.',
+  ].join(' ');
+}
+
+const textClip = beat => beat.animate?.provider === 'higgsfield' && getProvider('video', 'higgsfield').model(settingsOf(beat.animate).model).mode === 'text';
+const localAsset = beat => beat.animate?.provider === 'graphics' ? beat.animate.source : beat.animate?.image;
+const needsImage = beat => !textClip(beat) && !localAsset(beat) && !beat.animate?.clip;
+const imageProviderOf = beat => beat.animate?.imageProvider ?? 'openai-image';
+
+/** A moving clip is directed from the beat's visual prompt, not an OpenAI still-image prompt. */
+function videoPrompt(plan, beat) {
+  const entities = beat.entities.map(id => plan.entities.find(e => e.id === id)).filter(Boolean).map(e => `${e.id}: ${e.description}`);
+  return [
+    `${plan.style.look}.`, `Palette: ${plan.style.palette.join(', ')}.`,
+    `Vertical 9:16 cinematic video, ${beat.shotType} shot. ${beat.visual}.`,
+    `Visible elements: ${beat.elements.join('; ')}.`,
+    ...(entities.length ? [`Recurring characters: ${entities.join(' | ')}.`] : []),
+    ...(beat.animate.motion?.trim() ? [beat.animate.motion.trim()] : []),
+    'Continuous physical motion and camera movement. Keep the lower quarter clear for subtitles. No text, logos or watermarks.',
   ].join(' ');
 }
 
@@ -250,12 +269,28 @@ async function pool(items, size, fn) {
 
 /* --------------------------------------------------------------- estimates */
 
-const imagePrice = () => {
-  const p = getProvider('image', 'openai-image'), at = quality => p.estimate(1, { quality, size: '1024x1536', promptChars: 1500 }).eur;
+const imagePrice = (providerId = 'openai-image') => {
+  if (providerId === 'placeholder') return { low: 0, medium: 0 };
+  const p = getProvider('image', providerId), at = quality => p.estimate(1, { quality, size: '1024x1536', promptChars: 1500 }).eur;
+  if (typeof p.requestOf !== 'function' || typeof p.image !== 'function' || typeof p.isCached !== 'function' && typeof p.cacheDir !== 'function') throw new StudioError('PROVIDER_NOT_CONFIGURED', `Image provider ${providerId} is not integrated for beat illustrations.`);
   const price = { low: at('low'), medium: at('medium') };
-  if (price.low == null || price.medium == null) throw new StudioError('BUDGET_UNKNOWN_COST', 'The image price is not configured.', { hint: 'Add "openai-image" prices to studio.config.json "pricing".' });
+  if (price.low == null || price.medium == null) throw new StudioError('BUDGET_UNKNOWN_COST', `The image price for ${providerId} is not configured.`);
   return price;
 };
+const beatImagePrices = plan => plan.beats.map(beat => needsImage(beat) ? imagePrice(imageProviderOf(beat)) : { low: 0, medium: 0 });
+function allocateBeatQuality(plan, available, prices) {
+  const low = prices.reduce((sum, p) => sum + p.low, 0);
+  if (low > available + 1e-9) return null;
+  const order = [0, plan.beats.length - 1, ...plan.beats.map((_, i) => i)].filter((v, i, a) => a.indexOf(v) === i);
+  const qualities = plan.beats.map((beat, i) => needsImage(beat) ? 'low' : null);
+  let spare = available - low;
+  for (const i of order) {
+    if (!qualities[i]) continue;
+    const difference = prices[i].medium - prices[i].low;
+    if (difference <= spare + 1e-9) { qualities[i] = 'medium'; spare -= difference; }
+  }
+  return qualities;
+}
 const textCost = () => {
   const e = getProvider('llm', 'openai-text').estimate({ system: '', prompt: 'x'.repeat(4500), schema: PLAN_SCHEMA, maxOutputTokens: PLAN_MAX_OUTPUT_TOKENS }).eur;
   if (e == null) throw new StudioError('BUDGET_UNKNOWN_COST', 'The text price is not configured.', { hint: 'Add "openai-text" prices to studio.config.json "pricing".' });
@@ -277,6 +312,8 @@ function assertFits(parts, available, budget, projectId, shorten = 'shorten --se
 /* ----------------------------------------------------------------- project */
 
 const imageFile = (projectId, i) => path.join(ROOT, '.studio', 'ai', projectId, `${beatId(i)}.scene.png`);
+const clipFile = (projectId, i) => path.join(ROOT, '.studio', 'ai', projectId, `${beatId(i)}.clip.mp4`);
+const clipOptions = (plan, id) => ({ promptForBeat: beat => videoPrompt(plan, beat), illustration: i => localAsset(plan.beats[i]) ? sourceFile(localAsset(plan.beats[i])) : imageFile(id, i) });
 
 function buildProjectSpec({ id, topic, plan, budget, seconds, language, tts, voice, voiceModel }) {
   const projectDir = path.join(PROJECTS_DIR, id), lang = language.slice(0, 2), mood = MOODS[plan.musicMood] ?? MOODS.mystery;
@@ -298,8 +335,8 @@ function buildProjectSpec({ id, topic, plan, budget, seconds, language, tts, voi
     scenes: plan.beats.map((b, i) => ({ id: beatId(i), name: `Escena ${i + 1}`, narration: { text: b.narration, ...(b.delivery ? { delivery: b.delivery } : {}) } })),
     production: {
       engine: 'layers', characters: {}, ...(directed ? { visualProfile: 'minimal-cartoon-v1' } : {}),
-      backgrounds: Object.fromEntries(plan.beats.map((_, i) => [beatId(i), relTo(imageFile(id, i))])),
-      shots: plan.beats.map((b, i) => ({ scene: beatId(i), background: beatId(i), focus: { x: b.focusX, y: b.focusY }, camera: b.camera, transition: b.transition, effect: b.effect })),
+      backgrounds: Object.fromEntries(plan.beats.map((b, i) => [beatId(i), relTo(localAsset(b) ? sourceFile(localAsset(b)) : imageFile(id, i))])),
+      shots: plan.beats.map((b, i) => ({ scene: beatId(i), background: beatId(i), ...(b.animate ? { clip: relTo(clipFile(id, i)) } : {}), focus: { x: b.focusX, y: b.focusY }, camera: b.camera, transition: b.transition, effect: b.effect })),
     },
     captions: { mode: directed ? 'dynamic' : 'karaoke', maxLines: 2, groupSize: 3, uppercase: false, style: { font: 'Arial', size: 66, color: '#FFFFFF', highlight: '#66D9CC', outlineColor: '#2B2D42', bold: true, outline: 5, shadow: 0, alignment: 2, marginL: 90, marginR: 90, marginV: 430 } },
     music: { generator: 'procedural', seed: parseInt(hashValue(id).slice(0, 6), 16) % 1000, beat: mood.beat, chords: mood.chords, energyEnd: mood.energyEnd, drums: mood.drums, fadeIn: 0.5, fadeOut: 3 },
@@ -318,7 +355,8 @@ function buildStoryboard({ id, plan, qualities, timeline }) {
       const t = real[beatId(i)];
       return {
         scene: beatId(i), says: b.narration, ...(b.delivery ? { delivery: b.delivery } : {}), shows: b.visual, elements: b.elements, emotion: b.emotion, shotType: b.shotType, entities: b.entities,
-        camera: b.camera, transition: b.transition, effect: b.effect, quality: qualities?.[i] ?? null, illustration: rel(imageFile(id, i)),
+        camera: b.camera, transition: b.transition, effect: b.effect, quality: qualities?.[i] ?? null, illustration: textClip(b) ? null : rel(localAsset(b) ? sourceFile(localAsset(b)) : imageFile(id, i)),
+        ...(b.animate ? { animate: b.animate, clip: rel(clipFile(id, i)) } : {}),
         estimatedSeconds: +beatSeconds(b).toFixed(2), ...(t ? { start: +t.start.toFixed(2), end: +t.end.toFixed(2), seconds: +(t.end - t.start).toFixed(2) } : {}),
       };
     }),
@@ -341,7 +379,7 @@ function verifyOutput(project, file, limits = LIMITS.topic) {
 /* -------------------------------------------------------------------- main */
 
 /** Prices a written storyboard without writing anything: the project is built in a temporary folder only to price its narration. */
-function dryRunStoryboard({ o, id, topic, plan, budget, seconds, language, tts, voice, voiceModel, price, available, log }) {
+function dryRunStoryboard({ o, id, topic, plan, budget, seconds, language, tts, voice, voiceModel, price, available, clips = 0, log }) {
   const spec = buildProjectSpec({ id, topic, plan, budget, seconds, language, tts, voice, voiceModel });
   const problems = validateProject(spec);
   if (problems.length) throw new StudioError('PRODUCE_PROJECT_INVALID', `The generated project is invalid:\n  - ${problems.join('\n  - ')}`);
@@ -351,14 +389,14 @@ function dryRunStoryboard({ o, id, topic, plan, budget, seconds, language, tts, 
     fs.writeFileSync(path.join(tmp, 'project.json'), JSON.stringify(spec));
     narration = require('../steps').STEP_MAP['tts.synthesize'].estimate({ project: loadProject(path.join(tmp, 'project.json')) }).eur ?? 0;
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
-  const qualities = allocateQuality(plan.beats.length, available - narration, price);
-  if (!qualities) throw new StudioError('BUDGET_PRODUCTION_EXCEEDED', `${plan.beats.length} illustrations (${eur(plan.beats.length * price.low)} at the lowest quality) and the narration (${eur(narration)}) do not fit in the remaining ${eur(Math.max(0, available))}.`, { hint: 'Raise --budget. Nothing was billed.' });
+  const prices = beatImagePrices(plan), qualities = allocateBeatQuality(plan, available - narration - clips, prices);
+  if (!qualities) throw new StudioError('BUDGET_PRODUCTION_EXCEEDED', `The required illustrations, narration (${eur(narration)}) and animated clips (${eur(clips)}) do not fit in the remaining ${eur(Math.max(0, available))}.`, { hint: 'Raise --budget. Nothing was billed.' });
   if (o.only?.some(n => n > plan.beats.length)) throw new StudioError('PRODUCE_USAGE', `--only refers to beats beyond ${plan.beats.length}.`);
-  const todo = plan.beats.map((_, i) => i).filter(i => !o.only || o.only.includes(i + 1));
-  const parts = { images: todo.reduce((s, i) => s + price[qualities[i]], 0), narration: o.only ? 0 : narration };
-  const total = parts.images + parts.narration, medium = qualities.filter(q => q === 'medium').length;
+  const todo = plan.beats.map((b, i) => i).filter(i => needsImage(plan.beats[i]) && (!o.only || o.only.includes(i + 1)));
+  const parts = { images: todo.reduce((s, i) => s + prices[i][qualities[i]], 0), narration: o.only ? 0 : narration, ...(clips ? { clips: o.only || o.planOnly ? 0 : clips } : {}) };
+  const total = parts.images + parts.narration + (parts.clips ?? 0), medium = qualities.filter(q => q === 'medium').length;
   log(`Plan: "${plan.title}" · ${plan.beats.length} illustrated beats · ~${estimateSeconds(plan).toFixed(0)} s · mood ${plan.musicMood}`);
-  log(`Would pay: ${eur(total)} (${todo.length} illustration(s); qualities ${medium} medium + ${qualities.length - medium} low${o.only ? `, beats ${o.only.join(', ')}: ${o.only.map(n => qualities[n - 1]).join(', ')}` : ''}; narration ${eur(parts.narration)}).`);
+  log(`Would pay: ${eur(total)} (${todo.length} illustration(s); qualities ${medium} medium + ${qualities.filter(q => q === 'low').length} low${o.only ? `, beats ${o.only.join(', ')}: ${o.only.map(n => qualities[n - 1] ?? 'clip/asset').join(', ')}` : ''}; narration ${eur(parts.narration)}${clips ? `; ${animated(plan).length} Higgsfield clip(s) ${eur(parts.clips)}` : ''}).`);
   return { dryRun: true, id, plan, qualities, estimateEur: total, parts, budget };
 }
 
@@ -381,7 +419,7 @@ async function produce(o) {
   if (written) {
     writtenPlan = normalizePlan(written);
     seconds = Math.round(estimateSeconds(writtenPlan));
-    const problems = checkPlan(writtenPlan, { seconds, beatRange: { min: limits.minBeats, max: limits.maxBeats }, limits, written: true });
+    const problems = [...checkPlan(writtenPlan, { seconds, beatRange: { min: limits.minBeats, max: limits.maxBeats }, limits, written: true }), ...animationProblems(writtenPlan)];
     if (problems.length) throw new StudioError('PRODUCE_STORYBOARD_INVALID', `Storyboard ${o.storyboard} cannot be produced:\n  - ${problems.join('\n  - ')}`, { hint: 'Fix the storyboard file. Nothing was billed.' });
   }
   if (!/^[a-z0-9][a-z0-9-]{1,63}$/.test(id)) throw new StudioError('PRODUCE_USAGE', `Invalid project id "${id}".`, { hint: 'Use lowercase letters, digits and hyphens (2-64 characters).' });
@@ -409,7 +447,9 @@ async function produce(o) {
   }
   const stub = { id, title: topic.slice(0, 80), schemaVersion: 1, budget: { maxEur: budget } };
   const stateFile = path.join(ROOT, '.studio', 'production', id, 'state.json');
-  const key = hashValue(written ? { v: STATE_VERSION, topic, language, storyboard: writtenPlan } : { v: STATE_VERSION, topic, language, seconds });
+  // Motion prompts are left out of the key: changing one only regenerates its clip, never the plan or illustrations.
+  const keyPlan = writtenPlan && { ...writtenPlan, beats: writtenPlan.beats.map(({ animate, ...beat }) => beat) };
+  const key = hashValue(written ? { v: STATE_VERSION, topic, language, storyboard: keyPlan } : { v: STATE_VERSION, topic, language, seconds });
   const saved = fs.existsSync(stateFile) ? readJson(stateFile) : null, resumed = saved?.key === key;
   if (saved && !resumed && saved.topic && saved.topic !== topic) throw new StudioError('PRODUCE_ID_TAKEN', `.studio/production/${id} belongs to the production of "${saved.topic}"; it was not modified.`, { hint: 'Choose another identifier with --id=<new-id>.' });
   // The voice is part of the production: a resumed run without flags keeps the one it started with (same cached audio).
@@ -421,25 +461,35 @@ async function produce(o) {
   // Audio tags (v3/v4) are billed characters too: reserve room for them before the plan exists.
   const tagChars = tts === 'elevenlabs' && modelCapabilities(voiceModel ?? resolveModel()).tags ? TAG_CHARS * (writtenPlan?.beats.length ?? MAX_BEATS) : 0;
   const narrationChars = writtenPlan ? Math.ceil(writtenPlan.beats.reduce((s, b) => s + b.narration.length + 1, 0) * 1.05) : Math.round(wordRange(seconds, MIN_BEATS).max * CHARS_PER_WORD * 1.1);
-  const price = imagePrice(), ttsMax = ttsCost(tts, narrationChars + tagChars);
+  const prices = writtenPlan ? beatImagePrices(writtenPlan) : null;
+  const price = writtenPlan ? null : imagePrice(), ttsMax = ttsCost(tts, narrationChars + tagChars);
+  const clips = writtenPlan ? clipsRemaining(writtenPlan, store, id, clipOptions(writtenPlan, id)) : 0;
 
   // Pre-flight 1: how many illustrations fit (at the cheapest quality) after the plan and the narration, before the first billed call.
   const beatRange = { min: MIN_BEATS, max: MAX_BEATS };
   if (!resumed) {
-    const fixed = { plan: writtenPlan ? 0 : textCost(), narration: ttsMax };
-    beatRange.max = Math.min(MAX_BEATS, Math.floor((available() - fixed.plan - fixed.narration) / price.low));
-    const worst = { ...fixed, images: price.low * (writtenPlan?.beats.length ?? Math.max(beatRange.min, 0)) };
+    const fixed = { plan: writtenPlan ? 0 : textCost(), narration: ttsMax, ...(clips ? { clips } : {}) };
+    if (!writtenPlan) beatRange.max = Math.min(MAX_BEATS, Math.floor((available() - fixed.plan - fixed.narration) / price.low));
+    const worst = { ...fixed, images: writtenPlan ? prices.reduce((sum, p) => sum + p.low, 0) : price.low * Math.max(beatRange.min, 0) };
     const total = assertFits(worst, available(), budget, id, writtenPlan ? 'shorten the storyboard' : undefined);
     if (!writtenPlan && beatRange.max < MIN_BEATS) throw new StudioError('BUDGET_PRODUCTION_EXCEEDED', `The budget only allows ${Math.max(0, beatRange.max)} illustrations; at least ${MIN_BEATS} are needed.`, { hint: 'Raise --budget. Nothing was billed.' });
-    log(`Pre-flight: plan + narration ${eur(total - worst.images)}; ${writtenPlan ? `${writtenPlan.beats.length}` : `up to ${beatRange.max}`} illustrations of €${price.low.toFixed(4)} (low) to €${price.medium.toFixed(4)} (medium) each.`);
+    log(`Pre-flight: plan + narration${clips ? ' + clips' : ''} ${eur(total - worst.images)}; ${writtenPlan ? `${writtenPlan.beats.filter(needsImage).length} required illustration(s), ${animated(writtenPlan).length} clip beat(s)` : `up to ${beatRange.max} illustrations of €${price.low.toFixed(4)} (low) to €${price.medium.toFixed(4)} (medium) each`}.`);
     if (o.dryRun && !writtenPlan) return { dryRun: true, id, estimateEur: total, parts: worst, beats: beatRange, budget };
-    if (o.dryRun) return dryRunStoryboard({ o, id, topic, plan: writtenPlan, budget, seconds, language, tts, voice, voiceModel, price, available: available(), log });
+    if (o.dryRun) return dryRunStoryboard({ o, id, topic, plan: writtenPlan, budget, seconds, language, tts, voice, voiceModel, price, available: available(), clips, log });
   }
+  if (writtenPlan && !o.dryRun && !o.only && !o.planOnly && o.allowSpend) assertCanAnimate(writtenPlan, { store, projectId: id, offline: o.offline, ...clipOptions(writtenPlan, id) });
   await store.sync?.({ projectId: id, offline: Boolean(o.offline) });
   const session = creative.createSession({ project: stub, store, allowSpend: Boolean(o.allowSpend), log, label: 'produce' });
   let plan, qualities;
   try {
-    if (resumed) { plan = saved.plan; qualities = saved.qualities; log('Plan loaded from the previous run (no new text call).'); }
+    if (resumed) {
+      plan = writtenPlan ?? saved.plan; qualities = writtenPlan ? null : saved.qualities;
+      if (writtenPlan && !o.dryRun) for (const [i, beat] of writtenPlan.beats.entries()) {
+        const previous = saved.plan?.beats?.[i];
+        if (needsImage(beat) && previous && (imageProviderOf(previous) !== imageProviderOf(beat) || !needsImage(previous))) fs.rmSync(imageFile(id, i), { force: true });
+      }
+      log('Plan loaded from the previous run (no new text call).');
+    }
     else {
       if (writtenPlan) { plan = writtenPlan; log(`Storyboard loaded from ${o.storyboard} (no planning call).`); }
       else {
@@ -461,30 +511,32 @@ async function produce(o) {
     const project = loadProject(id);
     const { STEP_MAP } = require('../steps');
     const narration = STEP_MAP['tts.synthesize'].estimate({ project }).eur ?? 0;
+    const animation = clipsRemaining(plan, store, id, clipOptions(plan, id));
 
     // The quality of every illustration is decided once and stored: a resumed run requests the same images (cache hits).
     if (!qualities) {
-      qualities = allocateQuality(plan.beats.length, available() - narration, price);
-      if (!qualities) throw new StudioError('BUDGET_PRODUCTION_EXCEEDED', `${plan.beats.length} illustrations (${eur(plan.beats.length * price.low)} at the lowest quality) and the narration (${eur(narration)}) do not fit in the remaining ${eur(Math.max(0, available()))}.`,       { hint: 'Raise --budget and run the same command again: the plan is saved and will not be billed again.' });
+      qualities = writtenPlan ? allocateBeatQuality(plan, available() - narration - animation, prices) : allocateQuality(plan.beats.length, available() - narration - animation, price);
+      if (!qualities) throw new StudioError('BUDGET_PRODUCTION_EXCEEDED', `The required illustrations, narration (${eur(narration)}) and animated clips (${eur(animation)}) do not fit in the remaining ${eur(Math.max(0, available()))}.`, { hint: 'Raise --budget and run the same command again: the plan is saved and will not be billed again.' });
             writeJson(stateFile, { key, version: STATE_VERSION, topic, plan, qualities, ...voiceState });
     }
     writeJson(path.join(PROJECTS_DIR, id, 'storyboard.json'), buildStoryboard({ id, plan, qualities }));
 
     // Pre-flight 2: exact remainder (cached illustrations and narration are free) against what is left of the budget.
-    const todo = plan.beats.map((_, i) => i).filter(i => !fs.existsSync(imageFile(id, i)) && (!o.only || o.only.includes(i + 1)));
+    const todo = plan.beats.map((_, i) => i).filter(i => needsImage(plan.beats[i]) && !fs.existsSync(imageFile(id, i)) && (!o.only || o.only.includes(i + 1)));
     if (o.only?.some(n => n > plan.beats.length)) throw new StudioError('PRODUCE_USAGE', `--only refers to beats beyond ${plan.beats.length}.`);
-    const remaining = { images: todo.reduce((s, i) => s + price[qualities[i]], 0), narration };
+    const currentPrices = writtenPlan ? prices : plan.beats.map(() => price);
+    const remaining = { images: todo.reduce((s, i) => s + currentPrices[i][qualities[i]], 0), narration, ...(animation ? { clips: animation } : {}) };
     const total = assertFits(remaining, available(), budget, id);
     const medium = qualities.filter(q => q === 'medium').length;
-    log(`Still to pay: ${eur(total)} (${todo.length} illustration(s), ${medium} medium + ${qualities.length - medium} low quality; narration ${eur(narration)}); spent so far ${eur(cost.spent(store, { projectId: id }))}.`);
+    log(`Still to pay: ${eur(total)} (${todo.length} illustration(s), ${medium} medium + ${qualities.filter(q => q === 'low').length} low quality; narration ${eur(narration)}${animation ? `; Higgsfield clips ${eur(animation)}` : ''}); spent so far ${eur(cost.spent(store, { projectId: id }))}.`);
     if (o.dryRun) { session.finish(); return { dryRun: true, id, plan, qualities, estimateEur: total, parts: remaining, budget }; }
 
-    await pool(todo, IMAGE_CONCURRENCY, i => creative.renderIllustration(session, { project: stub, id: beatId(i), prompt: illustrationPrompt(plan, plan.beats[i]), quality: qualities[i], seed: i }));
+    await pool(todo, IMAGE_CONCURRENCY, i => creative.renderIllustration(session, { project: stub, id: beatId(i), prompt: illustrationPrompt(plan, plan.beats[i]), quality: qualities[i], seed: i, providerId: imageProviderOf(plan.beats[i]) }));
     session.finish();
   } catch (e) { session.finish('failed', { code: e.code ?? 'ERROR', message: e.message }); await store.flush?.(); throw e; }
   await store.flush?.();
   const project = loadProject(id);
-  if (o.planOnly || o.only) return { planOnly: true, id, plan, qualities, ...(o.only ? { only: o.only } : {}), projectFile: rel(project.meta.file), costEur: cost.spent(store, { projectId: id }) };
+  if (o.planOnly || o.only) return { planOnly: true, id, plan, qualities, ...(o.only ? { only: o.only } : {}), ...(animated(plan).length ? { animated: animated(plan).length } : {}), projectFile: rel(project.meta.file), costEur: cost.spent(store, { projectId: id }) };
 
   // Narration first: its duration decides whether the video fits before the (long) render starts.
   const { runWorkflow } = require('../orchestrator');
@@ -494,6 +546,11 @@ async function produce(o) {
   writeJson(path.join(PROJECTS_DIR, id, 'storyboard.json'), buildStoryboard({ id, plan, qualities, timeline }));
   if (!(timeline.duration >= limits.minSeconds && timeline.duration < limits.maxSeconds)) {
     throw new StudioError('PRODUCE_DURATION', `The narration lasts ${timeline.duration.toFixed(1)} s; the video must last ${limits.minSeconds}-${limits.maxSeconds} s.`, { hint: `Narration audio is cached. Edit the text of projects/${id}/project.json and run "node studio/cli.js run ${id} --allow-spend": only the changed scenes are billed.` });
+  }
+  // Clips are paid only once the narration is known to be usable.
+  if (animated(plan).length) {
+    await generateClips(plan, { projectId: id, budget, allowSpend: Boolean(o.allowSpend), store, ...clipOptions(plan, id), clip: i => clipFile(id, i), log, dependencies: o.videoDependencies });
+    await store.flush?.();
   }
   const res = await runWorkflow(project, flow);
   const verification = verifyOutput(project, res.output, limits);

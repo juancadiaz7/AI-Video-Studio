@@ -78,6 +78,115 @@
           "url": "https://github.com/Hmzbo/animation-skills/blob/42dd41ec0b700999d2d013f19affa3c72333f265/skills/oss/manim/references/creative-direction.md"
         }
       ]
+    },
+    {
+      "name": "youtube-agent-skill",
+      "repository": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "license": "MIT",
+      "scope": "Exact upstream skills, local Python tools, README and license; tools are not invoked by the production pipeline.",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "9f65c2af3935669d28c1afb82da45e5da609c590a636c233866a4888e84f91f4",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "de885791e264139af356cffefa0bea9c92adadda22672ba3c4990e0fc5beeeab",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/README.md"
+        },
+        {
+          "path": "skills/yt-audit/SKILL.md",
+          "sha256": "bc42894a1f5dd65382da74a3733b42ed5a19d6d9cd25ae990a0e84f90e3001e0",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-audit/SKILL.md"
+        },
+        {
+          "path": "skills/yt-chapters/chapters.py",
+          "sha256": "130828a149e48be48f2911f4f9871111a82a7d5331ac69b768a586f4212f739e",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-chapters/chapters.py"
+        },
+        {
+          "path": "skills/yt-chapters/SKILL.md",
+          "sha256": "8ab2b77259229fbc0d1f3b6c8f428972b68457c45d8bdddc37dd317c688b1050",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-chapters/SKILL.md"
+        },
+        {
+          "path": "skills/yt-comment/SKILL.md",
+          "sha256": "9190aac74984eeff800f2bc192c1b0659c98bc7bbae9bb75b08ae91035962b25",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-comment/SKILL.md"
+        },
+        {
+          "path": "skills/yt-edit/deadair.py",
+          "sha256": "e307742fce24c3885e88b2e01cb40138e153660b6039e95062c4f6094c73be24",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-edit/deadair.py"
+        },
+        {
+          "path": "skills/yt-edit/SKILL.md",
+          "sha256": "75b886010faf59b9dcc9efe42e123455c995083dfc2af0d2e0a7c51b0589a383",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-edit/SKILL.md"
+        },
+        {
+          "path": "skills/yt-package/SKILL.md",
+          "sha256": "cdef76c694f3488c1fcd072549570a4f54c4074b8dcecbe23cd316e5b839dea7",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-package/SKILL.md"
+        },
+        {
+          "path": "skills/yt-package/title.py",
+          "sha256": "4e13b5a77c9f9eaa552708de6c5177cf0a09e4af8762bdd06005cc3ba948ff28",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-package/title.py"
+        },
+        {
+          "path": "skills/yt-plan/SKILL.md",
+          "sha256": "93bf601821df40ac799be6cd384d3f41733466c06199841dd6f9708c5cefc0ca",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-plan/SKILL.md"
+        },
+        {
+          "path": "skills/yt-retention/retention.py",
+          "sha256": "2f9ed3744a8e4ad59c7b9043b47967824ba00550a4d96d37cf37bdc586dbd56e",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-retention/retention.py"
+        },
+        {
+          "path": "skills/yt-retention/SKILL.md",
+          "sha256": "92aeaf59e37311b14c5d5b876809c382cd21abb65f3293bc5a772c6eae33d222",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-retention/SKILL.md"
+        },
+        {
+          "path": "skills/yt-script/hooks.json",
+          "sha256": "aaca94a00ab265be1ae922bd5ff4c1fce181336f61a70c3c4c24bdf1ff1df204",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/hooks.json"
+        },
+        {
+          "path": "skills/yt-script/hookscore.py",
+          "sha256": "70e53442f72bf52a1ee5da3dc8d6af8e4618766bbaac40e72e9d0035e9502d93",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/hookscore.py"
+        },
+        {
+          "path": "skills/yt-script/SKILL.md",
+          "sha256": "be590f3e0645708309f8a87782da47cf79d1ff21d02b31275b35ad095eab660f",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-script/SKILL.md"
+        },
+        {
+          "path": "skills/yt-seo/SKILL.md",
+          "sha256": "8de4b99440accb5f4f514b671dea05d81ce48c377c6b487fa6ffb46a655adfe3",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-seo/SKILL.md"
+        },
+        {
+          "path": "skills/yt-shorts/SKILL.md",
+          "sha256": "9a3fbaff4a86d07921a23f1f96148e0745def4261fdfb49fec2a8fb3424990ec",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-shorts/SKILL.md"
+        },
+        {
+          "path": "skills/yt-viral/SKILL.md",
+          "sha256": "997b048a6a1df2db767139dbc2a6f00e33ddac40f0fc069159f269154d707594",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-viral/SKILL.md"
+        },
+        {
+          "path": "skills/yt-viral/swipe.py",
+          "sha256": "30d14e8eae258c75b4cbae4a02bf1e43fe681f07de666f4ddeba8c22decd5221",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/skills/yt-viral/swipe.py"
+        }
+      ]
     }
   ]
 }

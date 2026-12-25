@@ -1,0 +1,74 @@
+{
+  "version": "studio-editorial-rubric-v2",
+  "narrationHash": "9e1683323750225c9384ca1e4a94206987006d8363f4c0acf2f6643eedc7bb4b",
+  "referenceHash": "dacf541451f8f4eb5242fb0dbbb2551df64710da93ef1219a46c10fdab1c332a",
+  "reviewedAt": "2026-12-16T22:12:24.268Z",
+  "local": {
+    "version": "studio-editorial-rubric-v2",
+    "narrationHash": "9e1683323750225c9384ca1e4a94206987006d8363f4c0acf2f6643eedc7bb4b",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "payoff_mismatch",
+        "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+        "quote": "El reflejo no busca limitarse a copiar a Alex: está aprendiendo a ocupar su lugar, y empieza a tomar la iniciativa cuando levanta la mano antes que él."
+      }
+    ],
+    "wordCount": 95,
+    "estimatedSpeechSeconds": 38,
+    "limitation": "Comprobación local de contrato, citas y restricciones; no sustituye la evaluación semántica ni verifica hechos en Internet."
+  },
+  "semantic": {
+    "verdict": "pass",
+    "summary": "Narración breve y clara, con una escalada legible desde la reducción del retraso hasta la iniciativa del reflejo. El desenlace explica «ya casi» y paga la promesa sin añadir elementos ajenos a la historia.",
+    "scores": {
+      "hook": 5,
+      "causality": 4,
+      "fluency": 5,
+      "payoff": 5,
+      "factualCare": 5,
+      "visualPotential": 5,
+      "originality": 3,
+      "entertainment": 4,
+      "curiosity": 4,
+      "pacing": 5,
+      "clarity": 5,
+      "endingQuality": 5
+    },
+    "strengths": [
+      "El gancho plantea de inmediato una amenaza concreta y personal.",
+      "La reducción del retraso aporta progresión y se entiende en una primera escucha.",
+      "Las pruebas de Alex y las reacciones del reflejo ofrecen acciones claras y visualizables.",
+      "El desenlace transforma la idea de copiar en la de ocupar el lugar de Alex y resuelve el «ya casi»."
+    ],
+    "issues": []
+  },
+  "passed": false,
+  "requiresSemanticReview": false,
+  "productionGate": {
+    "eligible": true,
+    "basis": "user-accepted-editorial-warnings",
+    "authorization": {
+      "flag": "--accept-editorial-warnings",
+      "status": "accepted",
+      "authorizedAt": "2026-12-16T21:40:38.982Z",
+      "narrationHash": "f4446902b7a1f32ff23b5e0b703bc3896256d7508b75e6489ffccb4df2288d3e",
+      "acceptedWarnings": [
+        {
+          "source": "semantic_score",
+          "criterion": "originality",
+          "score": 3,
+          "threshold": 4
+        },
+        {
+          "source": "local_warning",
+          "code": "payoff_mismatch",
+          "message": "El cierre declarado no es literalmente el final de la narración: el crítico semántico debe valorar si transmite el mismo desenlace.",
+          "quote": "El reflejo no busca limitarse a copiar a Alex: está aprendiendo a ocupar su lugar, y empieza a tomar la iniciativa cuando levanta la mano antes que él."
+        }
+      ],
+      "supersededFindings": []
+    }
+  }
+}

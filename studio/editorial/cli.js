@@ -2,6 +2,22 @@
 const { StudioError } = require('../core/errors');
 async function runScriptCommand({ positional, flags, service = require('../ai/script'), log = console.log, table = rows => console.table(rows) }) {
   const [, sub, arg] = positional;
+  if (sub === 'explore') {
+    if (positional.length !== 3 || Object.entries(flags).some(([k,v]) => k !== 'json' || v !== true))
+      throw new StudioError('CLI_USAGE', 'Usage: script explore <brief.json> [--json]');
+    const result = require('./story-intelligence').runLocal(require('../core/fsx').readJson(arg));
+    if (flags.json) log(JSON.stringify(result, null, 2));
+    else {
+      log(result.limitation);
+      table(result.candidates.map(({ path, document, review }) => ({
+        path, hook: document.hook, score: review.score, seconds: review.local.estimatedSpeechSeconds,
+        voiceEur: review.voice.eur, issues: review.errors.join(', ')
+      })));
+      if (result.recommended) log(result.candidates[0].document.title + '\n' + result.candidates[0].document.narration);
+      else log('Sin propuesta viable. Revisa las incidencias.');
+    }
+    return result;
+  }
   if (!['draft', 'show', 'approve', 'produce', 'evaluate', 'storyboard', 'references'].includes(sub) || positional.length !== (sub === 'references' ? 2 : 3)) throw new StudioError('CLI_USAGE', 'Usage: script draft "<idea>" | show/evaluate/storyboard/approve/produce <id> | references');
   const common = ['json'], planning = ['budget', 'allow-spend', 'dry-run', 'offline', 'model'];
   const allowed = new Set([...common, ...(sub === 'draft' ? [...planning, 'id', 'seconds', 'language', 'force', 'references', 'genre'] : ['evaluate', 'storyboard'].includes(sub) ? planning : sub === 'show' ? ['budget', 'tts', 'voice', 'voice-model', 'language'] : sub === 'produce' ? ['budget', 'tts', 'voice', 'voice-model', 'language', 'only', 'allow-spend', 'dry-run', 'plan-only', 'offline'] : [])]);

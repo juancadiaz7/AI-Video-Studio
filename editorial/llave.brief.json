@@ -1,0 +1,50 @@
+{
+  "profile": "mystery",
+  "title": "La última llave",
+  "seconds": 40,
+  "budget": 0.25,
+  "character": "Vera",
+  "motif": "la llave",
+  "setup": "Vera vacía el piso de su padre antes de entregar las llaves.",
+  "stakes": "Solo quiere llevarse la cinta donde él le enseñaba a tocar el piano.",
+  "conflict": "El cajón de las partituras está cerrado y ninguna de las llaves encaja.",
+  "paths": [
+    {
+      "hooks": [
+        "¿Qué suena dentro del piano?"
+      ],
+      "clue": "Al tocar su vieja canción, una tecla golpea algo metálico.",
+      "choice": "Vera levanta la tapa y libera la llave atrapada bajo el último do.",
+      "reveal": "Abre el cajón. Dentro está la cinta, con una segunda pista que nunca había oído.",
+      "payoff": "Mientras ella tocaba, su padre grabó el acompañamiento. Ahora entiende por qué guardó la llave en el piano.",
+      "details": [
+        "De niña siempre se equivocaba en esa nota.",
+        "El camión de la mudanza ya espera abajo.",
+        "Por la ventana abierta entra el ruido del tráfico de la avenida."
+      ],
+      "assets": [
+        "human",
+        "lounge",
+        "piano",
+        "key"
+      ]
+    },
+    {
+      "hooks": [
+        "¿Qué ocultaba su padre?"
+      ],
+      "clue": "En una grabación del salón, su padre esconde la llave antes de cada clase.",
+      "choice": "Vera rebobina. Sigue su mano hasta el bolsillo de la bata que ella acaba de donar.",
+      "reveal": "Alcanza a la vecina en el portal. Al palpar la bata, reconoce la forma rectangular de una casete.",
+      "payoff": "Su padre llevaba la cinta junto al corazón. La llave sigue en el bolsillo.",
+      "details": [
+        "La imagen se corta justo cuando él se vuelve hacia la cámara.",
+        "La cinta de vídeo tiene la fecha de su última clase juntos."
+      ],
+      "assets": [
+        "human",
+        "lounge"
+      ]
+    }
+  ]
+}

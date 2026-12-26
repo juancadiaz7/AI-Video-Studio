@@ -10,6 +10,7 @@
  *   node studio/cli.js ai flow <project> --brief="..." [--expressions=a,b] [--allow-spend]
  *   node studio/cli.js animate <project>/<scene> [--frame=<seconds>]   (2D layered animation)
  *   node studio/cli.js produce "<topic>" | --storyboard=<file.json> [--id=] [--budget=EUR] [--seconds=52] [--voice=] [--voice-model=] [--only=2,9] [--loudnorm] [--allow-spend] [--dry-run] [--plan-only]
+ *   node studio/cli.js script explore <brief.json> [--json]
  *   node studio/cli.js script draft "<idea>" | show/evaluate/storyboard/approve/produce <id> | references   (narration -> review -> storyboard)
  *   node studio/cli.js catalog context | schema | validate <storyboard.json>   (contract v2 for the director)
  *   node studio/cli.js editorial demo | backends | diagnose <project> | review <video.mp4> | export-motion-canvas <scene.json>

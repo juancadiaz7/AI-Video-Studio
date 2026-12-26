@@ -1,0 +1,172 @@
+[
+  {
+    "name": "growl",
+    "start": 0.03,
+    "seconds": 1.33
+  },
+  {
+    "name": "scratch",
+    "start": 5.087,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 5.372,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 5.658,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 5.943,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 6.229,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 6.515,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 6.8,
+    "seconds": 0.137
+  },
+  {
+    "name": "scratch",
+    "start": 7.086,
+    "seconds": 0.137
+  },
+  {
+    "name": "hinge",
+    "start": 10.943,
+    "seconds": 1.08
+  },
+  {
+    "name": "step",
+    "start": 11.178,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 11.433,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 11.688,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 11.943,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 12.198,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 12.454,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 12.709,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 12.964,
+    "seconds": 0.13
+  },
+  {
+    "name": "step",
+    "start": 13.219,
+    "seconds": 0.13
+  },
+  {
+    "name": "breath",
+    "start": 16.075,
+    "seconds": 1
+  },
+  {
+    "name": "camera",
+    "start": 21.358,
+    "seconds": 0.11
+  },
+  {
+    "name": "camera",
+    "start": 41.962,
+    "seconds": 0.11
+  },
+  {
+    "name": "step",
+    "start": 27.653,
+    "seconds": 0.17
+  },
+  {
+    "name": "step",
+    "start": 28.551,
+    "seconds": 0.17
+  },
+  {
+    "name": "step",
+    "start": 29.423,
+    "seconds": 0.17
+  },
+  {
+    "name": "notification",
+    "start": 31.176,
+    "seconds": 0.4
+  },
+  {
+    "name": "notification",
+    "start": 31.429,
+    "seconds": 0.42
+  },
+  {
+    "name": "breath",
+    "start": 35.321,
+    "seconds": 1.36
+  },
+  {
+    "name": "pulse",
+    "start": 37.208,
+    "seconds": 0.74
+  },
+  {
+    "name": "pulse",
+    "start": 40.226,
+    "seconds": 0.74
+  },
+  {
+    "name": "pulse",
+    "start": 41.962,
+    "seconds": 0.74
+  },
+  {
+    "name": "bark",
+    "start": 38.624,
+    "seconds": 0.39
+  },
+  {
+    "name": "bark",
+    "start": 39.454,
+    "seconds": 0.39
+  },
+  {
+    "name": "growl",
+    "start": 47.498,
+    "seconds": 1.26
+  }
+]

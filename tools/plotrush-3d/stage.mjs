@@ -66,14 +66,23 @@ function human(g,m,a){
     legs.push({hip,knee,foot,s});arms.push({shoulder,elbow,s})
   }
   if(m.glasses)box(head,ink,0,.137,.285,.051,.009,.012);
+  if(a.phone){
+    const mobile=group(body,.299,.318,.378);
+    mobile.rotation.x=-.17;
+    box(mobile,'#121622',0,0,0,.135,.243,.023);
+    box(mobile,'!#86bcbe',0,0,-.013,.126,.224,.005);
+    ball(mobile,'#506676',.035,.089,.015,.017,.017,.006);
+    place(mobile,new T.PointLight('#80eaff',.38,1.3),0,.072,-.07);
+  }
   if(m.hat){ball(head,m.hat,0,.432,-.015,.323,.199,.292);ball(head,m.hat,0,.347,.018,.345,.062,.304)}
   return (u,t)=>{
     const phase=t*6.4+(a.phase||0),walk=a.end?smooth((1-u)*7):0, surprise=smooth((u-(a.react??.3))*4),gesture=a.gesture?sin(PI*smooth((u-.12)*1.24)):0;
     root.position.fromArray(a.position);if(a.end)root.position.lerp(V(...a.end),u);
     root.rotation.y=(a.yaw||0)+(a.turn||0)*smooth(u*1.6);
+    if(a.sleep)root.rotation.x=-PI/2;
     body.position.y=.83+.024*walk*sin(2*phase)+.006*sin(t*3);
     body.rotation.y=.095*sin(phase)*walk;body.rotation.z=.026*sin(phase)*walk;
-    head.rotation.set(.025*cos(phase)-.06*surprise,(a.look||0)*smooth(u*2.35)-body.rotation.y*.65,.044*sin(t*2)+.052*gesture);
+    head.rotation.set((a.phone ? .24 : 0)+.025*cos(phase)-.06*surprise,(a.look||0)*smooth(u*2.35)-body.rotation.y*.65,.044*sin(t*2)+.052*gesture);
     for(const {hip,knee,foot,s} of legs){
       hip.rotation.x=s*.47*sin(phase)*walk-.06;knee.rotation.x=.095+Math.max(0,-s*cos(phase))*.62*walk;
       foot.rotation.x=-hip.rotation.x-knee.rotation.x;
@@ -81,11 +90,14 @@ function human(g,m,a){
     for(const {shoulder,elbow,s} of arms){
       shoulder.rotation.x=-s*.39*sin(phase)*walk-(s===1?gesture*.91:0);
       shoulder.rotation.z=s*(.12+(s===1?gesture*.43:0));
+      if(s===1&&a.pet){shoulder.rotation.set(-.946+.065*sin(t*7),0,.217);elbow.rotation.x=-.59+.116*sin(t*7);continue}
+      if(s===1&&a.phone){shoulder.rotation.set(-.35,0,.145);elbow.rotation.x=-1.64;continue}
       elbow.rotation.x=-.13-(s===1?gesture*1.31:0)-.16*walk;
     }
     const worry=a.expression==='surprise'?surprise:a.expression==='concern'?.68:0;
     for(const {eye,brow,iris,s} of eyes){
       eye.scale.y=(1+worry*.16)*(1-.98*Math.exp(-Math.pow(((t+(a.phase||0))%2.61-1.22)/.073,2)));
+      if(a.sleep)eye.scale.y=.035;
       iris.position.x=.015*Math.sin(t*2)+.012*Math.sign(a.look||0);
       brow.position.y=.237+.037*worry;brow.rotation.z=-s*(.04+worry*.38);
     }
@@ -169,6 +181,168 @@ function overlay(shot){
   return o;
 }
 
+// Jointed quadruped. Positive local Z points towards the muzzle.
+function dog(scene,m,a){
+  const root=group(scene),chest=group(root,0,.47,0),neck=group(chest,0,.145,.303);
+  const fur=m.fur,mask=m.mask,cream=m.chest,black='#16131b',legs=[],eyes=[],ears=[];
+  root.scale.setScalar(m.size||1);
+  ball(chest,fur,0,.012,0,.204,.223,.43);
+  ball(chest,mask,0,.12,-.055,.186,.131,.34);
+  ball(chest,cream,0,-.013,.248,.18,.229,.197);
+  ball(chest,fur,0,.139,.25,.185,.242,.184);
+  ball(neck,'#bd2934',0,.013,.025,.201,.068,.188);
+  ball(neck,'#edac3a',0,-.05,.216,.038,.049,.014);
+  const skull=group(neck,0,.18,.048);
+  ball(skull,fur,0,.02,0,.226,.215,.209);
+  ball(skull,mask,0,.076,-.023,.21,.176,.184);
+  const jaw=group(skull,0,-.074,.133);
+  ball(jaw,black,0,-.026,.091,.11,.041,.134);
+  ball(jaw,cream,0,-.055,.096,.107,.041,.124);
+  ball(skull,cream,0,-.017,.204,.138,.093,.15);
+  ball(skull,black,0,.004,.334,.084,.052,.04);
+  ball(skull,'#6d6573',-.025,.031,.363,.029,.006,.007);
+  for(const s of [-1,1]){
+    const ear=group(skull,.135*s,.156,-.02);ears.push({ear,s});
+    const shell=mesh(ear,new T.ConeGeometry(.114,.27,16),mask,0,.097,0);shell.scale.z=.63;
+    const inside=mesh(ear,new T.ConeGeometry(.074,.21,16),'#9d564f',0,.09,.03);inside.scale.z=.62;
+    ball(skull,fur,.114*s,.03,.127,.096,.117,.072);
+    const eye=group(skull,.112*s,.05,.191);eyes.push(eye);
+    ball(eye,'#f1ac44',0,0,0,.041,.048,.025);ball(eye,black,0,0,.016,.03,.04,.019);
+    ball(eye,'!#fff1c8',-.009,.013,.033,.009,.01,.006);
+    ball(skull,cream,.115*s,.122,.163,.043,.015,.022).rotation.z=s*.28;
+    const fang=mesh(skull,new T.ConeGeometry(.014,.047,8),'#fff4cd',s*.074,-.105,.272);fang.rotation.z=PI;
+    for(const f of [-1,1]){
+      const thigh=group(root,s*.13,.47,.262*f),shin=group(thigh,0,-.201,.012*f);
+      ball(thigh,fur,0,-.069,0,.086,.205,f===1?.085:.12);
+      ball(shin,fur,0,-.086,0,.055,.147,.058);
+      ball(shin,cream,0,-.178,0,.056,.074,.056);
+      const paw=group(shin,0,-.217,0);ball(paw,cream,0,0,.027,.063,.05,.096);
+      legs.push({thigh,shin,paw,s,f});
+    }
+  }
+  const tail=group(chest,0,.081,-.324);
+  line(tail,[[0,0,0],[0,.055,-.125],[0,.176,-.29],[0,.17,-.37]],fur,.048);
+  ball(tail,cream,0,.165,-.384,.049,.046,.078);
+  return (u,t)=>{
+    const moving=a.end?1:0,back=a.motion==='back',growl=a.motion==='bark'?Math.max(0,sin(u*PI*4)):a.motion==='growl'?(.5+.5*smooth(u*7)):0;
+    const stride=(back?-1:1)*PI*2*u*(a.steps||3),shiver=growl*sin(t*66);
+    root.position.fromArray(a.position);if(a.end)root.position.lerp(V(...a.end),u);
+    root.rotation.y=(a.yaw||0)+(a.turn||0)*smooth(u);
+    chest.position.y=.47+.009*sin(t*4)+.016*moving*sin(2*stride)-.03*growl;
+    neck.rotation.set((a.pitch??-.14)+.008*shiver+.039*sin(t*3),(a.look||0)*smooth(u*2.15),.13*sin(PI*u));
+    jaw.rotation.x=.06+growl*.35+shiver*.075;
+    tail.rotation.set(-.36-.61*growl,.46*sin(t*4)*(1-growl),0);
+    for(const {ear,s} of ears)ear.rotation.set(-.12-.56*growl+.074*sin(t*7+s),0,-s*.29);
+    for(const eye of eyes)eye.scale.y=1-.92*Math.exp(-Math.pow((t%3.1-2.22)/.055,2))-.14*growl;
+    for(const {thigh,shin,paw,s,f} of legs){
+      if(a.motion==='scratch'&&f===1&&s===1){thigh.rotation.x=-1.05-.48*sin(22*t);shin.rotation.x=.42;continue}
+      const p=stride+(s*f<0?PI:0)+(f<0?.46:0);
+      thigh.rotation.x=moving*.44*sin(p)-.08*f;
+      shin.rotation.x=.12*f+moving*Math.max(0,cos(p))*.49;
+      paw.rotation.x=-thigh.rotation.x-shin.rotation.x;
+      thigh.position.y=.47-.043*moving*Math.pow(sin(p),2);
+    }
+  };
+}
+
+function silhouette(scene,m,a){
+  const r=group(scene),coat='#080b17',head=group(r,0,2.035,0);
+  ball(r,coat,0,1.3,0,.299,.725,.173);
+  ball(head,coat,0,.105,0,.16,.265,.17);
+  for(const s of [-1,1]){
+    ball(r,coat,s*.132,.47,0,.097,.526,.104);
+    ball(r,coat,s*.304,1.264,0,.077,.665,.089).rotation.z=.064*s;
+    ball(head,'!#a2babf',.061*s,.128,.16,.013,.005,.006);
+  }
+  return (u,t)=>{
+    r.position.fromArray(a.position);if(a.end)r.position.lerp(V(...a.end),smooth(u));
+    r.rotation.y=a.yaw||0;head.rotation.z=(a.tilt||0)*smooth(u*1.7)+.012*sin(t);
+    r.visible=u>=(a.appear??0)&&u<(a.vanish??1.01);
+  };
+}
+
+function lounge(scene,world,shot){
+  const timber='#694436',wall='#314154';
+  box(scene,'#6b4a3e',0,-.08,0,11,.16,12);
+  for(let i=-12;i<=12;i++)box(scene,'#2d2530',i*.43,.001,0,.009,.003,12);
+  box(scene,'#25344a',0,.016,.38,4.4,.03,3.54);
+  for(let i of [-1,1])box(scene,'#886855',i*2.08,.034,.38,.032,.006,3.38);
+  box(scene,wall,-2.43,1.9,-3.75,5.9,3.8,.15);
+  box(scene,wall,3.74,1.9,-3.75,3.4,3.8,.15);
+  box(scene,wall,1.28,3.22,-3.75,1.55,1.2,.15);
+  box(scene,'#060915',1.22,1.42,-5.22,5,3,.14);
+  for(const x of [.5,2.04])box(scene,timber,x,1.34,-3.62,.12,2.68,.22);
+  box(scene,timber,1.27,2.64,-3.62,1.65,.14,.22);
+  const door=group(scene,2.02,0,-3.61);
+  box(door,'#533843',-.718,1.3,0,1.44,2.6,.096);
+  for(let y of [.65,1.88])box(door,'#462c39',-.727,y,.054,1.212,1.06,.04);
+  ball(door,'#edab54',-1.26,1.11,.129,.072,.072,.079);
+  for(let s of [-1,1]){
+    box(scene,wall,4.4*s,1.84,0,.14,3.7,10);
+    box(scene,'#17192a',-2.94*s,1.88,-3.59,1.6,1.88,.08);
+    for(let i of [-1,1])for(let j of [-1,1])box(scene,'!#46779a',-2.94*s+i*.39,1.88+j*.455,-3.53,.73,.85,.032);
+  }
+  if(shot.bedroom){
+    box(scene,'#302638',0,.31,-.62,2.13,.6,3.04);
+    box(scene,'#d7c4c0',0,.632,-.62,2.1,.18,2.94);
+    box(scene,'#4d353d',0,.89,-2.14,2.25,1.64,.18);
+    ball(scene,'#e7d4be',.05,.82,-1.47,.72,.153,.422);
+    ball(scene,'#274658',0,1.019,.044,1.14,.38,1.154);
+    for(const x of [-1.4,1.4])box(scene,timber,x,.37,-1.67,.57,.74,.72);
+  }
+  const sofa=group(scene,-1.84,0,-1.44);sofa.rotation.y=.33;sofa.visible=!shot.bedroom;
+  box(sofa,'#1b2434',0,.244,0,2.54,.35,.947);
+  for(let s of [-1,1]){
+    ball(sofa,'#376069',.587*s,.423,0,.69,.172,.58);
+    ball(sofa,'#254952',.58*s,.77,-.39,.721,.572,.207);
+    ball(sofa,'#274958',1.224*s,.56,.05,.17,.341,.539);
+    ball(sofa,s>0?'#be6745':'#e0ad76',s*.854,.788,-.093,.296,.296,.112).rotation.z=s*.38;
+  }
+  for(const x of (shot.bedroom?[-1.42,1.42]:[-.57,3.3])){
+    box(scene,timber,x,.78,-2.13,.052,1.56,.052);
+    ball(scene,timber,x,.057,-2.13,.26,.05,.26);
+    mesh(scene,new T.CylinderGeometry(.21,.341,.409,28),'!#ffa45e',x,1.655,-2.13);
+  }
+  const lamp=place(scene,new T.PointLight('#ff8844',6.9,5),shot.bedroom?-1.42:-.57,1.47,-1.83);
+  const tv=group(scene,2.69,0,-1.16);tv.rotation.y=-.95;tv.visible=!shot.bedroom;
+  box(tv,timber,0,.29,0,2,.56,.68);
+  box(tv,'#080e19',0,1.21,0,1.91,1.14,.135);
+  box(tv,'!#597fa2',0,1.21,.074,1.8,1.035,.015);
+  const glow=place(scene,new T.PointLight('#5aafff',9,5),1.68,1.6,-.09);
+  return (u,t)=>{
+    door.rotation.y=(shot.door??.21)+(shot.open||0)*smooth(u*1.6);
+    lamp.intensity=shot.flicker&&u>.34&&u<.68?Math.max(.1,6*sin(t*47)):6.9;
+    glow.intensity=6+1.84*sin(t*9);
+  };
+}
+
+// Map the current security camera feed onto a physical handset.
+function monitor(feed,notification){
+  const scene=new T.Scene(),camera=new T.PerspectiveCamera(38,9/16,.01,8);
+  scene.background=new T.Color('#070f1c');
+  const root=group(scene);camera.position.z=2;
+  scene.add(new T.HemisphereLight('#cfebff','#70463d',2.2));
+  place(scene,new T.DirectionalLight('#73bfff',2),-1,2,2);
+  box(root,'#435467',0,0,0,.68,1.27,.064);
+  box(root,'#050813',0,0,.03,.663,1.249,.048);
+  mesh(root,new T.PlaneGeometry(.61,1.084),new T.MeshBasicMaterial({map:feed,color:'#a2e3dc'}),0,0,.059);
+  box(root,'#757883',.345,.24,0,.019,.168,.03);
+  ball(root,'#875145',-.338,-.28,-.05,.096,.31,.123).rotation.z=.095;
+  for(let i=0;i<3;i++)ball(root,'#a4674e',.334,-.15-.105*i,-.041,.051,.056,.079);
+  const c=document.createElement('canvas');c.width=540;c.height=960;
+  const ctx=c.getContext('2d');ctx.fillStyle='rgba(0,12,24,.75)';ctx.fillRect(0,0,540,95);ctx.fillRect(0,886,540,74);
+  ctx.font='bold 30px Arial';ctx.fillStyle='#ff4752';ctx.fillText('● REC',26,60);ctx.fillStyle='white';ctx.fillText('SALÓN   /   01',296,60);ctx.font='bold 27px monospace';ctx.fillText('EN DIRECTO',25,935);
+  ctx.fillStyle='#8de5cc';ctx.fillText('03:17',413,935);
+  for(let y=97;y<886;y+=5){ctx.fillStyle='rgba(0,4,12,.12)';ctx.fillRect(0,y,540,2)}
+  if(notification){
+    ctx.fillStyle='#192837';ctx.fillRect(12,172,516,196);ctx.fillStyle='#ff7467';ctx.font='bold 30px Arial';ctx.fillText('⚠  ALERTA   /   03:17',36,219);
+    ctx.fillStyle='white';ctx.font='bold 37px Arial';ctx.fillText('Movimiento detectado',36,280,452);ctx.fillText('en el dormitorio',36,325);
+  }
+  const ui=new T.CanvasTexture(c);ui.colorSpace=T.SRGBColorSpace;
+  mesh(root,new T.PlaneGeometry(.61,1.084),new T.MeshBasicMaterial({map:ui,transparent:true}),0,0,.061);
+  box(root,'#666977',0,.579,.06,.12,.012,.008);
+  return {scene,camera,move(t){root.rotation.set(.03*sin(5*t),.081*cos(3*t),.028*sin(3*t));root.position.y=.008*sin(6*t)}};
+}
 function setup(spec,shot){
   const scene=new T.Scene(),world=spec.worlds[shot.world],light=world.light;
   scene.background=new T.Color(world.sky);scene.fog=new T.FogExp2(world.sky,world.fog);
@@ -180,6 +354,8 @@ function setup(spec,shot){
   if(world.type==='station')station(scene);
   const updates=shot.cast.map(a=>{
     const m=spec.models[a.model];
+    if(m.type==='dog')return dog(scene,m,a);
+    if(m.type==='silhouette')return silhouette(scene,m,a);
     if(m.type!=='human')return concept(scene,m,a);
     const update=human(scene,m,a);
     if(!a.echo)return update;
@@ -192,6 +368,7 @@ function setup(spec,shot){
       ring.scale.setScalar(.91+.074*sin(t*4));ring.rotation.y=.27*sin(t*4)
     };
   });
+  if(world.type==='lounge')updates.push(lounge(scene,world,shot));
   return {scene,updates};
 }
 export function init(spec,w,h){
@@ -213,7 +390,8 @@ export function init(spec,w,h){
     gl_FragColor=vec4(col,1.);
     #include <colorspace_fragment>
   }` })));
-  let current,active,badge;
+  let current,active,badge,phone,alertPhone;
+  const feed=new T.WebGLRenderTarget(w,h);
   window.draw=t=>{
     let local=t,shot=spec.shots[0];
     for(const s of spec.shots){shot=s;if(local<s.seconds-1e-6)break;local-=s.seconds}
@@ -234,7 +412,11 @@ export function init(spec,w,h){
     params.effect.value=Math.max(shot.flashIn?1-smooth(local/.24):0,shot.flashOut?smooth(1-(shot.seconds-local)/.25):0);
     for(const update of active.updates)update(u,t);
     renderer.setRenderTarget(target);renderer.render(active.scene,camera);
-    renderer.setRenderTarget(null);renderer.render(pass,ortho);
+    if(shot.monitor){
+      const device=shot.alert?(alertPhone??=monitor(feed.texture,true)):(phone??=monitor(feed.texture,false));device.move(t);
+      renderer.setRenderTarget(feed);renderer.render(pass,ortho);
+      renderer.setRenderTarget(null);renderer.render(device.scene,device.camera);
+    }else{renderer.setRenderTarget(null);renderer.render(pass,ortho)}
     return renderer.domElement.toDataURL('image/jpeg',.965);
   };
   const gl=renderer.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info');

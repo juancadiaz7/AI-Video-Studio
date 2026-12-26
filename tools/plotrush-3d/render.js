@@ -8,9 +8,9 @@ function validate(spec) {
   const vec=a=>Array.isArray(a)&&a.length===3&&a.every(Number.isFinite);
   if(spec.version!==1||!spec.shots?.length||!spec.models||!spec.worlds) throw Error('Invalid 3D storyboard');
   for(const [id,m] of Object.entries(spec.models))
-    if(!['human','brain','memory'].includes(m.type))throw Error('Unknown procedural model '+id);
+    if(!['human','brain','memory','dog','silhouette'].includes(m.type))throw Error('Unknown procedural model '+id);
   for(const s of spec.shots){
-    if(!spec.worlds[s.world]||!['station','mind'].includes(spec.worlds[s.world].type)||!s.camera?.length||!Array.isArray(s.cast))throw Error('Invalid shot '+s.id);
+    if(!spec.worlds[s.world]||!['station','mind','lounge'].includes(spec.worlds[s.world].type)||!s.camera?.length||!Array.isArray(s.cast))throw Error('Invalid shot '+s.id);
     for(const a of s.cast)if(!Object.hasOwn(spec.models,a.model)||!vec(a.position)||a.end&&!vec(a.end))throw Error('Invalid cast '+s.id);
     for(const k of s.camera)if(!vec(k.eye)||!vec(k.look)||!Number.isFinite(k.at))throw Error('Invalid camera '+s.id);
     if(s.camera[0].at!==0||s.camera.some((k,i)=>i&&(k.at<=s.camera[i-1].at||k.at>1)))throw Error('Unordered camera '+s.id);

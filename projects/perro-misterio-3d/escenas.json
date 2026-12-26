@@ -1,0 +1,1277 @@
+{
+  "version": 1,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "models": {
+    "chico": {
+      "type": "dog",
+      "fur": "#ae653e",
+      "mask": "#422d36",
+      "chest": "#fff1bc"
+    },
+    "dueno": {
+      "type": "human",
+      "skin": "#e69969",
+      "hair": "#251827",
+      "coat": "#813243",
+      "cut": "curls",
+      "glasses": true
+    },
+    "sombra": {
+      "type": "silhouette"
+    }
+  },
+  "worlds": {
+    "noche": {
+      "type": "lounge",
+      "sky": "#0a1026",
+      "fog": 0.079,
+      "light": {
+        "sky": "#92bef5",
+        "ground": "#645069",
+        "key": "#badbff",
+        "ambient": 0.83,
+        "power": 1.55,
+        "direction": [
+          -3,
+          5,
+          3
+        ],
+        "rim": "#397dbe"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "aviso",
+      "world": "noche",
+      "seconds": 2.7169811320754715,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "motion": "growl",
+          "look": 0.24,
+          "pitch": -0.08
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.36,
+            1.01,
+            1.92
+          ],
+          "look": [
+            0,
+            0.855,
+            0.495
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.035,
+            0.887,
+            1.63
+          ],
+          "look": [
+            0,
+            0.855,
+            0.495
+          ]
+        }
+      ],
+      "label": "FICCIÓN",
+      "flicker": true
+    },
+    {
+      "id": "hora",
+      "world": "noche",
+      "seconds": 2.339622641509434,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.04,
+            1.103,
+            0.214
+          ],
+          "sleep": true
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            -1.78,
+            1.91,
+            0.54
+          ],
+          "look": [
+            0,
+            1,
+            -1.23
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            -1.47,
+            1.74,
+            -0.06
+          ],
+          "look": [
+            0,
+            1,
+            -1.23
+          ]
+        }
+      ],
+      "bedroom": true,
+      "label": "03:17   /   MADRUGADA"
+    },
+    {
+      "id": "puerta",
+      "world": "noche",
+      "seconds": 2.981132075471697,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            1.11,
+            0,
+            -3.02
+          ],
+          "motion": "scratch",
+          "yaw": 3.06,
+          "look": 0.47
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            -0.73,
+            0.29,
+            -2.61
+          ],
+          "look": [
+            1,
+            0.34,
+            -3.22
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            -0.94,
+            0.91,
+            -2.07
+          ],
+          "look": [
+            1.1,
+            0.64,
+            -3.05
+          ]
+        }
+      ],
+      "door": 0
+    },
+    {
+      "id": "miedo",
+      "world": "noche",
+      "seconds": 2.9056603773584904,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            1.11,
+            0,
+            -2.7
+          ],
+          "yaw": 1,
+          "look": -1.1,
+          "motion": "back",
+          "end": [
+            0.73,
+            0,
+            -2.95
+          ],
+          "steps": 1
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            2.35,
+            0.76,
+            -1.38
+          ],
+          "look": [
+            1.29,
+            0.83,
+            -2.54
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.81,
+            0.58,
+            -1.39
+          ],
+          "look": [
+            1.01,
+            0.8,
+            -2.74
+          ]
+        }
+      ],
+      "flicker": true
+    },
+    {
+      "id": "carrera",
+      "world": "noche",
+      "seconds": 2.6037735849056602,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            1.16,
+            0,
+            -2.49
+          ],
+          "yaw": -0.34,
+          "end": [
+            -0.07,
+            0,
+            0.98
+          ],
+          "steps": 5
+        },
+        {
+          "model": "dueno",
+          "position": [
+            1.28,
+            0,
+            -3.3
+          ],
+          "look": -0.56
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.71,
+            0.56,
+            0.47
+          ],
+          "look": [
+            1.09,
+            0.76,
+            -2.45
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            -1.39,
+            0.47,
+            3.29
+          ],
+          "look": [
+            0,
+            0.65,
+            1.1
+          ]
+        }
+      ],
+      "door": 0.08,
+      "open": 1.36
+    },
+    {
+      "id": "cocina",
+      "world": "noche",
+      "seconds": 2.528301886792452,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.39,
+            0,
+            -0.63
+          ],
+          "turn": -1.25,
+          "expression": "surprise",
+          "look": -0.43
+        },
+        {
+          "model": "sombra",
+          "position": [
+            1.19,
+            0,
+            -4.17
+          ],
+          "vanish": 0.48
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.09,
+            1.72,
+            1.09
+          ],
+          "look": [
+            0.43,
+            1.61,
+            -0.63
+          ]
+        },
+        {
+          "at": 0.46,
+          "eye": [
+            0.03,
+            1.54,
+            1.56
+          ],
+          "look": [
+            0.46,
+            1.42,
+            -0.75
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.44,
+            1.57,
+            2.73
+          ],
+          "look": [
+            2.47,
+            1.37,
+            -1.23
+          ]
+        }
+      ],
+      "door": 1.29,
+      "flicker": true
+    },
+    {
+      "id": "voz",
+      "world": "noche",
+      "seconds": 1.2075471698113205,
+      "cast": [],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.42,
+            1.17,
+            1.78
+          ],
+          "look": [
+            1.21,
+            1.46,
+            -3.79
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.93,
+            1.42,
+            -0.9
+          ],
+          "look": [
+            1.21,
+            1.46,
+            -3.79
+          ]
+        }
+      ],
+      "door": 1.29,
+      "flicker": true,
+      "label": "COCINA"
+    },
+    {
+      "id": "quieto",
+      "world": "noche",
+      "seconds": 1.584905660377359,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            -0.12,
+            0,
+            0.54
+          ],
+          "look": -0.68,
+          "pitch": -0.21
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.83,
+            0.38,
+            3.31
+          ],
+          "look": [
+            -0.1,
+            0.52,
+            0.71
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.01,
+            0.91,
+            2.67
+          ],
+          "look": [
+            -0.18,
+            0.79,
+            0.96
+          ]
+        }
+      ],
+      "door": 1.29
+    },
+    {
+      "id": "movil",
+      "world": "noche",
+      "seconds": 2.490566037735846,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "phone": true,
+          "expression": "concern",
+          "look": 0.13
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.56,
+            1.68,
+            1.41
+          ],
+          "look": [
+            0.18,
+            1.42,
+            0.19
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.59,
+            1.06,
+            1.49
+          ],
+          "look": [
+            0.15,
+            1.46,
+            0.06
+          ]
+        }
+      ],
+      "door": 1.29
+    },
+    {
+      "id": "directo",
+      "world": "noche",
+      "seconds": 2.4150943396226445,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            -0.24,
+            0,
+            -0.36
+          ],
+          "pet": true,
+          "look": 0.27
+        },
+        {
+          "model": "chico",
+          "position": [
+            0.11,
+            0,
+            -0.16
+          ],
+          "look": 0.21,
+          "pitch": -0.07
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        }
+      ],
+      "monitor": true,
+      "door": 1.29,
+      "blur": 0.001
+    },
+    {
+      "id": "caricia",
+      "world": "noche",
+      "seconds": 1.4339622641509422,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            -0.24,
+            0,
+            -0.36
+          ],
+          "pet": true,
+          "look": 0.27
+        },
+        {
+          "model": "chico",
+          "position": [
+            0.11,
+            0,
+            -0.16
+          ],
+          "look": 0.21,
+          "pitch": -0.07
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.26,
+            1.42,
+            2.06
+          ],
+          "look": [
+            0.09,
+            1.04,
+            0.22
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.75,
+            1.17,
+            1.73
+          ],
+          "look": [
+            0.09,
+            1.04,
+            0.22
+          ]
+        }
+      ],
+      "monitor": true,
+      "door": 1.29,
+      "blur": 0.001
+    },
+    {
+      "id": "pasillo",
+      "world": "noche",
+      "seconds": 2.1886792452830193,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            1.19,
+            0,
+            -2.81
+          ],
+          "expression": "surprise",
+          "phone": true,
+          "look": -0.61
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.03,
+            1.29,
+            -0.27
+          ],
+          "look": [
+            1.19,
+            1.37,
+            -2.6
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            1.46,
+            1.7,
+            -1.2
+          ],
+          "look": [
+            1.2,
+            1.64,
+            -2.78
+          ]
+        }
+      ],
+      "door": 1.29,
+      "label": "PASILLO"
+    },
+    {
+      "id": "retroceso",
+      "world": "noche",
+      "seconds": 2.566037735849058,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.97,
+            0,
+            -0.93
+          ],
+          "end": [
+            1.2,
+            0,
+            -2.68
+          ],
+          "phone": true,
+          "expression": "concern",
+          "look": 0.77,
+          "phase": 3.14
+        },
+        {
+          "model": "sombra",
+          "position": [
+            1.29,
+            0,
+            -3.84
+          ],
+          "tilt": 0.4
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.32,
+            1.5,
+            2.18
+          ],
+          "look": [
+            1,
+            1.23,
+            -1
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.62,
+            1.63,
+            0.43
+          ],
+          "look": [
+            1.21,
+            1.28,
+            -2.52
+          ]
+        }
+      ],
+      "door": 1.29,
+      "flicker": true
+    },
+    {
+      "id": "alerta",
+      "world": "noche",
+      "seconds": 1.8113207547169807,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "phone": true,
+          "look": 0.36,
+          "expression": "surprise"
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.85,
+            1.62,
+            1.44
+          ],
+          "look": [
+            0.161,
+            1.5,
+            0.15
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.44,
+            1.15,
+            1.14
+          ],
+          "look": [
+            0.29,
+            1.19,
+            0.39
+          ]
+        }
+      ],
+      "door": 1.29
+    },
+    {
+      "id": "detector",
+      "world": "noche",
+      "seconds": 2.2641509433962277,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            -0.24,
+            0,
+            -0.36
+          ],
+          "pet": true,
+          "look": 0.27
+        },
+        {
+          "model": "chico",
+          "position": [
+            0.11,
+            0,
+            -0.16
+          ],
+          "look": 0.21,
+          "pitch": -0.07
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        }
+      ],
+      "monitor": true,
+      "door": 1.29,
+      "blur": 0.001,
+      "alert": true
+    },
+    {
+      "id": "umbral",
+      "world": "noche",
+      "seconds": 1.2830188679245254,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.04,
+            1.103,
+            0.214
+          ],
+          "sleep": true
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.19,
+            1.54,
+            3.32
+          ],
+          "look": [
+            0.36,
+            0.98,
+            -0.4
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.88,
+            1.59,
+            1.86
+          ],
+          "look": [
+            0,
+            0.97,
+            -0.82
+          ]
+        }
+      ],
+      "bedroom": true,
+      "flicker": true
+    },
+    {
+      "id": "dormido",
+      "world": "noche",
+      "seconds": 1.8867924528301856,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.04,
+            1.103,
+            0.214
+          ],
+          "sleep": true
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.78,
+            1.94,
+            0.74
+          ],
+          "look": [
+            0.07,
+            1.06,
+            -0.81
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            1.22,
+            1.81,
+            -0.66
+          ],
+          "look": [
+            0.03,
+            1.17,
+            -1.37
+          ]
+        }
+      ],
+      "bedroom": true
+    },
+    {
+      "id": "doble",
+      "world": "noche",
+      "seconds": 1.3584905660377373,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0.04,
+            1.103,
+            0.214
+          ],
+          "sleep": true
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.68,
+            1.97,
+            -0.68
+          ],
+          "look": [
+            0.04,
+            1.22,
+            -1.39
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.11,
+            2.17,
+            -0.87
+          ],
+          "look": [
+            0.04,
+            1.22,
+            -1.39
+          ]
+        }
+      ],
+      "bedroom": true
+    },
+    {
+      "id": "ladridos",
+      "world": "noche",
+      "seconds": 1.660377358490571,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "motion": "bark",
+          "look": 0.1,
+          "pitch": -0.1
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            -0.28,
+            0.54,
+            2.52
+          ],
+          "look": [
+            0,
+            0.81,
+            0.46
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.13,
+            1.03,
+            1.69
+          ],
+          "look": [
+            0,
+            0.81,
+            0.46
+          ]
+        }
+      ],
+      "door": 1.29,
+      "flicker": true
+    },
+    {
+      "id": "duda",
+      "world": "noche",
+      "seconds": 1.7358490566037688,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "phone": true,
+          "look": -0.38,
+          "expression": "concern"
+        },
+        {
+          "model": "sombra",
+          "position": [
+            0.585,
+            0,
+            -1.69
+          ],
+          "tilt": -0.36
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            -0.43,
+            1.68,
+            1.49
+          ],
+          "look": [
+            0,
+            1.63,
+            0
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.21,
+            1.61,
+            1.76
+          ],
+          "look": [
+            0,
+            1.63,
+            0
+          ]
+        }
+      ],
+      "door": 1.29
+    },
+    {
+      "id": "intruso",
+      "world": "noche",
+      "seconds": 1.8113207547169807,
+      "cast": [
+        {
+          "model": "dueno",
+          "position": [
+            -0.24,
+            0,
+            -0.36
+          ],
+          "pet": true,
+          "look": 0.34
+        },
+        {
+          "model": "chico",
+          "position": [
+            0.11,
+            0,
+            -0.16
+          ],
+          "look": 0.1
+        },
+        {
+          "model": "sombra",
+          "position": [
+            0.46,
+            0,
+            0.79
+          ],
+          "end": [
+            0.12,
+            0,
+            1.49
+          ],
+          "tilt": 0.4
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            1.04,
+            2.46,
+            3.98
+          ],
+          "look": [
+            0,
+            1.12,
+            -0.17
+          ]
+        }
+      ],
+      "monitor": true,
+      "door": 1.29,
+      "blur": 0.001
+    },
+    {
+      "id": "confianza",
+      "world": "noche",
+      "seconds": 1.584905660377359,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            0.06,
+            0,
+            0.12
+          ],
+          "look": -0.48,
+          "motion": "back",
+          "end": [
+            0.09,
+            0,
+            -0.32
+          ],
+          "steps": 1
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            -0.23,
+            0.79,
+            2.48
+          ],
+          "look": [
+            0.03,
+            0.68,
+            0.39
+          ]
+        },
+        {
+          "at": 1,
+          "eye": [
+            -0.29,
+            0.8,
+            1.76
+          ],
+          "look": [
+            0.03,
+            0.68,
+            0.39
+          ]
+        }
+      ],
+      "door": 1.29
+    },
+    {
+      "id": "final",
+      "world": "noche",
+      "seconds": 3.508176100628937,
+      "cast": [
+        {
+          "model": "chico",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "motion": "growl",
+          "look": 0.29
+        },
+        {
+          "model": "sombra",
+          "position": [
+            0.48,
+            0,
+            -1.4
+          ],
+          "end": [
+            0.06,
+            0,
+            -0.84
+          ],
+          "tilt": 0.43
+        }
+      ],
+      "camera": [
+        {
+          "at": 0,
+          "eye": [
+            0.13,
+            1.32,
+            3.87
+          ],
+          "look": [
+            0.03,
+            1.17,
+            0
+          ],
+          "focus": 4.84
+        },
+        {
+          "at": 0.6,
+          "eye": [
+            -0.33,
+            1.01,
+            2.79
+          ],
+          "look": [
+            0,
+            0.86,
+            0.27
+          ],
+          "focus": 2.42
+        },
+        {
+          "at": 1,
+          "eye": [
+            0.36,
+            1.01,
+            1.92
+          ],
+          "look": [
+            0,
+            0.855,
+            0.495
+          ]
+        }
+      ],
+      "door": 1.29,
+      "label": "PlotRush   /   FICCIÓN",
+      "flicker": true
+    }
+  ]
+}

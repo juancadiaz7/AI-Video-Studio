@@ -27,7 +27,7 @@
   },
   "youtube": {
     "_note": "Own channel (OAuth, .secrets/). Publishing is blocked unless the authorised channel is channelId. madeForKids/containsSyntheticMedia null = must be declared on every publish.",
-    "channelId": "UCQp_HWqXsytHOo0ar_K72pw",
+    "channelId": "",
     "defaultPrivacy": "private",
     "categoryId": "27",
     "madeForKids": null,

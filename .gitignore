@@ -10,3 +10,6 @@ supabase/.temp/
 supabase/.branches/
 
 .secrets/
+
+# Private studio configuration
+/studio.config.local.json
